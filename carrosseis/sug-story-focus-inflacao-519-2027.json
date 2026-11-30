@@ -1,0 +1,53 @@
+{
+  "id": "sug-story-focus-inflacao-519-2027",
+  "titulo": "Story (12h30, conteúdo): Focus sobe a inflação de 2027 para 5,19%, sétima semana seguida",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "conteudo",
+  "criado": "2026-11-30T09:45:00-03:00",
+  "atualizado": "2026-11-30T09:45:00-03:00",
+  "vence_em": "2026-11-30T23:59:00-03:00",
+  "legenda": "",
+  "comentario": "O mercado subiu de novo a inflação esperada para 2027: 5,19%, sétima semana seguida de alta. O teto da meta é 4,5%. Na prática, R$ 1.000 parado na conta hoje compra uns R$ 950 daqui a um ano. O mesmo Focus vê a Selic em 13% no fim de 2027, então a renda fixa que acompanha o juro segue ganhando da inflação com folga. O que não dá é deixar dinheiro parado na conta.",
+  "repost_url": "https://www1.folha.uol.com.br/mercado/2026/11/economistas-preveem-pib-abaixo-de-1-em-2027-e-inflacao-acima-de-5.shtml",
+  "diferenciacao": "exemplo concreto do bolso (R$ 1.000 parado vira uns R$ 950 de compra) e a opinião dele de onde não deixar o dinheiro, com o print real da Folha",
+  "conta_derivada": "R$ 1.000 / 1,0519 = R$ 950,66 (conta nossa sobre a mediana do Focus para 2027)",
+  "sugerido_por": "rotina Quente do dia 30/11 (9h15)",
+  "sem_ok_dele": "story sai sem o ok dele (regra de 17/11)",
+  "fontes": [
+    {
+      "titulo": "Folha (30/11/2026): Economistas preveem PIB abaixo de 1% em 2027 e inflação acima de 5% (Focus: IPCA 2026 de 5,15% para 5,17%; 2027 de 5,12% para 5,19%; meta de 3% com tolerância de 1,5 ponto)",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/11/economistas-preveem-pib-abaixo-de-1-em-2027-e-inflacao-acima-de-5.shtml"
+    },
+    {
+      "titulo": "Money Times (30/11/2026): Focus desta segunda: IPCA 2027 em alta pela sétima semana seguida; Selic 13,75% (2026) e 13,00% (2027)",
+      "url": "https://www.moneytimes.com.br/economistas-ajustam-porjecoes-pra-inflacao-e-pib-confira-o-focus-desta-segunda-feira-30-jcav/"
+    },
+    {
+      "titulo": "Banco Central: Relatório Focus de 27/11/2026 (divulgado em 30/11)",
+      "url": "https://www.bcb.gov.br/content/focus/focus/R20261127.pdf"
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "O mercado subiu de novo a inflação esperada para 2027: [[vermelho:5,19%]], sétima semana seguida de alta. O teto da meta é 4,5%. Na prática, R$ 1.000 parado na conta hoje compra uns R$ 950 daqui a um ano. O mesmo Focus vê a Selic em 13% no fim de 2027, então a renda fixa que acompanha o juro segue ganhando da inflação com folga. O que não dá é deixar [[verde:dinheiro parado na conta]]."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-focus-inflacao-519-2027/print-folha-economistas-preveem-pib-abaixo-d.png",
+          "h": 390,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ]
+}

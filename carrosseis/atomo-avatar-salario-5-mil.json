@@ -1,0 +1,58 @@
+{
+ "id": "atomo-avatar-salario-5-mil",
+ "titulo": "Átomo avatar-salario-5-mil",
+ "status": "pronto",
+ "formato": "video",
+ "criado": "2026-11-08T00:52:47",
+ "atualizado": "2026-11-08T00:52:47",
+ "slides": [
+  {
+   "papel": "vídeo",
+   "tema": "escuro",
+   "altura": 1920,
+   "elementos": [
+    {
+     "tipo": "texto",
+     "tam": 52,
+     "texto": "Lula disse que queria um salário mínimo de R$ 5 mil. Dá pra chegar lá?"
+    }
+   ]
+  }
+ ],
+ "legenda": "Lula disse que queria um salário mínimo de R$ 5 mil. Dá pra chegar lá?\n\nOs R$ 1.621 de hoje também são o valor mínimo das aposentadorias e pensões do INSS, do BPC, do seguro-desemprego e do abono. Por isso, cada R$ 1 a mais no piso aumenta a despesa do governo em cerca de R$ 413,2 milhões por ano, pela estimativa do próprio governo no projeto da LDO de 2027.\n\nDesde 2025, o ganho acima da inflação fica entre 0,6% e 2,5% ao ano (Lei 15.077/2024, regra que vai até 2030). Os mais de 40 anos são conta nossa: o tempo que os R$ 1.621 levariam pra virar R$ 5 mil em dinheiro de hoje, com o ganho máximo de 2,5% todo ano.\n\nNa mesma fala, Lula lembrou que sem a política de aumento acima da inflação o mínimo estaria em torno de R$ 900. Para 2027, o governo propôs R$ 1.741 (alta de 7,4%). O valor final sai em dezembro, depois da inflação de novembro.\n\nConteúdo educativo, não é recomendação de investimento.\n\nVídeo: reprodução do canal do Lula no YouTube, reunião do Conselho Nacional de Política Energética (06/11/2026).\nFontes: SBT News (06/11/2026), CNN Brasil (26/08/2026), PLDO 2027, Lei 15.077/2024. Prints de tela.\n\n#salariominimo #inss #aposentadoria #economia",
+ "fontes": [
+  {
+   "titulo": "SBT News (06/11/2026)"
+  },
+  {
+   "titulo": "CNN Brasil (26/08/2026)"
+  },
+  {
+   "titulo": "PLDO 2027"
+  },
+  {
+   "titulo": "Lei 15.077/2024. Prints de tela."
+  }
+ ],
+ "teste_reel": true,
+ "atomo": true,
+ "voz_clonada": true,
+ "duracao_s": 30.5,
+ "formato_corte": "avatar_fechamento",
+ "ab_formato": "avatar-x-ricco",
+ "avatar_ia": {
+  "ferramenta": "HeyGen Creator (Photo Avatar, polo azul no escritório)",
+  "boca_em": "narracao-1.1x.wav (voz clonada, upload de áudio)",
+  "molde": "fechamento de mercado: fala real em tela cheia, depois avatar embaixo e faixa de cima com vídeo, prints e números"
+ },
+ "heygen_creditos": 16,
+ "pasta_local": "C:/KaiqueStudioDados/projetos/explicador/avatar-salario-5-mil",
+ "nota_lote": "Domingo 08/11, pedido dele (\"alterne entre tioricco e eu mesmo\", \"quero estilo fechamento do mercado quando eu aparecer\", \"manda bala esse domingo nos reels teste sem precisar de aprovação minha\"). Janela boa: entra no A/B avatar × Tio Ricco.",
+ "agendado_metricool": {
+  "em": "2026-11-08T00:56:00-03:00",
+  "id": 420454375,
+  "uuid": "-7709838980475043351",
+  "para": "2026-11-08T10:20:00-03:00",
+  "tipo": "TRIAL_REEL"
+ }
+}

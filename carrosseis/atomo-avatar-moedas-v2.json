@@ -1,0 +1,45 @@
+{
+ "id": "atomo-avatar-moedas-v2",
+ "titulo": "Átomo avatar-moedas-v2",
+ "status": "pronto",
+ "formato": "video",
+ "criado": "2026-11-09T18:57:50",
+ "atualizado": "2026-11-09T18:57:50",
+ "slides": [
+  {
+   "papel": "vídeo",
+   "tema": "escuro",
+   "altura": 1920,
+   "elementos": [
+    {
+     "tipo": "texto",
+     "tam": 52,
+     "texto": "O Brasil trocou de dinheiro 7 vezes desde 1942, e o motivo foi um só: a inflação."
+    }
+   ]
+  }
+ ],
+ "legenda": "O Brasil trocou de dinheiro 7 vezes desde 1942, e o motivo foi um só: a inflação.\n\nAs moedas: cruzeiro (1942), cruzeiro novo (1967), cruzeiro (1970), cruzado (1986, governo Sarney), cruzado novo (1989), cruzeiro (1990, governo Collor), cruzeiro real (1993) e real (1994). Em quatro trocas o governo cortou três zeros: a nota de 1.000 cruzados virou 1 cruzado novo com um carimbo, e a de 100 mil cruzeiros virou 100 cruzeiros reais.\n\nEm 1993, a inflação medida pelo IPCA foi de 2.477%. O que custava 10 em janeiro passou a custar uns 250 em dezembro (conta nossa, com o IPCA do ano). O real completou 32 anos em julho, a moeda mais longa do país desde 1942.\n\nConteúdo educativo e informativo.\n\nImagens: cédulas do Banco Central e da Casa da Moeda (domínio público, Wikimedia Commons; a de 100 cruzados: Balaozinho cray, CC BY-SA 4.0); José Sarney, retrato oficial (EBC, CC BY 3.0 BR); Fernando Collor na posse de 1990 (Senado Federal, CC BY 2.0); pão francês: Gabriel Del Cima (CC BY-SA 4.0); supermercado em Recife: Wilfredor (CC BY-SA 4.0); gráfico da inflação mensal de 1993–94: MyNameIsBIFF (domínio público).\nFontes: Banco Central do Brasil (Museu de Valores, histórico das moedas) e IBGE (IPCA de 1993).\n\n#real #inflacao #historia #dinheiro",
+ "fontes": [
+  {
+   "titulo": "Banco Central do Brasil (Museu de Valores"
+  },
+  {
+   "titulo": "histórico das moedas) e IBGE (IPCA de 1993)."
+  }
+ ],
+ "teste_reel": true,
+ "atomo": true,
+ "voz_clonada": true,
+ "duracao_s": 34.2,
+ "agendado_metricool": {
+  "id": 422457086,
+  "para": "2026-11-09T19:00:00-03:00",
+  "tipo": "TRIAL_REEL",
+  "tiktok": true,
+  "isAiGenerated": true,
+  "refeito": "09/11 16:51: voz nova sem \"novecentos\" (anos curtos: 42, 93, 94; legenda mostra 1942/1993/1994) + câmera contínua",
+  "velocidade": "1,2x (09/11 17:50, ele: \"vamos 1.2 gostei\")"
+ },
+ "nota": "09/11: refeito mais ilustrativo (ele não entendeu o 1º); o 1º virou rascunho e foi substituído"
+}
