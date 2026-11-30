@@ -1,0 +1,49 @@
+{
+  "id": "sug-story-ipca-plano-de-saude-2027",
+  "titulo": "Story (15h, educa): plano de saúde passa a gasolina e vira o item que mais pesa no IPCA em 2027",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "educa",
+  "criado": "2026-11-30T13:40:00-03:00",
+  "atualizado": "2026-11-30T13:40:00-03:00",
+  "vence_em": "2026-12-01T23:59:00-03:00",
+  "legenda": "",
+  "link_app": "https://kaiquegabriel33.github.io/kaique-studio-site/#/c/sug-story-ipca-plano-de-saude-2027",
+  "comentario": "O IBGE mudou a cesta da inflação. A partir de janeiro de 2027, o item que mais pesa no IPCA é o plano de saúde (5,95%), na frente da gasolina (4,97%). Entram vacina, acessório de celular e moto usada. Saem telefone fixo, correio e autoescola. Só que o IPCA é a média do país inteiro. Se o plano de saúde leva uma fatia grande do seu salário, a sua inflação pode ser bem diferente da que aparece no jornal. Vale fazer a conta da sua própria cesta.",
+  "repost_url": "https://www1.folha.uol.com.br/mercado/2026/11/ibge-inclui-acessorios-de-celular-e-vacina-no-ipca-correio-e-telefone-fixo-deixam-indice-de-inflacao.shtml",
+  "diferenciacao": "opinião dele (o IPCA é a média; a sua inflação depende da sua cesta, faça a conta) e o print real da Folha",
+  "sugerido_por": "rotina Quente do dia 30/11 (13h15)",
+  "sem_ok_dele": "story sai sem o ok dele (regra de 17/11)",
+  "fontes": [
+    {
+      "titulo": "Folha (30/11/2026): IBGE inclui vacina e tira telefone fixo do IPCA; plano de saúde terá mais peso do que gasolina (plano de saúde 5,95%, gasolina 4,97%; vale a partir de janeiro de 2027)",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/11/ibge-inclui-acessorios-de-celular-e-vacina-no-ipca-correio-e-telefone-fixo-deixam-indice-de-inflacao.shtml"
+    },
+    {
+      "titulo": "Valor (30/11/2026): Transportes ampliam liderança como componente de maior peso do IPCA a partir de 2027 (POF 2024-2025; saem correio, telefonia fixa, autoescola; entram vacinas, acessórios de celular, moto usada; 1º índice com a cesta nova é o de janeiro, divulgado em fevereiro)",
+      "url": "https://valor.globo.com/brasil/noticia/2026/11/30/transportes-ampliam-lideranca-como-componente-de-maior-peso-do-ipca-a-partir-de-2027.ghtml"
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "O IBGE mudou a cesta da inflação. A partir de janeiro de 2027, o item que mais pesa no IPCA é o [[vermelho:plano de saúde]] (5,95%), na frente da gasolina (4,97%). Entram vacina, acessório de celular e moto usada. Saem telefone fixo, correio e autoescola. Só que o IPCA é a média do país inteiro. Se o plano de saúde leva uma fatia grande do seu salário, a sua inflação pode ser bem diferente da que aparece no jornal. Vale fazer a conta da [[verde:sua própria cesta]]."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-ipca-plano-de-saude-2027/print-folha-ibge-inclui-vacina-e-tira-telefo.png",
+          "h": 335,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ]
+}
