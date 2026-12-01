@@ -1,6 +1,6 @@
 {
   "formato": "video",
-  "status": "pronto",
+  "status": "publicado",
   "teste_reel": true,
   "cta": true,
   "ab_formato": "puro-x-comentario",
@@ -92,5 +92,40 @@
   },
   "id": "sug-video-maluhy-maior-estelionato-eleitoral",
   "carrossel_id": "sug-video-maluhy-maior-estelionato-eleitoral",
-  "link_app": "https://kaiquegabriel33.github.io/kaique-studio-site/#/c/sug-video-maluhy-maior-estelionato-eleitoral"
+  "link_app": "https://kaiquegabriel33.github.io/kaique-studio-site/#/c/sug-video-maluhy-maior-estelionato-eleitoral",
+  "publicado_em": "2026-12-01T16:05:00-03:00",
+  "video_final_id": "a5019e8c36820699fe164a118b88f4cc",
+  "capa_id": "3c3f91d7567974a332240cbb85daaa45",
+  "arquivo": "sug-video-maluhy-maior-estelionato-eleitoral.mp4",
+  "nota_corte": "Poder360 45:56–46:52 (almoço da Febraban, 01/12); bateu 99% com a fala; abre com o gancho 'talvez esse seja o maior estelionato eleitoral'; 54,3 s em 1,1x, topo escura; fonte em 1080p; auditar_cortes 0; conferir_video: falante 95 de 96. Estalos, a repetição 'com relação a isso' e o pico de -0,9 dB vêm da transmissão; a faixa preta de 0:52 é o cartão final.",
+  "teste_cta": {
+    "braco": "importa",
+    "texto": "Pouca gente está de olho no que realmente importa. Segue o perfil."
+  },
+  "agendado_metricool": {
+    "em": "2026-12-01T16:02:00-03:00",
+    "id": 449913715,
+    "para": "2026-12-01T19:40:00-03:00",
+    "tipo": "TRIAL_REEL",
+    "uuid": "8587620504654792339"
+  },
+  "agendado_tiktok": {
+    "em": "2026-12-01T16:02:00-03:00",
+    "id": 449914167,
+    "para": "2026-12-01T20:10:00-03:00",
+    "tipo": "TIKTOK",
+    "uuid": "-2664216926621513714"
+  },
+  "agendado_youtube": {
+    "briga": "sem adversário",
+    "duracao_s": 54,
+    "em": "2026-12-01T16:02:00-03:00",
+    "id": 449914334,
+    "para": "2026-12-01T20:40:00-03:00",
+    "tipo": "corte",
+    "uuid": "-2285756283503818095"
+  },
+  "nota_lote": "AGENDADO no Metricool: IG Reel de teste 01/12 19:40 (topo escura; legenda A/B 'aspa'), TikTok 20:10 e Short 20:40 (rotina Reels de teste); não poste à mão.",
+  "midia_no_metricool": true,
+  "midia_no_metricool_em": "2026-12-01T16:05:00-03:00"
 }

@@ -1,6 +1,6 @@
 {
   "formato": "video",
-  "status": "pronto",
+  "status": "publicado",
   "teste_reel": true,
   "cta": true,
   "ab_formato": "puro-x-comentario",
@@ -92,5 +92,40 @@
   },
   "id": "sug-video-trabuco-responsabilidade-fiscal-juros",
   "carrossel_id": "sug-video-trabuco-responsabilidade-fiscal-juros",
-  "link_app": "https://kaiquegabriel33.github.io/kaique-studio-site/#/c/sug-video-trabuco-responsabilidade-fiscal-juros"
+  "link_app": "https://kaiquegabriel33.github.io/kaique-studio-site/#/c/sug-video-trabuco-responsabilidade-fiscal-juros",
+  "publicado_em": "2026-12-01T16:05:00-03:00",
+  "video_final_id": "425a8fad5830b22bac25005d95595820",
+  "capa_id": "75fb46d6fa8dacae33a4934874b65076",
+  "arquivo": "sug-video-trabuco-responsabilidade-fiscal-juros.mp4",
+  "nota_corte": "Poder360 1:19:34–1:20:49 (almoço da Febraban, 01/12); bateu 100% com a fala; abre direto na aspa; 71,6 s em 1,1x, topo branca; fonte em 1080p; auditar_cortes 0; conferir_video: falante 128 de 128. Estalos e pausas de 0,4 s vêm do discurso lido; volume -15,7 LUFS.",
+  "teste_cta": {
+    "braco": "atual",
+    "texto": "Segue pra ver o próximo corte."
+  },
+  "agendado_metricool": {
+    "em": "2026-12-01T16:02:00-03:00",
+    "id": 449913813,
+    "para": "2026-12-02T09:00:00-03:00",
+    "tipo": "TRIAL_REEL",
+    "uuid": "512301502606756518"
+  },
+  "agendado_tiktok": {
+    "em": "2026-12-01T16:02:00-03:00",
+    "id": 449914556,
+    "para": "2026-12-02T09:30:00-03:00",
+    "tipo": "TIKTOK",
+    "uuid": "-4371970834772636720"
+  },
+  "agendado_youtube": {
+    "briga": "sem adversário",
+    "duracao_s": 72,
+    "em": "2026-12-01T16:02:00-03:00",
+    "id": 449914725,
+    "para": "2026-12-02T10:00:00-03:00",
+    "tipo": "corte",
+    "uuid": "7579404914474241470"
+  },
+  "nota_lote": "AGENDADO no Metricool: IG Reel de teste 02/12 9:00 (topo branca; legenda A/B 'fato'), TikTok 9:30 e Short 10:00 (rotina Reels de teste); não poste à mão.",
+  "midia_no_metricool": true,
+  "midia_no_metricool_em": "2026-12-01T16:05:00-03:00"
 }
