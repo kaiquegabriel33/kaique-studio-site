@@ -1,0 +1,60 @@
+{
+  "id": "sug-story-trabuco-primeira-fala-fazenda",
+  "titulo": "Story (15h): a primeira fala do Trabuco como futuro ministro da Fazenda, e o que ela promete para o juro",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "conteudo_do_dia",
+  "forca": "alta",
+  "criado": "2026-12-01T14:05:00-03:00",
+  "atualizado": "2026-12-01T14:05:00-03:00",
+  "vence_em": "2026-12-01T23:59:00-03:00",
+  "legenda": "",
+  "link_app": "https://kaiquegabriel33.github.io/kaique-studio-site/#/c/sug-story-trabuco-primeira-fala-fazenda",
+  "comentario": "O Trabuco falou hoje pela primeira vez como futuro ministro da Fazenda, num almoço com os bancos. Prometeu cumprir as metas, segurar o gasto e estabilizar a dívida, e disse que isso ajuda o juro a cair. Hoje a Selic tá em 13,75%. Discurso pra banqueiro é a parte fácil. O teste é o gasto de 2027: se ele continuar crescendo, o juro do seu financiamento fica onde tá.",
+  "repost_url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trabuco-harmonia-entre-politica-fiscal-e-monetaria-permitira-reduzir-juros/",
+  "diferenciacao": "print real da CNN e a leitura dele de assessor: promessa de ministro se mede no gasto do ano seguinte, e é isso que chega no juro do financiamento",
+  "opiniao_sugerida": "\"Discurso pra banqueiro é a parte fácil. O teste é o gasto de 2027\" é opinião sugerida pela rotina, não fala dele",
+  "sugerido_por": "rotina Quente do dia 01/12 (13h15)",
+  "sem_ok_dele": "story sai sem o ok dele (regra de 17/11)",
+  "confira_na_previa": [
+    "'ajuda o juro a cair': a frase dele foi que a harmonia entre a política fiscal e a monetária 'contribuirá para a redução do custo de capital' (Seu Dinheiro); a CNN resume como 'permitirá reduzir juros'.",
+    "'13,75%' é a Selic de hoje, está na matéria da CNN.",
+    "'Discurso pra banqueiro é a parte fácil' e 'o teste é o gasto de 2027' são opinião sugerida, não fala sua."
+  ],
+  "fontes": [
+    {
+      "titulo": "CNN Brasil (01/12/2026): Trabuco: Harmonia entre fiscal e política monetária permitirá reduzir juros (primeira fala pública como futuro ministro, almoço da Febraban; compromissos: cumprir as metas fiscais, conter crescimento de despesas e estabilizar a dívida pública; Selic em 13,75%)",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trabuco-harmonia-entre-politica-fiscal-e-monetaria-permitira-reduzir-juros/"
+    },
+    {
+      "titulo": "Seu Dinheiro (01/12/2026): Trabuco estreia como futuro ministro da Fazenda com recado ao mercado: \"não vamos começar do zero\" (aspas: \"cumprir as metas fiscais, conter o crescimento das despesas e estabilizar a dívida\"; \"contribuirá para a redução do custo de capital\")",
+      "url": "https://www.seudinheiro.com/2026/mercados/trabuco-estreia-como-futuro-ministro-da-fazenda-com-recado-ao-mercado-nao-vamos-comecar-do-zero/"
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "fundo": {
+        "src": "midia/sug-story-trabuco-primeira-fala-fazenda/trabuco-harmonia-entre-fiscal-e-politica-monetar.jpg",
+        "clarear": 0.2
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "O Trabuco falou hoje pela primeira vez como futuro ministro da Fazenda, num almoço com os bancos. Prometeu cumprir as metas, segurar o gasto e estabilizar a dívida, e disse que isso ajuda o [[verde:juro a cair]]. Hoje a Selic tá em 13,75%. Discurso pra banqueiro é a parte fácil. O teste é o gasto de 2027: se ele continuar crescendo, o juro do seu financiamento [[vermelho:fica onde tá]]."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-trabuco-primeira-fala-fazenda/print-cnn-brasil-trabuco-harmonia-entre-fiscal-e.png",
+          "h": 420,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ]
+}

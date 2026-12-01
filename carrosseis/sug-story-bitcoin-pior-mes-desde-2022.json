@@ -1,0 +1,59 @@
+{
+  "id": "sug-story-bitcoin-pior-mes-desde-2022",
+  "titulo": "Story (18h): bitcoin cai mais de 24% em novembro, o pior mês desde junho de 2022",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "educa",
+  "forca": "alta",
+  "criado": "2026-12-01T14:05:00-03:00",
+  "atualizado": "2026-12-01T14:05:00-03:00",
+  "vence_em": "2026-12-02T23:59:00-03:00",
+  "legenda": "",
+  "link_app": "https://kaiquegabriel33.github.io/kaique-studio-site/#/c/sug-story-bitcoin-pior-mes-desde-2022",
+  "comentario": "O bitcoin caiu mais de 24% em novembro, o pior mês desde junho de 2022. Sumiram mais de US$ 350 bilhões em valor de mercado, e os fundos de bitcoin nos Estados Unidos tiveram saque recorde, de US$ 5,8 bilhões. Na segunda ele chegou a valer US$ 57,8 mil. Se uma queda dessa tira o seu sono, a fatia de cripto na sua carteira tá grande demais pra você.",
+  "repost_url": "https://www.bloomberglinea.com.br/internacional/bitcoin-perde-us-350-bilhoes-em-novembro-e-registra-o-pior-mes-desde-junho-de-2022/",
+  "diferenciacao": "print real da Bloomberg Línea e a régua de assessor no fim: o tamanho da fatia de cripto se mede pelo sono de quem tem",
+  "opiniao_sugerida": "\"Se uma queda dessa tira o seu sono, a fatia de cripto na sua carteira tá grande demais pra você\" é opinião sugerida pela rotina, não fala dele",
+  "sugerido_por": "rotina Quente do dia 01/12 (13h15)",
+  "sem_ok_dele": "story sai sem o ok dele (regra de 17/11)",
+  "confira_na_previa": [
+    "'mais de 24%', 'US$ 350 bilhões', 'US$ 5,8 bilhões' e 'US$ 57.797 na segunda' estão na Bloomberg Línea de 30/11. Outros sites falam em US$ 6,2 bilhões de saída dos fundos; fiquei com o da Bloomberg.",
+    "A última frase é opinião sugerida, não fala sua."
+  ],
+  "fontes": [
+    {
+      "titulo": "Bloomberg Línea (30/11/2026): Bitcoin perde US$ 350 bilhões em novembro e registra o pior mês desde junho de 2022 (queda de mais de 24% no mês; mínima de US$ 57.797 na segunda; saída recorde de US$ 5,8 bilhões dos ETFs de bitcoin à vista nos EUA)",
+      "url": "https://www.bloomberglinea.com.br/internacional/bitcoin-perde-us-350-bilhoes-em-novembro-e-registra-o-pior-mes-desde-junho-de-2022/"
+    },
+    {
+      "titulo": "InfoMoney (01/12/2026): Bitcoin perde US$ 350 bilhões e tem pior mês desde a crise das criptomoedas de 2022 (mesma manchete, lida no Google Notícias)",
+      "url": "https://news.google.com/search?q=bitcoin%20pior%20m%C3%AAs%20desde%202022&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "fundo": {
+        "src": "midia/sug-story-bitcoin-pior-mes-desde-2022/bitcoin-perde-us-350-bilhoes-em-novembro-e-regis.jpg",
+        "clarear": 0.2
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "O bitcoin caiu mais de [[vermelho:24%]] em novembro, o pior mês desde junho de 2022. Sumiram mais de US$ 350 bilhões em valor de mercado, e os fundos de bitcoin nos Estados Unidos tiveram saque recorde, de US$ 5,8 bilhões. Na segunda ele chegou a valer US$ 57,8 mil. Se uma queda dessa tira o seu sono, a fatia de cripto na sua carteira tá [[vermelho:grande demais]] pra você."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-bitcoin-pior-mes-desde-2022/print-bloomberg-linea-bitcoin-perde-us-350-bilhoes-em.png",
+          "h": 420,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ]
+}
