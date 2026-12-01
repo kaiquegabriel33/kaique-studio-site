@@ -1,0 +1,50 @@
+{
+  "id": "sug-story-fictor-pedido-falencia",
+  "titulo": "Story (12h30, conteúdo): administradora judicial pede a falência da Fictor, o grupo que tentou comprar o Master",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "conteudo",
+  "criado": "2026-12-01T09:50:00-03:00",
+  "atualizado": "2026-12-01T09:50:00-03:00",
+  "vence_em": "2026-12-01T23:59:00-03:00",
+  "legenda": "",
+  "link_app": "https://kaiquegabriel33.github.io/kaique-studio-site/#/c/sug-story-fictor-pedido-falencia",
+  "comentario": "O grupo que tentou comprar o Banco Master pode ir à falência. Ontem a administradora judicial da Fictor pediu a falência, 4 dias depois de uma operação bloquear R$ 4,3 bilhões. Pela investigação, captou mais de R$ 4 bilhões prometendo rendimento fixo, sem registro na CVM. A Fictor diz estar à disposição das autoridades. Antes de aplicar em promessa assim, procura a oferta no site da CVM e, se não tiver registro, não coloca a grana.",
+  "repost_url": "https://www.poder360.com.br/poder-economia/administradora-judicial-pede-falencia-da-fictor-apos-operacao-do-mp/",
+  "diferenciacao": "print real do Poder360 e a opinião de assessor no fim: conferir o registro da oferta na CVM antes de aplicar (ação concreta, não lição)",
+  "opiniao_sugerida": "\"se não tiver registro, não coloca a grana\" é opinião sugerida pela rotina, não fala dele",
+  "sugerido_por": "rotina Quente do dia 01/12 (9h15)",
+  "sem_ok_dele": "story sai sem o ok dele (regra de 17/11)",
+  "fontes": [
+    {
+      "titulo": "Poder360 (01/12/2026): Administradora judicial pede falência da Fictor após operação do MP (Laspro pediu em 30/11 a conversão da recuperação em falência e a suspensão da assembleia de 4/12; bloqueio de R$ 4,3 bilhões; captação de mais de R$ 4 bilhões com promessa de rendimento fixo, sem registro na CVM; nota da Fictor)",
+      "url": "https://www.poder360.com.br/poder-economia/administradora-judicial-pede-falencia-da-fictor-apos-operacao-do-mp/"
+    },
+    {
+      "titulo": "Manchetes iguais em UOL Economia, Valor, Estadão, Veja e Times Brasil/CNBC (30/11 e 01/12/2026): pedido de falência, suspensão da assembleia de credores e bloqueio de R$ 4,3 bilhões",
+      "url": "https://news.google.com/search?q=Fictor%20fal%C3%AAncia&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "O grupo que tentou comprar o Banco Master pode ir à [[vermelho:falência]]. Ontem a administradora judicial da Fictor pediu a falência, 4 dias depois de uma operação bloquear R$ 4,3 bilhões. Pela investigação, captou mais de R$ 4 bilhões prometendo rendimento fixo, sem registro na CVM. A Fictor diz estar à disposição das autoridades. Antes de aplicar em promessa assim, procura a oferta no site da CVM e, se não tiver registro, [[verde:não coloca a grana]]."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-fictor-pedido-falencia/print-poder360-administradora-judicial-pede-fal.png",
+          "h": 295,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ]
+}
