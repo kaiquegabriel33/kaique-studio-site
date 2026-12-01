@@ -1,0 +1,96 @@
+{
+  "formato": "video",
+  "status": "pronto",
+  "teste_reel": true,
+  "cta": true,
+  "ab_formato": "puro-x-comentario",
+  "ab_visual": "topo-escura-x-branca",
+  "video_url": "https://www.youtube.com/watch?v=GwDr25HrIrY",
+  "busca_video": "https://www.youtube.com/watch?v=GwDr25HrIrY",
+  "video_partes": [],
+  "reserva": false,
+  "sempre_verde": false,
+  "noticia_grande": false,
+  "versao": 1,
+  "criado": "2026-12-01T15:45:00-03:00",
+  "atualizado": "2026-12-01T15:02",
+  "fato_em": "2026-12-01T13:00:00-03:00",
+  "sem_ok_dele": "Reel de teste, corte puro: montado sem aprovação pela regra de 05/11",
+  "sugerido_por": "rotina Reels de teste 01/12 14h20",
+  "titulo": "CEO do Itaú: não arrumar as contas seria \"o maior estelionato eleitoral\" (vídeo)",
+  "politico": "Milton Maluhy Filho (CEO do Itaú e presidente do conselho da Febraban)",
+  "assunto": "ajuste fiscal",
+  "forca": "alta",
+  "prioridade": 1,
+  "ab_legenda": "aspa",
+  "formato_corte": "tela_cheia_escura",
+  "hashtags": "#Itau #juros #dividapublica #Trabuco #economia",
+  "legenda": "“Talvez esse seja o maior estelionato eleitoral.”\nQuem falou foi o Milton Maluhy, presidente do Itaú, na frente do Galípolo e do Trabuco, o futuro ministro da Fazenda.\n\nEle não tava falando de promessa de campanha. Tava falando de conta pública. Disse que todo mundo ali defende programa social, só que, se o governo não arrumar as contas, quem paga é o mesmo povo que o programa ajuda. Paga com inflação, juro alto e desemprego.\n\nOs números que ele deu: a dívida do governo tá em 83% do PIB e era uns 70% quatro anos atrás. Se nada mudar, passa de 100% nos próximos quatro.\n\nÉ banqueiro falando, e isso tem que entrar na conta. Mas a ordem dos fatos ele não inventou: dívida subindo puxa o juro, e juro alto chega na parcela do carro, no cartão e na vaga que a empresa deixa de abrir.\n\nVocê concorda com ele ou acha que é conversa de banqueiro?\n\nVídeo: Poder360 (01/12/2026). Fontes: Poder360, Valor e Estadão (dívida bruta de 83,7% do PIB em outubro).\n\n#Itau #juros #dividapublica #Trabuco #economia",
+  "fontes": [
+    {
+      "titulo": "Poder360 (YouTube, 01/12/2026): \"Ao vivo: Galípolo, Durigan e Trabuco participam de evento da Febraban\" (transmissão de 1:25:01; fala de 45:56 a 46:52)",
+      "url": "https://www.youtube.com/watch?v=GwDr25HrIrY"
+    },
+    {
+      "titulo": "Valor Econômico (01/12/2026): Dívida bruta do governo geral alcança 83,7% do PIB com juro alto (manchete; mesmo número no Estadão: \"Dívida pública vai a 83,7% do PIB em outubro, maior nível em 5 anos\")",
+      "url": "https://news.google.com/rss/search?q=d%C3%ADvida+bruta+PIB+outubro+Banco+Central+when:1d"
+    },
+    {
+      "titulo": "Poder360 (01/12/2026): Bancos querem retomar discussão para diminuir spread, diz CEO do Itaú (confirma quem é e o evento: Almoço Anual de Dirigentes de Bancos da Febraban)",
+      "url": "https://www.poder360.com.br/poder-economia/bancos-querem-retomar-discussao-para-diminuir-spread-diz-ceo-do-itau/"
+    }
+  ],
+  "motivo": "Fala de hoje de CEO de banco grande, na frente do presidente do BC e do futuro ministro, com frase que os dois lados mandam no grupo, e que nenhum veículo tinha posto em manchete até 15h40 (quente e pouco visto). Força alta: CEO do Itaú já deu 10 mil views (PIB de 0,5%). Os 70% de quatro anos atrás e os 100% à frente são números dele, ditos como dele na legenda; os 83,7% de outubro batem com Valor e Estadão.",
+  "filtro_6_fortes": "1) CEO do Itaú, com a própria voz, no almoço da Febraban; 2) bolso: inflação, juros e desemprego, dívida de 83% do PIB; 3) quem critica o gasto manda 'estelionato eleitoral', quem critica banco manda 'olha o banqueiro pedindo corte'",
+  "diferenciacao": "a legenda lembra que é banqueiro falando e traduz o juro alto em parcela do carro, cartão e vaga que não abre; a fala ainda não estava em manchete de ninguém",
+  "opiniao_sugerida": "É banqueiro falando e isso entra na conta, mas a ordem dos fatos (dívida subindo puxa o juro) ele não inventou.",
+  "contas_nossas": "83% = 83,7% do PIB, dívida bruta de outubro (Valor, Estadão). 'Uns 70% quatro anos atrás' e 'mais de 100% nos próximos quatro' são números do Maluhy na fala (70 a 71 e mais de 100).",
+  "trecho_txt": "Poder360 (YouTube, 01/12/2026), fala de 45:56 a 46:52: Milton Maluhy, CEO do Itaú, no Almoço Anual de Dirigentes de Bancos da Febraban.",
+  "vence_em": "2026-12-03T23:59:00-03:00",
+  "slides": [
+    {
+      "altura": 1920,
+      "papel": "vídeo",
+      "tema": "escuro",
+      "elementos": [
+        {
+          "tipo": "texto",
+          "texto": "CEO do Itaú: ==“talvez esse seja o maior estelionato eleitoral”==",
+          "tam": 50,
+          "corMarca": "#FFD700",
+          "corTextoMarca": "#111111"
+        },
+        {
+          "tipo": "video",
+          "x": 0,
+          "w": 1080,
+          "h": "resto",
+          "ajuste": "conter",
+          "raio": 0
+        }
+      ]
+    }
+  ],
+  "trecho": {
+    "inicio": "eu acho que existe uma",
+    "fim": "impacto de segunda ordem no social.",
+    "gancho": "talvez esse seja o maior estelionato eleitoral",
+    "aspa_manchete": "o maior estelionato eleitoral",
+    "contexto": [
+      {
+        "cor": "amarelo",
+        "desde": "eu acho que existe uma",
+        "texto": "CEO do Itaú no almoço da Febraban, 01/12/2026"
+      }
+    ],
+    "cta": true,
+    "janela": [
+      0,
+      70
+    ],
+    "texto": "Eu acho que existe uma falácia de que a agenda social e fiscal competem, né? No fundo, elas têm que andar juntas. Todos aqui defendem os programas sociais. Não há qualquer dúvida com relação a isso, a um governo que precisa de fato ter políticas de assistência para as classes menos favorecidas. Não há menor dúvida com relação a isso. Mas se a gente não tiver de fato fiscal organizado, o risco é o ajuste social se dá através da inflação, taxa de juros e desemprego, né? Uma recessão, uma atividade que não avança, porque você precisa trabalhar com juros num patamar mais restritivo por um prazo prolongado. Então talvez esse seja o maior estelionato eleitoral, né? Que a gente não consiga colocar ordem nas contas fiscais e gera um impacto de segunda ordem no social."
+  },
+  "id": "sug-video-maluhy-maior-estelionato-eleitoral",
+  "carrossel_id": "sug-video-maluhy-maior-estelionato-eleitoral",
+  "link_app": "https://kaiquegabriel33.github.io/kaique-studio-site/#/c/sug-video-maluhy-maior-estelionato-eleitoral"
+}
