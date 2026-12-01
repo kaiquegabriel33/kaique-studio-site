@@ -18,7 +18,7 @@
   "fato_em": "2026-11-30T18:00:00-03:00",
   "video_url": "https://www.youtube.com/watch?v=JQGMvg-j1ig",
   "video_partes": [],
-  "status": "pronto",
+  "status": "publicado",
   "trecho": {
     "inicio": "Eu agora tenho outro compromisso",
     "fim": "seja mandato da oportunidade.",
@@ -88,5 +88,37 @@
   "sugerido_por": "rotina Reels de teste 01/12 (8h20): fala de 30/11 à noite, na transmissão oficial (3 mil views no CanalGov), sem corte nosso",
   "motivo": "Vaga das 10:40 de 01/12. Fala do presidente de ontem à noite sobre os programas que pagam a conta de milhões de famílias, compartilhável pelos dois lados. Força média: não tem número nem medida anunciada. A legenda diz que ele não falou em acabar com programa (a palavra dele é 'só'). Número do Caged conferido na Agência Brasil.",
   "vence_em": "2026-12-02T23:59:00-03:00",
+  "arquivo": "sug-video-lula-nao-so-bolsa-familia.mp4",
+  "publicado_em": "2026-12-01T09:10:00-03:00",
+  "link_app": "https://kaiquegabriel33.github.io/kaique-studio-site/#/c/sug-video-lula-nao-so-bolsa-familia",
+  "nota_corte": "CanalGov 1:45:36–1:46:31 (Ato Brasil pela Igualdade Racial, 30/11); bateu 97% com a fala; abre com o gancho 'Eu não quero mais ficar falando só de Bolsa Família'; 55,4 s em 1,1x, topo branca; fonte em 1080p; auditar_cortes 0; conferir_video: falante 93 de 93. 'Fala repetida' do montar é ele repetindo 'mandato' (texto inteiro, sem pedaço duplicado). Legenda corrigida à mão em 1 palavra (vale-gás). Pele rosada e estalos vêm da transmissão.",
+  "video_final_id": "ca3d8ccf965d616bc3790cdcfdf2b20e",
+  "capa_id": "673fb757f44d02df86845686e1b9c4b4",
+  "nota_lote": "AGENDADO no Metricool: IG Reel de teste 01/12 10:40 (topo branca; legenda A/B 'fato'), TikTok 11:30 e Short 11:40 (rotina Reels de teste); não poste à mão.",
+  "agendado_metricool": {
+    "id": 449296203,
+    "uuid": "6675304573714843980",
+    "para": "2026-12-01T10:40:00-03:00",
+    "tipo": "TRIAL_REEL",
+    "em": "2026-12-01T09:07:00-03:00"
+  },
+  "agendado_tiktok": {
+    "id": 449296627,
+    "uuid": "7269108352895566144",
+    "para": "2026-12-01T11:30:00-03:00",
+    "tipo": "TIKTOK",
+    "em": "2026-12-01T09:07:00-03:00"
+  },
+  "agendado_youtube": {
+    "id": 449296774,
+    "uuid": "-161183370662951154",
+    "para": "2026-12-01T11:40:00-03:00",
+    "em": "2026-12-01T09:07:00-03:00",
+    "duracao_s": 55,
+    "tipo": "corte",
+    "briga": "sem adversário"
+  },
+  "midia_no_metricool": true,
+  "midia_no_metricool_em": "2026-12-01T09:09:00-03:00",
   "atualizado": "2026-12-01T09:02"
 }
