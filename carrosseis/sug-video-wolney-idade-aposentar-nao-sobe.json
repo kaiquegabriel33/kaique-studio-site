@@ -1,0 +1,100 @@
+{
+  "id": "sug-video-wolney-idade-aposentar-nao-sobe",
+  "carrossel_id": "sug-video-wolney-idade-aposentar-nao-sobe",
+  "titulo": "Ministro da Previdência: \"não haverá aumento da idade para se aposentar\" (vídeo)",
+  "formato": "video",
+  "formato_corte": "tela_cheia_escura",
+  "ab_visual": "topo-escura-x-branca",
+  "ab_formato": "puro-x-comentario",
+  "ab_legenda": "fato",
+  "teste_reel": true,
+  "reserva": false,
+  "sempre_verde": false,
+  "noticia_grande": false,
+  "forca": "alta",
+  "prioridade": 1,
+  "cta": true,
+  "versao": 1,
+  "politico": "Wolney Queiroz (ministro da Previdência Social)",
+  "assunto": "aposentadoria e Previdência",
+  "fato_em": "2026-12-02T08:30:00-03:00",
+  "vence_em": "2026-12-04T23:59:00-03:00",
+  "criado": "2026-12-02T14:32:00-03:00",
+  "video_url": "https://www.youtube.com/watch?v=_MkmJdPh2AQ&t=1625s",
+  "busca_video": "https://www.youtube.com/watch?v=_MkmJdPh2AQ",
+  "video_partes": [],
+  "status": "pronto",
+  "sem_ok_dele": "Reel de teste, corte puro: montado sem aprovação pela regra de 05/11",
+  "sugerido_por": "rotina Reels de teste 02/12 14h20",
+  "hashtags": "#aposentadoria #INSS #Previdencia #Trabuco #economia",
+  "legenda": "A idade pra se aposentar não sobe no próximo governo.\nQuem disse foi o ministro da Previdência, Wolney Queiroz, na quarta, 02/12.\n\nA pergunta era sobre o Trabuco. O repórter lembrou que o futuro ministro da Fazenda já escreveu que a Previdência precisa de “reformas permanentes”. O Wolney respondeu que isso foi antes do convite, e que ministro segue o comando do presidente.\n\nUm pouco antes desse trecho, ele disse que tem a “opinião pessoal” dele, mas que ali falava como ministro. Qual é a opinião, não contou.\n\nHoje a idade mínima é 65 anos pro homem e 62 pra mulher. Se nela ninguém mexe, o ajuste que o Trabuco quiser fazer vai ter que sair de outro lugar, tipo tempo de contribuição ou valor do benefício. É nisso que a gente tem que ficar de olho quando o pacote aparecer.\n\nEle falou no programa Bom Dia, Ministro.\n\nVídeo: CanalGov (02/12/2026). Fontes: CanalGov e Agência Brasil (02/12/2026).\n\n#aposentadoria #INSS #Previdencia #Trabuco #economia",
+  "opiniao_sugerida": "Se na idade ninguém mexe, o ajuste que o Trabuco quiser fazer na Previdência sai de outro lugar (tempo de contribuição, valor do benefício); é nisso que vale ficar de olho.",
+  "contas_nossas": "Nenhuma conta. 65 e 62 anos: Emenda Constitucional 103/2019. 'Reformas permanentes' do Trabuco está na pergunta do repórter (25:45 do programa), não foi conferida no artigo original; a legenda atribui ao repórter. 'Tenho a minha opinião pessoal, mas estou aqui falando como ministro' é dito aos 26:54, 10 s antes do corte (ficou fora porque a transmissão vai para uma câmera lateral que corta o rosto dele).",
+  "filtro_6_fortes": "1) ministro da Previdência, com a própria voz, no Bom Dia, Ministro; 2) bolso: idade para se aposentar; 3) quem defende o governo manda 'idade não sobe', quem desconfia manda 'ele tem opinião pessoal e o Trabuco quer reforma'",
+  "diferenciacao": "a fala real de hoje que quase ninguém viu (198 views no CanalGov às 14h30) e a legenda aponta o que ele deixou escapar ('tenho a minha opinião pessoal') e onde o ajuste pode cair se a idade não muda",
+  "motivo": "Fonte 1 (fala quente de hoje, pouco vista): o ministro da Previdência respondeu ao Trabuco ao vivo e garantiu que a idade de aposentadoria não sobe. Aposentadoria mexe com todo mundo e a frase serve aos dois lados. Lição do resumo vivo: frase forte de quem tem poder nos primeiros segundos. Aspas conferidas na Agência Brasil.",
+  "trecho_txt": "CanalGov (YouTube, 02/12/2026), programa Bom Dia, Ministro, fala de 27:05 a 27:46: Wolney Queiroz, ministro da Previdência Social.",
+  "fontes": [
+    {
+      "titulo": "CanalGov (YouTube, 02/12/2026): \"Bom Dia, Ministro | Wolney Queiroz\" (programa de 1:09:58; pergunta sobre o Trabuco aos 25:45; \"tenho a minha opinião pessoal\" aos 26:54; fala do corte de 27:05 a 27:46)",
+      "url": "https://www.youtube.com/watch?v=_MkmJdPh2AQ"
+    },
+    {
+      "titulo": "Agência Brasil (02/12/2026): Previdência terá ajustes, mas sem mudança na idade mínima, diz Wolney (aspas do ministro: \"não haverá aumento da idade para se aposentar\" e \"reforma na Previdência Social eu faço todos os dias\")",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/previdencia-tera-ajustes-mas-sem-mudanca-na-idade-minima-diz-wolney"
+    },
+    {
+      "titulo": "Emenda Constitucional 103/2019 (Planalto): idade mínima de 65 anos para homens e 62 para mulheres",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm"
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "papel": "vídeo",
+      "tema": "escuro",
+      "elementos": [
+        {
+          "tipo": "texto",
+          "texto": "Ministro da Previdência: ==“não haverá aumento da idade para se aposentar”==",
+          "tam": 50,
+          "corMarca": "#FFD700",
+          "corTextoMarca": "#111111"
+        },
+        {
+          "tipo": "video",
+          "x": 0,
+          "w": 1080,
+          "h": "resto",
+          "ajuste": "conter",
+          "raio": 0
+        }
+      ]
+    }
+  ],
+  "trecho": {
+    "inicio": "o presidente Lula já disse e deixou claro",
+    "fim": "eu faço todos os dias.",
+    "gancho": "",
+    "aspa_manchete": "não haverá aumento da idade para se aposentar",
+    "contexto": [
+      {
+        "cor": "amarelo",
+        "desde": "o presidente Lula já disse",
+        "texto": "Ministro da Previdência, perguntado sobre o Trabuco, 02/12/2026"
+      }
+    ],
+    "cta": true,
+    "janela": [
+      0,
+      80
+    ],
+    "texto": "O presidente Lula já disse e deixou claro depois das eleições que não haverá aumento da idade para se aposentar. Então ele já sinalizou que essa é uma medida que ele não vai mexer nesse próximo governo. Então eu espero ter uma conversa ainda com o ministro da Fazenda para poder ouvir dele as opiniões a respeito da Previdência Social. E também passar para ele os dados da Previdência Social, que eu tenho certeza que ele vai se surpreender. Porque reforma na Previdência Social eu faço todos os dias."
+  },
+  "arquivo": "sug-video-wolney-idade-aposentar-nao-sobe.mp4",
+  "link_app": "https://kaiquegabriel33.github.io/kaique-studio-site/#/c/sug-video-wolney-idade-aposentar-nao-sobe",
+  "teste_cta": {
+    "braco": "atual",
+    "texto": "Segue pra ver o próximo corte."
+  }
+}
