@@ -1,0 +1,54 @@
+{
+  "id": "sug-story-divida-837-juros-125-bi",
+  "carrossel_id": "sug-story-divida-837-juros-125-bi",
+  "status": "pronto",
+  "formato": "story",
+  "titulo": "Story: sobraram R$ 49 bi nas contas públicas em outubro, os juros levaram R$ 125 bi e a dívida foi a 83,7% do PIB",
+  "criado": "2026-12-01T08:50:00-03:00",
+  "vence_em": "2026-12-03T23:59:00-03:00",
+  "forca": "media",
+  "papel_story": "conteudo_do_dia",
+  "para_quem": "quem ouve que a dívida do governo subiu e não entende por quê, se as contas fecharam no azul",
+  "comentario": "Em outubro sobraram R$ 49 bilhões nas contas públicas. Só de juros da dívida foram R$ 125 bilhões. A dívida subiu de novo, pra 83,7% do PIB. A sobra não paga nem metade do juro.",
+  "repost_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/setor-publico-tem-superavit-primario-de-r-491-bilhoes-em-outubro",
+  "legenda": "",
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "semCabecalho": true,
+      "tema": "escuro",
+      "papel": "post",
+      "fundo": {
+        "src": "midia/sug-story-divida-837-juros-125-bi/trabalhando-noite-luminaria.jpg",
+        "clarear": 0.2
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "Em outubro sobraram [[verde:R$ 49 bilhões]] nas contas públicas. Só de juros da dívida foram [[vermelho:R$ 125 bilhões]]. A dívida subiu de novo, pra 83,7% do PIB. A sobra não paga nem metade do juro."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-divida-837-juros-125-bi/print-agencia-brasil-setor-publico-tem-superavit-prim.png",
+          "h": 471,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Agência Brasil (30/11/2026, 10h37), dados do Banco Central: setor público com superávit primário de R$ 49,1 bilhões em outubro; juros nominais de R$ 125 bilhões no mês (R$ 113,9 bilhões em outubro de 2025); déficit nominal de R$ 75,9 bilhões; dívida bruta do governo geral em R$ 11,3 trilhões, 83,7% do PIB, alta de 0,8 ponto sobre setembro",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/setor-publico-tem-superavit-primario-de-r-491-bilhoes-em-outubro"
+    }
+  ],
+  "motivo": "Prateleira story, notícia do dia (dívida em 83,7% do PIB, 8 veículos no radar). Ideia: a manchete é o superávit, mas o juro do mês foi mais que o dobro da sobra, e é por isso que a dívida cresce. Por que alguém manda: pra quem discute 'o governo gasta demais' x 'o problema é o juro', o número serve aos dois. Diferenciação: a conta dele em cima do print real da Agência Brasil. Gaveta a (pauta forte do dia, sem fala em vídeo).",
+  "confira_na_previa": [
+    "'Não paga nem metade' é conta nossa: R$ 49,1 bi de sobra contra R$ 125 bi de juros no mês (39%).",
+    "'Sobraram' = superávit primário do setor público (União, estados, municípios e estatais), antes dos juros."
+  ],
+  "opiniao_sugerida": "A sobra não paga nem metade do juro.",
+  "versao": 1
+}
