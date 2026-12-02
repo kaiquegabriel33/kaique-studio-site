@@ -1,0 +1,59 @@
+{
+  "id": "sug-story-pib-cai-04-primeira-queda-2021",
+  "titulo": "Story (15h): PIB cai 0,4% no 3º trimestre, a primeira queda desde 2021",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "educa",
+  "forca": "alta",
+  "criado": "2026-12-02T10:05:00-03:00",
+  "atualizado": "2026-12-02T10:05:00-03:00",
+  "vence_em": "2026-12-03T23:59:00-03:00",
+  "legenda": "",
+  "comentario": "O PIB caiu 0,4% no terceiro trimestre, a primeira queda desde 2021. E o IBGE ainda revisou o trimestre anterior, de 0,5% pra 0,3%. Um trimestre no vermelho ainda não é recessão, pra isso precisa de dois seguidos. Na prática, economia fraca aumenta a pressão pro Banco Central cortar o juro mais rápido, e quando o juro cai a taxa da renda fixa cai junto.",
+  "repost_url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/pib-ibge-terceiro-tirmestre-2026/",
+  "diferenciacao": "print real da CNN Brasil e a leitura de assessor no fim: PIB fraco chega no investidor pela taxa da renda fixa",
+  "opiniao_sugerida": "\"economia fraca aumenta a pressão pro Banco Central cortar o juro mais rápido, e quando o juro cai a taxa da renda fixa cai junto\" é leitura sugerida pela rotina, não fala dele",
+  "sugerido_por": "rotina Quente do dia 02/12 (9h15)",
+  "sem_ok_dele": "story sai sem o ok dele (regra de 17/11)",
+  "confira_na_previa": [
+    "'0,4%', 'primeira queda desde o 2º trimestre de 2021' e a revisão do 2º trimestre de 0,5% para 0,3% estão na CNN Brasil de 02/12; a queda de 0,4% também na Agência Brasil.",
+    "'Dois trimestres seguidos de queda' é a convenção de recessão técnica, não número do IBGE.",
+    "A última frase é leitura sugerida, não fala sua."
+  ],
+  "fontes": [
+    {
+      "titulo": "CNN Brasil (02/12/2026): Economia brasileira recua 0,4% no 3º trimestre, primeira queda desde 2021 (queda de 0,4% contra o 2º trimestre com ajuste sazonal; primeira desde o 2º trimestre de 2021; alta de 1,1% contra o 3º trimestre de 2025; 2º trimestre revisado de 0,5% para 0,3%)",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/pib-ibge-terceiro-tirmestre-2026/"
+    },
+    {
+      "titulo": "Agência Brasil (02/12/2026): Economia brasileira recua 0,4% no terceiro trimestre, mostra IBGE (alta de 1,1% contra o mesmo período de 2025)",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/economia-brasileira-recua-04-no-terceiro-trimestre-mostra-ibge"
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "fundo": {
+        "src": "midia/sug-story-pib-cai-04-primeira-queda-2021/economia-brasileira-recua-0-4-no-3o-trimestre-pr.jpg",
+        "clarear": 0.2
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "O PIB caiu [[vermelho:0,4%]] no terceiro trimestre, a primeira queda desde 2021. E o IBGE ainda revisou o trimestre anterior, de 0,5% pra 0,3%. Um trimestre no vermelho ainda não é recessão, pra isso precisa de dois seguidos. Na prática, economia fraca aumenta a pressão pro Banco Central cortar o juro mais rápido, e quando o juro cai a taxa da renda fixa [[vermelho:cai junto]]."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-pib-cai-04-primeira-queda-2021/print-cnn-brasil-economia-brasileira-recua-0-4-no.png",
+          "h": 420,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ]
+}
