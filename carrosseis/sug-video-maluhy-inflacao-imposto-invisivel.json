@@ -1,6 +1,32 @@
 {
   "formato": "video",
-  "status": "pronto",
+  "status": "publicado",
+  "nota_lote": "AGENDADO no Metricool: IG Reel de teste 03/12 9:00 (topo escura; legenda A/B 'aspa'), TikTok 9:30 e Short 10:00 (rotina Reels de teste 02/12 11h20); não poste à mão.",
+  "agendado_metricool": {
+    "id": 451082488,
+    "uuid": "-7291846132733099569",
+    "para": "2026-12-03T09:00:00-03:00",
+    "tipo": "TRIAL_REEL",
+    "em": "2026-12-02T11:34:00-03:00"
+  },
+  "agendado_tiktok": {
+    "id": 451082766,
+    "uuid": "8846793452530385919",
+    "para": "2026-12-03T09:30:00-03:00",
+    "tipo": "TIKTOK",
+    "em": "2026-12-02T11:35:00-03:00"
+  },
+  "agendado_youtube": {
+    "id": 451082882,
+    "uuid": "2745324539261175520",
+    "para": "2026-12-03T10:00:00-03:00",
+    "em": "2026-12-02T11:35:00-03:00",
+    "duracao_s": 28,
+    "tipo": "corte",
+    "briga": "sem adversário"
+  },
+  "midia_no_metricool": true,
+  "midia_no_metricool_em": "2026-12-02T11:40:00-03:00",
   "teste_reel": true,
   "cta": true,
   "ab_formato": "puro-x-comentario",

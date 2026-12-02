@@ -1,6 +1,6 @@
 {
   "formato": "video",
-  "status": "pronto",
+  "status": "publicado",
   "teste_reel": true,
   "cta": true,
   "ab_formato": "puro-x-comentario",
@@ -20,7 +20,32 @@
     "texto": "Quase ninguém está de olho nisso. Segue pra não perder o próximo."
   },
   "nota_corte": "Poder360 19:22–19:38 (almoço da Febraban, 01/12); bateu com a fala (o Whisper confirmou 22 meses, 3,8 e 4,7); abre com o gancho 'eu não consegui ficar na meta de três nenhum mês'; 21 s em 1,1x, topo escura; fonte em 1080p; auditar_cortes 0; conferir_video: falante 35 de 35. Cortei em 4,7 porque dali em diante a transmissão vai para plano aberto do palco (rosto pequeno). Estalos em 0:13 e 0:20 e volume de -15,4 LUFS vêm da transmissão; a faixa preta de 0:19 é o cartão final.",
-  "nota_lote": "PRONTO, SEM HORÁRIO (Produção 02/12 10h): corte puro montado para Reel de teste; falta a rotina Reels de teste agendar (13:40, 14:20 ou 19:40 de hoje, ou a manhã de 03/12). Não poste à mão.",
+  "nota_lote": "AGENDADO no Metricool: IG Reel de teste 02/12 13:40 (reposição da 9:40 que passou vazia; topo escura), TikTok 14:10 e Short 14:40 (rotina Reels de teste 11h20); não poste à mão.",
+  "agendado_metricool": {
+    "id": 451066357,
+    "uuid": "-3393427924468087949",
+    "para": "2026-12-02T13:40:00-03:00",
+    "tipo": "TRIAL_REEL",
+    "em": "2026-12-02T11:23:00-03:00"
+  },
+  "agendado_tiktok": {
+    "id": 451066928,
+    "uuid": "5182183580422392242",
+    "para": "2026-12-02T14:10:00-03:00",
+    "tipo": "TIKTOK",
+    "em": "2026-12-02T11:24:00-03:00"
+  },
+  "agendado_youtube": {
+    "id": 451067114,
+    "uuid": "9142201347734325756",
+    "para": "2026-12-02T14:40:00-03:00",
+    "em": "2026-12-02T11:24:00-03:00",
+    "duracao_s": 21,
+    "tipo": "corte",
+    "briga": "sem adversário"
+  },
+  "midia_no_metricool": true,
+  "midia_no_metricool_em": "2026-12-02T11:40:00-03:00",
   "fato_em": "2026-12-01T13:00:00-03:00",
   "vence_em": "2026-12-04T23:59:00-03:00",
   "sem_ok_dele": "Reel de teste, corte puro: montado sem aprovação pela regra de 05/11",
