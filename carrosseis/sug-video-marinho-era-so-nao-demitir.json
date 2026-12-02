@@ -23,7 +23,7 @@
   "video_url": "https://www.youtube.com/watch?v=Al2ofMlYEhY&t=1912s",
   "busca_video": "https://www.youtube.com/watch?v=Al2ofMlYEhY",
   "video_partes": [],
-  "status": "pronto",
+  "status": "publicado",
   "sem_ok_dele": "Reel de teste, corte puro: montado sem aprovação pela regra de 05/11",
   "sugerido_por": "rotina Reels de teste 02/12 14h20",
   "hashtags": "#Caged #emprego #salario #LuizMarinho #economia",
@@ -92,5 +92,36 @@
   "teste_cta": {
     "braco": "atual",
     "texto": "Segue pra ver o próximo corte."
-  }
+  },
+  "video_final_id": "e36e977525263d73c9e38425ed14d680",
+  "capa_id": "789e06dc120d81f0ac3ee52c72d178d7",
+  "nota_corte": "Ministério do Trabalho 31:52–32:49 (divulgação do Caged de outubro, 30/11); abre com o gancho 'reclama de produtividade, mas não colabora para ter mais produtividade'; 53,9 s em 1,1x, topo branca; fonte em 1080p; auditar_cortes 0; conferir_video: falante 91 de 91; ficaram uma pausa de 0,7 s e 'eu não tenho' repetido, da fala. Legenda gravada corrigida em 2 palavras que o Whisper errou (reclama, engajamento). O começo da resposta ('só não ter demitido os 2 milhões') ficou fora: ele se confunde e fala em 'quase 3 milhões no saldo'.",
+  "publicado_em": "2026-12-02T14:50:00-03:00",
+  "atualizado": "2026-12-02T14:50",
+  "nota_lote": "AGENDADO no Metricool: IG Reel de teste 03/12 9:40 (topo branca; legenda A/B 'fato'), TikTok 10:50 e Short 11:00 (rotina Reels de teste 02/12 14h20); não poste à mão.",
+  "agendado_metricool": {
+    "id": 451386296,
+    "uuid": "-292719455781564929",
+    "para": "2026-12-03T09:40:00-03:00",
+    "tipo": "TRIAL_REEL",
+    "em": "2026-12-02T14:58:00-03:00"
+  },
+  "agendado_tiktok": {
+    "id": 451386620,
+    "uuid": "768923048752008782",
+    "para": "2026-12-03T10:50:00-03:00",
+    "tipo": "TIKTOK",
+    "em": "2026-12-02T14:58:00-03:00"
+  },
+  "agendado_youtube": {
+    "id": 451386745,
+    "uuid": "7131859866986692893",
+    "para": "2026-12-03T11:00:00-03:00",
+    "em": "2026-12-02T14:58:00-03:00",
+    "duracao_s": 54,
+    "tipo": "corte",
+    "briga": "sem adversário"
+  },
+  "midia_no_metricool": true,
+  "midia_no_metricool_em": "2026-12-02T15:00:00-03:00"
 }
