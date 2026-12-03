@@ -33,6 +33,33 @@
     "texto": "Segue pra ver o próximo corte."
   },
   "nota_corte": "SBT News ao vivo do Congresso, 1:04–2:00 (03/12); bateu 98% com a fala; começa direto na aspa; 52 s em 1,1x, topo branca; gravação em 1080p, 2 páginas, sem perda na emenda; recorte à mão para tirar a tarja do SBT; auditar_cortes 0; conferir_video: falante 88 de 90; acusou 7 estalos (cliques de câmera e microfones da roda de imprensa, som da origem) e uma REPETIÇÃO que é a própria fala ('com o salário mínimo, com o reajuste real do salário mínimo'): ficaram como estão.",
+  "capa_id": "1dd6b754ec0d58878c058eabe2ae3bd0",
+  "nota_lote": "AGENDADO no Metricool: IG Reel de teste 03/12 19:40 (topo branca; legenda A/B 'fato'), TikTok 03/12 13:30 (fato de hoje, foi na frente) e Short 04/12 11:00 (03/12 já tinha 3 Shorts de corte); rotina Reels de teste 03/12 11h20; não poste à mão.",
+  "agendado_metricool": {
+    "id": 452659031,
+    "uuid": "-4476711896594627278",
+    "para": "2026-12-03T19:40:00-03:00",
+    "tipo": "TRIAL_REEL",
+    "em": "2026-12-03T11:43:00-03:00"
+  },
+  "agendado_tiktok": {
+    "id": 452659588,
+    "uuid": "-2425241996025247984",
+    "para": "2026-12-03T13:30:00-03:00",
+    "tipo": "TIKTOK",
+    "em": "2026-12-03T11:43:00-03:00"
+  },
+  "agendado_youtube": {
+    "id": 452660107,
+    "uuid": "1199840837104191480",
+    "para": "2026-12-04T11:00:00-03:00",
+    "em": "2026-12-03T11:43:00-03:00",
+    "duracao_s": 52,
+    "tipo": "corte",
+    "briga": "sem adversário"
+  },
+  "midia_no_metricool": true,
+  "midia_no_metricool_em": "2026-12-03T11:44:00-03:00",
   "sem_ok_dele": "Reel de teste, corte puro: montado sem aprovação pela regra de 05/11",
   "sugerido_por": "rotina Reels de teste 03/12 11h20",
   "hashtags": "#salariominimo #BPC #ajustefiscal #Congresso #economia",

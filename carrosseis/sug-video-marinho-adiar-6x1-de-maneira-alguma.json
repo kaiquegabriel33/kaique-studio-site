@@ -35,7 +35,32 @@
     "texto": "Quase ninguém está de olho nisso. Segue pra não perder o próximo."
   },
   "nota_corte": "Rádio Gaúcha, Gaúcha Atualidade, 5:30–6:02 (03/12); bateu 99% com a fala; começa direto na aspa 'de maneira alguma'; 31 s em 1,1x, topo branca; fonte em 1080p (a janela dele na transmissão é pequena, recorte à mão para tirar os apresentadores e a tarja); legenda gravada descida para o peito (legenda_y 1330) porque caía na boca; auditar_cortes 0; conferir_video: falante 50 de 50; acusou pico real de -0,9 dB (o certo é abaixo de -1) e pele rosada (cor da chamada de vídeo dele, não é HDR); ficaram como estão. O fim foi fechado em 'redução da jornada de trabalho.' (ele emenda outra frase logo depois).",
-  "nota_lote": "PRONTO, SEM HORÁRIO (Produção 03/12 10h): a rotina dos Reels de teste põe na 19:40 de hoje ou na manhã de 04/12, com TikTok e Short. É o 2º Marinho de 03/12 (o das 9:40 é o Caged, outro assunto); se a regra do mesmo político pesar, vai para 04/12 9:00.",
+  "nota_lote": "AGENDADO no Metricool: IG Reel de teste 04/12 09:00 (topo branca; legenda A/B 'fato'), TikTok 04/12 09:30 e Short 04/12 10:00; rotina Reels de teste 03/12 11h20. Foi para 04/12 porque o Marinho já saiu em 03/12 às 9:40 (nunca dois do mesmo político no dia); não poste à mão.",
+  "agendado_metricool": {
+    "id": 452659172,
+    "uuid": "-3590106551428234671",
+    "para": "2026-12-04T09:00:00-03:00",
+    "tipo": "TRIAL_REEL",
+    "em": "2026-12-03T11:43:00-03:00"
+  },
+  "agendado_tiktok": {
+    "id": 452659804,
+    "uuid": "3084946341034935059",
+    "para": "2026-12-04T09:30:00-03:00",
+    "tipo": "TIKTOK",
+    "em": "2026-12-03T11:43:00-03:00"
+  },
+  "agendado_youtube": {
+    "id": 452659960,
+    "uuid": "1785377462249015415",
+    "para": "2026-12-04T10:00:00-03:00",
+    "em": "2026-12-03T11:43:00-03:00",
+    "duracao_s": 31,
+    "tipo": "corte",
+    "briga": "sem adversário"
+  },
+  "midia_no_metricool": true,
+  "midia_no_metricool_em": "2026-12-03T11:44:00-03:00",
   "sem_ok_dele": "Reel de teste, corte puro: montado sem aprovação pela regra de 05/11",
   "sugerido_por": "rotina Produção 03/12 10h",
   "hashtags": "#escala6x1 #jornadadetrabalho #CLT #LuizMarinho #economia",
