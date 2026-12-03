@@ -1,0 +1,63 @@
+{
+  "id": "sug-story-bitcoin-cai-14-alerta-nsa",
+  "titulo": "Story (15h): bitcoin chega a cair mais de 14% em um dia depois de alerta da NSA sobre criptografia",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "educa",
+  "forca": "alta",
+  "criado": "2026-12-03T13:50:00-03:00",
+  "atualizado": "2026-12-03T13:50:00-03:00",
+  "vence_em": "2026-12-03T23:59:00-03:00",
+  "legenda": "",
+  "comentario": "O bitcoin chegou a cair mais de 14% em um dia e foi parar perto de US$ 51 mil, o menor preço em mais de dois anos. A NSA, agência de segurança americana, pediu pressa pra trocar a criptografia do governo depois que empresas de IA acharam falha nos padrões novos. Só que a falha não é na criptografia que o bitcoin usa, e o governo americano disse que não tem ameaça imediata.",
+  "repost_url": "https://www.infomoney.com.br/onde-investir/computacao-quantica-ameaca-o-bitcoin-entenda-o-alerta-que-derrubou-a-criptomoeda/",
+  "diferenciacao": "print real do InfoMoney e a leitura que separa o susto do risco: a falha achada não é na criptografia que o bitcoin usa hoje, e o próprio governo americano diz que não tem ameaça imediata",
+  "sugerido_por": "rotina Quente do dia 03/12 (13h15)",
+  "sem_ok_dele": "story sai sem o ok dele (regra de 17/11)",
+  "confira_na_previa": [
+    "'mais de 14% em um dia' e 'perto de US$ 51 mil': UOL (mínima de US$ 51,36 mil, mais de 14%) e InfoMoney (14,5% em 24 horas pelo CoinGecko, perto de US$ 51 mil). Às 13h o InfoMoney já dava US$ 54,4 mil, queda de 11,7%: o texto fala da mínima do dia.",
+    "'menor preço em mais de dois anos': o InfoMoney diz que o bitcoin perdeu a mínima de US$ 55.250 de 21/11, que era a menor em dois anos.",
+    "'empresas de IA acharam falha na matemática dos padrões novos': a NSA não disse quais empresas; o InfoMoney liga o alerta a artigos da Anthropic de 30/11 (o Claude achou um caminho teórico de ataque contra dois padrões de criptografia pós-quântica). Não pus o nome no story.",
+    "'não é na criptografia que o bitcoin usa hoje' e 'não tem ameaça imediata': InfoMoney, com a nota conjunta da NSA, da CISA e do escritório de cibersegurança da Casa Branca."
+  ],
+  "fontes": [
+    {
+      "titulo": "InfoMoney (03/12/2026): Computação quântica ameaça o Bitcoin? Entenda o alerta que derrubou a criptomoeda (queda de mais de 14% em 24 horas; NSA pediu pressa na criptografia pós-quântica em 02/12; nota conjunta de NSA, CISA e Casa Branca: sem ameaça imediata; a descoberta não mira a criptografia usada hoje pelo Bitcoin; Iosco: entre 2030 e 2035)",
+      "url": "https://www.infomoney.com.br/onde-investir/computacao-quantica-ameaca-o-bitcoin-entenda-o-alerta-que-derrubou-a-criptomoeda/"
+    },
+    {
+      "titulo": "UOL Economia (03/12/2026): Bitcoin cai até 14% após alerta do governo dos EUA sobre criptografia (mínima de US$ 51,36 mil; comunicado de ONCD, NSA e CISA; US$ 52.678 às 12h, queda de 11,7%)",
+      "url": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/03/bitcoin-cai-14-apos-alerta-do-governo-dos-eua-sobre-criptografia.htm"
+    },
+    {
+      "titulo": "InfoMoney (03/12/2026, 13h05): Bitcoin tem alívio após despencar mais de 14% com alerta dos EUA sobre criptografia (perto de US$ 51 mil pela manhã; US$ 54.400 por volta das 13h)",
+      "url": "https://www.infomoney.com.br/onde-investir/bitcoin-despenca-apos-alerta-dos-estados-unidos-sobre-criptografia/"
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "fundo": {
+        "src": "midia/sug-story-bitcoin-cai-14-alerta-nsa/computacao-quantica-ameaca-o-bitcoin-entenda-o-a.jpg",
+        "clarear": 0.2
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "O bitcoin chegou a cair mais de [[vermelho:14%]] em um dia e foi parar perto de US$ 51 mil, o menor preço em mais de dois anos. A NSA, agência de segurança americana, pediu pressa pra trocar a criptografia do governo depois que empresas de IA acharam falha nos padrões novos. Só que a falha não é na criptografia que o bitcoin usa, e o governo americano disse que [[verde:não tem ameaça imediata]]."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-bitcoin-cai-14-alerta-nsa/print-infomoney-computacao-quantica-ameaca-o-bit.png",
+          "h": 380,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ]
+}
