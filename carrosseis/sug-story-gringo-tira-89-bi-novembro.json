@@ -1,0 +1,59 @@
+{
+  "id": "sug-story-gringo-tira-89-bi-novembro",
+  "titulo": "Story (12h30): o gringo tirou R$ 8,9 bilhões da Bolsa em novembro, a 3ª maior saída do ano",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "conteudo_do_dia",
+  "forca": "alta",
+  "criado": "2026-12-03T10:40:00-03:00",
+  "atualizado": "2026-12-03T10:40:00-03:00",
+  "vence_em": "2026-12-03T23:59:00-03:00",
+  "legenda": "",
+  "comentario": "O gringo tirou R$ 8,9 bilhões da Bolsa em novembro, a terceira maior saída do ano. Em outubro tinha entrado R$ 8,2 bilhões. No ano a conta ainda tá positiva, em uns R$ 31 bilhões. O gringo entra e sai rápido, e é ele que mais mexe no preço. Quem comprou ação pra ficar dez anos não precisa sair correndo atrás dele.",
+  "repost_url": "https://www.infomoney.com.br/mercados/fluxo-estrangeiro-bolsa-novembro/",
+  "diferenciacao": "print real do InfoMoney e a leitura de assessor no fim: quem comprou ação pra dez anos não precisa correr atrás do gringo",
+  "opiniao_sugerida": "\"Quem comprou ação pra ficar dez anos não precisa sair correndo atrás dele\" é opinião sugerida pela rotina, não fala dele",
+  "sugerido_por": "rotina Quente do dia 03/12 (9h15)",
+  "sem_ok_dele": "story sai sem o ok dele (regra de 17/11)",
+  "confira_na_previa": [
+    "'R$ 8,93 bilhões em novembro', '3ª maior saída do ano' (atrás de agosto, R$ 18,1 bi, e maio, R$ 13 bi), 'R$ 8,17 bilhões de entrada em outubro' e 'saldo do ano de uns R$ 31,2 bilhões' estão no InfoMoney de 02/12, com dados da B3.",
+    "'É ele que mais mexe no preço': o InfoMoney diz que o estrangeiro é a principal categoria de investidor da B3.",
+    "A última frase é opinião sugerida, não fala sua."
+  ],
+  "fontes": [
+    {
+      "titulo": "InfoMoney (02/12/2026), dados da B3: Estrangeiros retiram R$ 8,9 bilhões da Bolsa em novembro, na 3ª maior saída do ano (saída de R$ 8,93 bilhões; outubro com entrada de R$ 8,17 bilhões; agosto -R$ 18,1 bilhões e maio -R$ 13 bilhões; saldo de 2026 positivo em cerca de R$ 31,2 bilhões)",
+      "url": "https://www.infomoney.com.br/mercados/fluxo-estrangeiro-bolsa-novembro/"
+    },
+    {
+      "titulo": "Folha de S.Paulo (02/12/2026): Estrangeiros retiram R$ 9 bilhões da Bolsa em novembro, após eleição de Lula (terceira maior saída do ano); mesma manchete no Poder360 e na BPMoney, lidas na busca",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/estrangeiros-retiram-r-9-bilhoes-da-bolsa-em-novembro-com-eleicao-de-lula-e-escolha-de-trabuco.shtml"
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "fundo": {
+        "src": "midia/sug-story-gringo-tira-89-bi-novembro/estrangeiros-retiram-r-8-9-bilhoes-da-bolsa-em-n.jpg",
+        "clarear": 0.2
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "O gringo tirou [[vermelho:R$ 8,9 bilhões]] da Bolsa em novembro, a terceira maior saída do ano. Em outubro tinha entrado R$ 8,2 bilhões. No ano a conta ainda tá positiva, em uns [[verde:R$ 31 bilhões]]. O gringo entra e sai rápido, e é ele que mais mexe no preço. Quem comprou ação pra ficar dez anos não precisa sair correndo atrás dele."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-gringo-tira-89-bi-novembro/print-infomoney-estrangeiros-retiram-r-8-9-bilho.png",
+          "h": 470,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ]
+}

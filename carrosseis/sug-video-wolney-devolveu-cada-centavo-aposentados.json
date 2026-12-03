@@ -23,7 +23,7 @@
   "video_url": "https://www.youtube.com/watch?v=_MkmJdPh2AQ&t=2836s",
   "busca_video": "https://www.youtube.com/watch?v=_MkmJdPh2AQ",
   "video_partes": [],
-  "status": "pronto",
+  "status": "publicado",
   "publicado_em": "2026-12-02T22:35:00-03:00",
   "atualizado": "2026-12-02T22:49",
   "arquivo": "sug-video-wolney-devolveu-cada-centavo-aposentados.mp4",
@@ -35,7 +35,23 @@
     "texto": "Segue pra ver o próximo corte."
   },
   "nota_corte": "CanalGov, Bom Dia, Ministro, 47:28–47:51 (02/12); bateu 100% com a fala; abre com o gancho 'a gente devolveu mais de 3 bilhões e meio de reais a 5 milhões de aposentados'; 31 s em 1,1x, topo escura; fonte em 1080p; auditar_cortes 0; conferir_video: falante 58 de 58, pele ok; ficaram 6 estalos do microfone do estúdio e 'nunca mais vai acontecer' dita duas vezes por ele. O começo da resposta ('primeiro, aqueles descontos associativos que foram feitos e que geraram') ficou fora: a transmissão ainda está na tela dividida com o repórter. Recorte à mão para tirar a tarja do canal e a intérprete de Libras.",
-  "nota_lote": "PRONTO, SEM HORÁRIO: a Produção das 22h de 02/12 montou e não agendou. Para a Reels de teste pôr na 10:40 de 03/12 (topo escura; legenda A/B 'aspa'), com TikTok e Short; se a manhã passar, 14:20 ou 19:40. Não vence até 05/12.",
+  "nota_lote": "AGENDADO no Metricool: IG Reel de teste 03/12 10:40 (topo escura; legenda A/B 'aspa') e TikTok 12:10 (rotina Conferir a agenda 02/12 22h40, enchendo a manhã com o corte pronto da Produção das 22h); não poste à mão. Sem Short: 03/12 já tem 3 Shorts de corte (10:00, 11:00 e 12:00).",
+  "agendado_metricool": {
+    "id": 451893017,
+    "uuid": "-423824172025952678",
+    "para": "2026-12-03T10:40:00-03:00",
+    "tipo": "TRIAL_REEL",
+    "em": "2026-12-02T22:50:00-03:00"
+  },
+  "agendado_tiktok": {
+    "id": 451893146,
+    "uuid": "7277557503093786699",
+    "para": "2026-12-03T12:10:00-03:00",
+    "tipo": "TIKTOK",
+    "em": "2026-12-02T22:50:00-03:00"
+  },
+  "midia_no_metricool": true,
+  "midia_no_metricool_em": "2026-12-02T22:51:00-03:00",
   "sem_ok_dele": "Reel de teste, corte puro: montado sem aprovação pela regra de 05/11",
   "sugerido_por": "rotina Produção 02/12 22h",
   "hashtags": "#INSS #aposentadoria #Previdencia #aposentados #economia",
