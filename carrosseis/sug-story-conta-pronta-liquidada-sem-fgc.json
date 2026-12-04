@@ -1,0 +1,68 @@
+{
+  "id": "sug-story-conta-pronta-liquidada-sem-fgc",
+  "carrossel_id": "sug-story-conta-pronta-liquidada-sem-fgc",
+  "titulo": "Story (12h30): BC liquidou duas instituições do grupo BMP e a Conta Pronta, nenhuma com cobertura do FGC",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "conteudo_do_dia",
+  "forca": "alta",
+  "criado": "2026-12-04T10:40:00-03:00",
+  "atualizado": "2026-12-04T10:50:00-03:00",
+  "vence_em": "2026-12-04T23:59:00-03:00",
+  "legenda": "",
+  "comentario": "O Banco Central liquidou três instituições nesta sexta, 04/12: duas do grupo BMP e a Conta Pronta. Nenhuma delas captava dinheiro com cobertura do FGC. Conta com cara de banco nem sempre tem a garantia de banco.",
+  "repost_url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/banco-central-decreta-liquidacao-extrajudicial-de-duas-entidades-do-bmp/",
+  "para_quem": "quem deixa dinheiro parado em conta digital ou carteira de aplicativo",
+  "diferenciacao": "print real da CNN Brasil, a fachada do Banco Central de fundo e a leitura de assessor: conta com cara de banco nem sempre tem a garantia de banco",
+  "opiniao_sugerida": "\"Conta com cara de banco nem sempre tem a garantia de banco\" é leitura sugerida pela rotina, não fala dele",
+  "sugerido_por": "rotina Sugestões da manhã 04/12; a Quente do dia (9h15) juntou o BMP, que é o termo em alta no Google hoje",
+  "sem_ok_dele": "story sai sem o ok dele (regra de 17/11)",
+  "confira_na_previa": [
+    "BMP: a CNN diz que as duas liquidadas (uma SCMEPP e uma SCD, de São Paulo) \"não captavam recursos por instrumentos cobertos pelo FGC\" e somam cerca de 0,012% do sistema financeiro. UOL e Valor deram a mesma manchete; só consegui abrir a CNN.",
+    "Conta Pronta: a CNN diz, citando o BC, que por ser instituição de pagamento ela \"não possui captações por intermédio de instrumentos cobertos pelo FGC\"; menos de 0,00015% do ativo do sistema financeiro.",
+    "\"Três instituições\" é soma nossa das duas matérias da CNN (2 do BMP + a Conta Pronta). O story não diz quantos clientes elas tinham nem o que acontece com o saldo: as matérias também não dizem.",
+    "A nota do Banco Central não carregou; o motivo que a CNN dá para o BMP é descumprimento grave e repetido de normas.",
+    "A última frase é leitura sugerida, não fala sua."
+  ],
+  "fontes": [
+    {
+      "titulo": "CNN Brasil (04/12/2026, 08h38): Banco Central decreta liquidação extrajudicial de duas entidades do BMP. Atinge a SCMEPP e a SCD, em São Paulo; motivo: violações graves, reiteradas e persistentes de normas; cerca de 0,012% do Sistema Financeiro Nacional; não captavam recursos por instrumentos cobertos pelo FGC; bens dos controladores e ex-administradores indisponíveis",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/banco-central-decreta-liquidacao-extrajudicial-de-duas-entidades-do-bmp/"
+    },
+    {
+      "titulo": "CNN Brasil (04/12/2026, 08h46): BC decreta liquidação da instituição de pagamento Conta Pronta. Liquidação extrajudicial da Conta Pronta Instituição de Pagamento Ltda. decretada em 04/12/2026; motivo: grave comprometimento da situação econômico-financeira e graves violações às normas; menos de 0,00015% do ativo total do Sistema Financeiro Nacional; por ser instituição de pagamento, não possui captações por instrumentos cobertos pelo FGC",
+      "url": "https://www.cnnbrasil.com.br/economia/bc-decreta-liquidacao-da-instituicao-de-pagamento-conta-pronta/"
+    },
+    {
+      "titulo": "UOL Economia e Valor Econômico (04/12/2026): BC decreta liquidação extrajudicial de duas instituições do grupo BMP (só a manchete, pelo radar; as páginas não abriram)",
+      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/04/bc-decreta-liquidacao-extrajudicial-de-duas-instituicoes-do-grupo-bmp.ghtm"
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "fundo": {
+        "src": "midia/sug-story-conta-pronta-liquidada-sem-fgc/bc-decreta-liquidacao-da-instituicao-de-pagament.jpg",
+        "clarear": 0.2
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "O Banco Central liquidou [[vermelho:três instituições]] nesta sexta, 04/12: duas do grupo BMP e a Conta Pronta. Nenhuma delas captava dinheiro com [[vermelho:cobertura do FGC]]. Conta com cara de banco nem sempre tem a garantia de banco."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-conta-pronta-liquidada-sem-fgc/print-cnn-brasil-banco-central-decreta-liquidacao.png",
+          "h": 560,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ],
+  "versao": 2
+}
