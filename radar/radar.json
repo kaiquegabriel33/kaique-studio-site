@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T17:05-03:00",
+ "atualizado": "2026-12-06T17:34-03:00",
  "em_alta": [
   {
    "termo": "presidente da argentina",
@@ -15,9 +15,9 @@
      "veiculo": "Folha de S.Paulo"
     },
     {
-     "titulo": "Milei acusa Lula de se unir aos que 'puseram duas bombas' na Argentina e critica discurso do petista no Mercosul",
-     "url": "https://g1.globo.com/mundo/noticia/2026/12/06/milei-acusa-lula-de-se-unir-aos-que-puseram-duas-bombas-na-argentina.ghtml",
-     "veiculo": "G1"
+     "titulo": "Milei acusa Lula de prejudicar o Mercosul com política protecionista",
+     "url": "https://oglobo.globo.com/economia/noticia/2026/12/06/milei-acusa-lula-de-prejudicar-o-mercosul-com-politica-protecionista.ghtml",
+     "veiculo": "O GLOBO"
     },
     {
      "titulo": "Análise: Perda de apoio externo e crise fragilizam imagem global de Milei",
@@ -26,32 +26,6 @@
     }
    ],
    "publicado": "2026-12-06T11:50:00-08:00"
-  },
-  {
-   "termo": "grêmio foot-ball porto alegrense",
-   "trafego": "2000+",
-   "temas": [
-    "economia"
-   ],
-   "video": false,
-   "noticias": [
-    {
-     "titulo": "Desativação do Estádio Olímpico prejudicou economia na região — agora, prazo para demolição anima comerciantes em Porto Alegre",
-     "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/05/demolicao-estadio-olimpico-porto-alegre-economia.ghtml",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "Antiga casa do Grêmio, Estádio Olímpico será demolido em 2027",
-     "url": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-05/antiga-casa-do-gremio--estadio-olimpico-sera-demolido-em-2027.html",
-     "veiculo": "iG Esportes"
-    },
-    {
-     "titulo": "Abandonado há 13 anos, estádio histórico de tradicional clube brasileiro ganha prazo para ser demolido",
-     "url": "https://www.bnews.com.br/noticias/esporte/abandonado-ha-13-anos-estadio-historico-de-tradicional-clube-brasileiro-ganha-prazo-para-ser-demolido.html",
-     "veiculo": "Bnews"
-    }
-   ],
-   "publicado": "2026-12-06T11:40:00-08:00"
   }
  ],
  "pautas": [
@@ -69,7 +43,7 @@
    "video": true,
    "declaracao": true,
    "busca_video": "https://www.youtube.com/results?search_query=diz+que+valida%C3%A7%C3%A3o+Lei+Dosimetria+pelo+STF+retrocesso",
-   "veiculos": 6,
+   "veiculos": 7,
    "rotina": false,
    "outras": [
     {
@@ -93,37 +67,120 @@
      "url": "https://www.youtube.com/watch?v=ygh1kp2BhvQ"
     }
    ],
-   "score": 59.5,
+   "score": 60.5,
    "video_url": "https://www.youtube.com/watch?v=4yqLmoOZd9U",
    "video_canal": "UOL",
-   "video_por_hora": 34016,
-   "video_acima_mediana": 12.3,
+   "video_por_hora": 25368,
+   "video_acima_mediana": 8.3,
    "videos": [
     {
      "canal": "UOL",
      "titulo": "STF forma maioria pela dosimetria; Lula diz que 'não é um clone' rebate Macron e defende Trabuco e+",
      "url": "https://www.youtube.com/watch?v=4yqLmoOZd9U",
-     "por_hora": 34016
+     "por_hora": 25368
     },
     {
      "canal": "CNN Brasil",
-     "titulo": "AO VIVO: STF FORMA MAIORIA PARA VALIDAR LEI DA DOSIMETRIA | CNN AGORA MANHÃ",
+     "titulo": "STF FORMA MAIORIA PARA VALIDAR LEI DA DOSIMETRIA | CNN AGORA MANHÃ",
      "url": "https://www.youtube.com/watch?v=J5Ry4JXeVPY",
-     "por_hora": 27272
+     "por_hora": 24446
     },
     {
      "canal": "UOL",
      "titulo": "Lula rebate Macron, defende carne brasileira e diz que Mercosul não tem que 'lamber botas' dos EUA",
      "url": "https://www.youtube.com/watch?v=ygh1kp2BhvQ",
-     "por_hora": 6211
+     "por_hora": 5931
+    },
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Maioria no STF valida Lei da Dosimetria e permite revisão de penas",
+     "url": "https://www.youtube.com/watch?v=zUKu9aDsPpc",
+     "por_hora": 5000
     },
     {
      "canal": "CNN Brasil",
      "titulo": "STF forma maioria para declarar Lei da Dosimetria constitucional | CNN AGORA",
      "url": "https://www.youtube.com/watch?v=1K_EijLC7lc",
-     "por_hora": 2200
+     "por_hora": 1833
     }
    ]
+  },
+  {
+   "id": "e4ef06a991",
+   "titulo": "Trump critica o Fed às vésperas de provável alta de juros",
+   "url": "https://valor.globo.com/financas/noticia/2026/12/06/trump-critica-o-fed-s-vsperas-de-provvel-alta-de-juros.ghtml",
+   "veiculo": "Valor",
+   "publicado": "2026-12-06T20:20:00+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=Trump+critica+Fed+v%C3%A9speras+prov%C3%A1vel+alta+juros",
+   "veiculos": 7,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Vero Notícias",
+     "titulo": "Trump pressiona Fed por corte expressivo dos juros em meio à expectativa de alta",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYnJsX0ZmUDV0QXJEZ3A5T1JvaUVJeUUxc3NZZnpOd3VjcUhvcXdwV2Utc3U0bzJvS05zYlQ3dHp4UmVmcV9SZXh4N1djVVd2ZFNnSUdvTGRNOWFoWVVRUE5BcTlZR2h2M1JKZkg4WTBaeHBCUEdKVDdlaHdsQkdYaG8zZ1VpMFJpMWdHVGxCTlV3OVpwRVJkbWg0bGZWSWFZUGlwMlgzRGktLTBEcTJ1Y21R?oc=5"
+    },
+    {
+     "veiculo": "Exame",
+     "titulo": "Trump pede corte 'gigante' de juros, mas mercado espera alta do Fed na quarta",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdkhXMTI5R3FHVU9RSlJOeXpReXdaQ3pKQ3EyMW4yeG5neDY2R1lwNzhsa2owbU10MWVuV1NoZHNpVXJJWGplcUNYMDZuTnMxMkFPdFlReUpNOXMtbW1BS2pCVE9uWmxtUHBSSEdacDh6LUlZTXcxdGU2Y1doZ2RTVVpQQ1BlZFF1T0JyNGRFb0pxS2xYZW1UMER1MzBoQU5IZ25MNWRHOW5paDl5U0E?oc=5"
+    },
+    {
+     "veiculo": "Exame",
+     "titulo": "Trump pede corte 'gigante' de juros, mas mercado espera alta do Fed na quarta",
+     "url": "https://exame.com/invest/mercados/trump-pede-corte-gigante-de-juros-mas-mercado-espera-alta-do-fed-na-quarta/"
+    },
+    {
+     "veiculo": "Times Brasil | CNBC",
+     "titulo": "Trump pressiona o Fed por corte gigante de juros no Truth Social e diz que os EUA têm deflação, sem inflação real",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS3BDbWduQkh2bldBY0lST01KMnFVd1UzU21YRHA3LXZRWHVRZ080VE5PbWptYVZOb1NXa0NuN1REWG5wdDdBVWFkeWZ3ZjBLbGFfVjBiNGQ4WkpmNTFPYmR5ZF9FOHpkdjlBWjNGbHd4NlB3b0VKWFFUV2JCbXNhVS0zNWVkYkQ3R29FSGRXNlJqUmtVUXY4aVUtWQ?oc=5"
+    }
+   ],
+   "score": 42.9
+  },
+  {
+   "id": "3d76ebea35",
+   "titulo": "Filhos de Bolsonaro criticam aliados após Nikolas deixar de segui-los nas redes",
+   "url": "https://www.infomoney.com.br/politica/filhos-bolsonaro-criticas-aliados-atritos-nikolas-ferreira/",
+   "veiculo": "InfoMoney",
+   "publicado": "2026-12-06T20:22:03+00:00",
+   "temas": [
+    "politica"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Filhos+Bolsonaro+criticam+aliados+ap%C3%B3s+Nikolas+deixar+segui+los",
+   "veiculos": 17,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "SpaceMoney",
+     "titulo": "Filhos de Bolsonaro miram aliados após gesto de Nikolas",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPODRrSEx4cUtYTVhUTG1XbUdNNnpUbVlkcUZpSmlyemVEMjR1OG50UVpVbDBqUjRpc3BzMmpWSlNGTzlLQmRmSE1DRjBicnQ4UlA3NzFxQnh0U0xDNzd1Tm1rN0J0dnRNWGlUeXJ2TjI1eGhhdl8tLXhvWDc4a1plU05sb1Z6bGZGb2xTSTJ3UjVUT2ptMFV1ZW8yX1p4MUk?oc=5"
+    },
+    {
+     "veiculo": "Imprensa 24h",
+     "titulo": "Filhos de Jair Bolsonaro criticam aliados nas redes sociais em meio a racha e atritos com Nikolas Ferreira",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUm9QZHJsdFNQYm5TQURUMWEyaUlOaWZGN1B6MkF0LXZqSV9SOUdwQzByZ0JaQkk2TFlldkl0c3UwSkNHSjlUaXdjdFVSN2FGMVVNY3laN0R5WVNidGhsYjRwVGhtWE5WVFlwRmxjRTJCZHZ1Zlk4c1pnQlZudFVIbTRMQQ?oc=5"
+    },
+    {
+     "veiculo": "InfoMoney",
+     "titulo": "Filhos de Bolsonaro criticam aliados após Nikolas deixar de segui-los nas redes",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUkVFeGFyTzkyNTVpdkEtZXFLVmc4bElYZTRDQmNmYU1jQmNkZTJaekhkU21RV25ORlFsWVRFZWRNUVh3RVNvSldVUUdwa0RaTGRRX29sQXpkS1NZdEF0X1k1ckdqOV9HSXIyU0tHakxKQnI0ZVg1Z2YzZXREXzNjTHRXMkFKcWRnSHdRZ2w0NUZOcDE0Tjhia3NHQ0FQQdIBowFBVV95cUxOWGFWYy1UQllHeTBUZE40b01nS05sVEV2WXBRdW9vcExxWmptRGJfeDQ0R0RUbmtpWEJYdlVTRmxmWWJVanRhT0s5T0ZZeC1aNE9PcHR2NUVpalFLaHBiTFBvMlVFWmozR25iSVoyODdGVEs3UFNObEo2V2NicFhONEM3UlRvMThFcVQxZ3BPQ0lYczZpaHlPb1pnM3ZtN1N4NWxR?oc=5"
+    },
+    {
+     "veiculo": "Brasil 247",
+     "titulo": "Filhos de Jair Bolsonaro reagem a racha na direita e criticam aliados após unfollow de Nikolas",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRGQ3WUZhSnc4WGd4RFNONzNaeUJFcG1aOUxMNmNGc2ZRc2ZRdFNPa1U1Qy0xVDc3V3NfTW4yMlJ5SjIyNDZHWmRwUHNqazdiajl2U3cxOGV0TldFTS1pdjFpWVplT3J0YWx2eURfVFJad1QyNU53bGl2a01RdkFHWXI0S3hCNjNMTGVReXB3MVI5RFNNTTFGOVZmTm05YjI5N09oZzhRaHpoc1oyT296VUxzci1kZld0cjlOTnBQNFNlTUND?oc=5"
+    }
+   ],
+   "score": 41.9
   },
   {
    "id": "8f9f8cbc06",
@@ -139,7 +196,7 @@
    "video": true,
    "declaracao": true,
    "busca_video": "https://www.youtube.com/results?search_query=Lula+diz+que+montar%C3%A1+governo+pr%C3%B3xima+semana+ap%C3%B3s+conversar",
-   "veiculos": 6,
+   "veiculos": 5,
    "rotina": false,
    "outras": [
     {
@@ -163,23 +220,17 @@
      "url": "https://valor.globo.com/politica/noticia/2026/12/06/lula-diz-que-vai-anunciar-mais-nomes-do-novo-governo-a-partir-da-proxima-semana.ghtml"
     }
    ],
-   "score": 44.8,
+   "score": 41.6,
    "video_url": "https://www.youtube.com/watch?v=TDB4do8w6us",
    "video_canal": "GloboNews",
-   "video_por_hora": 1798,
-   "video_acima_mediana": 7.0,
+   "video_por_hora": 1800,
+   "video_acima_mediana": 7.2,
    "videos": [
     {
      "canal": "GloboNews",
      "titulo": "Lula diz que anunciará novos ministros na próxima semana",
      "url": "https://www.youtube.com/watch?v=TDB4do8w6us",
-     "por_hora": 1798
-    },
-    {
-     "canal": "InfoMoney",
-     "titulo": "Governo Lula deve anunciar novo pacote fiscal na próxima segunda-feira (7) | InfoMoney News",
-     "url": "https://www.youtube.com/watch?v=VnAw00e3Lj4",
-     "por_hora": 154
+     "por_hora": 1800
     }
    ]
   },
@@ -190,13 +241,12 @@
    "veiculo": "Metrópoles",
    "publicado": "2026-12-06T19:00:04+00:00",
    "temas": [
-    "mercado",
     "politica"
    ],
    "video": false,
    "declaracao": false,
    "busca_video": "https://www.youtube.com/results?search_query=recado+Fl%C3%A1vio+Bolsonaro+para+Nikolas+text%C3%A3o+enigm%C3%A1tico",
-   "veiculos": 15,
+   "veiculos": 11,
    "rotina": false,
    "outras": [
     {
@@ -205,60 +255,104 @@
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX3JiTi0xTzFCcTlIS3drRV8yeHp2aDZVUWtaZ0Rhc2ItZmJfM3BzLXdmRTl5VWRrSkFPNFY5dXk4TXhBYXBVek9HM3IyVV9SWXMtdnFTUTNtbWkwZ1haeENOWUNLUU10TGJIUThqbTZwSmVaT0RQUnFMVXZ4ZjZoWmRkV0kzZDhWT2hHa2dZbmN4dkg2OGJHWWVqdVI2bjZMSG04VF9LbENNaTF3Sm5pRXF0YmJud9IBuwFBVV95cUxQdk0ydW9TeUVZcGpUcWwwY2pxa3RKeGx6cUV2S1BkaUhIQThMcW5ZaFhyZ05uZm0tZUNGX25UVTI2bnlzeEFhYTg4N0U0eVFtLTJRVnF6akdOSjZZTTlRZjhYOWh1cnR3VktKVDJIbmdaYU1OYnpBdHA2TXc2UTc3amkwUE50Zmt1YjlFbVVRbWp0ZHdMMXcxdVRlYi0xYWF0cE9hcUhjQ2lKUnJSaUxxWWJPeEJlekhUZU5B?oc=5"
     },
     {
-     "veiculo": "ND Mais",
-     "titulo": "Após unfollow de Nikolas, Flávio Bolsonaro publica 'textão enigmático' e chama antigos aliados de 'traíras'",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYl93MG1NeF9aTkxRcWZ2UGhOVlk3Y1VQek1lNGt1bExId3ZQUVNZNmxOakxKeEdMd0pHX1F4bnR5bGhBYThDQ0d3eXZsMEpXTzdVXzdEcERrTERZOHRIdFhqUHNEaEdneWkzTDR2YjNGNm5ya28zMlRYYXZIVnlaZG1mcVA1QkJPRjF3dEYxM0kwdk9SZUZjM1I4Yk55X1pyd2dkU0dvRWEwMWNxa3U4a2ZQZ3NnSDhYUHVNSlN3?oc=5"
-    },
-    {
-     "veiculo": "programa do rubão",
-     "titulo": "Flávio Bolsonaro manda recado a aliados da direita em meio a especulações sobre afastamento de Tarcísio e Nikolas Ferreira: “A porta da rua é a serventia da casa”",
-     "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxONVNMUWJ5SUlzMHFBX2poZ1lXeEhsdUppR3g1R1hXVFNnblRyV3VyNEdZanVyTFZrX1dGc1hVamNGd0ZaNG1UVVJaTHVoa2VHdmtfX1YzR3pWck02LUF2MVU4SE05SmlHLXJuNC1uV0p4THZObzBPOWFGaVQ4dmFjaV9GTVgxX2lTUlEtdDZMWFdVNzdWbTF1R2ROeTVzcV9ZSkJiVDNSRkxjV0FNYndmU21Oa2V1dW9weDdGR0dSRHgwSlM0OWlJWERGdkFZc1ZuSGRjM1dIQUwtT3FrZTNfSmJIQUh2U3J6SlNiYXBFT1ZrcmVOcHM1b2wzNm1kU1JQX0h5R1hwcTU2bnJoUFFKV215LUhwZ1Frd0tXM01DQ2w?oc=5"
-    },
-    {
      "veiculo": "Muita Informação",
      "titulo": "Flávio Bolsonaro chama de ‘traíras’ políticos da direita que se afastam do bolsonarismo",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSGU3M295WWh3Zm5DSGthUzQxbGRqakJ5MWFDa2t3VUJCWnpVQXF5bFhGOUdqMEdHbi1RcExLT25hRUlSWWFGSmpGb3ljcEVLT3k3Wi1HdjI0YXNCQnQ5bWtUc1lQXzlRd29DaDBxeGlYVGVlUDl5SUlXZm0tTENjVG9ZQTJCNlpDcHVnWDdESjhwS053Y3UzZDR1b0ZHOFJLV0c4TmdlMjZRWjRWVEZCNk9Td21ta0R3SDN4UzNVS3g4Vmpx?oc=5"
+    },
+    {
+     "veiculo": "Diário Carioca",
+     "titulo": "Flávio Bolsonaro critica aliados e acusa ingratidão",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ3dqLWptdVkzdzU3ZWFnck91d2d1YmIyNWp2Z3AtLXRhTHNYaHBnTXR6OHJDUTJPRlk5Q2VHcTQwWEhnYkVRNDk3QjByMjRjNktJMVB6NmJibnQxbnMyMWJGQ3hxZE45U1hLWEQwYi1CeThKMzJHVDRPQl9zSXBRU3c5a0JVSERuOEI3UXk2aUNmOF81eXFDdW05c19jUU5tVmVfXw?oc=5"
+    },
+    {
+     "veiculo": "Jornal de Brasília",
+     "titulo": "“Traíras”: Flávio Bolsonaro mira Nikolas em textão e amplia racha na direita",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTGJGT3JicTMxeEN4WEFNbTlvLUhvN2s1STBKMHM0eEFTY0d1MzNxU3p3TThSNkdJQkpmUVZvZXgtUlJNbTlLXzBIdDJaWTY3b191REFuYVJYN0o0WVFJV1NqZy1QRWZaUlFqcldIdGZ1QUkyR0VVaHduQUFYQms0MEFfbzhDVzQ2eVdDWmhJN2VoVHhNRFMtN29OUFB2Q3FDaWFQUTA0OXVMenVIM0VFa19NbmJ6S3ZRTHcxUGpWWHFrOHhKYkdIcWEtbUVlNVU?oc=5"
     }
    ],
-   "score": 42.5
+   "score": 41.3
   },
   {
-   "id": "3d76ebea35",
-   "titulo": "Filhos de Bolsonaro criticam aliados após Nikolas deixar de segui-los nas redes",
-   "url": "https://www.infomoney.com.br/politica/filhos-bolsonaro-criticas-aliados-atritos-nikolas-ferreira/",
+   "id": "beb16bbf6d",
+   "titulo": "Wall Street terá pregão de 23 horas por dia a partir deste domingo; veja o que muda",
+   "url": "https://www.infomoney.com.br/mercados/wall-street-bolsas-americanas-pregao-23-horas-negociacao/",
    "veiculo": "InfoMoney",
-   "publicado": "2026-12-06T19:57:17+00:00",
+   "publicado": "2026-12-06T20:03:00+00:00",
    "temas": [
-    "politica"
+    "economia",
+    "mercado"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Filhos+Bolsonaro+criticam+aliados+ap%C3%B3s+Nikolas+deixar+segui+los",
-   "veiculos": 12,
+   "busca_video": "https://www.youtube.com/results?search_query=Wall+Street+ter%C3%A1+preg%C3%A3o+horas+por+dia+partir+deste",
+   "veiculos": 6,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Imprensa 24h",
-     "titulo": "Filhos de Jair Bolsonaro criticam aliados nas redes sociais em meio a racha e atritos com Nikolas Ferreira",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUm9QZHJsdFNQYm5TQURUMWEyaUlOaWZGN1B6MkF0LXZqSV9SOUdwQzByZ0JaQkk2TFlldkl0c3UwSkNHSjlUaXdjdFVSN2FGMVVNY3laN0R5WVNidGhsYjRwVGhtWE5WVFlwRmxjRTJCZHZ1Zlk4c1pnQlZudFVIbTRMQQ?oc=5"
+     "veiculo": "trademap.com.br",
+     "titulo": "Bolsas dos EUA passam a operar 23 horas por dia a partir deste domingo",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1la1h3VGphUU9tRmRKN0NrZ2R1YmUzaFIxbjZoT01qV25rcXVUUnI5UHVUZDBfS09CRlRlY09fakZfRENha0p2UFNZZFBRTmNkWkZjaFpPSjE?oc=5"
     },
     {
      "veiculo": "InfoMoney",
-     "titulo": "Filhos de Bolsonaro criticam aliados após Nikolas deixar de segui-los nas redes",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUkVFeGFyTzkyNTVpdkEtZXFLVmc4bElYZTRDQmNmYU1jQmNkZTJaekhkU21RV25ORlFsWVRFZWRNUVh3RVNvSldVUUdwa0RaTGRRX29sQXpkS1NZdEF0X1k1ckdqOV9HSXIyU0tHakxKQnI0ZVg1Z2YzZXREXzNjTHRXMkFKcWRnSHdRZ2w0NUZOcDE0Tjhia3NHQ0FQQdIBowFBVV95cUxOWGFWYy1UQllHeTBUZE40b01nS05sVEV2WXBRdW9vcExxWmptRGJfeDQ0R0RUbmtpWEJYdlVTRmxmWWJVanRhT0s5T0ZZeC1aNE9PcHR2NUVpalFLaHBiTFBvMlVFWmozR25iSVoyODdGVEs3UFNObEo2V2NicFhONEM3UlRvMThFcVQxZ3BPQ0lYczZpaHlPb1pnM3ZtN1N4NWxR?oc=5"
+     "titulo": "Wall Street terá pregão de 23 horas por dia a partir deste domingo; veja o que muda",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUDNmUzJORTJPYVRJeUJMZTBRTFFoSUxfUjI4UWRMNnNyWlR3LXNIWV82ZkQzaXZINWhPcjVPSFV3cE1uTUxRZDVVS3lhUFJaOTB6cGFoY3QzZkMtUWg4SUF3U192NE1QQU1VbGxHcXY5RXQ2VVREN0lkVUtRWXJUem9tTEhtdzRLTTY2ZmdZR2MtaC1vRDNJNGxVRdIBoAFBVV95cUxPVHlHeU04RE1aRUhQX19nQXQ4cmR3TVgtNTBHSE51RDJONGsyVmxxS0dHSDhrQVFaTlZsM3pCeFB2bS16eENkNUlqd2p2ZG5ta28teXdseXBvSWdnVkZmYnZ5bVFjUzRlcmVOREtSeFhxQXFXRnFEaWdBNHhCTWtsYzg1Unl4NzhQWHFKcl83UXVrN3AtLWYzSFpwckRCbWlD?oc=5"
     },
     {
-     "veiculo": "Brasil 247",
-     "titulo": "Filhos de Jair Bolsonaro reagem a racha na direita e criticam aliados após unfollow de Nikolas",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRGQ3WUZhSnc4WGd4RFNONzNaeUJFcG1aOUxMNmNGc2ZRc2ZRdFNPa1U1Qy0xVDc3V3NfTW4yMlJ5SjIyNDZHWmRwUHNqazdiajl2U3cxOGV0TldFTS1pdjFpWVplT3J0YWx2eURfVFJad1QyNU53bGl2a01RdkFHWXI0S3hCNjNMTGVReXB3MVI5RFNNTTFGOVZmTm05YjI5N09oZzhRaHpoc1oyT296VUxzci1kZld0cjlOTnBQNFNlTUND?oc=5"
+     "veiculo": "InfoMoney",
+     "titulo": "Wall Street terá pregão de 23 horas por dia a partir deste domingo; veja o que muda",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUDNmUzJORTJPYVRJeUJMZTBRTFFoSUxfUjI4UWRMNnNyWlR3LXNIWV82ZkQzaXZINWhPcjVPSFV3cE1uTUxRZDVVS3lhUFJaOTB6cGFoY3QzZkMtUWg4SUF3U192NE1QQU1VbGxHcXY5RXQ2VVREN0lkVUtRWXJUem9tTEhtdzRLTTY2ZmdZR2MtaC1vRDNJNGxVRdIBoAFBVV95cUxPVHlHeU04RE1aRUhQX19nQXQ4cmR3TVgtNTBHSE51RDJONGsyVmxxS0dHSDhrQVFaTlZsM3pCeFB2bS16eENkNUlqd2p2ZG5ta28teXdseXBvSWdnVkZmYnZ5bVFjUzRlcmVOREtSeFhxQXFXRnFEaWdBNHhCTWtsYzg1Unl4NzhQWHFKcl83UXVrN3AtLWYzSFpwckRCbWlD?oc=5"
     },
     {
      "veiculo": "O GLOBO",
-     "titulo": "Após unfollow de Nikolas, filhos de Bolsonaro criticam aliados por tentar afastar a direita do bolsonarismo",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOenN6b0FUY0ZaRXJSdk4tVUFTR3RQdWJqVUdCNjloWGs5MWpXWFdoZFhtSEVXVWdDb2JobmFTLVFVSHZ1ZWRqTVpHX0gwcXlkZk1EeWdjRnZJLWdhcEJLZk52SDJMdExIb3M2em9vZjlYeXdWSkRGd1M2UHdtTS1yMEcxenphUS0tUGdRRGMxVVdOdkVhU2hPb3RuUDVOR3RVYVRmbXNSRXZfX29Nc1N1eTFWVW1aRDkwVEtEN0tUd0REY2UybnZ6QWZWZE12ZVFZQ1Faa2F1dXplUVVSc1BGZkVDNUpHLXpYaTh6R3ZpelZsSnlxWm9ITdIBhwJBVV95cUxQUUY1aUNGMkZKQ0FCQWVsYVFadEZNWEQ0bzNmWnpOSkZ0ZEJVbVJDeWZCZ09nc1g0eXZtbU5jYlp5a0p3VVNEbU4wTXhhcUlIRmxOT0pMU3FZSzBEX0UzQXEtTnVoSVFvVzZOTGdsMFVIRFFVSUprSm1YQjlqcE53MHk5cmprWHJySjdaQi1ud1ZSLURaMTJ2anFMVWtZN0ZMemtmMndMWVdic2tfVUN6RWFHLTVtNGkyZE51MzMwM2RiRk1pWng5S0wzQWFYR3Rzd2c4YWZqeDBJWXVVa2JFU2FEXzhTemJQZGFWUUNPR0YzZDQ4TmdwaDZrejdIQV9SOGxrc24tcw?oc=5"
+     "titulo": "As maiores bolsas de valores de Wall Street passam a operar praticamente 24 horas por dia",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNkFFQnhnTUloMGNuaDBLR0lNT0UyUXQ2ejU5dFJXeEpZczVfNzJCZng1WUlmN2JhVUdjeDkxNXBHRmY4VExjQ0RSRll6Ql9SS0pDaFJSUV9YQ2VkRFQzdG1iazBBcTVmenpqNVA2MlNnZ0V3aF83UjY0NngteXBYWlItTHMzdGtTaElhcTNVUWZPU0J1ckN4TkNDSjNjelhtUDRZcmRBQ09MWGZNSGx4RWpNX3FWWWQ5dzhxUG9lVG5NdlBLd2xuZmdDVDh4REw0b1pOLTF4dVhFXzdVZ205ZnpySVY1UXVvdEZsQllLSk3SAfABQVVfeXFMTTZBRUJ4Z01JaDBjbmgwS0dJTU9FMlF0Nno1OXRSV3hKWXM1XzcyQmZ4NVlJZjdiYVVHY3g5MTVwR0ZmOFRMY0NEUkZZekJfUktKQ2hSUlFfWENlZERUM3RtYmswQXE1Znp6ajVQNjJTZ2dFd2hfN1I2NDZ4LXlwWFpSLUxzM3RrU2hJYXEzVVFmT1NCdXJDeE5DQ0ozY3pYbVA0WXJkQUNPTFhmTUhseEVqTV9xVllkOXc4cVBvZVRuTXZQS3dsbmZnQ1Q4eERMNG9aTi0xeHVYRV83VWdtOWZ6cklWNVF1b3RGbEJZS0pN?oc=5"
     }
    ],
-   "score": 41.9
+   "score": 36.8
+  },
+  {
+   "id": "47b29e35f8",
+   "titulo": "Lula anuncia ministros e cobra recursos para Segurança Pública | InfoMoney News",
+   "url": "https://www.youtube.com/watch?v=sN201PSluzk",
+   "veiculo": "InfoMoney",
+   "publicado": "2026-12-06T20:09:36+00:00",
+   "temas": [
+    "economia",
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Lula+anuncia+ministros+cobra+recursos+para+Seguran%C3%A7a+P%C3%BAblica+InfoMoney",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "InfoMoney",
+     "titulo": "Lula anuncia ministros e cobra recursos para Segurança Pública | InfoMoney News",
+     "url": "https://www.youtube.com/watch?v=WA1dZ8IZOHk"
+    }
+   ],
+   "score": 34.3,
+   "video_url": "https://www.youtube.com/watch?v=WA1dZ8IZOHk",
+   "video_canal": "InfoMoney",
+   "video_por_hora": 1105,
+   "video_acima_mediana": 11.2,
+   "videos": [
+    {
+     "canal": "InfoMoney",
+     "titulo": "Lula anuncia ministros e cobra recursos para Segurança Pública | InfoMoney News",
+     "url": "https://www.youtube.com/watch?v=WA1dZ8IZOHk",
+     "por_hora": 1105
+    },
+    {
+     "canal": "InfoMoney",
+     "titulo": "Lula anuncia ministros e cobra recursos para Segurança Pública | InfoMoney News",
+     "url": "https://www.youtube.com/watch?v=sN201PSluzk",
+     "por_hora": 50
+    }
+   ]
   },
   {
    "id": "68c1372d61",
@@ -297,23 +391,17 @@
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56X0VnRnVsdkdXRW1KcklRd0FCSFZqOUZYOS1mSnlUZ1REcktWTVJCWURPS1JyMndZd1NKTDJESmxxLUxsWEpUWXVwbDFWeVF4OWEyREtRZFAxZHVQdnR0TkRvN1N3ZUhNTmphTEtKZk01Y3lO?oc=5"
     }
    ],
-   "score": 39.5,
-   "video_url": "https://www.youtube.com/watch?v=zUKu9aDsPpc",
-   "video_canal": "Jovem Pan News",
-   "video_por_hora": 4833,
-   "video_acima_mediana": 9.2,
+   "score": 33.6,
+   "video_url": "https://www.youtube.com/watch?v=CJqqSljaSdM",
+   "video_canal": "SBT News",
+   "video_por_hora": 545,
+   "video_acima_mediana": 1.0,
    "videos": [
-    {
-     "canal": "Jovem Pan News",
-     "titulo": "Maioria no STF valida Lei da Dosimetria e permite revisão de penas",
-     "url": "https://www.youtube.com/watch?v=zUKu9aDsPpc",
-     "por_hora": 4833
-    },
     {
      "canal": "SBT News",
      "titulo": "Lei da Dosimetria: pena de Bolsonaro pode cair para 19 anos, segundo especialista | #JornaldoSBTNews",
      "url": "https://www.youtube.com/watch?v=CJqqSljaSdM",
-     "por_hora": 556
+     "por_hora": 545
     },
     {
      "canal": "MyNews",
@@ -324,49 +412,45 @@
    ]
   },
   {
-   "id": "e4ef06a991",
-   "titulo": "Trump critica o Fed às vésperas de provável alta de juros",
-   "url": "https://valor.globo.com/financas/noticia/2026/12/06/trump-critica-o-fed-s-vsperas-de-provvel-alta-de-juros.ghtml",
-   "veiculo": "Valor",
-   "publicado": "2026-12-06T18:57:44+00:00",
+   "id": "57fa98e275",
+   "titulo": "Milei acusa Lula de querer impor protecionismo e prejudicar o Mercosul",
+   "url": "https://www.metropoles.com/mundo/milei-acusa-lula-de-querer-impor-protecionismo-e-prejudicar-o-mercosul",
+   "veiculo": "Metrópoles",
+   "publicado": "2026-12-06T20:10:44+00:00",
    "temas": [
-    "economia",
-    "mercado"
+    "politica"
    ],
-   "video": false,
-   "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=Trump+critica+Fed+v%C3%A9speras+prov%C3%A1vel+alta+juros",
-   "veiculos": 5,
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Milei+acusa+Lula+querer+impor+protecionismo+prejudicar+Mercosul",
+   "veiculos": 2,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Exame",
-     "titulo": "Trump pede corte 'gigante' de juros, mas mercado espera alta do Fed na quarta",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdkhXMTI5R3FHVU9RSlJOeXpReXdaQ3pKQ3EyMW4yeG5neDY2R1lwNzhsa2owbU10MWVuV1NoZHNpVXJJWGplcUNYMDZuTnMxMkFPdFlReUpNOXMtbW1BS2pCVE9uWmxtUHBSSEdacDh6LUlZTXcxdGU2Y1doZ2RTVVpQQ1BlZFF1T0JyNGRFb0pxS2xYZW1UMER1MzBoQU5IZ25MNWRHOW5paDl5U0E?oc=5"
-    },
-    {
-     "veiculo": "Exame",
-     "titulo": "Trump pede corte 'gigante' de juros, mas mercado espera alta do Fed na quarta",
-     "url": "https://exame.com/invest/mercados/trump-pede-corte-gigante-de-juros-mas-mercado-espera-alta-do-fed-na-quarta/"
-    },
-    {
-     "veiculo": "Valor Econômico",
-     "titulo": "Trump critica o Fed às vésperas de provável alta de juros",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbE1BV3FEUVMxdE15c21LQ0xDSEM4N0JncnpWSnhkdzAxYkUtZTJtbHE0a2hwTGN4RFh0dEcyYVdfemwwckhOWllLVkZnRzFCaFFsOVJDbGR0WVJZamlKZlNTSU9DUDNYTGpGRG5tOUVOX0ZxWDFJUDdqNUllc2VxSDR2SzJsWEREUGN4bGtYcU5sUU1ZMjhFUUZBNHdZRXpvOGtjckozamZoaUFSWGxDS2h30gHAAUFVX3lxTE1uWXQxakpGNmZfVTNxeWtiOEFEa055endaczBEMzYxdnVSckt4UjRhZXV6Y3NGT1lLSXREaW1pNFJwU1QwTTl5SVRXX1FzZzliN1JVUzhHa1BNZDVkYjFHZkN0bllBSTYxaHZaVV9mSVRFaUk1Q21Ia2RGN2RIZlMxbnlBMmZlOXFHVzBCbFpLY3hlVVJLWUlQQW5xZjhXTkpHcU9uZkVlb1VMZUNyazNWb1ZhZmEweDRXeWlBcVU3UA?oc=5"
-    },
-    {
-     "veiculo": "InfoMoney",
-     "titulo": "Trump: ‘Os EUA não precisam de um pequeno corte de juros, mas de um gigante’",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaV9YcHFCVXhBTnNMVVV4RDVRbEoyaEJxSnFCTDJrSW9rUmlZLUdWeDc1S180eVMweVFGaTJqLXk3ZDZ4U3c3SnR2S0Q5NkYzeVBvOTk0b3dtc083bnJqb2JGTzJadmpJQnNoTUNYYkhHNDliRzB0OTdoMlpyc0Q3TEcwVjJ3T0gwQUxNWHUydXlkYjJGMkUyWUFmc2VVUFhiRDhpWi03dkhhTERM0gGyAUFVX3lxTE5OeG5SdXNPOTVtQ0pxQ0gyY3Q0a09oNjctUG9pc1FvM1JHM0NrRmNlU2FILUNhNzV5czBVTnJ6c3pjWnBJY0MzM1lhUjdKRkdnNEV2Ulg2OTRFcjlYZjVYS19ocnNoeFl2SlF5OTNNeG43T1kzS0JOSUtoYkdZRHBuUG1uMzhXdlNjN3djRDVZWUhYM295dS1fNFpUZGdtOVNkTWNMLVpvM1FGUElsQUNrOGc?oc=5"
+     "veiculo": "CNN Brasil",
+     "titulo": "Milei reage ao discurso de Lula no Mercosul e o acusa de protecionismo | CNN AGORA",
+     "url": "https://www.youtube.com/watch?v=lmBljNfZ1Cs"
     }
    ],
-   "score": 36.5
+   "score": 32.6,
+   "video_url": "https://www.youtube.com/watch?v=lmBljNfZ1Cs",
+   "video_canal": "CNN Brasil",
+   "video_por_hora": 14332,
+   "video_acima_mediana": 10.0,
+   "videos": [
+    {
+     "canal": "CNN Brasil",
+     "titulo": "Milei reage ao discurso de Lula no Mercosul e o acusa de protecionismo | CNN AGORA",
+     "url": "https://www.youtube.com/watch?v=lmBljNfZ1Cs",
+     "por_hora": 14332
+    }
+   ]
   },
   {
-   "id": "453f1c68e6",
-   "titulo": "Janones vence Nikolas Ferreira na Justiça em caso de campanha",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pcGJPbXZHNWtRdDJpcGFZUjNiRVE5Rm50am9YVjdzQ25qNTZLY205OXlBMjhyLVJTOFlTZUc5NGl1X1VTLXdGdjN6QjhEal9pZ0RSTVVSRWR5cWo0OGhhVU01dWtmTWVPeWJCMlpINE5OclpfM2tkenNueHNhNUE?oc=5",
-   "veiculo": "Capital Política",
+   "id": "e7ce77e8c6",
+   "titulo": "Janones vence Nikolas na Justiça e é absolvido no caso do chicote",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMHY3emN3aFhVTzRmbVlFUDlmVUZkcVFIR0czMzl2NmE5VzVXSGdEcjlZd1A0R0U2d2ZCUGtqVWMyVEgxTTJ1SER1akZ6ZWhMeWh0RkN1WUhqSWNIN0JWVGJoNk45bExGeGtreU5MdS1xbEVheWNkRnpQVTh6SV94RmtiMkxkQ1RsWWFYOElNUHVsMUNZQmNCbTA0LTY5TTVLLTlCY3BDM09XMFk?oc=5",
+   "veiculo": "estadaoalagoas.com.br",
    "publicado": "2026-12-06T14:50:00+00:00",
    "temas": [
     "mercado",
@@ -374,8 +458,8 @@
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Janones+vence+Nikolas+Ferreira+Justi%C3%A7a+caso+campanha",
-   "veiculos": 13,
+   "busca_video": "https://www.youtube.com/results?search_query=Janones+vence+Nikolas+Justi%C3%A7a+absolvido+caso+chicote",
+   "veiculos": 12,
    "rotina": false,
    "outras": [
     {
@@ -399,7 +483,7 @@
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaFQ3Y2VVZmdtaFVFSU05UHg5N3U1WkF3VEJrS0c0MWI3c29kTXFXUlptUFQtNGIxRzgxZmxSak9lc3VKRG1ya205UzRma0hhdnBVNnYyd0xjbzBSSmtGcFViWFJIZkZITWFKeHlIZFJRd0NTSHlxaE45bldaTG8wSVNTd1pqMmhyb2NCQTVVNVlaV3lhNzlNcDBfMzY?oc=5"
     }
    ],
-   "score": 32.8
+   "score": 32.6
   },
   {
    "id": "abdf8bdda2",
@@ -414,13 +498,18 @@
    "video": false,
    "declaracao": true,
    "busca_video": "https://www.youtube.com/results?search_query=Nikolas+celebra+alta+Bolsonaro+critica+pris%C3%A3o+Pa%C3%ADs+sente+sua",
-   "veiculos": 8,
+   "veiculos": 9,
    "rotina": false,
    "outras": [
     {
      "veiculo": "O Antagonista",
      "titulo": "Nikolas comemora alta de Bolsonaro: “O país sente sua falta”",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZFVuaHFvdXdzVkd5ckZMN3dRY2lYMFhTc2laRXRqaFRSajVkdmRZMDlyT2RYRWpyOHVjMHctc005YTZOWjdmbU15V1ZwZmVpZ3k1Uy1jWDJqelBDYml6NHBSS0tpZkxLYzdmSFhaUHpobF9sZVJBU0VqcXROS0ZDRUY1dEhPMmJzc19tSHU2SnhNTlp2R3ZGbg?oc=5"
+    },
+    {
+     "veiculo": "Jornal da Cidade Online",
+     "titulo": "Nikolas comemora alta de Bolsonaro e manda forte recado sobre a prisão",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMXVicEdwRlBKNm1zZkVQQkt2bTBhUmhVNjZHc1NoYWNheFZ1VG9kZi1MX19WbVllOFgwTC1tQi1hSVVXcUh1V194Ty1MYW1FdmVocS1iVkN6YlFFb1pmN09tU2k2RFdDZ0VuYXU0TjMzWEM5dnFTVTlZMEN5aWUtMnhWNENfbmczTDJXSnlOQklhcmVUUnN2czRvU09IMXlsNlN0WXd1WndSaEx5OFdvc1k1bjhHNFdVcVBJTHZQdlF0RHfSAcgBQVVfeXFMUGk3ajhJNkFRc3F2LWFsZFAxQ1ZkSkZxRmJldVVZZEJJUjU5aVhtR2N4T3ZpNC1oUjVlV2NqaUhWeGtyNFBDRC02d2F3bUotVmhTMXRVdkVwVkl3UzE1a3VFY1h5TzREWVFudWNQX1pISXRqMVpNQW9SSE9iQTR2UXRPTWJIQlppSEQ4WVJUc3dLWWxxUkRDalhRYTQ1MDhjWXMyOWJMUkp6SUN0bjhUQVFjT3ZCeHl5N1hEUjZIREVOUjN6OWdOOVU?oc=5"
     },
     {
      "veiculo": "MZ Notícia",
@@ -431,146 +520,9 @@
      "veiculo": "Área VIP",
      "titulo": "Nikolas comemora alta de Bolsonaro e critica: \"Preso injustamente\"",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSWxnb0twaVE3OWNxeWhoLWM4dVJkTlJXM1UzUjd3ZEVGMVFobjI5RUxRR0FuWlpyTjIwSVpPZ1l2Q3hScGFrTjNzblI5LVFOYVc4VUJDb3lQM1VpYXVBQXM0cnRuTXBXeWc1YS0wdE8tVU10NVRnX2l6R2EtRTVTYmY1MTY0STFGcUVlWXc0LWtFMk5Tdy1VdXMtQmhMS1JORXlLWEgzVHVKZVM0SWc?oc=5"
-    },
-    {
-     "veiculo": "Grande Ponto",
-     "titulo": "Nikolas celebra alta de Bolsonaro e critica prisão: \"País sente sua falta\"",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVlM4ZHhBMWJsRmRya0VSNlVoWm82TDVSMnFKalZ2RUp3blZLVE9Yd1hLYnhFMHR5MG9wVDRDZDdZcmRyeEctU2dCOWMxaHQ5UnJWampBcFVWVG8wa3prT1p2bm1oUVVmdFV5V2Q1S3gyOWEycUpTYldOaEY5WlJ1ZWVReGt6ak14UGlaQWRWenBGMXJNc1BtdDk3ejl6OEV4RGczN21uOGpCdw?oc=5"
     }
    ],
-   "score": 32.5
-  },
-  {
-   "id": "47b29e35f8",
-   "titulo": "Lula anuncia ministros e cobra recursos para Segurança Pública | InfoMoney News",
-   "url": "https://www.youtube.com/watch?v=WA1dZ8IZOHk",
-   "veiculo": "InfoMoney",
-   "publicado": "2026-12-06T19:36:31+00:00",
-   "temas": [
-    "economia",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Lula+anuncia+ministros+cobra+recursos+para+Seguran%C3%A7a+P%C3%BAblica+InfoMoney",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 31.3,
-   "video_url": "https://www.youtube.com/watch?v=WA1dZ8IZOHk",
-   "video_canal": "InfoMoney",
-   "video_por_hora": 1242,
-   "video_acima_mediana": 12.1,
-   "videos": [
-    {
-     "canal": "InfoMoney",
-     "titulo": "Lula anuncia ministros e cobra recursos para Segurança Pública | InfoMoney News",
-     "url": "https://www.youtube.com/watch?v=WA1dZ8IZOHk",
-     "por_hora": 1242
-    }
-   ]
-  },
-  {
-   "id": "beb16bbf6d",
-   "titulo": "Wall Street terá pregão de 23 horas por dia a partir deste domingo; veja o que muda",
-   "url": "https://www.infomoney.com.br/mercados/wall-street-bolsas-americanas-pregao-23-horas-negociacao/",
-   "veiculo": "InfoMoney",
-   "publicado": "2026-12-06T19:42:04+00:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Wall+Street+ter%C3%A1+preg%C3%A3o+horas+por+dia+partir+deste",
-   "veiculos": 4,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Correio do Povo Penedo",
-     "titulo": "NYSE e Nasdaq terão pregão de 23 horas por dia",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV3ZhUEJrRkIyeXk3UGx2ZGxqd1VlbTh6UEE3Q0hIbXhTMEpoenVLTWFSRkxhWGt6dzg2TGlmeEp6Wko5UUdoVldfZnFsN3dRdmotclR6bmpUakJLa2VYaUswdHdtOS11RnJ0QnJkdWZIa2I3bTVvT2pjOXdsQmxlc2VUMWFjNml0Qm1tdHoxeTktNUhZVkF5RGdOeHQ2TDY2NVE?oc=5"
-    },
-    {
-     "veiculo": "InfoMoney",
-     "titulo": "Wall Street terá pregão de 23 horas por dia a partir deste domingo; veja o que muda",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUDNmUzJORTJPYVRJeUJMZTBRTFFoSUxfUjI4UWRMNnNyWlR3LXNIWV82ZkQzaXZINWhPcjVPSFV3cE1uTUxRZDVVS3lhUFJaOTB6cGFoY3QzZkMtUWg4SUF3U192NE1QQU1VbGxHcXY5RXQ2VVREN0lkVUtRWXJUem9tTEhtdzRLTTY2ZmdZR2MtaC1vRDNJNGxVRdIBoAFBVV95cUxPVHlHeU04RE1aRUhQX19nQXQ4cmR3TVgtNTBHSE51RDJONGsyVmxxS0dHSDhrQVFaTlZsM3pCeFB2bS16eENkNUlqd2p2ZG5ta28teXdseXBvSWdnVkZmYnZ5bVFjUzRlcmVOREtSeFhxQXFXRnFEaWdBNHhCTWtsYzg1Unl4NzhQWHFKcl83UXVrN3AtLWYzSFpwckRCbWlD?oc=5"
-    },
-    {
-     "veiculo": "InfoMoney",
-     "titulo": "Wall Street terá pregão de 23 horas por dia a partir deste domingo; veja o que muda",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUDNmUzJORTJPYVRJeUJMZTBRTFFoSUxfUjI4UWRMNnNyWlR3LXNIWV82ZkQzaXZINWhPcjVPSFV3cE1uTUxRZDVVS3lhUFJaOTB6cGFoY3QzZkMtUWg4SUF3U192NE1QQU1VbGxHcXY5RXQ2VVREN0lkVUtRWXJUem9tTEhtdzRLTTY2ZmdZR2MtaC1vRDNJNGxVRdIBoAFBVV95cUxPVHlHeU04RE1aRUhQX19nQXQ4cmR3TVgtNTBHSE51RDJONGsyVmxxS0dHSDhrQVFaTlZsM3pCeFB2bS16eENkNUlqd2p2ZG5ta28teXdseXBvSWdnVkZmYnZ5bVFjUzRlcmVOREtSeFhxQXFXRnFEaWdBNHhCTWtsYzg1Unl4NzhQWHFKcl83UXVrN3AtLWYzSFpwckRCbWlD?oc=5"
-    },
-    {
-     "veiculo": "Record",
-     "titulo": "Nasdaq troca oito horas de sono por uma sesta e passa a negociar 23 horas por dia",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOHJETUY5MmdmZGMwSndrMURuVnhHaHIzbzlLWFBSQzNQUjB4dnNhb1NpSFdjcUd0YmJrek1VR3EyaDNnVEltS2duNXdwc3lTUTZjd2JoZXR3UWVXcUJvZzR2cW5EYVJ4V3pmQi1WdDI2ak1wZll1S1p3SWltYzJSMm9QR0h1Ui0yRlhseVAxS2IzTUtrM1kyY1F4eEZ2WWRWNEtoNURLWk5HVDBJN2o2bGl3dXNDcHF4VzJBQVo5dU1FOEk?oc=5"
-    }
-   ],
-   "score": 30.8
-  },
-  {
-   "id": "9591ad8d26",
-   "titulo": "Bolsonaro pode ir para semiaberto em 2027 após Dosimetria, diz professor",
-   "url": "https://www.cnnbrasil.com.br/politica/bolsonaro-pode-ir-para-semiaberto-em-2027-apos-dosimetria-diz-professor/",
-   "veiculo": "CNN Brasil",
-   "publicado": "2026-12-06T18:43:57+00:00",
-   "temas": [
-    "economia",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=Bolsonaro+pode+para+semiaberto+2027+ap%C3%B3s+Dosimetria%2C+diz+professor",
-   "veiculos": 5,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "UOL Notícias",
-     "titulo": "STF forma maioria a favor da Dosimetria, que pode reduzir pena de Bolsonaro",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLTI1QndZVkFXY3dkcUtjbkFwQ21OVDV0VUNQYVlfUEZtZUtQMHV4dktqNjZBUGpsNGo2MDJvZUJfaTV5Z0pTLWlSbGdMekJoM1k5WlEyR0k2STZQdUt1Z1JuNmY0V1kxOHUteTdPMTdfNGZ3elEyNkdCU0s3T2RQTXpmdkNQMVpCcVM4TQ?oc=5"
-    },
-    {
-     "veiculo": "UOL",
-     "titulo": "STF forma maioria  a favor da Dosimetria; entenda as ressalvas no voto de Dino",
-     "url": "https://www.youtube.com/watch?v=pmqFB-TKlWc"
-    },
-    {
-     "veiculo": "MyNews",
-     "titulo": "STF FORMA MAIORIA NA DOSIMETRIA E PENA DE BOLSONARO PODE SER REDUZIDA EM 5 ANOS",
-     "url": "https://www.youtube.com/watch?v=NroeopaogrM"
-    },
-    {
-     "veiculo": "Band Jornalismo",
-     "titulo": "Carvalho: \"pena de Bolsonaro pode ir ao Plenário\" | BandNews TV",
-     "url": "https://www.youtube.com/watch?v=-vccSYBbxfc"
-    }
-   ],
-   "score": 28.7,
-   "video_url": "https://www.youtube.com/watch?v=pmqFB-TKlWc",
-   "video_canal": "UOL",
-   "video_por_hora": 3093,
-   "video_acima_mediana": 1.1,
-   "videos": [
-    {
-     "canal": "UOL",
-     "titulo": "STF forma maioria  a favor da Dosimetria; entenda as ressalvas no voto de Dino",
-     "url": "https://www.youtube.com/watch?v=pmqFB-TKlWc",
-     "por_hora": 3093
-    },
-    {
-     "canal": "MyNews",
-     "titulo": "STF FORMA MAIORIA NA DOSIMETRIA E PENA DE BOLSONARO PODE SER REDUZIDA EM 5 ANOS",
-     "url": "https://www.youtube.com/watch?v=NroeopaogrM",
-     "por_hora": 547
-    },
-    {
-     "canal": "Band Jornalismo",
-     "titulo": "Carvalho: \"pena de Bolsonaro pode ir ao Plenário\" | BandNews TV",
-     "url": "https://www.youtube.com/watch?v=-vccSYBbxfc",
-     "por_hora": 386
-    }
-   ]
+   "score": 32.3
   },
   {
    "id": "2465c05227",
@@ -598,39 +550,39 @@
      "url": "https://www.cnnbrasil.com.br/politica/apos-cirurgia-lula-alerta-sobre-cancer-de-pele-e-recomenda-uso-de-protetor/"
     },
     {
+     "veiculo": "UOL",
+     "titulo": "Lula diz que retirou cinco lesões de câncer de pele durante cirurgia em SP: 'Agora estou livre'",
+     "url": "https://www.youtube.com/watch?v=OHptOUWFCpc"
+    },
+    {
      "veiculo": "Estadão",
      "titulo": "Lula tirou os óculos pra mostrar o olho e falar do câncer de pele",
      "url": "https://www.youtube.com/watch?v=dT8NYZJhuUc"
-    },
-    {
-     "veiculo": "Valor",
-     "titulo": "Em live, Lula diz que está livre de câncer de pele",
-     "url": "https://valor.globo.com/politica/noticia/2026/12/06/em-live-lula-diz-que-est-livre-de-cncer-de-pele.ghtml"
     }
    ],
-   "score": 28.7,
+   "score": 28.5,
    "video_url": "https://www.youtube.com/watch?v=OHptOUWFCpc",
    "video_canal": "UOL",
-   "video_por_hora": 1580,
-   "video_acima_mediana": 0.6,
+   "video_por_hora": 1660,
+   "video_acima_mediana": 0.5,
    "videos": [
     {
      "canal": "UOL",
      "titulo": "Lula diz que retirou cinco lesões de câncer de pele durante cirurgia em SP: 'Agora estou livre'",
      "url": "https://www.youtube.com/watch?v=OHptOUWFCpc",
-     "por_hora": 1580
+     "por_hora": 1660
     },
     {
      "canal": "Poder360",
      "titulo": "Lula diz estar livre de câncer de pele",
      "url": "https://www.youtube.com/watch?v=VUCezyEA2CY",
-     "por_hora": 673
+     "por_hora": 853
     },
     {
      "canal": "Estadão",
      "titulo": "Lula tirou os óculos pra mostrar o olho e falar do câncer de pele",
      "url": "https://www.youtube.com/watch?v=dT8NYZJhuUc",
-     "por_hora": 553
+     "por_hora": 532
     }
    ]
   },
@@ -670,7 +622,7 @@
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQX3NxYU9sRlgzMmNsMWdqRk95ZGFpaHJNSWt2ZDhjYmliUE1xOHBzM3A2cUJ2Ti1STjBwTXlCX1RoUkJmV09QcXNRSjBtanZpdUJEOFpEVlBacUFYSjEzcTRLQnItR0g0QjBmd1JwODdaTE5yS3dfbnY5UHhwdkgxMkJxOTFxR2lwTGktdWJtN0tQQ0N4TFJHSHl0THNnM0NUYkZudjB2c1E0RXdXWVpmV1VZeHJMbVBPX3ZqeVBQTQ?oc=5"
     }
    ],
-   "score": 28.6
+   "score": 28.4
   },
   {
    "id": "3894497648",
@@ -706,7 +658,7 @@
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM2daVGtPNHh3YXNuNmFSTEQyUmh2RzlhUDdXdzNWQnFfbS0tTUg0VllkeG1heG9EUEpCSjBvY3Q5SlBTcmxGSGRNSkZiaGpYa01OT0d1dkpiSENZZTJCM1lVWDRJeUh1NjNhbTJrSko3RzRBcG90cEpWSFRoa3JYNUh1Qy1mZEJHcE5wa0w3X0E?oc=5"
     }
    ],
-   "score": 28.6
+   "score": 28.4
   },
   {
    "id": "fe54c6d8ee",
@@ -745,64 +697,25 @@
      "url": "https://www1.folha.uol.com.br/mercado/2026/12/camilo-santana-vai-relatar-nova-pec-do-ajuste-fiscal-no-senado.shtml"
     }
    ],
-   "score": 28.4,
+   "score": 28.3,
    "video_url": "https://www.youtube.com/watch?v=36WzPiHzgX4",
    "video_canal": "CNN Brasil",
-   "video_por_hora": 5227,
-   "video_acima_mediana": 3.5,
+   "video_por_hora": 5500,
+   "video_acima_mediana": 3.8,
    "videos": [
     {
      "canal": "CNN Brasil",
      "titulo": "Lula dá aval a PEC de ajuste fiscal; texto será apresentado na segunda (7) | CNN AGORA",
      "url": "https://www.youtube.com/watch?v=36WzPiHzgX4",
-     "por_hora": 5227
+     "por_hora": 5500
     },
     {
      "canal": "UOL",
      "titulo": "Ajuste fiscal: Camilo Santana vai relatar nova PEC no Senado",
      "url": "https://www.youtube.com/watch?v=0s3hpquiMcU",
-     "por_hora": 435
+     "por_hora": 417
     }
    ]
-  },
-  {
-   "id": "527f804c95",
-   "titulo": "Lula: 'Não haverá corte na saúde ou na educação, ou em benefícios'",
-   "url": "https://valor.globo.com/politica/noticia/2026/12/06/lula-nao-havera-corte-na-saude-ou-na-educacao-ou-em-beneficios.ghtml",
-   "veiculo": "Valor",
-   "publicado": "2026-12-06T18:42:51+00:00",
-   "temas": [
-    "economia",
-    "politica"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Lula+N%C3%A3o+haver%C3%A1+corte+sa%C3%BAde+educa%C3%A7%C3%A3o%2C+benef%C3%ADcios",
-   "veiculos": 4,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Metrópoles",
-     "titulo": "Lula rejeita cortes na saúde e educação às vésperas de enviar ajuste fiscal",
-     "url": "https://www.metropoles.com/brasil/lula-rejeita-cortes-na-saude-e-educacao-as-vesperas-de-enviar-ajuste-fiscal"
-    },
-    {
-     "veiculo": "InfoMoney",
-     "titulo": "Lula diz que não haverá cortes na Saúde e na Educação às vésperas de ajuste fiscal",
-     "url": "https://www.infomoney.com.br/politica/lula-diz-que-nao-havera-cortes-na-saude-e-na-educacao-as-vesperas-de-ajuste-fiscal/"
-    },
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "Lula garante ajuste sem cortes em saúde e educação",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYzNwS0h0SGFCcUg2OUt6cHJYVTNYcTBSaUdaVUJNNVZBVVNhNnplNGo2RVlQNGRoQ196eVZqVUwzYTZTLTd1UEx6X3FrN09ZRlY2Q1UyV29zWEdHWm5idTYwTWN0NENTcEh4WUdlQmNvZVl6Z1VkWkhRM01JZDAwdnR2U2xJMGVKejVHSllqci1tNlBfdy1WejU3Tl8tS2ZBUE1r?oc=5"
-    },
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "Lula garante ajuste sem cortes em saúde e educação",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYzNwS0h0SGFCcUg2OUt6cHJYVTNYcTBSaUdaVUJNNVZBVVNhNnplNGo2RVlQNGRoQ196eVZqVUwzYTZTLTd1UEx6X3FrN09ZRlY2Q1UyV29zWEdHWm5idTYwTWN0NENTcEh4WUdlQmNvZVl6Z1VkWkhRM01JZDAwdnR2U2xJMGVKejVHSllqci1tNlBfdy1WejU3Tl8tS2ZBUE1r?oc=5"
-    }
-   ],
-   "score": 28.4
   },
   {
    "id": "34e10e8d11",
@@ -819,88 +732,17 @@
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 28.4,
+   "score": 28.2,
    "video_url": "https://www.youtube.com/watch?v=gku-EHNdP2U",
    "video_canal": "Lula",
-   "video_por_hora": 155398,
-   "video_acima_mediana": 94.9,
+   "video_por_hora": 139516,
+   "video_acima_mediana": 85.4,
    "videos": [
     {
      "canal": "Lula",
      "titulo": "Presidente Lula e Janones falam com o Exército",
      "url": "https://www.youtube.com/watch?v=gku-EHNdP2U",
-     "por_hora": 155398
-    }
-   ]
-  },
-  {
-   "id": "350f68e715",
-   "titulo": "Criptomoedas perdem mais de US$ 300 bilhões após alerta sobre segurança | CNN AGORA",
-   "url": "https://www.youtube.com/watch?v=HFq1eECkiWg",
-   "veiculo": "CNN Brasil",
-   "publicado": "2026-12-06T14:44:20+00:00",
-   "temas": [
-    "economia",
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=Criptomoedas+perdem+mais+US%24+300+bilh%C3%B5es+ap%C3%B3s+alerta+sobre",
-   "veiculos": 3,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Impactto News",
-     "titulo": "Mercado de criptomoedas perde US$ 242 bilhões após alerta dos EUA sobre segurança digital",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRW5QZi13VVJPR3E2cVVoZGlBeW5xMTZzVWlEY1AzZjVCX3VCWmFQcjZXemJSMk5RUDczUlo3TWxmanIwSXpmS08wTk1UaE03Ny1pNk4yb3BFeVZnWHJiZEhYU0otcTQyTWhRNVlqYjVVa1lRMHpJd251NzlsZEtoQ255ZklEdUlXOFFVU29yZnJ6cjRPZnE2bnRVYVRTQm9KQk5URjN6cEZkZzlQWFg2RmVUY2UweDZHQ29RNWRGTkxaTjVKWmxtc1ZEX1U?oc=5"
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Mercado de criptomoedas perde mais de US$ 200 bilhões em um dia após alerta dos EUA sobre segurança digital",
-     "url": "https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml"
-    }
-   ],
-   "score": 26.5,
-   "video_url": "https://www.youtube.com/watch?v=HFq1eECkiWg",
-   "video_canal": "CNN Brasil",
-   "video_por_hora": 1919,
-   "video_acima_mediana": 1.3,
-   "videos": [
-    {
-     "canal": "CNN Brasil",
-     "titulo": "Criptomoedas perdem mais de US$ 300 bilhões após alerta sobre segurança | CNN AGORA",
-     "url": "https://www.youtube.com/watch?v=HFq1eECkiWg",
-     "por_hora": 1919
-    }
-   ]
-  },
-  {
-   "id": "023fdae73e",
-   "titulo": "Helicóptero cai após atingir rede elétrica e deixa feridos em SP; vídeo flagra momento da queda",
-   "url": "https://www.youtube.com/watch?v=QeeBy5U6W-0",
-   "veiculo": "UOL",
-   "publicado": "2026-12-06T14:05:59.514125+00:00",
-   "temas": [
-    "mercado"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Helic%C3%B3ptero+cai+ap%C3%B3s+atingir+rede+el%C3%A9trica+deixa+feridos+v%C3%ADdeo",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 26.0,
-   "video_url": "https://www.youtube.com/watch?v=QeeBy5U6W-0",
-   "video_canal": "UOL",
-   "video_por_hora": 28833,
-   "video_acima_mediana": 10.4,
-   "videos": [
-    {
-     "canal": "UOL",
-     "titulo": "Helicóptero cai após atingir rede elétrica e deixa feridos em SP; vídeo flagra momento da queda",
-     "url": "https://www.youtube.com/watch?v=QeeBy5U6W-0",
-     "por_hora": 28833
+     "por_hora": 139516
     }
    ]
   },
@@ -936,17 +778,17 @@
      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQb2FUQkk1TUhxVS1TZ1JZNEJfQ1hGekM5aXI2WDB4QWpfQkJDbFZQWVV5N2MzVDd4SnlkZklvYXBSc2pqV2lTQnhmYlk4WG1EY2lDYl9CSjg0aS1DbjlNbWp6aFRVUUZHaFh2WGItVGl3UWlZMlZXenh4NThPUDlPMFhPc2FNSWw3ampvTXdZNTdkR2t6NlBqY19VR3NneTdnQWhZemg5NXZFRHk5Sk9hWVpDYUpHZTRjMmpPYVh1SXEtTnlSMlBzOGJEWE90RXNpUVplYlZBeHJadWlURG4xWjNxRXnSAfMBQVVfeXFMTjRaUEFfQnkwa2dYUml5UVFxbzdxVEVqUGtaWGdrMTdhVDdkLWl3bE03TUI5T0ppaUM2ZWRMSi1mcXk1Q0hNMEJEM0VCSmZjb3NBaGdIOXhvZzdMRElhd0pvOW9FTURVLVRVcGxMay1ENVByV3lUWmpEV182R2F3UWVSVmFadDNRQXlqQThBVlRfa2c2QlJ5dWhLR3JISWFOSUVTZmJYNy12UHlfVGtTdVM3Rm1tWGNfeUdaZzNWRGlzd2VqYmRuYjA5eklwTUR4U2VHbFdXZVR0a2F0OU5GTUxiblNVU21NRUwyb09JSHIwa1lV?oc=5"
     }
    ],
-   "score": 25.9,
+   "score": 25.8,
    "video_url": "https://www.youtube.com/watch?v=SBgyDoi02cc",
    "video_canal": "CNN Brasil",
-   "video_por_hora": 772,
-   "video_acima_mediana": 0.5,
+   "video_por_hora": 1001,
+   "video_acima_mediana": 0.7,
    "videos": [
     {
      "canal": "CNN Brasil",
      "titulo": "Gilmar propõe a Fachin regra que pode tirar caso Master da Segunda Turma | BOLETIM CNN",
      "url": "https://www.youtube.com/watch?v=SBgyDoi02cc",
-     "por_hora": 772
+     "por_hora": 1001
     }
    ]
   },
@@ -987,7 +829,7 @@
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeWtfSUhkTWtLZzRXYTBKcGdxQW5RclBtOWtxVDNtQ3JjTURGWkc0S3pwUk9YUEstcWFreWNGdXk0NnRuX2ZoT1JvbkRmc1o4ajVLckFNdUVhcFhuSmprY0hxSEtNZzFRbWIza2tUSWNrdVlVVU8yVEFTY2dZVWFfbU1qZEJDX0lqSHVzRW1vWkJNQVNHaDlvU2FnRVZ2MWIwc1Q2enBITE52U1VrLVowTmhfOHo?oc=5"
     }
    ],
-   "score": 25.9
+   "score": 25.7
   },
   {
    "id": "fb1cda4f28",
@@ -1011,36 +853,79 @@
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQjI5UmV6R3ExT3J4ZTFpeFE1Q3VKTmZxSk9QUDY4U1h4Q2RydmJxRmNGcUE4cWI4bFRFOGxUbmJiX2xBQ1VTcDZPdVAyYUoyRTNKSVVMUEpZSUZIQjA4REdET3MwdkY3MXNLNmNMQk5QeHJWUER6emlsNWYweGxBNmxLcFFJRS1xci1fTTRtWQ?oc=5"
     }
    ],
-   "score": 25.8
+   "score": 25.6
   },
   {
-   "id": "61b2e4195e",
-   "titulo": "Flávio publica 'textão' atacando aliados para tentar evitar esquecimento político, diz professor",
-   "url": "https://www.youtube.com/watch?v=ySimljz50Fo",
-   "veiculo": "UOL",
-   "publicado": "2026-12-06T18:19:25+00:00",
+   "id": "527f804c95",
+   "titulo": "Lula: 'Não haverá corte na saúde ou na educação, ou em benefícios'",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/06/lula-nao-havera-corte-na-saude-ou-na-educacao-ou-em-beneficios.ghtml",
+   "veiculo": "Valor",
+   "publicado": "2026-12-06T18:11:41+00:00",
    "temas": [
+    "economia",
     "politica"
    ],
-   "video": true,
-   "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=Fl%C3%A1vio+publica+text%C3%A3o+atacando+aliados+para+tentar+evitar+esquecimento",
-   "veiculos": 1,
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Lula+N%C3%A3o+haver%C3%A1+corte+sa%C3%BAde+educa%C3%A7%C3%A3o%2C+benef%C3%ADcios",
+   "veiculos": 3,
    "rotina": false,
-   "outras": [],
-   "score": 25.5,
-   "video_url": "https://www.youtube.com/watch?v=ySimljz50Fo",
-   "video_canal": "UOL",
-   "video_por_hora": 5694,
-   "video_acima_mediana": 2.1,
-   "videos": [
+   "outras": [
     {
-     "canal": "UOL",
-     "titulo": "Flávio publica 'textão' atacando aliados para tentar evitar esquecimento político, diz professor",
-     "url": "https://www.youtube.com/watch?v=ySimljz50Fo",
-     "por_hora": 5694
+     "veiculo": "InfoMoney",
+     "titulo": "Lula diz que não haverá cortes na Saúde e na Educação às vésperas de ajuste fiscal",
+     "url": "https://www.infomoney.com.br/politica/lula-diz-que-nao-havera-cortes-na-saude-e-na-educacao-as-vesperas-de-ajuste-fiscal/"
+    },
+    {
+     "veiculo": "SpaceMoney",
+     "titulo": "Lula garante ajuste sem cortes em saúde e educação",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYzNwS0h0SGFCcUg2OUt6cHJYVTNYcTBSaUdaVUJNNVZBVVNhNnplNGo2RVlQNGRoQ196eVZqVUwzYTZTLTd1UEx6X3FrN09ZRlY2Q1UyV29zWEdHWm5idTYwTWN0NENTcEh4WUdlQmNvZVl6Z1VkWkhRM01JZDAwdnR2U2xJMGVKejVHSllqci1tNlBfdy1WejU3Tl8tS2ZBUE1r?oc=5"
+    },
+    {
+     "veiculo": "SpaceMoney",
+     "titulo": "Lula garante ajuste sem cortes em saúde e educação",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYzNwS0h0SGFCcUg2OUt6cHJYVTNYcTBSaUdaVUJNNVZBVVNhNnplNGo2RVlQNGRoQ196eVZqVUwzYTZTLTd1UEx6X3FrN09ZRlY2Q1UyV29zWEdHWm5idTYwTWN0NENTcEh4WUdlQmNvZVl6Z1VkWkhRM01JZDAwdnR2U2xJMGVKejVHSllqci1tNlBfdy1WejU3Tl8tS2ZBUE1r?oc=5"
     }
-   ]
+   ],
+   "score": 25.0
+  },
+  {
+   "id": "78c6c8c883",
+   "titulo": "Calendário econômico: decisão de juros no Brasil e nos EUA é destaque da semana",
+   "url": "https://www.infomoney.com.br/mercados/calendario-economico-decisao-de-juros-no-brasil-e-nos-eua-e-destaque-da-semana/",
+   "veiculo": "InfoMoney",
+   "publicado": "2026-12-06T20:20:00+00:00",
+   "temas": [
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Calend%C3%A1rio+econ%C3%B4mico+decis%C3%A3o+juros+Brasil+nos+EUA+destaque+semana",
+   "veiculos": 3,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "SpaceMoney",
+     "titulo": "Superquarta traz decisões de juros no Brasil e nos EUA",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMFRKdl9Na1RpX21kRk1EYlAwcWpYd1pma2FhLXRfT0ZIbHFvSVZ3SFRUcE42YldDYkk3c19tNXA1c2ZPZmJ4TkxybWtTdEV0am4yZ2ZGcGl0Rm5vcGxFYVdZVkItY0tDT0g3b2dWS1hyamdhZmxkVXRLcHptVW5MaWw4eHFsYUc2SFluaGUtWmdERm9JOTVIWk9nU2pySjdTekNkdzRB?oc=5"
+    },
+    {
+     "veiculo": "SpaceMoney",
+     "titulo": "Superquarta traz decisões de juros no Brasil e nos EUA",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMFRKdl9Na1RpX21kRk1EYlAwcWpYd1pma2FhLXRfT0ZIbHFvSVZ3SFRUcE42YldDYkk3c19tNXA1c2ZPZmJ4TkxybWtTdEV0am4yZ2ZGcGl0Rm5vcGxFYVdZVkItY0tDT0g3b2dWS1hyamdhZmxkVXRLcHptVW5MaWw4eHFsYUc2SFluaGUtWmdERm9JOTVIWk9nU2pySjdTekNkdzRB?oc=5"
+    },
+    {
+     "veiculo": "InfoMoney",
+     "titulo": "Calendário econômico: decisão de juros no Brasil e nos EUA é destaque da semana",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeXBzZndPZWJBeWNHcWEwMzNsTEhCRjlhamRfXzdBeVRrNkhLTTFqRm1LelFnN3l4T2ZjNzVvRy0xc1pkV2dwbkhPdjRBVllmc2YwTV9kR2ZQNk9pN2RBMEExa0xtNS1ObGlSc1RQOXNtMUZYU2hsY3dfYW55QXo0RUhsVmVuSGI4TFAwQmtBU2tVSm52TWIyYzZxdkFNZjV2eEhQM3JyT0ZxM3BjUnZjN1YwWG9XZGtw0gG-AUFVX3lxTE9kZGdCNmJCeTU4cWsydFRxbXFuOUc4U1BoUjI4eWJVNkxyUEZzYTZWTWdLMGh5czR5S0lqZzNTR3JZOU1OdEhPSGtUUVVUZGd6ZFRaYzdNN082allEamhPYWZ1bTVaRmpSdTVnMWZnOHh3S2xkaEV5M3dnLVFuUzBzT1JNVXh2S0I5RElDTkJ6SHdfcVpGTVhZZTBfbUdQTkE0ZFVZaHUwUVA5Z3NveXhhNlFhZWZPclY1UkM4bnc?oc=5"
+    },
+    {
+     "veiculo": "Estadão",
+     "titulo": "Super Quarta é destaque na agenda da semana: Copom e Fed tomam a última decisão sobre juros de 2026",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQzdERGowY3hjT1JaT203SkNrcFI2azFfMzUzTldTS2paUmEtbWZLbmpOM1RXNGg0SjN1VWFhc3JPMG5rN1NXNjFyVThzOE5wNlJoYTBJanJhSE5GbWhBM0d2czNhSU1DZ2xWLW5WU2o4VnRDdkJqV1gzNzhKVUQ5Z1hiOWhrYWFRMEUtZWRkVk9Ncjl1emhoUE9BRklyVHJaV1hsYkh1MlBrS1hCc2RtX0VLTms2bWh5TVdVazZNZUNhTzVySUtnM0ZnRVUxajRZRWRoQ09UYl9UNk1kc0lFMlFySlJ0Y3dDb2xOS09jN1phcEZyWldFNQ?oc=5"
+    }
+   ],
+   "score": 24.9
   },
   {
    "id": "bd99ab8f2a",
@@ -1069,48 +954,93 @@
      "url": "https://www.cnnbrasil.com.br/politica/ministerio-da-seguranca-precisara-de-dinheirinho-extra-da-fazenda-diz-lula/"
     }
    ],
-   "score": 25.0,
+   "score": 24.8,
    "video_url": "https://www.youtube.com/watch?v=lwq1fah4ojE",
    "video_canal": "Poder360",
-   "video_por_hora": 352,
+   "video_por_hora": 330,
    "video_acima_mediana": 0.7,
    "videos": [
     {
      "canal": "Poder360",
      "titulo": "Lula diz que novo ministério da Segurança precisará de dinheiro extra",
      "url": "https://www.youtube.com/watch?v=lwq1fah4ojE",
-     "por_hora": 352
+     "por_hora": 330
     }
    ]
   },
   {
-   "id": "c79023eecb",
-   "titulo": "Economia em Foco: Pacote fiscal desidratado preocupa o mercado",
-   "url": "https://www.youtube.com/watch?v=nJAtMDqFbIg",
-   "veiculo": "Jovem Pan News",
-   "publicado": "2026-12-06T16:04:59+00:00",
+   "id": "9591ad8d26",
+   "titulo": "Bolsonaro pode ir para semiaberto em 2027 após Dosimetria, diz professor",
+   "url": "https://www.cnnbrasil.com.br/politica/bolsonaro-pode-ir-para-semiaberto-em-2027-apos-dosimetria-diz-professor/",
+   "veiculo": "CNN Brasil",
+   "publicado": "2026-12-06T17:12:32+00:00",
    "temas": [
     "economia",
-    "mercado",
     "politica"
    ],
    "video": true,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=Bolsonaro+pode+para+semiaberto+2027+ap%C3%B3s+Dosimetria%2C+diz+professor",
+   "veiculos": 3,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "MyNews",
+     "titulo": "STF FORMA MAIORIA NA DOSIMETRIA E PENA DE BOLSONARO PODE SER REDUZIDA EM 5 ANOS",
+     "url": "https://www.youtube.com/watch?v=NroeopaogrM"
+    },
+    {
+     "veiculo": "Band Jornalismo",
+     "titulo": "Carvalho: \"pena de Bolsonaro pode ir ao Plenário\" | BandNews TV",
+     "url": "https://www.youtube.com/watch?v=-vccSYBbxfc"
+    }
+   ],
+   "score": 24.8,
+   "video_url": "https://www.youtube.com/watch?v=NroeopaogrM",
+   "video_canal": "MyNews",
+   "video_por_hora": 543,
+   "video_acima_mediana": 20.2,
+   "videos": [
+    {
+     "canal": "MyNews",
+     "titulo": "STF FORMA MAIORIA NA DOSIMETRIA E PENA DE BOLSONARO PODE SER REDUZIDA EM 5 ANOS",
+     "url": "https://www.youtube.com/watch?v=NroeopaogrM",
+     "por_hora": 543
+    },
+    {
+     "canal": "Band Jornalismo",
+     "titulo": "Carvalho: \"pena de Bolsonaro pode ir ao Plenário\" | BandNews TV",
+     "url": "https://www.youtube.com/watch?v=-vccSYBbxfc",
+     "por_hora": 417
+    }
+   ]
+  },
+  {
+   "id": "023fdae73e",
+   "titulo": "Helicóptero cai após atingir rede elétrica e deixa feridos em SP; vídeo flagra momento da queda",
+   "url": "https://www.youtube.com/watch?v=QeeBy5U6W-0",
+   "veiculo": "UOL",
+   "publicado": "2026-12-06T13:34:18.000970+00:00",
+   "temas": [
+    "mercado"
+   ],
+   "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Economia+Foco+Pacote+fiscal+desidratado+preocupa+mercado",
+   "busca_video": "https://www.youtube.com/results?search_query=Helic%C3%B3ptero+cai+ap%C3%B3s+atingir+rede+el%C3%A9trica+deixa+feridos+v%C3%ADdeo",
    "veiculos": 1,
    "rotina": false,
    "outras": [],
    "score": 24.7,
-   "video_url": "https://www.youtube.com/watch?v=nJAtMDqFbIg",
-   "video_canal": "Jovem Pan News",
-   "video_por_hora": 825,
-   "video_acima_mediana": 1.6,
+   "video_url": "https://www.youtube.com/watch?v=QeeBy5U6W-0",
+   "video_canal": "UOL",
+   "video_por_hora": 26571,
+   "video_acima_mediana": 8.7,
    "videos": [
     {
-     "canal": "Jovem Pan News",
-     "titulo": "Economia em Foco: Pacote fiscal desidratado preocupa o mercado",
-     "url": "https://www.youtube.com/watch?v=nJAtMDqFbIg",
-     "por_hora": 825
+     "canal": "UOL",
+     "titulo": "Helicóptero cai após atingir rede elétrica e deixa feridos em SP; vídeo flagra momento da queda",
+     "url": "https://www.youtube.com/watch?v=QeeBy5U6W-0",
+     "por_hora": 26571
     }
    ]
   },
@@ -1132,7 +1062,7 @@
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 24.3
+   "score": 24.1
   },
   {
    "id": "645e9feeec",
@@ -1160,29 +1090,29 @@
      "url": "https://www.youtube.com/watch?v=leuNDTaBEIo"
     }
    ],
-   "score": 23.9,
+   "score": 23.8,
    "video_url": "https://www.youtube.com/watch?v=bKnsdr2WUNs",
    "video_canal": "SBT News",
-   "video_por_hora": 5026,
-   "video_acima_mediana": 9.7,
+   "video_por_hora": 5352,
+   "video_acima_mediana": 9.8,
    "videos": [
     {
      "canal": "SBT News",
      "titulo": "VÍDEO: Helicóptero com três pessoas cai e pega fogo em SP | #SBTNews",
      "url": "https://www.youtube.com/watch?v=bKnsdr2WUNs",
-     "por_hora": 5026
+     "por_hora": 5352
     },
     {
      "canal": "Record News",
      "titulo": "Helicóptero cai e deixa três pessoas feridas no interior de São Paulo. 📲 #RecordNews #Notícias",
      "url": "https://www.youtube.com/watch?v=leuNDTaBEIo",
-     "por_hora": 2069
+     "por_hora": 1948
     },
     {
      "canal": "GloboNews",
      "titulo": "Helicóptero com três pessoas cai no interior de São Paulo",
      "url": "https://www.youtube.com/watch?v=G2XCHDay0WE",
-     "por_hora": 1400
+     "por_hora": 1374
     }
    ]
   },
@@ -1202,17 +1132,17 @@
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 23.8,
+   "score": 23.6,
    "video_url": "https://www.youtube.com/watch?v=DaoGmu5Cvgo",
    "video_canal": "SBT News",
-   "video_por_hora": 516,
+   "video_por_hora": 524,
    "video_acima_mediana": 1.0,
    "videos": [
     {
      "canal": "SBT News",
      "titulo": "Controle de preços no petróleo pode causar escassez e travar mercado | #Podnews",
      "url": "https://www.youtube.com/watch?v=DaoGmu5Cvgo",
-     "por_hora": 516
+     "por_hora": 524
     }
    ]
   },
@@ -1257,23 +1187,23 @@
      "url": "https://www.youtube.com/watch?v=HSk9KUjBr00"
     }
    ],
-   "score": 22.7,
+   "score": 22.5,
    "video_url": "https://www.youtube.com/watch?v=7jBRHGxfruA",
    "video_canal": "Jovem Pan News",
-   "video_por_hora": 1020,
-   "video_acima_mediana": 1.9,
+   "video_por_hora": 867,
+   "video_acima_mediana": 1.8,
    "videos": [
     {
      "canal": "Jovem Pan News",
      "titulo": "Gilmar Mendes propõe mudança para julgamentos criminais no STF",
      "url": "https://www.youtube.com/watch?v=7jBRHGxfruA",
-     "por_hora": 1020
+     "por_hora": 867
     },
     {
      "canal": "UOL",
      "titulo": "Gilmar Mendes propõe nova regra no STF que abre caminho para levar caso Master ao plenário",
      "url": "https://www.youtube.com/watch?v=HSk9KUjBr00",
-     "por_hora": 353
+     "por_hora": 571
     }
    ]
   },
@@ -1299,63 +1229,53 @@
      "url": "https://www.youtube.com/watch?v=8d69GrAUmy0"
     }
    ],
-   "score": 22.1,
+   "score": 22.0,
    "video_url": "https://www.youtube.com/watch?v=8d69GrAUmy0",
    "video_canal": "UOL",
-   "video_por_hora": 2764,
+   "video_por_hora": 3038,
    "video_acima_mediana": 1.0,
    "videos": [
     {
      "canal": "UOL",
      "titulo": "Lula diz que vai recuperar ilha de Richarlison e chama aliado de Flávio Bolsonaro de 'ladrão'",
      "url": "https://www.youtube.com/watch?v=8d69GrAUmy0",
-     "por_hora": 2764
+     "por_hora": 3038
     },
     {
      "canal": "Poder360",
      "titulo": "Lula planeja visitar ilha disputada por Richarlison",
      "url": "https://www.youtube.com/watch?v=wO5Mw680IFg",
-     "por_hora": 367
+     "por_hora": 376
     }
    ]
   },
   {
-   "id": "78c6c8c883",
-   "titulo": "Calendário econômico: decisão de juros no Brasil e nos EUA é destaque da semana",
-   "url": "https://www.infomoney.com.br/mercados/calendario-economico-decisao-de-juros-no-brasil-e-nos-eua-e-destaque-da-semana/",
+   "id": "1c9f24d5b3",
+   "titulo": "Turbulência nas ações de IA leva fundos a buscar proteção de longo prazo",
+   "url": "https://www.infomoney.com.br/mercados/hedge-funds-volatilidade-acoes-ia-2027/",
    "veiculo": "InfoMoney",
-   "publicado": "2026-12-06T20:00:00+00:00",
+   "publicado": "2026-12-06T20:20:00+00:00",
    "temas": [
     "mercado"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Calend%C3%A1rio+econ%C3%B4mico+decis%C3%A3o+juros+Brasil+nos+EUA+destaque+semana",
+   "busca_video": "https://www.youtube.com/results?search_query=Turbul%C3%AAncia+nas+a%C3%A7%C3%B5es+leva+fundos+buscar+prote%C3%A7%C3%A3o+longo+prazo",
    "veiculos": 2,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "InfoMoney",
-     "titulo": "Calendário econômico: decisão de juros no Brasil e nos EUA é destaque da semana",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeXBzZndPZWJBeWNHcWEwMzNsTEhCRjlhamRfXzdBeVRrNkhLTTFqRm1LelFnN3l4T2ZjNzVvRy0xc1pkV2dwbkhPdjRBVllmc2YwTV9kR2ZQNk9pN2RBMEExa0xtNS1ObGlSc1RQOXNtMUZYU2hsY3dfYW55QXo0RUhsVmVuSGI4TFAwQmtBU2tVSm52TWIyYzZxdkFNZjV2eEhQM3JyT0ZxM3BjUnZjN1YwWG9XZGtw?oc=5"
+     "veiculo": "SpaceMoney",
+     "titulo": "Fundos compram proteção de longo prazo contra risco da IA",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRXBpUkhJbHAwUnRidzZKaHQ5XzIyVnFjcDZza2Z2ejhScjB0LTgzLUp2dUFaemJkOVBMam1FRXFQTUZZUVFOWGg4NVB4bXZNZ2hPUFpoSmJfTHFFdGl4cmFDT21mRm0zZjhqNnBqZGMwMGFzY0RhT0x5LVBCU0tsWHRQTEgzZklqc0FDcV94OTJlN2JsX0sxY0RWQW5SMG00dUxweWZobzE2clpn?oc=5"
     },
     {
-     "veiculo": "InfoMoney",
-     "titulo": "Calendário econômico: decisão de juros no Brasil e nos EUA é destaque da semana",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeXBzZndPZWJBeWNHcWEwMzNsTEhCRjlhamRfXzdBeVRrNkhLTTFqRm1LelFnN3l4T2ZjNzVvRy0xc1pkV2dwbkhPdjRBVllmc2YwTV9kR2ZQNk9pN2RBMEExa0xtNS1ObGlSc1RQOXNtMUZYU2hsY3dfYW55QXo0RUhsVmVuSGI4TFAwQmtBU2tVSm52TWIyYzZxdkFNZjV2eEhQM3JyT0ZxM3BjUnZjN1YwWG9XZGtw?oc=5"
-    },
-    {
-     "veiculo": "Estadão",
-     "titulo": "Super Quarta é destaque na agenda da semana: Copom e Fed tomam a última decisão sobre juros de 2026",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQzdERGowY3hjT1JaT203SkNrcFI2azFfMzUzTldTS2paUmEtbWZLbmpOM1RXNGg0SjN1VWFhc3JPMG5rN1NXNjFyVThzOE5wNlJoYTBJanJhSE5GbWhBM0d2czNhSU1DZ2xWLW5WU2o4VnRDdkJqV1gzNzhKVUQ5Z1hiOWhrYWFRMEUtZWRkVk9Ncjl1emhoUE9BRklyVHJaV1hsYkh1MlBrS1hCc2RtX0VLTms2bWh5TVdVazZNZUNhTzVySUtnM0ZnRVUxajRZRWRoQ09UYl9UNk1kc0lFMlFySlJ0Y3dDb2xOS09jN1phcEZyWldFNQ?oc=5"
-    },
-    {
-     "veiculo": "Estadão",
-     "titulo": "Super Quarta é destaque na agenda da semana: Copom e Fed tomam a última decisão sobre juros de 2026",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWXRfN2loMFVRTGxwTDlpckdIakFHMGdvUmlQWURxMk8tQV9Cckcxc0VmWEVOajRobjNGV2dXMWxjQTNhR0ZGRHR5akZ6NWNROVlGWVRhY09pUTJsUV92WmNhb2VLY0twd1NjN0QwNHd4Z2thRlNwZnVLQnptWTN1dE5rR0pTcEd2YWpMYllJNW1yNWtfeFZiVlJuLXdMOVA0QmhrNk00MnljYnBtc0JSZVNsLVEweUxSbU02YkdIQ051OGp0cWR2aDRmaWlGbHZoX2c3dHRBejltNDItbVVLa0hLWGtWbkJOT0xwVkR30gHzAUFVX3lxTE03dlMtVVJJd05GbkZCMEtEbUpSaTVsNXprWVhCZ2F4ZDJQOVVnYlR1bi12ckRoMHZlSlkxckhJdGs2UGc0aGxTbzJnRkVXTUE5alpyeTNyTXNjODh0d1JiSHBvZFRDX2xPdGtZNHhKdC1kOG05ejFjZmVEM1lSdEdDdUx3S004TjJ1M0ZMM2VQVm9zSElZeks3eEpaWks1Q294NmQ4Q3BFcTh2TzJGZ3doaTVjeUJjcDFPMkUzOGlvMUdOdzV1LTlfWnRmZGx5eC1YaU5WVDhSazM4ZV9aVXFiZWxHazAta1lUWV9rNjZPZ25jbw?oc=5"
+     "veiculo": "SpaceMoney",
+     "titulo": "Fundos compram proteção de longo prazo contra risco da IA",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRXBpUkhJbHAwUnRidzZKaHQ5XzIyVnFjcDZza2Z2ejhScjB0LTgzLUp2dUFaemJkOVBMam1FRXFQTUZZUVFOWGg4NVB4bXZNZ2hPUFpoSmJfTHFFdGl4cmFDT21mRm0zZjhqNnBqZGMwMGFzY0RhT0x5LVBCU0tsWHRQTEgzZklqc0FDcV94OTJlN2JsX0sxY0RWQW5SMG00dUxweWZobzE2clpn?oc=5"
     }
    ],
-   "score": 22.0
+   "score": 21.9
   },
   {
    "id": "cca8b53880",
@@ -1372,7 +1292,7 @@
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 21.5
+   "score": 21.3
   },
   {
    "id": "9ef99c2fa2",
@@ -1389,36 +1309,19 @@
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 21.4,
+   "score": 21.2,
    "video_url": "https://www.youtube.com/watch?v=guJK6_uxAzs",
    "video_canal": "Jovem Pan News",
-   "video_por_hora": 95,
+   "video_por_hora": 83,
    "video_acima_mediana": 0.2,
    "videos": [
     {
      "canal": "Jovem Pan News",
      "titulo": "\"Governo vai virar um simples carimbador de recursos\", diz economista #shorts",
      "url": "https://www.youtube.com/watch?v=guJK6_uxAzs",
-     "por_hora": 95
+     "por_hora": 83
     }
    ]
-  },
-  {
-   "id": "d4700d4b23",
-   "titulo": "Flávio Bolsonaro faz crítica velada a “traidores” durante crise interna no PL",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWUxwTGYzdGQ1enVrci1LbndnaUxaWWFwYWVFN09uWEFOWXp6clBJT1dpUWR6eGF6SlhNN0FFNHZkbF95Ry02NG1pY0s0X1hIVGVEM2lLZnU0X3llTVJBa0Q3Rkc5Q3J3MGFsb24wWXBmUk5nYkdqbWtGaEhSUW50X2tXa2FfWE1DRWtFRDBKNzRsZ3EzQ1BwVmkxMWdDQlRYTm1nLV9ralhQWXpLLXZJ?oc=5",
-   "veiculo": "BH 24 Horas",
-   "publicado": "2026-12-06T18:18:21+00:00",
-   "temas": [
-    "politica"
-   ],
-   "video": false,
-   "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=Fl%C3%A1vio+Bolsonaro+faz+cr%C3%ADtica+velada+traidores+durante+crise+interna",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 21.3
   },
   {
    "id": "1e869a779e",
@@ -1452,59 +1355,31 @@
      "url": "https://www.youtube.com/watch?v=GZLglgi_UzY"
     }
    ],
-   "score": 21.3,
+   "score": 21.1,
    "video_url": "https://www.youtube.com/watch?v=mUw-kITPDe8",
    "video_canal": "SBT News",
-   "video_por_hora": 3332,
-   "video_acima_mediana": 6.5,
+   "video_por_hora": 3263,
+   "video_acima_mediana": 6.0,
    "videos": [
     {
      "canal": "SBT News",
      "titulo": "Jair Bolsonaro recebe alta e volta para prisão domiciliar | #JornaldoSBTNews",
      "url": "https://www.youtube.com/watch?v=mUw-kITPDe8",
-     "por_hora": 3332
+     "por_hora": 3263
     },
     {
      "canal": "CNN Brasil",
      "titulo": "Jair Bolsonaro recebe alta hospitalar neste sábado (5), após 15 dias internado | CNN PRIME TIME",
      "url": "https://www.youtube.com/watch?v=zTi9k7RZfag",
-     "por_hora": 650
+     "por_hora": 619
     },
     {
      "canal": "UOL",
      "titulo": "Bolsonaro recebe alta hospitalar depois de ficar 16 dias internado",
      "url": "https://www.youtube.com/watch?v=GZLglgi_UzY",
-     "por_hora": 650
+     "por_hora": 619
     }
    ]
-  },
-  {
-   "id": "c2d1eae892",
-   "titulo": "Bolsas dos EUA passam a operar 23 horas por dia",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMTdOM2ZTUFlOM0tBZmZzSll3Sl82MHZDTGlUREVndUxMTzlaODZMZFNvNEVRdF9hTTV4NVNNeEJVZHo3S0xrbnpfM3N1eXJlUVVqalQzRDczTjdDX19GV3B3QmZMZUMxVmZLRWFqV3VTLVJDNUswRjVXSEhRTUREQjVzaDJwQklFTVlCRFlUMjFHR1FsbU5Na2hLSC1NTlo1LWxJd1dpemoxN2g0NU5iUTFR0gGyAUFVX3lxTE4xN04zZlNQWU4zS0FmZnNKWXdKXzYwdkNMaVRERWd1TExPOVo4NkxkU280RVF0X2FNNXg1U014QlVkejdLTGtuel8zc3V5cmVRVWpqVDNENzNON0NfX0ZXcHdCZkxlQzFWZktFYWpXdVMtUkM1SzBGNVdISFFNRERCNXNoMnBCSUVNWUJEWVQyMUdHUWxtTk1raEtILU1OWjUtbEl3V2l6ajE3aDQ1TmJRMVE?oc=5",
-   "veiculo": "Investidor10",
-   "publicado": "2026-12-06T17:38:55+00:00",
-   "temas": [
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Bolsas+dos+EUA+passam+operar+horas+por+dia",
-   "veiculos": 3,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "O GLOBO",
-     "titulo": "As maiores bolsas de valores de Wall Street passam a operar praticamente 24 horas por dia",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNkFFQnhnTUloMGNuaDBLR0lNT0UyUXQ2ejU5dFJXeEpZczVfNzJCZng1WUlmN2JhVUdjeDkxNXBHRmY4VExjQ0RSRll6Ql9SS0pDaFJSUV9YQ2VkRFQzdG1iazBBcTVmenpqNVA2MlNnZ0V3aF83UjY0NngteXBYWlItTHMzdGtTaElhcTNVUWZPU0J1ckN4TkNDSjNjelhtUDRZcmRBQ09MWGZNSGx4RWpNX3FWWWQ5dzhxUG9lVG5NdlBLd2xuZmdDVDh4REw0b1pOLTF4dVhFXzdVZ205ZnpySVY1UXVvdEZsQllLSk3SAfABQVVfeXFMTTZBRUJ4Z01JaDBjbmgwS0dJTU9FMlF0Nno1OXRSV3hKWXM1XzcyQmZ4NVlJZjdiYVVHY3g5MTVwR0ZmOFRMY0NEUkZZekJfUktKQ2hSUlFfWENlZERUM3RtYmswQXE1Znp6ajVQNjJTZ2dFd2hfN1I2NDZ4LXlwWFpSLUxzM3RrU2hJYXEzVVFmT1NCdXJDeE5DQ0ozY3pYbVA0WXJkQUNPTFhmTUhseEVqTV9xVllkOXc4cVBvZVRuTXZQS3dsbmZnQ1Q4eERMNG9aTi0xeHVYRV83VWdtOWZ6cklWNVF1b3RGbEJZS0pN?oc=5"
-    },
-    {
-     "veiculo": "Traders Union",
-     "titulo": "Bolsas dos EUA iniciam negociações noturnas em transição para mercados de 23 horas",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeVdTU3pLbWppUmx2QlRTSHR3Z2Z2TUhia1czdjZ3b0NWRzNwQXlwX1lkSUFEZTI5UndYWjNsNlZmWnZHMHlrWXZVM0dESTh1OWhTVHN5ZlQ3S2plTDFQV3VlOXkyX0RvUm8teGcyMjNjREpSTkpydTdVdHpmUllsTVZn?oc=5"
-    }
-   ],
-   "score": 21.0
   },
   {
    "id": "850cdacdda",
@@ -1527,7 +1402,7 @@
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZkM3bGl1NW81ZzhET0hzUmRrcFlqeXp5Skw1cXdBRjFjMDBDWF8tc1NkSXBYSFdkSy1CdzNsOWhRVWVZeV9sUjMzYkhHRGQtYXViSnkxdlBIaVJoaUFpN1RMVTJ3LWVVVUpHQUdGbGVWUFlhOGhyczFab0Q4REV6c2RMVldjYzUwRGNJT0hFN1YxSkNHQ0FmVlFPdUxLU1pMNWxhWHVTZHE5Ukx2?oc=5"
     }
    ],
-   "score": 21.0
+   "score": 20.8
   },
   {
    "id": "0dddc4eefe",
@@ -1544,19 +1419,96 @@
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 21.0,
+   "score": 20.8,
    "video_url": "https://www.youtube.com/watch?v=L0DNBM4lXZQ",
    "video_canal": "Jovem Pan News",
-   "video_por_hora": 89,
+   "video_por_hora": 81,
    "video_acima_mediana": 0.2,
    "videos": [
     {
      "canal": "Jovem Pan News",
      "titulo": "Alta nas exportações e câmbio devem encarecer carne no mercado interno #shorts",
      "url": "https://www.youtube.com/watch?v=L0DNBM4lXZQ",
-     "por_hora": 89
+     "por_hora": 81
     }
    ]
+  },
+  {
+   "id": "4aa2771dab",
+   "titulo": "Nikolas deixa de seguir Carlos e Eduardo Bolsonaro após críticas",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMGtwT1pYYjVxaHB2SU9MbHRrU0c2V1ZOSlltZFA2T3BWbkdubmEtM0ZlVjIxTHNpUWVMbXdsM2Y3VV9SZGVRaVFRcEV5Ry0zWUMxZXY1WXBZelM0bHMtR1l2Ql9scU1vZjN4M3AxWEhiNUxsbzZpWFZSTEhUWXJJR2xJeC1Oemw4WGZuR2R5Y3pKWjZnSVJmcldWeVc1M0dFd0M1Y1R5YnFlVkRy?oc=5",
+   "veiculo": "SBT News",
+   "publicado": "2026-12-06T17:28:13+00:00",
+   "temas": [
+    "politica"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Nikolas+deixa+seguir+Carlos+Eduardo+Bolsonaro+ap%C3%B3s+cr%C3%ADticas",
+   "veiculos": 3,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Polêmica Paraíba",
+     "titulo": "Nikolas Ferreira deixa de seguir Eduardo, Carlos e Jair Renan Bolsonaro no Instagram",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQVBka0N1WTU2cmw5aVBIUjF1VHBwWHZjOXZRZFc0Mml3a0pfSE9WZ19nSWl5MXdyOVM1bmRwcFp0blNqWjZ0U2pyUm9qZUFPR1E1bWJqVWRULXBLY0ZvcFlObmduMURTU0RwdmEydWlEUTFzTnNnS3VtZi1xdzRDbXNFRy1UdWZUYTNjb1NwTjRLQjJsWUM1N3NQRlZxQWlrZFJ1dmhwTWJGZnZPMk1pcFRRZnNMUHZ2YmZVYXI5Vmp0Z2l3VXFOM0Y1YU1IclFuVkEweXBRcnpFbTRraGZ6bTJFYnhIMENjWkhEXw?oc=5"
+    },
+    {
+     "veiculo": "ND Mais",
+     "titulo": "Após ‘cortar laços’ com Eduardo, Carlos e Jair Renan, Nikolas Ferreira reage à saída de Bolsonaro do hospital e vê injustiça: ‘Você mudou esse país’",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLWR6SlhqQWRaeDhUUzZGN0loNnhKQ3c1M0E2amM0a2gyN3c0Q2FUYXRZR21XY0JTaDZTZ05lQTJYazJlQW5kOUYxZG1YN29jMFFJOUlBaHQwWUZjMjJiWE92UzBaaDJsQmQ2elNqWjctaXJPUzJoTWFHNERCa01RZHlGZ21IeU1Ecnp6aWhLM0VfTUVFN19oLUg5UmRXMFFFbjBsX21xaUw?oc=5"
+    }
+   ],
+   "score": 20.7
+  },
+  {
+   "id": "5f6c223683",
+   "titulo": "Fim das bets é mais dinheiro na economia",
+   "url": "https://www.youtube.com/watch?v=5SaLJtsuFX0",
+   "veiculo": "Lula",
+   "publicado": "2026-12-06T20:05:52+00:00",
+   "temas": [
+    "comportamento",
+    "economia"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Fim+das+bets+mais+dinheiro+economia",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 20.6,
+   "video_url": "https://www.youtube.com/watch?v=5SaLJtsuFX0",
+   "video_canal": "Lula",
+   "video_por_hora": 1892,
+   "video_acima_mediana": 1.2,
+   "videos": [
+    {
+     "canal": "Lula",
+     "titulo": "Fim das bets é mais dinheiro na economia",
+     "url": "https://www.youtube.com/watch?v=5SaLJtsuFX0",
+     "por_hora": 1892
+    }
+   ]
+  },
+  {
+   "id": "e540820985",
+   "titulo": "Culpa da conta de luz alta é do sistema que privilegia energia cara, diz relator de PL do leilão das baterias",
+   "url": "https://www1.folha.uol.com.br/colunas/painelsa/2026/12/culpa-da-conta-de-luz-alta-e-do-sistema-que-privilegia-energia-cara-diz-relator-de-pl-do-leilao-das-baterias.shtml",
+   "veiculo": "Folha",
+   "publicado": "2026-12-06T09:00:00-03:00",
+   "temas": [
+    "economia",
+    "mercado",
+    "politica"
+   ],
+   "video": false,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=Culpa+conta+luz+alta+sistema+que+privilegia+energia+cara%2C",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 20.4
   },
   {
    "id": "615fc48730",
@@ -1573,17 +1525,17 @@
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 20.6,
+   "score": 20.3,
    "video_url": "https://www.youtube.com/watch?v=MZ4_vSRci3U",
    "video_canal": "UOL",
-   "video_por_hora": 3064,
-   "video_acima_mediana": 1.1,
+   "video_por_hora": 2702,
+   "video_acima_mediana": 0.9,
    "videos": [
     {
      "canal": "UOL",
      "titulo": "Lula manda recado a Milei e presidente da Colômbia ao falar em ‘lamber bota dos EUA’, diz professor",
      "url": "https://www.youtube.com/watch?v=MZ4_vSRci3U",
-     "por_hora": 3064
+     "por_hora": 2702
     }
    ]
   }
@@ -1603,7 +1555,7 @@
    "video": true,
    "declaracao": true,
    "busca_video": "https://www.youtube.com/results?search_query=diz+que+valida%C3%A7%C3%A3o+Lei+Dosimetria+pelo+STF+retrocesso",
-   "veiculos": 6,
+   "veiculos": 7,
    "rotina": false,
    "outras": [
     {
@@ -1627,35 +1579,41 @@
      "url": "https://www.youtube.com/watch?v=ygh1kp2BhvQ"
     }
    ],
-   "score": 59.5,
+   "score": 60.5,
    "video_url": "https://www.youtube.com/watch?v=4yqLmoOZd9U",
    "video_canal": "UOL",
-   "video_por_hora": 34016,
-   "video_acima_mediana": 12.3,
+   "video_por_hora": 25368,
+   "video_acima_mediana": 8.3,
    "videos": [
     {
      "canal": "UOL",
      "titulo": "STF forma maioria pela dosimetria; Lula diz que 'não é um clone' rebate Macron e defende Trabuco e+",
      "url": "https://www.youtube.com/watch?v=4yqLmoOZd9U",
-     "por_hora": 34016
+     "por_hora": 25368
     },
     {
      "canal": "CNN Brasil",
-     "titulo": "AO VIVO: STF FORMA MAIORIA PARA VALIDAR LEI DA DOSIMETRIA | CNN AGORA MANHÃ",
+     "titulo": "STF FORMA MAIORIA PARA VALIDAR LEI DA DOSIMETRIA | CNN AGORA MANHÃ",
      "url": "https://www.youtube.com/watch?v=J5Ry4JXeVPY",
-     "por_hora": 27272
+     "por_hora": 24446
     },
     {
      "canal": "UOL",
      "titulo": "Lula rebate Macron, defende carne brasileira e diz que Mercosul não tem que 'lamber botas' dos EUA",
      "url": "https://www.youtube.com/watch?v=ygh1kp2BhvQ",
-     "por_hora": 6211
+     "por_hora": 5931
+    },
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Maioria no STF valida Lei da Dosimetria e permite revisão de penas",
+     "url": "https://www.youtube.com/watch?v=zUKu9aDsPpc",
+     "por_hora": 5000
     },
     {
      "canal": "CNN Brasil",
      "titulo": "STF forma maioria para declarar Lei da Dosimetria constitucional | CNN AGORA",
      "url": "https://www.youtube.com/watch?v=1K_EijLC7lc",
-     "por_hora": 2200
+     "por_hora": 1833
     }
    ]
   },
@@ -1673,7 +1631,7 @@
    "video": true,
    "declaracao": true,
    "busca_video": "https://www.youtube.com/results?search_query=Lula+diz+que+montar%C3%A1+governo+pr%C3%B3xima+semana+ap%C3%B3s+conversar",
-   "veiculos": 6,
+   "veiculos": 5,
    "rotina": false,
    "outras": [
     {
@@ -1697,23 +1655,60 @@
      "url": "https://valor.globo.com/politica/noticia/2026/12/06/lula-diz-que-vai-anunciar-mais-nomes-do-novo-governo-a-partir-da-proxima-semana.ghtml"
     }
    ],
-   "score": 44.8,
+   "score": 41.6,
    "video_url": "https://www.youtube.com/watch?v=TDB4do8w6us",
    "video_canal": "GloboNews",
-   "video_por_hora": 1798,
-   "video_acima_mediana": 7.0,
+   "video_por_hora": 1800,
+   "video_acima_mediana": 7.2,
    "videos": [
     {
      "canal": "GloboNews",
      "titulo": "Lula diz que anunciará novos ministros na próxima semana",
      "url": "https://www.youtube.com/watch?v=TDB4do8w6us",
-     "por_hora": 1798
+     "por_hora": 1800
+    }
+   ]
+  },
+  {
+   "id": "47b29e35f8",
+   "titulo": "Lula anuncia ministros e cobra recursos para Segurança Pública | InfoMoney News",
+   "url": "https://www.youtube.com/watch?v=sN201PSluzk",
+   "veiculo": "InfoMoney",
+   "publicado": "2026-12-06T20:09:36+00:00",
+   "temas": [
+    "economia",
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Lula+anuncia+ministros+cobra+recursos+para+Seguran%C3%A7a+P%C3%BAblica+InfoMoney",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "InfoMoney",
+     "titulo": "Lula anuncia ministros e cobra recursos para Segurança Pública | InfoMoney News",
+     "url": "https://www.youtube.com/watch?v=WA1dZ8IZOHk"
+    }
+   ],
+   "score": 34.3,
+   "video_url": "https://www.youtube.com/watch?v=WA1dZ8IZOHk",
+   "video_canal": "InfoMoney",
+   "video_por_hora": 1105,
+   "video_acima_mediana": 11.2,
+   "videos": [
+    {
+     "canal": "InfoMoney",
+     "titulo": "Lula anuncia ministros e cobra recursos para Segurança Pública | InfoMoney News",
+     "url": "https://www.youtube.com/watch?v=WA1dZ8IZOHk",
+     "por_hora": 1105
     },
     {
      "canal": "InfoMoney",
-     "titulo": "Governo Lula deve anunciar novo pacote fiscal na próxima segunda-feira (7) | InfoMoney News",
-     "url": "https://www.youtube.com/watch?v=VnAw00e3Lj4",
-     "por_hora": 154
+     "titulo": "Lula anuncia ministros e cobra recursos para Segurança Pública | InfoMoney News",
+     "url": "https://www.youtube.com/watch?v=sN201PSluzk",
+     "por_hora": 50
     }
    ]
   },
@@ -1754,23 +1749,17 @@
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56X0VnRnVsdkdXRW1KcklRd0FCSFZqOUZYOS1mSnlUZ1REcktWTVJCWURPS1JyMndZd1NKTDJESmxxLUxsWEpUWXVwbDFWeVF4OWEyREtRZFAxZHVQdnR0TkRvN1N3ZUhNTmphTEtKZk01Y3lO?oc=5"
     }
    ],
-   "score": 39.5,
-   "video_url": "https://www.youtube.com/watch?v=zUKu9aDsPpc",
-   "video_canal": "Jovem Pan News",
-   "video_por_hora": 4833,
-   "video_acima_mediana": 9.2,
+   "score": 33.6,
+   "video_url": "https://www.youtube.com/watch?v=CJqqSljaSdM",
+   "video_canal": "SBT News",
+   "video_por_hora": 545,
+   "video_acima_mediana": 1.0,
    "videos": [
-    {
-     "canal": "Jovem Pan News",
-     "titulo": "Maioria no STF valida Lei da Dosimetria e permite revisão de penas",
-     "url": "https://www.youtube.com/watch?v=zUKu9aDsPpc",
-     "por_hora": 4833
-    },
     {
      "canal": "SBT News",
      "titulo": "Lei da Dosimetria: pena de Bolsonaro pode cair para 19 anos, segundo especialista | #JornaldoSBTNews",
      "url": "https://www.youtube.com/watch?v=CJqqSljaSdM",
-     "por_hora": 556
+     "por_hora": 545
     },
     {
      "canal": "MyNews",
@@ -1781,95 +1770,37 @@
    ]
   },
   {
-   "id": "47b29e35f8",
-   "titulo": "Lula anuncia ministros e cobra recursos para Segurança Pública | InfoMoney News",
-   "url": "https://www.youtube.com/watch?v=WA1dZ8IZOHk",
-   "veiculo": "InfoMoney",
-   "publicado": "2026-12-06T19:36:31+00:00",
+   "id": "57fa98e275",
+   "titulo": "Milei acusa Lula de querer impor protecionismo e prejudicar o Mercosul",
+   "url": "https://www.metropoles.com/mundo/milei-acusa-lula-de-querer-impor-protecionismo-e-prejudicar-o-mercosul",
+   "veiculo": "Metrópoles",
+   "publicado": "2026-12-06T20:10:44+00:00",
    "temas": [
-    "economia",
     "politica"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Lula+anuncia+ministros+cobra+recursos+para+Seguran%C3%A7a+P%C3%BAblica+InfoMoney",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 31.3,
-   "video_url": "https://www.youtube.com/watch?v=WA1dZ8IZOHk",
-   "video_canal": "InfoMoney",
-   "video_por_hora": 1242,
-   "video_acima_mediana": 12.1,
-   "videos": [
-    {
-     "canal": "InfoMoney",
-     "titulo": "Lula anuncia ministros e cobra recursos para Segurança Pública | InfoMoney News",
-     "url": "https://www.youtube.com/watch?v=WA1dZ8IZOHk",
-     "por_hora": 1242
-    }
-   ]
-  },
-  {
-   "id": "9591ad8d26",
-   "titulo": "Bolsonaro pode ir para semiaberto em 2027 após Dosimetria, diz professor",
-   "url": "https://www.cnnbrasil.com.br/politica/bolsonaro-pode-ir-para-semiaberto-em-2027-apos-dosimetria-diz-professor/",
-   "veiculo": "CNN Brasil",
-   "publicado": "2026-12-06T18:43:57+00:00",
-   "temas": [
-    "economia",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=Bolsonaro+pode+para+semiaberto+2027+ap%C3%B3s+Dosimetria%2C+diz+professor",
-   "veiculos": 5,
+   "busca_video": "https://www.youtube.com/results?search_query=Milei+acusa+Lula+querer+impor+protecionismo+prejudicar+Mercosul",
+   "veiculos": 2,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "UOL Notícias",
-     "titulo": "STF forma maioria a favor da Dosimetria, que pode reduzir pena de Bolsonaro",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLTI1QndZVkFXY3dkcUtjbkFwQ21OVDV0VUNQYVlfUEZtZUtQMHV4dktqNjZBUGpsNGo2MDJvZUJfaTV5Z0pTLWlSbGdMekJoM1k5WlEyR0k2STZQdUt1Z1JuNmY0V1kxOHUteTdPMTdfNGZ3elEyNkdCU0s3T2RQTXpmdkNQMVpCcVM4TQ?oc=5"
-    },
-    {
-     "veiculo": "UOL",
-     "titulo": "STF forma maioria  a favor da Dosimetria; entenda as ressalvas no voto de Dino",
-     "url": "https://www.youtube.com/watch?v=pmqFB-TKlWc"
-    },
-    {
-     "veiculo": "MyNews",
-     "titulo": "STF FORMA MAIORIA NA DOSIMETRIA E PENA DE BOLSONARO PODE SER REDUZIDA EM 5 ANOS",
-     "url": "https://www.youtube.com/watch?v=NroeopaogrM"
-    },
-    {
-     "veiculo": "Band Jornalismo",
-     "titulo": "Carvalho: \"pena de Bolsonaro pode ir ao Plenário\" | BandNews TV",
-     "url": "https://www.youtube.com/watch?v=-vccSYBbxfc"
+     "veiculo": "CNN Brasil",
+     "titulo": "Milei reage ao discurso de Lula no Mercosul e o acusa de protecionismo | CNN AGORA",
+     "url": "https://www.youtube.com/watch?v=lmBljNfZ1Cs"
     }
    ],
-   "score": 28.7,
-   "video_url": "https://www.youtube.com/watch?v=pmqFB-TKlWc",
-   "video_canal": "UOL",
-   "video_por_hora": 3093,
-   "video_acima_mediana": 1.1,
+   "score": 32.6,
+   "video_url": "https://www.youtube.com/watch?v=lmBljNfZ1Cs",
+   "video_canal": "CNN Brasil",
+   "video_por_hora": 14332,
+   "video_acima_mediana": 10.0,
    "videos": [
     {
-     "canal": "UOL",
-     "titulo": "STF forma maioria  a favor da Dosimetria; entenda as ressalvas no voto de Dino",
-     "url": "https://www.youtube.com/watch?v=pmqFB-TKlWc",
-     "por_hora": 3093
-    },
-    {
-     "canal": "MyNews",
-     "titulo": "STF FORMA MAIORIA NA DOSIMETRIA E PENA DE BOLSONARO PODE SER REDUZIDA EM 5 ANOS",
-     "url": "https://www.youtube.com/watch?v=NroeopaogrM",
-     "por_hora": 547
-    },
-    {
-     "canal": "Band Jornalismo",
-     "titulo": "Carvalho: \"pena de Bolsonaro pode ir ao Plenário\" | BandNews TV",
-     "url": "https://www.youtube.com/watch?v=-vccSYBbxfc",
-     "por_hora": 386
+     "canal": "CNN Brasil",
+     "titulo": "Milei reage ao discurso de Lula no Mercosul e o acusa de protecionismo | CNN AGORA",
+     "url": "https://www.youtube.com/watch?v=lmBljNfZ1Cs",
+     "por_hora": 14332
     }
    ]
   },
@@ -1899,39 +1830,39 @@
      "url": "https://www.cnnbrasil.com.br/politica/apos-cirurgia-lula-alerta-sobre-cancer-de-pele-e-recomenda-uso-de-protetor/"
     },
     {
+     "veiculo": "UOL",
+     "titulo": "Lula diz que retirou cinco lesões de câncer de pele durante cirurgia em SP: 'Agora estou livre'",
+     "url": "https://www.youtube.com/watch?v=OHptOUWFCpc"
+    },
+    {
      "veiculo": "Estadão",
      "titulo": "Lula tirou os óculos pra mostrar o olho e falar do câncer de pele",
      "url": "https://www.youtube.com/watch?v=dT8NYZJhuUc"
-    },
-    {
-     "veiculo": "Valor",
-     "titulo": "Em live, Lula diz que está livre de câncer de pele",
-     "url": "https://valor.globo.com/politica/noticia/2026/12/06/em-live-lula-diz-que-est-livre-de-cncer-de-pele.ghtml"
     }
    ],
-   "score": 28.7,
+   "score": 28.5,
    "video_url": "https://www.youtube.com/watch?v=OHptOUWFCpc",
    "video_canal": "UOL",
-   "video_por_hora": 1580,
-   "video_acima_mediana": 0.6,
+   "video_por_hora": 1660,
+   "video_acima_mediana": 0.5,
    "videos": [
     {
      "canal": "UOL",
      "titulo": "Lula diz que retirou cinco lesões de câncer de pele durante cirurgia em SP: 'Agora estou livre'",
      "url": "https://www.youtube.com/watch?v=OHptOUWFCpc",
-     "por_hora": 1580
+     "por_hora": 1660
     },
     {
      "canal": "Poder360",
      "titulo": "Lula diz estar livre de câncer de pele",
      "url": "https://www.youtube.com/watch?v=VUCezyEA2CY",
-     "por_hora": 673
+     "por_hora": 853
     },
     {
      "canal": "Estadão",
      "titulo": "Lula tirou os óculos pra mostrar o olho e falar do câncer de pele",
      "url": "https://www.youtube.com/watch?v=dT8NYZJhuUc",
-     "por_hora": 553
+     "por_hora": 532
     }
    ]
   },
@@ -1972,23 +1903,23 @@
      "url": "https://www1.folha.uol.com.br/mercado/2026/12/camilo-santana-vai-relatar-nova-pec-do-ajuste-fiscal-no-senado.shtml"
     }
    ],
-   "score": 28.4,
+   "score": 28.3,
    "video_url": "https://www.youtube.com/watch?v=36WzPiHzgX4",
    "video_canal": "CNN Brasil",
-   "video_por_hora": 5227,
-   "video_acima_mediana": 3.5,
+   "video_por_hora": 5500,
+   "video_acima_mediana": 3.8,
    "videos": [
     {
      "canal": "CNN Brasil",
      "titulo": "Lula dá aval a PEC de ajuste fiscal; texto será apresentado na segunda (7) | CNN AGORA",
      "url": "https://www.youtube.com/watch?v=36WzPiHzgX4",
-     "por_hora": 5227
+     "por_hora": 5500
     },
     {
      "canal": "UOL",
      "titulo": "Ajuste fiscal: Camilo Santana vai relatar nova PEC no Senado",
      "url": "https://www.youtube.com/watch?v=0s3hpquiMcU",
-     "por_hora": 435
+     "por_hora": 417
     }
    ]
   },
@@ -2007,88 +1938,17 @@
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 28.4,
+   "score": 28.2,
    "video_url": "https://www.youtube.com/watch?v=gku-EHNdP2U",
    "video_canal": "Lula",
-   "video_por_hora": 155398,
-   "video_acima_mediana": 94.9,
+   "video_por_hora": 139516,
+   "video_acima_mediana": 85.4,
    "videos": [
     {
      "canal": "Lula",
      "titulo": "Presidente Lula e Janones falam com o Exército",
      "url": "https://www.youtube.com/watch?v=gku-EHNdP2U",
-     "por_hora": 155398
-    }
-   ]
-  },
-  {
-   "id": "350f68e715",
-   "titulo": "Criptomoedas perdem mais de US$ 300 bilhões após alerta sobre segurança | CNN AGORA",
-   "url": "https://www.youtube.com/watch?v=HFq1eECkiWg",
-   "veiculo": "CNN Brasil",
-   "publicado": "2026-12-06T14:44:20+00:00",
-   "temas": [
-    "economia",
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=Criptomoedas+perdem+mais+US%24+300+bilh%C3%B5es+ap%C3%B3s+alerta+sobre",
-   "veiculos": 3,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Impactto News",
-     "titulo": "Mercado de criptomoedas perde US$ 242 bilhões após alerta dos EUA sobre segurança digital",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRW5QZi13VVJPR3E2cVVoZGlBeW5xMTZzVWlEY1AzZjVCX3VCWmFQcjZXemJSMk5RUDczUlo3TWxmanIwSXpmS08wTk1UaE03Ny1pNk4yb3BFeVZnWHJiZEhYU0otcTQyTWhRNVlqYjVVa1lRMHpJd251NzlsZEtoQ255ZklEdUlXOFFVU29yZnJ6cjRPZnE2bnRVYVRTQm9KQk5URjN6cEZkZzlQWFg2RmVUY2UweDZHQ29RNWRGTkxaTjVKWmxtc1ZEX1U?oc=5"
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Mercado de criptomoedas perde mais de US$ 200 bilhões em um dia após alerta dos EUA sobre segurança digital",
-     "url": "https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml"
-    }
-   ],
-   "score": 26.5,
-   "video_url": "https://www.youtube.com/watch?v=HFq1eECkiWg",
-   "video_canal": "CNN Brasil",
-   "video_por_hora": 1919,
-   "video_acima_mediana": 1.3,
-   "videos": [
-    {
-     "canal": "CNN Brasil",
-     "titulo": "Criptomoedas perdem mais de US$ 300 bilhões após alerta sobre segurança | CNN AGORA",
-     "url": "https://www.youtube.com/watch?v=HFq1eECkiWg",
-     "por_hora": 1919
-    }
-   ]
-  },
-  {
-   "id": "023fdae73e",
-   "titulo": "Helicóptero cai após atingir rede elétrica e deixa feridos em SP; vídeo flagra momento da queda",
-   "url": "https://www.youtube.com/watch?v=QeeBy5U6W-0",
-   "veiculo": "UOL",
-   "publicado": "2026-12-06T14:05:59.514125+00:00",
-   "temas": [
-    "mercado"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Helic%C3%B3ptero+cai+ap%C3%B3s+atingir+rede+el%C3%A9trica+deixa+feridos+v%C3%ADdeo",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 26.0,
-   "video_url": "https://www.youtube.com/watch?v=QeeBy5U6W-0",
-   "video_canal": "UOL",
-   "video_por_hora": 28833,
-   "video_acima_mediana": 10.4,
-   "videos": [
-    {
-     "canal": "UOL",
-     "titulo": "Helicóptero cai após atingir rede elétrica e deixa feridos em SP; vídeo flagra momento da queda",
-     "url": "https://www.youtube.com/watch?v=QeeBy5U6W-0",
-     "por_hora": 28833
+     "por_hora": 139516
     }
    ]
   },
@@ -2124,46 +1984,134 @@
      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQb2FUQkk1TUhxVS1TZ1JZNEJfQ1hGekM5aXI2WDB4QWpfQkJDbFZQWVV5N2MzVDd4SnlkZklvYXBSc2pqV2lTQnhmYlk4WG1EY2lDYl9CSjg0aS1DbjlNbWp6aFRVUUZHaFh2WGItVGl3UWlZMlZXenh4NThPUDlPMFhPc2FNSWw3ampvTXdZNTdkR2t6NlBqY19VR3NneTdnQWhZemg5NXZFRHk5Sk9hWVpDYUpHZTRjMmpPYVh1SXEtTnlSMlBzOGJEWE90RXNpUVplYlZBeHJadWlURG4xWjNxRXnSAfMBQVVfeXFMTjRaUEFfQnkwa2dYUml5UVFxbzdxVEVqUGtaWGdrMTdhVDdkLWl3bE03TUI5T0ppaUM2ZWRMSi1mcXk1Q0hNMEJEM0VCSmZjb3NBaGdIOXhvZzdMRElhd0pvOW9FTURVLVRVcGxMay1ENVByV3lUWmpEV182R2F3UWVSVmFadDNRQXlqQThBVlRfa2c2QlJ5dWhLR3JISWFOSUVTZmJYNy12UHlfVGtTdVM3Rm1tWGNfeUdaZzNWRGlzd2VqYmRuYjA5eklwTUR4U2VHbFdXZVR0a2F0OU5GTUxiblNVU21NRUwyb09JSHIwa1lV?oc=5"
     }
    ],
-   "score": 25.9,
+   "score": 25.8,
    "video_url": "https://www.youtube.com/watch?v=SBgyDoi02cc",
    "video_canal": "CNN Brasil",
-   "video_por_hora": 772,
-   "video_acima_mediana": 0.5,
+   "video_por_hora": 1001,
+   "video_acima_mediana": 0.7,
    "videos": [
     {
      "canal": "CNN Brasil",
      "titulo": "Gilmar propõe a Fachin regra que pode tirar caso Master da Segunda Turma | BOLETIM CNN",
      "url": "https://www.youtube.com/watch?v=SBgyDoi02cc",
-     "por_hora": 772
+     "por_hora": 1001
     }
    ]
   },
   {
-   "id": "61b2e4195e",
-   "titulo": "Flávio publica 'textão' atacando aliados para tentar evitar esquecimento político, diz professor",
-   "url": "https://www.youtube.com/watch?v=ySimljz50Fo",
-   "veiculo": "UOL",
-   "publicado": "2026-12-06T18:19:25+00:00",
+   "id": "bd99ab8f2a",
+   "titulo": "Lula diz que novo ministério da Segurança precisará de dinheiro extra",
+   "url": "https://www.youtube.com/watch?v=lwq1fah4ojE",
+   "veiculo": "Poder360",
+   "publicado": "2026-12-06T17:26:15+00:00",
    "temas": [
+    "economia",
     "politica"
    ],
    "video": true,
    "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=Fl%C3%A1vio+publica+text%C3%A3o+atacando+aliados+para+tentar+evitar+esquecimento",
+   "busca_video": "https://www.youtube.com/results?search_query=Lula+diz+que+novo+minist%C3%A9rio+Seguran%C3%A7a+precisar%C3%A1+dinheiro+extra",
+   "veiculos": 3,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Plantão Brasil",
+     "titulo": "Lula sinaliza necessidade de orçamento extra para novo Ministério da Segurança",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPenpWbWk1OUN2SWRBLWR6b3Jfd05RWWdtaHo2aGxTRXM5bHRRWkRvUGpiUTJvNXFzRFNMVTlkbDNoMUZJNU05cnByYzdLazB1SGxTOXpCaVpWcm52YjRfRTVUWjZZY3pVSFBVNGh1aGtKUEgtWG1JZWUxUU10ZmsyeGQ2Q01LWlhFbUR4MFppY09LQmRuNzBLSmlhZ2cyMGNlNFpzV2tuVGQ4bjZuNFZIbUpaNjNNYnZGVGNXd21VLTk3QQ?oc=5"
+    },
+    {
+     "veiculo": "CNN Brasil",
+     "titulo": "Ministério da Segurança precisará de dinheirinho extra da Fazenda, diz Lula",
+     "url": "https://www.cnnbrasil.com.br/politica/ministerio-da-seguranca-precisara-de-dinheirinho-extra-da-fazenda-diz-lula/"
+    }
+   ],
+   "score": 24.8,
+   "video_url": "https://www.youtube.com/watch?v=lwq1fah4ojE",
+   "video_canal": "Poder360",
+   "video_por_hora": 330,
+   "video_acima_mediana": 0.7,
+   "videos": [
+    {
+     "canal": "Poder360",
+     "titulo": "Lula diz que novo ministério da Segurança precisará de dinheiro extra",
+     "url": "https://www.youtube.com/watch?v=lwq1fah4ojE",
+     "por_hora": 330
+    }
+   ]
+  },
+  {
+   "id": "9591ad8d26",
+   "titulo": "Bolsonaro pode ir para semiaberto em 2027 após Dosimetria, diz professor",
+   "url": "https://www.cnnbrasil.com.br/politica/bolsonaro-pode-ir-para-semiaberto-em-2027-apos-dosimetria-diz-professor/",
+   "veiculo": "CNN Brasil",
+   "publicado": "2026-12-06T17:12:32+00:00",
+   "temas": [
+    "economia",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=Bolsonaro+pode+para+semiaberto+2027+ap%C3%B3s+Dosimetria%2C+diz+professor",
+   "veiculos": 3,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "MyNews",
+     "titulo": "STF FORMA MAIORIA NA DOSIMETRIA E PENA DE BOLSONARO PODE SER REDUZIDA EM 5 ANOS",
+     "url": "https://www.youtube.com/watch?v=NroeopaogrM"
+    },
+    {
+     "veiculo": "Band Jornalismo",
+     "titulo": "Carvalho: \"pena de Bolsonaro pode ir ao Plenário\" | BandNews TV",
+     "url": "https://www.youtube.com/watch?v=-vccSYBbxfc"
+    }
+   ],
+   "score": 24.8,
+   "video_url": "https://www.youtube.com/watch?v=NroeopaogrM",
+   "video_canal": "MyNews",
+   "video_por_hora": 543,
+   "video_acima_mediana": 20.2,
+   "videos": [
+    {
+     "canal": "MyNews",
+     "titulo": "STF FORMA MAIORIA NA DOSIMETRIA E PENA DE BOLSONARO PODE SER REDUZIDA EM 5 ANOS",
+     "url": "https://www.youtube.com/watch?v=NroeopaogrM",
+     "por_hora": 543
+    },
+    {
+     "canal": "Band Jornalismo",
+     "titulo": "Carvalho: \"pena de Bolsonaro pode ir ao Plenário\" | BandNews TV",
+     "url": "https://www.youtube.com/watch?v=-vccSYBbxfc",
+     "por_hora": 417
+    }
+   ]
+  },
+  {
+   "id": "023fdae73e",
+   "titulo": "Helicóptero cai após atingir rede elétrica e deixa feridos em SP; vídeo flagra momento da queda",
+   "url": "https://www.youtube.com/watch?v=QeeBy5U6W-0",
+   "veiculo": "UOL",
+   "publicado": "2026-12-06T13:34:18.000970+00:00",
+   "temas": [
+    "mercado"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Helic%C3%B3ptero+cai+ap%C3%B3s+atingir+rede+el%C3%A9trica+deixa+feridos+v%C3%ADdeo",
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 25.5,
-   "video_url": "https://www.youtube.com/watch?v=ySimljz50Fo",
+   "score": 24.7,
+   "video_url": "https://www.youtube.com/watch?v=QeeBy5U6W-0",
    "video_canal": "UOL",
-   "video_por_hora": 5694,
-   "video_acima_mediana": 2.1,
+   "video_por_hora": 26571,
+   "video_acima_mediana": 8.7,
    "videos": [
     {
      "canal": "UOL",
-     "titulo": "Flávio publica 'textão' atacando aliados para tentar evitar esquecimento político, diz professor",
-     "url": "https://www.youtube.com/watch?v=ySimljz50Fo",
-     "por_hora": 5694
+     "titulo": "Helicóptero cai após atingir rede elétrica e deixa feridos em SP; vídeo flagra momento da queda",
+     "url": "https://www.youtube.com/watch?v=QeeBy5U6W-0",
+     "por_hora": 26571
     }
    ]
   }
@@ -2174,21 +2122,9 @@
    "url": "https://www.youtube.com/watch?v=gku-EHNdP2U",
    "canal": "Lula",
    "publicado": "2026-12-06T16:11:13+00:00",
-   "views": 608059,
-   "por_hora": 155398,
-   "acima_mediana": 94.9,
-   "temas": [
-    "politica"
-   ]
-  },
-  {
-   "titulo": "STF forma maioria pela dosimetria; Lula diz que 'não é um clone' rebate Macron e defende Trabuco e+",
-   "url": "https://www.youtube.com/watch?v=4yqLmoOZd9U",
-   "canal": "UOL",
-   "publicado": "2026-12-06T18:59:18+00:00",
-   "views": 37810,
-   "por_hora": 34016,
-   "acima_mediana": 12.3,
+   "views": 611737,
+   "por_hora": 139516,
+   "acima_mediana": 85.4,
    "temas": [
     "politica"
    ]
@@ -2197,34 +2133,34 @@
    "titulo": "Helicóptero cai após atingir rede elétrica e deixa feridos em SP; vídeo flagra momento da queda",
    "url": "https://www.youtube.com/watch?v=QeeBy5U6W-0",
    "canal": "UOL",
-   "publicado": "2026-12-06T14:05:59.514125+00:00",
-   "views": 173000,
-   "por_hora": 28833,
-   "acima_mediana": 10.4,
+   "publicado": "2026-12-06T13:34:18.000970+00:00",
+   "views": 186000,
+   "por_hora": 26571,
+   "acima_mediana": 8.7,
    "temas": [
     "mercado"
    ]
   },
   {
-   "titulo": "AO VIVO: STF FORMA MAIORIA PARA VALIDAR LEI DA DOSIMETRIA | CNN AGORA MANHÃ",
-   "url": "https://www.youtube.com/watch?v=J5Ry4JXeVPY",
-   "canal": "CNN Brasil",
-   "publicado": "2026-12-06T16:12:17+00:00",
-   "views": 106228,
-   "por_hora": 27272,
-   "acima_mediana": 18.2,
+   "titulo": "STF forma maioria pela dosimetria; Lula diz que 'não é um clone' rebate Macron e defende Trabuco e+",
+   "url": "https://www.youtube.com/watch?v=4yqLmoOZd9U",
+   "canal": "UOL",
+   "publicado": "2026-12-06T18:59:18+00:00",
+   "views": 40166,
+   "por_hora": 25368,
+   "acima_mediana": 8.3,
    "temas": [
     "politica"
    ]
   },
   {
-   "titulo": "Ao vivo: Lula e Janones realizam live",
-   "url": "https://www.youtube.com/watch?v=uXT6YBd2si4",
-   "canal": "Poder360",
-   "publicado": "2026-12-06T16:07:25+00:00",
-   "views": 44475,
-   "por_hora": 11185,
-   "acima_mediana": 22.4,
+   "titulo": "STF FORMA MAIORIA PARA VALIDAR LEI DA DOSIMETRIA | CNN AGORA MANHÃ",
+   "url": "https://www.youtube.com/watch?v=J5Ry4JXeVPY",
+   "canal": "CNN Brasil",
+   "publicado": "2026-12-06T16:12:17+00:00",
+   "views": 106753,
+   "por_hora": 24446,
+   "acima_mediana": 17.1,
    "temas": [
     "politica"
    ]
@@ -2234,9 +2170,33 @@
    "url": "https://www.youtube.com/watch?v=lmBljNfZ1Cs",
    "canal": "CNN Brasil",
    "publicado": "2026-12-06T18:01:49+00:00",
-   "views": 21472,
-   "por_hora": 10375,
-   "acima_mediana": 6.9,
+   "views": 36422,
+   "por_hora": 14332,
+   "acima_mediana": 10.0,
+   "temas": [
+    "politica"
+   ]
+  },
+  {
+   "titulo": "Ao vivo: Lula e Janones realizam live",
+   "url": "https://www.youtube.com/watch?v=uXT6YBd2si4",
+   "canal": "Poder360",
+   "publicado": "2026-12-06T16:07:25+00:00",
+   "views": 46171,
+   "por_hora": 10380,
+   "acima_mediana": 21.2,
+   "temas": [
+    "politica"
+   ]
+  },
+  {
+   "titulo": "Flávio publica 'textão' atacando aliados para tentar evitar esquecimento político, diz professor",
+   "url": "https://www.youtube.com/watch?v=ySimljz50Fo",
+   "canal": "UOL",
+   "publicado": "2026-12-06T18:19:25+00:00",
+   "views": 15012,
+   "por_hora": 6678,
+   "acima_mediana": 2.2,
    "temas": [
     "politica"
    ]
@@ -2246,9 +2206,9 @@
    "url": "https://www.youtube.com/watch?v=_SNEpD8TDTo",
    "canal": "Poder360",
    "publicado": "2026-12-05T23:27:44+00:00",
-   "views": 128648,
-   "por_hora": 6234,
-   "acima_mediana": 12.5,
+   "views": 130007,
+   "por_hora": 6159,
+   "acima_mediana": 12.6,
    "temas": [
     "mercado",
     "politica"
@@ -2259,23 +2219,11 @@
    "url": "https://www.youtube.com/watch?v=ygh1kp2BhvQ",
    "canal": "UOL",
    "publicado": "2026-12-06T16:12:54+00:00",
-   "views": 24128,
-   "por_hora": 6211,
-   "acima_mediana": 2.2,
+   "views": 25840,
+   "por_hora": 5931,
+   "acima_mediana": 2.0,
    "temas": [
     "mercado",
-    "politica"
-   ]
-  },
-  {
-   "titulo": "Flávio publica 'textão' atacando aliados para tentar evitar esquecimento político, diz professor",
-   "url": "https://www.youtube.com/watch?v=ySimljz50Fo",
-   "canal": "UOL",
-   "publicado": "2026-12-06T18:19:25+00:00",
-   "views": 10114,
-   "por_hora": 5694,
-   "acima_mediana": 2.1,
-   "temas": [
     "politica"
    ]
   },
@@ -2283,10 +2231,10 @@
    "titulo": "Lula dá aval a PEC de ajuste fiscal; texto será apresentado na segunda (7) | CNN AGORA",
    "url": "https://www.youtube.com/watch?v=36WzPiHzgX4",
    "canal": "CNN Brasil",
-   "publicado": "2026-12-05T22:05:59.514125+00:00",
-   "views": 115000,
-   "por_hora": 5227,
-   "acima_mediana": 3.5,
+   "publicado": "2026-12-05T22:34:18.000970+00:00",
+   "views": 121000,
+   "por_hora": 5500,
+   "acima_mediana": 3.8,
    "temas": [
     "economia",
     "politica"
@@ -2297,9 +2245,9 @@
    "url": "https://www.youtube.com/watch?v=bKnsdr2WUNs",
    "canal": "SBT News",
    "publicado": "2026-12-06T17:24:39+00:00",
-   "views": 13515,
-   "por_hora": 5026,
-   "acima_mediana": 9.7,
+   "views": 16916,
+   "por_hora": 5352,
+   "acima_mediana": 9.8,
    "temas": [
     "mercado"
    ]
@@ -2308,24 +2256,11 @@
    "titulo": "Maioria no STF valida Lei da Dosimetria e permite revisão de penas",
    "url": "https://www.youtube.com/watch?v=zUKu9aDsPpc",
    "canal": "Jovem Pan News",
-   "publicado": "2026-12-06T14:05:59.514125+00:00",
-   "views": 29000,
-   "por_hora": 4833,
-   "acima_mediana": 9.2,
+   "publicado": "2026-12-06T14:34:18.000970+00:00",
+   "views": 30000,
+   "por_hora": 5000,
+   "acima_mediana": 10.3,
    "temas": [
-    "politica"
-   ]
-  },
-  {
-   "titulo": "Ministro Flávio Dino acompanha o relator, Alexandre de Moraes, e maioria é formada | CNN AGORA",
-   "url": "https://www.youtube.com/watch?v=djXZcHmnJ1E",
-   "canal": "CNN Brasil",
-   "publicado": "2026-12-06T15:30:39+00:00",
-   "views": 15291,
-   "por_hora": 3332,
-   "acima_mediana": 2.2,
-   "temas": [
-    "mercado",
     "politica"
    ]
   },
@@ -2334,24 +2269,37 @@
    "url": "https://www.youtube.com/watch?v=mUw-kITPDe8",
    "canal": "SBT News",
    "publicado": "2026-12-06T00:51:16+00:00",
-   "views": 64126,
-   "por_hora": 3332,
-   "acima_mediana": 6.5,
+   "views": 64341,
+   "por_hora": 3263,
+   "acima_mediana": 6.0,
    "temas": [
     "mercado",
     "politica"
    ]
   },
   {
-   "titulo": "Advogado explica como decisão do STF afeta condenados pelo 8 de janeiro",
-   "url": "https://www.youtube.com/watch?v=1BKXLOJ-XOM",
+   "titulo": "Ministro Flávio Dino acompanha o relator, Alexandre de Moraes, e maioria é formada | CNN AGORA",
+   "url": "https://www.youtube.com/watch?v=djXZcHmnJ1E",
+   "canal": "CNN Brasil",
+   "publicado": "2026-12-06T15:30:39+00:00",
+   "views": 15730,
+   "por_hora": 3108,
+   "acima_mediana": 2.2,
+   "temas": [
+    "mercado",
+    "politica"
+   ]
+  },
+  {
+   "titulo": "Comércio alerta para risco de desabastecimento com reforma tributária; presidente da Unecs comenta",
+   "url": "https://www.youtube.com/watch?v=xQGUxLM_OP8",
    "canal": "Jovem Pan News",
-   "publicado": "2026-12-06T16:05:59.514125+00:00",
-   "views": 13000,
-   "por_hora": 3250,
+   "publicado": "2026-12-06T12:34:18.000970+00:00",
+   "views": 24000,
+   "por_hora": 3000,
    "acima_mediana": 6.2,
    "temas": [
-    "politica"
+    "economia"
    ]
   }
  ],
@@ -2362,8 +2310,8 @@
    "url": "https://www.youtube.com/watch?v=gku-EHNdP2U",
    "video_url": "https://www.youtube.com/watch?v=gku-EHNdP2U",
    "canal": "Lula",
-   "views_h": 155398,
-   "acima_mediana": 94.9,
+   "views_h": 139516,
+   "acima_mediana": 85.4,
    "publicado": "2026-12-06T13:11-03:00",
    "veiculos": [],
    "qtd_veiculos": 0,
@@ -2371,7 +2319,22 @@
     "politica"
    ],
    "forca": 44,
-   "porque": "vídeo do Lula com 155.398 views/h (94.9x o normal do canal); nenhum veículo deu ainda"
+   "porque": "vídeo do Lula com 139.516 views/h (85.4x o normal do canal); nenhum veículo deu ainda"
+  },
+  {
+   "tipo": "pauta",
+   "titulo": "Milei acusa Lula de querer impor protecionismo e prejudicar o Mercosul",
+   "url": "https://www.metropoles.com/mundo/milei-acusa-lula-de-querer-impor-protecionismo-e-prejudicar-o-mercosul",
+   "veiculos": [
+    "Metrópoles"
+   ],
+   "qtd_veiculos": 1,
+   "primeira_vez": "2026-12-06T17:10-03:00",
+   "temas": [
+    "politica"
+   ],
+   "forca": 40.6,
+   "porque": "só 1 veículo (Metrópoles); apareceu às 17h10"
   },
   {
    "tipo": "video",
@@ -2379,9 +2342,9 @@
    "url": "https://www.youtube.com/watch?v=QeeBy5U6W-0",
    "video_url": "https://www.youtube.com/watch?v=QeeBy5U6W-0",
    "canal": "UOL",
-   "views_h": 28833,
-   "acima_mediana": 10.4,
-   "publicado": "2026-12-06T11:05-03:00",
+   "views_h": 26571,
+   "acima_mediana": 8.7,
+   "publicado": "2026-12-06T10:34-03:00",
    "veiculos": [
     "Metrópoles"
    ],
@@ -2389,40 +2352,60 @@
    "temas": [
     "mercado"
    ],
-   "forca": 36.4,
-   "porque": "vídeo do UOL com 28.833 views/h (10.4x o normal do canal); só 1 veículo deram"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "Lula diz que quer melhor mandato e crescimento econômico",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNajRrOWVkYVFJUENXYmNzd05kR0hhTFBCaEJyd3FRNG5sSWRXcFJZYWc5RVdpYjB5WGFpSnpoNGhYbG5TbFdqX1o0WWpaZEVibjhsTTVjVmM4UzNXTTBnOTJ2OE9LU3dBMllPY2lNV1hBdi0td000Z3I3cTg2UE5TLThRNko?oc=5",
-   "veiculos": [
-    "SpaceMoney",
-    "TC Online"
-   ],
-   "qtd_veiculos": 2,
-   "primeira_vez": "2026-12-06T15:09-03:00",
-   "temas": [
-    "economia",
-    "politica"
-   ],
-   "forca": 31.8,
-   "porque": "só 2 veículos (SpaceMoney, TC Online); apareceu às 15h09"
+   "forca": 35.3,
+   "porque": "vídeo do UOL com 26.571 views/h (8.7x o normal do canal); só 1 veículo deram"
   },
   {
    "tipo": "pauta",
    "titulo": "Turbulência nas ações de IA leva fundos a buscar proteção de longo prazo",
    "url": "https://www.infomoney.com.br/mercados/hedge-funds-volatilidade-acoes-ia-2027/",
    "veiculos": [
-    "InfoMoney"
+    "InfoMoney",
+    "SpaceMoney"
    ],
-   "qtd_veiculos": 1,
+   "qtd_veiculos": 2,
    "primeira_vez": "2026-12-06T16:21-03:00",
    "temas": [
     "mercado"
    ],
-   "forca": 26.7,
-   "porque": "só 1 veículo (InfoMoney); apareceu às 16h21"
+   "forca": 27.9,
+   "porque": "só 2 veículos (InfoMoney, SpaceMoney); apareceu às 16h21"
+  },
+  {
+   "tipo": "video",
+   "titulo": "Milei reage ao discurso de Lula no Mercosul e o acusa de protecionismo | CNN AGORA",
+   "url": "https://www.youtube.com/watch?v=lmBljNfZ1Cs",
+   "video_url": "https://www.youtube.com/watch?v=lmBljNfZ1Cs",
+   "canal": "CNN Brasil",
+   "views_h": 14332,
+   "acima_mediana": 10.0,
+   "publicado": "2026-12-06T15:01-03:00",
+   "veiculos": [
+    "Exame",
+    "Metrópoles"
+   ],
+   "qtd_veiculos": 2,
+   "temas": [
+    "politica"
+   ],
+   "forca": 27.2,
+   "porque": "vídeo do CNN Brasil com 14.332 views/h (10.0x o normal do canal); só 2 veículos deram"
+  },
+  {
+   "tipo": "pauta",
+   "titulo": "Mercado Livre (MELI34) e Amazon na mira? Meta lança IA que promete mudar o jeito de comprar on-line e já ameaça gigantes do varejo",
+   "url": "https://www.seudinheiro.com/2026/empresas/mercado-livre-meli34-e-amazon-na-mira-meta-lanca-ia-que-promete-mudar-o-jeito-de-comprar-on-line-e-ja-ameaca-gigantes-do-varejo-bdap/",
+   "veiculos": [
+    "Seu Dinheiro"
+   ],
+   "qtd_veiculos": 1,
+   "primeira_vez": "2026-12-06T17:10-03:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "forca": 26.8,
+   "porque": "só 1 veículo (Seu Dinheiro); apareceu às 17h10"
   },
   {
    "tipo": "video",
@@ -2430,16 +2413,16 @@
    "url": "https://www.youtube.com/watch?v=bKnsdr2WUNs",
    "video_url": "https://www.youtube.com/watch?v=bKnsdr2WUNs",
    "canal": "SBT News",
-   "views_h": 5026,
-   "acima_mediana": 9.7,
+   "views_h": 5352,
+   "acima_mediana": 9.8,
    "publicado": "2026-12-06T14:24-03:00",
    "veiculos": [],
    "qtd_veiculos": 0,
    "temas": [
     "mercado"
    ],
-   "forca": 26.5,
-   "porque": "vídeo do SBT News com 5.026 views/h (9.7x o normal do canal); nenhum veículo deu ainda"
+   "forca": 26.7,
+   "porque": "vídeo do SBT News com 5.352 views/h (9.8x o normal do canal); nenhum veículo deu ainda"
   },
   {
    "tipo": "pauta",
@@ -2453,27 +2436,8 @@
    "temas": [
     "politica"
    ],
-   "forca": 25.3,
-   "porque": "só 1 veículo (Poder360); apareceu às 17h03"
-  },
-  {
-   "tipo": "video",
-   "titulo": "Milei reage ao discurso de Lula no Mercosul e o acusa de protecionismo | CNN AGORA",
-   "url": "https://www.youtube.com/watch?v=lmBljNfZ1Cs",
-   "video_url": "https://www.youtube.com/watch?v=lmBljNfZ1Cs",
-   "canal": "CNN Brasil",
-   "views_h": 10375,
-   "acima_mediana": 6.9,
-   "publicado": "2026-12-06T15:01-03:00",
-   "veiculos": [
-    "Exame"
-   ],
-   "qtd_veiculos": 1,
-   "temas": [
-    "politica"
-   ],
    "forca": 25.0,
-   "porque": "vídeo do CNN Brasil com 10.375 views/h (6.9x o normal do canal); só 1 veículo deram"
+   "porque": "só 1 veículo (Poder360); apareceu às 17h03"
   },
   {
    "tipo": "pauta",
@@ -2488,38 +2452,24 @@
    "temas": [
     "economia"
    ],
-   "forca": 24.8,
+   "forca": 24.6,
    "porque": "só 2 veículos (CNN Brasil, InfoMoney); apareceu às 15h01"
   },
   {
    "tipo": "pauta",
-   "titulo": "Medo com Bitcoin supera níveis da queda da FTX",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONVJGaDBnSEFEY2RwdHJJYmk5cHBLZGt0bk80S3U4SXRROFVrMlo0d2U0NDVYaUFXZGc3TmNONDZvUHpDbVhzMVg4eWFwcEctSV9DczRpVHJSZEphZnVzNXFqTm5XNVF5VTBtUlFEdzBWTjFNbmU0MUZoTTRGcl9FNmFvb01McG04alZhZjRNcmprcmZWc29oMjNvSQ?oc=5",
+   "titulo": "Só o ajuste fiscal leva ao grau de investimento",
+   "url": "https://www.estadao.com.br/economia/henrique-meirelles/so-o-ajuste-fiscal-leva-ao-grau-de-investimento/",
    "veiculos": [
-    "SpaceMoney"
+    "Estadão"
    ],
    "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-06T16:37-03:00",
+   "primeira_vez": "2026-12-06T17:00-03:00",
    "temas": [
+    "economia",
     "mercado"
    ],
    "forca": 23.8,
-   "porque": "só 1 veículo (SpaceMoney); apareceu às 16h37"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "Emissão de certificados de energia renovável bate recorde no Brasil em 2026",
-   "url": "https://valor.globo.com/brasil/noticia/2026/12/06/emisso-de-certificados-de-energia-renovvel-bate-recorde-no-brasil-em-2026.ghtml",
-   "veiculos": [
-    "Valor"
-   ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-06T16:29-03:00",
-   "temas": [
-    "mercado"
-   ],
-   "forca": 23.7,
-   "porque": "só 1 veículo (Valor); apareceu às 16h29"
+   "porque": "só 1 veículo (Estadão); apareceu às 17h00"
   }
  ],
  "fontes_ok": 64,
