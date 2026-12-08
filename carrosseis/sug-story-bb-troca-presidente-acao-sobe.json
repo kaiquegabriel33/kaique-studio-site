@@ -1,0 +1,62 @@
+{
+  "id": "sug-story-bb-troca-presidente-acao-sobe",
+  "carrossel_id": "sug-story-bb-troca-presidente-acao-sobe",
+  "titulo": "Story: ação do BB sobe com a notícia da troca de presidente, mas o lucro caiu 66%",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "conteudo_do_dia",
+  "forca": "alta",
+  "criado": "2026-12-08T13:50:00-03:00",
+  "fato_em": "2026-12-08T12:52:00-03:00",
+  "vence_em": "2026-12-09T12:00:00-03:00",
+  "legenda": "",
+  "comentario": "A ação do BB sobe hoje com a notícia de que o Lula deve trocar o presidente. Mas o lucro caiu 66% no trimestre, com a inadimplência no agro. Trocar o chefe não muda a carteira.",
+  "repost_url": "https://www.infomoney.com.br/mercados/bbas3-acao-do-banco-do-brasil-sobe-forte-com-nome-de-rossano-maranhao-no-radar-para-ceo/",
+  "para_quem": "quem tem ação do Banco do Brasil pelo dividendo e viu o papel subir hoje",
+  "diferenciacao": "print real do InfoMoney, foto real da fachada do banco (da própria matéria) e a leitura de assessor no fim: trocar o chefe não muda a carteira",
+  "opiniao_sugerida": "\"Trocar o chefe não muda a carteira\" é opinião sugerida pela rotina, não fala dele (o analista citado na matéria diz coisa parecida: o que sustenta a ação é recuperar o resultado, não quem assume)",
+  "sugerido_por": "rotina Quente do dia 08/12 13h15",
+  "confira_na_previa": [
+    "A troca não é oficial: saiu na coluna do Lauro Jardim (O Globo) que o Lula vai indicar Rossano Maranhão; o BB disse à Reuters que não comenta. Por isso o story diz \"deve trocar\".",
+    "66% é a queda do lucro líquido ajustado do BB no 3º trimestre de 2026, segundo o InfoMoney.",
+    "A matéria não dá o percentual da alta de hoje; o story diz só que sobe.",
+    "A última frase é opinião sugerida, não fala sua."
+  ],
+  "fontes": [
+    {
+      "titulo": "InfoMoney (08/12/2026, 12h52): Não é só rumor sobre CEO: por que BB sobe bem mais do que outros bancos nesta terça. O Globo (Lauro Jardim): Lula indicará Rossano Maranhão, anúncio ainda nesta semana; BB não comenta; lucro líquido ajustado caiu 66% no 3º trimestre, com inadimplência no agro; Bradesco BBI projeta payout zero em 2027 e preço-alvo de R$ 16",
+      "url": "https://www.infomoney.com.br/mercados/bbas3-acao-do-banco-do-brasil-sobe-forte-com-nome-de-rossano-maranhao-no-radar-para-ceo/"
+    },
+    {
+      "titulo": "Foto de fundo: fachada do Banco do Brasil, reprodução InfoMoney (foto da própria matéria)",
+      "url": ""
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "fundo": {
+        "src": "midia/sug-story-bb-troca-presidente-acao-sobe/nao-e-so-rumor-sobre-ceo-por-que-bb-sobe-bem-mai.jpg",
+        "clarear": 0.2
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "A ação do BB [[verde:sobe hoje]] com a notícia de que o Lula deve trocar o presidente. Mas o lucro [[vermelho:caiu 66%]] no trimestre, com a inadimplência no agro. Trocar o chefe não muda a carteira."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-bb-troca-presidente-acao-sobe/print-infomoney-nao-e-so-rumor-sobre-ceo-por-que.png",
+          "h": 603,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ],
+  "versao": 1
+}

@@ -1,0 +1,64 @@
+{
+  "id": "sug-story-magalu-cai-12-imposto-marketplace",
+  "carrossel_id": "sug-story-magalu-cai-12-imposto-marketplace",
+  "titulo": "Story: Magalu cai 12,6% com o imposto de 5% sobre marketplace do pacote fiscal",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "conteudo_do_dia",
+  "forca": "alta",
+  "criado": "2026-12-08T13:52:00-03:00",
+  "fato_em": "2026-12-07T18:00:00-03:00",
+  "vence_em": "2026-12-09T12:00:00-03:00",
+  "legenda": "",
+  "comentario": "O Magalu caiu 12,6% ontem. O pacote do governo propõe imposto de 5% sobre marketplace e anúncio digital. A mira era a big tech de fora, só que o texto pega empresa brasileira.",
+  "repost_url": "https://www.infomoney.com.br/mercados/por-que-a-acao-do-magalu-caiu-mais-de-12-apos-o-anuncio-do-pacote-de-ajuste-fiscal/",
+  "para_quem": "quem tem ação de varejo e não ligou o pacote fiscal à queda de ontem",
+  "diferenciacao": "print real do InfoMoney e o gráfico real do Google com a queda de 5 dias, e a leitura que a manchete não dá: o imposto pensado pra big tech de fora pega empresa brasileira",
+  "sugerido_por": "rotina Quente do dia 08/12 13h15",
+  "confira_na_previa": [
+    "É projeto de lei (CIDE-Digital), protocolado na Câmara em 07/12; ainda não vale. Por isso \"propõe\".",
+    "12,6% é a queda de MGLU3 no fechamento de 07/12, segundo o InfoMoney. O gráfico do Google (tirado 08/12 às 13h09) mostra -21,19% em 5 dias.",
+    "\"Pega empresa brasileira também\" vem do JPMorgan, citado na matéria: a redação atual do projeto não exclui empresas brasileiras.",
+    "O imposto pega marketplace (3P) e publicidade digital; a venda direta do Magalu (1P, cerca de 75% do GMV) fica de fora."
+  ],
+  "fontes": [
+    {
+      "titulo": "InfoMoney (08/12/2026, 12h30): Por que a ação do Magalu caiu mais de 12% após o anúncio do pacote de ajuste fiscal? MGLU3 fechou 07/12 em queda de 12,6%; CIDE-Digital de 5% sobre a receita bruta de serviços digitais (marketplace, publicidade, dados); grupos com faturamento global acima de 750 milhões de euros e mais de R$ 100 milhões no Brasil; JPMorgan: a redação não exclui empresas brasileiras, impacto de cerca de 9% no lucro por ação de 2028",
+      "url": "https://www.infomoney.com.br/mercados/por-que-a-acao-do-magalu-caiu-mais-de-12-apos-o-anuncio-do-pacote-de-ajuste-fiscal/"
+    },
+    {
+      "titulo": "Gráfico: Google Finanças, MGLU3, 5 dias (08/12/2026, 13h09)",
+      "url": "https://www.google.com/finance/quote/MGLU3:BVMF"
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "O Magalu [[vermelho:caiu 12,6%]] ontem. O pacote do governo propõe [[vermelho:imposto de 5%]] sobre marketplace e anúncio digital. A mira era a big tech de fora, só que o texto pega empresa brasileira."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-magalu-cai-12-imposto-marketplace/print-infomoney-por-que-a-acao-do-magalu-caiu-ma.png",
+          "h": 230,
+          "ajuste": "conter",
+          "raio": 18
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-magalu-cai-12-imposto-marketplace/grafico-mglu3-bvmf-5d.png",
+          "h": 320,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ],
+  "versao": 1
+}
