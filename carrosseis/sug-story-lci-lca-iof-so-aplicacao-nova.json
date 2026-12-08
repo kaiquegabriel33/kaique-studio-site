@@ -1,0 +1,58 @@
+{
+  "id": "sug-story-lci-lca-iof-so-aplicacao-nova",
+  "carrossel_id": "sug-story-lci-lca-iof-so-aplicacao-nova",
+  "titulo": "Story: governo anuncia decreto pra cobrar IOF de LCI e LCA, só em aplicação nova",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "conteudo_do_dia",
+  "forca": "alta",
+  "criado": "2026-12-08T08:50:00-03:00",
+  "vence_em": "2026-12-10T23:59:00-03:00",
+  "legenda": "",
+  "comentario": "O governo anunciou um decreto pra cobrar IOF de LCI e LCA, que hoje não pagam imposto. Vale só pra aplicação nova: quem já tem o título não muda nada. A alíquota ainda não saiu. Quando sair, refaz a conta contra o CDB antes de renovar.",
+  "repost_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca",
+  "para_quem": "quem deixa a reserva ou parte da carteira em LCI e LCA porque não paga imposto",
+  "diferenciacao": "print real da Agência Brasil e a leitura de assessor no fim: refazer a conta contra o CDB antes de renovar",
+  "opiniao_sugerida": "\"Quando sair, refaz a conta contra o CDB antes de renovar\" é conselho sugerido pela rotina, não fala dele",
+  "sugerido_por": "rotina Sugestões da manhã 08/12",
+  "confira_na_previa": [
+    "O decreto ainda não foi editado: Durigan disse que vai preparar e levar ao presidente, na transição com o Trabuco. Por isso o story diz \"anunciou um decreto\", não \"começou a cobrar\".",
+    "A alíquota não foi anunciada. Durigan falou em IOF \"que equivalha a 5% do Imposto de Renda\"; o story não cita o 5% porque a conta exata ainda não existe.",
+    "\"Só o fluxo, não o estoque\" é do ministro Bruno Moretti: quem já tem LCI ou LCA não é tributado pela regra nova.",
+    "A lista final de títulos (CRI, CRA, debênture incentivada) ainda não saiu; o story fala só de LCI e LCA, que estão na matéria.",
+    "A última frase é conselho sugerido, não fala sua."
+  ],
+  "fontes": [
+    {
+      "titulo": "Agência Brasil (07/12/2026, 17h49): Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA. Decreto para cobrar IOF sobre novas aplicações; alíquota ainda não anunciada, 'equivalente a 5% do Imposto de Renda' (Durigan); não atinge títulos já comprados ('Não pega o estoque, só o fluxo', Moretti); IOF muda por decreto, sem aprovação prévia do Congresso",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca"
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "fundo": {
+        "src": "midia/sug-story-lci-lca-iof-so-aplicacao-nova/fundo-sala-reuniao.jpg",
+        "clarear": 0.2
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "O governo anunciou um decreto pra cobrar [[vermelho:IOF de LCI e LCA]], que hoje não pagam imposto. Vale só pra [[verde:aplicação nova]]: quem já tem o título não muda nada. A alíquota ainda não saiu. Quando sair, refaz a conta contra o CDB antes de renovar."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-lci-lca-iof-so-aplicacao-nova/print-agencia-brasil-governo-prepara-cobranca-de-iof.png",
+          "h": 511,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ],
+  "versao": 1
+}
