@@ -1,0 +1,57 @@
+{
+  "id": "sug-video-durigan-iof-titulos-isentos",
+  "carrossel_id": "sug-video-durigan-iof-titulos-isentos",
+  "titulo": "Durigan sobre LCI, LCA e os outros títulos isentos: IOF em aplicação nova a partir do ano que vem (vídeo)",
+  "formato": "video",
+  "formato_corte": "tela_cheia_escura",
+  "ab_visual": "topo-escura-x-branca",
+  "ab_formato": "puro-x-comentario",
+  "teste_reel": true,
+  "reserva": false,
+  "sempre_verde": false,
+  "noticia_grande": true,
+  "forca": "alta",
+  "prioridade": 1,
+  "cta": true,
+  "versao": 1,
+  "politico": "Dario Durigan (ministro da Fazenda)",
+  "assunto": "IOF em título isento",
+  "fato_em": "2026-12-07T19:30:00-03:00",
+  "vence_em": "2026-12-10T23:59:00-03:00",
+  "criado": "2026-12-08T09:20:00-03:00",
+  "video_url": "https://www.youtube.com/watch?v=Pcmm-jnAAMA&t=8215s",
+  "busca_video": "https://www.youtube.com/watch?v=Pcmm-jnAAMA",
+  "video_partes": [],
+  "status": "pronto",
+  "atualizado": "2026-12-08T09:20",
+  "sugerido_por": "rotina Produção 08/12 10h",
+  "hashtags": "#LCI #LCA #IOF #investimentos #rendafixa",
+  "slides": [
+    {
+      "altura": 1920,
+      "elementos": [
+        {"corMarca": "#FFD700", "corTextoMarca": "#111111", "tam": 50, "texto": "Ministro da Fazenda sobre LCI, LCA e os outros isentos: ==“não pega estoque, pega fluxo”==", "tipo": "texto"},
+        {"ajuste": "conter", "h": "resto", "raio": 0, "tipo": "video", "w": 1080, "x": 0}
+      ],
+      "papel": "vídeo",
+      "tema": "escuro"
+    }
+  ],
+  "trecho": {
+    "inicio": "Não pega estoque, pega fluxo, todos os títulos que hoje são isentos",
+    "fim": "todos os títulos isentos, uma alíquota de IOF que corresponde a 5% de imposto de renda",
+    "gancho": "",
+    "aspa_manchete": "não pega estoque, pega fluxo",
+    "contexto": [
+      {"cor": "amarelo", "desde": "Não pega estoque, pega fluxo", "texto": "Ministro da Fazenda na coletiva do pacote fiscal, 07/12/2026"},
+      {"cor": "vermelho", "desde": "isso passa a valer para o ano que vem", "texto": "LCI e LCA hoje não pagam imposto de renda (pessoa física)"}
+    ],
+    "cta": true,
+    "texto": "Não pega estoque, pega fluxo. Todos os títulos que hoje são isentos, a alíquota de IOF, que é o que vai ser feito via decreto, ela corresponderá a 5% de imposto de renda, tá? Isso passa a valer pro ano que vem. Nós estamos tratando disso com o presidente nesse momento, com o ministro Trabuco, mas para que a gente trate desse tema, como já foi tentado em 2025, que a gente comece o ano de 2027 com esse decreto estabelecido. Então, não pega estoque, pega fluxo, todos os títulos isentos, uma alíquota de IOF que corresponde a 5% de imposto de renda."
+  },
+  "legenda": "O governo quer cobrar IOF de todo título que hoje é isento, e LCI e LCA estão nessa lista.\nQuem falou foi o ministro da Fazenda, Dario Durigan, na segunda, 07/12, na coletiva do pacote fiscal.\n\nA frase dele: “não pega estoque, pega fluxo”. Ou seja: o que você já tem aplicado fica como está. A cobrança vale pra aplicação nova, a partir do ano que vem.\n\nO tamanho, nas palavras dele: um IOF que corresponde a 5% de imposto de renda. Sai por decreto, e ele disse que ainda está tratando disso com o presidente.\n\nHoje LCI, LCA, CRI, CRA e debênture incentivada não pagam imposto de renda pra pessoa física, e muita gente deixa a reserva lá por causa disso. Com a cobrança, vale refazer a comparação com o CDB e com o Tesouro Selic antes de renovar.\n\nVocê tem LCI ou LCA vencendo em 2027?\n\nConteúdo educativo, não é recomendação de investimento.\n\nVídeo: Ministério do Planejamento e Orçamento (07/12/2026). Fonte: coletiva do governo sobre o pacote fiscal (07/12/2026).\n\n#LCI #LCA #IOF #investimentos #rendafixa",
+  "fontes": [
+    {"titulo": "Ministério do Planejamento e Orçamento (YouTube, 07/12/2026): \"Coletiva de Imprensa 7/12 - Equilíbrio das contas, crescimento econômico e incentivo ao investimento\" (2:31:52; decreto do IOF apresentado aos 1:13:17; resposta com os 5% aos 1:29:57; fala do corte de 2:16:55 a 2:17:38)", "url": "https://www.youtube.com/watch?v=Pcmm-jnAAMA"},
+    {"titulo": "Agência Brasil (07/12/2026, 17h49): Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA (decreto para novas aplicações; alíquota ainda não anunciada, equivalente a 5% do Imposto de Renda)", "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca"}
+  ]
+}
