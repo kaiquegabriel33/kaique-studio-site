@@ -101,5 +101,24 @@
     "texto": "Segue pra ver o próximo corte."
   },
   "nota_lote": "AGENDADO no Metricool pela rotina Reels de teste de 09/12 (11h20, atrasada); horários e ids no documento da Central; não poste à mão.",
-  "postado_em": "2026-12-09T14:20:00-03:00"
+  "agendado_metricool": {
+    "id": 461139853,
+    "uuid": "-2514950640110975665",
+    "para": "2026-12-09T14:20:00-03:00",
+    "tipo": "TRIAL_REEL"
+  },
+  "agendado_tiktok": {
+    "id": 461140255,
+    "uuid": "4958121369824479399",
+    "para": "2026-12-09T14:50:00-03:00"
+  },
+  "agendado_youtube": {
+    "id": 461140359,
+    "uuid": "-9068215470743009069",
+    "para": "2026-12-09T15:20:00-03:00",
+    "tipo": "corte",
+    "duracao_s": 69
+  },
+  "midia_no_metricool": true,
+  "midia_no_metricool_em": "2026-12-09T13:52:00-03:00"
 }

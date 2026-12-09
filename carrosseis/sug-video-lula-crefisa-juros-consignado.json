@@ -95,5 +95,26 @@
   "teste_cta": {
     "braco": "atual",
     "texto": "Segue pra ver o próximo corte."
-  }
+  },
+  "agendado_metricool": {
+    "id": 461150836,
+    "uuid": "-8804125676829523530",
+    "para": "2026-12-10T09:00:00-03:00",
+    "tipo": "TRIAL_REEL"
+  },
+  "agendado_tiktok": {
+    "id": 461151113,
+    "uuid": "-3669678230599808100",
+    "para": "2026-12-10T09:30:00-03:00"
+  },
+  "agendado_youtube": {
+    "id": 461151249,
+    "uuid": "-7597658596050122920",
+    "para": "2026-12-10T11:00:00-03:00",
+    "tipo": "corte",
+    "duracao_s": 26
+  },
+  "nota_lote": "AGENDADO no Metricool pela rotina Reels de teste de 09/12 (11h20, atrasada); horários e ids no documento da Central; não poste à mão.",
+  "midia_no_metricool": true,
+  "midia_no_metricool_em": "2026-12-09T13:52:00-03:00"
 }
