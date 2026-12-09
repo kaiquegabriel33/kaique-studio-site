@@ -1,0 +1,99 @@
+{
+  "id": "sug-video-lula-crefisa-juros-consignado",
+  "carrossel_id": "sug-video-lula-crefisa-juros-consignado",
+  "titulo": "Lula sobre os juros da Crefisa no consignado: \"Cobrava 23%, cara. Isso dá 900% por ano\" (vídeo)",
+  "formato": "video",
+  "formato_corte": "tela_cheia_escura",
+  "ab_visual": "topo-escura-x-branca",
+  "ab_formato": "puro-x-comentario",
+  "ab_legenda": "aspa",
+  "teste_reel": true,
+  "reserva": false,
+  "sempre_verde": false,
+  "noticia_grande": false,
+  "forca": "alta",
+  "prioridade": 1,
+  "cta": true,
+  "versao": 1,
+  "politico": "Lula (presidente)",
+  "assunto": "juros do empréstimo",
+  "fato_em": "2026-12-06T12:00:00-03:00",
+  "vence_em": "2026-12-13T23:59:00-03:00",
+  "criado": "2026-12-09T13:25:00-03:00",
+  "video_url": "https://www.youtube.com/watch?v=gku-EHNdP2U&t=4576s",
+  "busca_video": "https://www.youtube.com/watch?v=gku-EHNdP2U",
+  "video_partes": [],
+  "status": "pronto",
+  "sugerido_por": "rotina Reels de teste 09/12 (11h20, atrasada)",
+  "sem_ok_dele": "Reel de teste, corte puro: montado sem aprovação pela regra de 05/11",
+  "filtro_6_fortes": "1) o presidente, com a própria voz; 2) número e bolso: juro de empréstimo, 23% e 900% ao ano na conta dele; 3) manda no grupo quem é palmeirense, quem não é e quem já pegou empréstimo caro",
+  "diferenciacao": "a fala real dele, que pouca gente cortou, e na legenda a conta de juro sobre juro que ele não fez, dita como conta nossa",
+  "opiniao_sugerida": "Nenhuma opinião nossa. A comparação com o teto do consignado do INSS e com o empréstimo pessoal é contexto, não fala dele.",
+  "contas_nossas": "Conta nossa, dita como tal na legenda: 23% ao mês com juro sobre juro dá 1,23 elevado a 12 = 11,99, ou perto de 1.100% ao ano. Os 23% e os 900% são dele (canal do Lula, 06/12/2026, 1:16:22 a 1:16:43); ele não disse a fonte nem o período. Não conferi a taxa que a Crefisa cobrou.",
+  "motivo": "Fonte 3 (fala forte da semana, não cortada): terceiro trecho da live de domingo, depois da gasolina (08/12) e das bets (09/12). Passa no filtro: presidente, juro de empréstimo com número, e a provocação com o Palmeiras faz a pessoa mandar. Não vence até o fim da semana.",
+  "hashtags": "#juros #consignado #Lula #emprestimo #Palmeiras",
+  "trecho": {
+    "inicio": "Porque se você soubesse a taxa de juros",
+    "fim": "É muito, não é não?",
+    "gancho": "Cobrava 23%, cara. Isso dá 900% por ano.",
+    "aspa_manchete": "Cobrava 23%",
+    "janela": [
+      3,
+      31
+    ],
+    "contexto": [
+      {
+        "cor": "amarelo",
+        "desde": "Porque se você soubesse",
+        "texto": "Lula em live com o deputado André Janones, 06/12/2026"
+      },
+      {
+        "cor": "vermelho",
+        "desde": "Cobrava 23%",
+        "texto": "Números dele. O consignado do INSS tem teto de juros"
+      }
+    ],
+    "cta": true,
+    "texto": "Porque se você soubesse a taxa de juros que a Crefisa cobrava do crédito consignado, você ia deixar de ser palmeirense. Cobrava 23%, cara. Isso dá 900% por ano. É muito, não é não?"
+  },
+  "trecho_txt": "Canal do Lula (YouTube, 06/12/2026), fala de 1:16:22 a 1:16:43 (4582 s a 4603 s): Lula na live com o deputado André Janones.",
+  "legenda": "“Cobrava 23%, cara. Isso dá 900% por ano.”\nÉ o Lula falando do juro que a Crefisa cobrava no crédito consignado. Foi no domingo, 06/12, na live com o Janones, provocando o deputado, que é palmeirense.\n\nOs números são dele, e ele não disse de onde tirou. Se fossem 23% ao mês, com juro sobre juro a conta passa de 1.000% ao ano.\n\nPra comparar: o consignado do INSS tem teto de juros definido pelo governo. Taxa desse tamanho aparece no empréstimo pessoal sem desconto em folha, e o Banco Central publica a de cada banco.\n\nAntes de assinar um empréstimo, você olha a taxa ao ano?\n\nVídeo: canal do Lula no YouTube (06/12/2026). Fonte: live “Presidente Lula e Janones falam com o Exército” (06/12/2026).\n\n#juros #consignado #Lula #emprestimo #Palmeiras",
+  "fontes": [
+    {
+      "titulo": "Canal do Lula (YouTube, 06/12/2026): live com o deputado André Janones (fala de 1:16:22 a 1:16:43)",
+      "url": "https://www.youtube.com/watch?v=gku-EHNdP2U"
+    },
+    {
+      "titulo": "Banco Central: taxas de juros por instituição financeira (crédito pessoal consignado e não consignado)",
+      "url": "https://www.bcb.gov.br/estatisticas/txjuros"
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "papel": "vídeo",
+      "tema": "claro",
+      "elementos": [
+        {
+          "tipo": "texto",
+          "texto": "Lula sobre o juro da Crefisa no consignado: ==“Cobrava 23%, cara. Isso dá 900% por ano”==",
+          "tam": 50,
+          "corMarca": "#FFD700",
+          "corTextoMarca": "#111111"
+        },
+        {
+          "tipo": "video",
+          "x": 0,
+          "w": 1080,
+          "h": "resto",
+          "ajuste": "conter",
+          "raio": 0
+        }
+      ]
+    }
+  ],
+  "teste_cta": {
+    "braco": "atual",
+    "texto": "Segue pra ver o próximo corte."
+  }
+}
