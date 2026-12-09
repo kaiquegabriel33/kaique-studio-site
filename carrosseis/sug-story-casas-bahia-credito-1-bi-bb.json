@@ -1,0 +1,63 @@
+{
+  "id": "sug-story-casas-bahia-credito-1-bi-bb",
+  "carrossel_id": "sug-story-casas-bahia-credito-1-bi-bb",
+  "titulo": "Story: Casas Bahia pede à Justiça pra subir o crédito com o BB de R$ 250 milhões pra até R$ 1 bilhão",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "conteudo_do_dia",
+  "forca": "media",
+  "criado": "2026-12-08T09:25:00-03:00",
+  "fato_em": "2026-12-07T09:52:00-03:00",
+  "vence_em": "2026-12-09T23:59:00-03:00",
+  "legenda": "",
+  "comentario": "A Casas Bahia, em recuperação judicial, pediu à Justiça pra subir o crédito com o Banco do Brasil de R$ 250 milhões pra até R$ 1 bilhão. É quatro vezes mais. Ação que caiu muito não é ação barata.",
+  "repost_url": "https://investnews.com.br/negocios/casas-bahia-pede-autorizacao-para-financiamento-de-ate-r-1-bilhao-com-banco-do-brasil/",
+  "para_quem": "quem tem ou pensa em comprar ação de varejista em recuperação judicial porque \"já caiu demais\"",
+  "diferenciacao": "print real da InvestNews, foto real da recepção do escritório e a leitura de assessor no fim (ação que caiu muito não é ação barata)",
+  "opiniao_sugerida": "\"Ação que caiu muito não é ação barata\" é opinião sugerida pela rotina, não fala dele",
+  "contas_nossas": "\"Quatro vezes mais\" é conta nossa: R$ 1 bilhão dividido por R$ 250 milhões (os dois valores estão na matéria).",
+  "sugerido_por": "rotina Quente do dia 08/12 9h15",
+  "confira_na_previa": [
+    "Só li a matéria da InvestNews (07/12, 09h52). UOL, Valor e Folha deram a mesma manchete, mas não abri o texto deles.",
+    "O conselho aprovou a ampliação em 02/12 e a empresa pediu a autorização da Justiça de São Paulo; a Justiça ainda não decidiu.",
+    "Já foram usados R$ 100 milhões da linha; o limite vale até 30/04/2027.",
+    "A última frase é opinião sugerida, não fala sua."
+  ],
+  "fontes": [
+    {
+      "titulo": "InvestNews (07/12/2026, 09h52): Casas Bahia pede autorização para financiamento de até R$ 1 bilhão com Banco do Brasil. Financiamento DIP dentro da recuperação judicial; contrato de 08/10/2026 previa R$ 250 milhões; aditamento aprovado pelo conselho em 02/12 eleva para R$ 1 bilhão, até 30/04/2027; R$ 100 milhões já usados; falta a autorização da Justiça de São Paulo",
+      "url": "https://investnews.com.br/negocios/casas-bahia-pede-autorizacao-para-financiamento-de-ate-r-1-bilhao-com-banco-do-brasil/"
+    },
+    {
+      "titulo": "Foto de fundo: recepção do escritório, da biblioteca dele (projetos/fotos-kaique, escritorio-recepcao.jpg)",
+      "url": ""
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "fundo": {
+        "src": "midia/sug-story-casas-bahia-credito-1-bi-bb/fundo-escritorio-recepcao.jpg",
+        "clarear": 0.2
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "A Casas Bahia, em recuperação judicial, pediu à Justiça pra subir o crédito com o Banco do Brasil de [[vermelho:R$ 250 milhões pra até R$ 1 bilhão]]. É quatro vezes mais. Ação que caiu muito não é ação barata."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-casas-bahia-credito-1-bi-bb/print-investnews-com-br-casas-bahia-pede-autorizacao-par.png",
+          "h": 500,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ],
+  "versao": 1
+}
