@@ -1,0 +1,65 @@
+{
+  "id": "sug-story-senado-aprova-ajuste-emendas-10",
+  "carrossel_id": "sug-story-senado-aprova-ajuste-emendas-10",
+  "titulo": "Story: Senado aprova o ajuste fiscal por 66 a 8, e o corte nas emendas encolhe de R$ 17,2 bi para R$ 5,7 bi",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "conteudo_do_dia",
+  "forca": "alta",
+  "criado": "2026-12-10T14:05:00-03:00",
+  "fato_em": "2026-12-10T12:50:00-03:00",
+  "vence_em": "2026-12-11T23:59:00-03:00",
+  "legenda": "",
+  "comentario": "O Senado aprovou o ajuste fiscal por 66 a 8. Só que o corte nas emendas dos próprios parlamentares encolheu no caminho: de R$ 17,2 bilhões pra R$ 5,7 bilhões.",
+  "repost_url": "https://valor.globo.com/politica/noticia/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-em-primeiro-turno.ghtml",
+  "para_quem": "quem viu o pacote de R$ 100 bilhões e quer saber onde o corte encolheu",
+  "diferenciacao": "print real do Valor, foto real do plenário na votação e o número que a manchete não traz: o único corte que encolheu dois terços foi o do dinheiro dos próprios parlamentares",
+  "opiniao_sugerida": "Nenhuma frase de opinião: o story só põe lado a lado o placar e o corte das emendas antes e depois. O \"Só que\" e \"dos próprios parlamentares\" dão o tom; se ele não quiser esse tom, mude",
+  "sugerido_por": "rotina Quente do dia 10/12 13h15 (rodou 13:20)",
+  "confira_na_previa": [
+    "66 a 8 é o placar do 2º turno (1º turno: 68 a 7), Agência Senado e Valor, 10/12. O texto ainda vai à Câmara.",
+    "R$ 17,2 bilhões para R$ 5,7 bilhões é a economia com emendas antes e depois da negociação, segundo o Valor (10/12, 12h50). O corte que ficou, de 10% em todas as emendas, está na Agência Senado.",
+    "Sai às 18:00, meia hora antes do carrossel do pacote fiscal (18:30), que ainda pergunta \"Você acha que o Congresso aprova?\"."
+  ],
+  "fontes": [
+    {
+      "titulo": "Valor (10/12/2026, 12h50): Senado aprova PEC do ajuste fiscal. Aprovada em dois turnos, 66 a 8; economia com emendas parlamentares desidratada de R$ 17,2 bilhões para R$ 5,7 bilhões; 10% de todas as emendas cortados; limite de 1,8% de crescimento real da despesa mantido; texto vai à Câmara",
+      "url": "https://valor.globo.com/politica/noticia/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-em-primeiro-turno.ghtml"
+    },
+    {
+      "titulo": "Agência Senado (10/12/2026, 13h09): Senado aprova PEC do ajuste fiscal; texto vai à Câmara. PEC 26/2026: 68 a 7 no primeiro turno e 66 a 8 no segundo; emendas individuais, de bancada e de comissão reduzidas em 10%; economia de cerca de R$ 78 bilhões por ano, segundo o governo",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-texto-vai-a-camara"
+    },
+    {
+      "titulo": "Foto de fundo: plenário do Senado na votação (Carlos Moura/Agência Senado, foto da própria matéria)",
+      "url": ""
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "fundo": {
+        "src": "midia/sug-story-senado-aprova-ajuste-emendas-10/senado-aprova-pec-do-ajuste-fiscal-texto-vai-a-c.jpg",
+        "clarear": 0.2
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "O Senado aprovou o ajuste fiscal por [[verde:66 a 8]]. Só que o corte nas emendas dos próprios parlamentares encolheu no caminho: de R$ 17,2 bilhões pra [[vermelho:R$ 5,7 bilhões]]."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-senado-aprova-ajuste-emendas-10/print-valor-senado-aprova-pec-do-ajuste-fisc.png",
+          "h": 412,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ],
+  "versao": 1
+}

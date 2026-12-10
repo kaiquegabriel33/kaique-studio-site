@@ -1,0 +1,62 @@
+{
+  "id": "sug-story-cbs-105-imposto-novo-2027",
+  "carrossel_id": "sug-story-cbs-105-imposto-novo-2027",
+  "titulo": "Story: imposto novo da reforma tributária começa em 2027 com 10,5%",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "educa",
+  "forca": "media",
+  "criado": "2026-12-10T14:05:00-03:00",
+  "fato_em": "2026-12-09T23:48:00-03:00",
+  "vence_em": "2026-12-12T23:59:00-03:00",
+  "legenda": "",
+  "comentario": "O imposto novo da reforma tributária já tem número pra 2027: 10,5%. Entra no lugar de dois impostos federais que hoje vêm escondidos no preço. Pra uma família, o relator calcula 7,1% na média.",
+  "repost_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027",
+  "para_quem": "quem ouve falar de reforma tributária e não sabe quanto vai pagar de imposto no que compra",
+  "diferenciacao": "print real da Agência Brasil e foto real de um jantar dele em restaurante: o imposto de que o story fala é o que vem dentro de uma conta dessas",
+  "opiniao_sugerida": "Nenhuma opinião nossa: o story só traduz a sigla (CBS) e traz os dois números da matéria. \"Vêm escondidos no preço\" é explicação nossa de como PIS e Cofins funcionam hoje",
+  "sugerido_por": "rotina Quente do dia 10/12 13h15 (rodou 13:20)",
+  "confira_na_previa": [
+    "10,5% é a alíquota de referência da CBS (o imposto federal novo sobre o consumo) só para 2027; em 2028 ela é recalculada. Aprovada no Senado em 09/12 em votação simbólica, vai à promulgação (Agência Brasil, 09/12, 23h48).",
+    "7,1% é a alíquota média numa cesta padrão de consumo das famílias, segundo o parecer do relator, senador Eduardo Braga. É conta dele, não medição.",
+    "Os \"dois impostos federais\" são PIS e Cofins; a CBS também troca parte do IPI, que ficou fora para caber. O imposto estadual e municipal novo (IBS) é outra conta e fica em 0,1% em 2027 e 2028.",
+    "Só li a Agência Brasil. A foto é sua, de um jantar em restaurante (biblioteca, restaurante-jantar.jpg), sem rosto em primeiro plano."
+  ],
+  "fontes": [
+    {
+      "titulo": "Agência Brasil (09/12/2026, 23h48): Reforma tributária: Senado aprova CBS de 10,5% para 2027. Alíquota de referência só para 2027, recalculada em 2028; substitui PIS, Cofins e parte do IPI; relator Eduardo Braga: \"10,5% é a alíquota máxima. A alíquota média é da ordem de 7,1%\"; TCU havia calculado 11,3%; vai à promulgação",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027"
+    },
+    {
+      "titulo": "Foto de fundo: jantar em restaurante, da biblioteca dele (projetos/fotos-kaique, restaurante-jantar.jpg)",
+      "url": ""
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "fundo": {
+        "src": "midia/sug-story-cbs-105-imposto-novo-2027/fundo-restaurante-jantar.jpg",
+        "clarear": 0.2
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "O imposto novo da reforma tributária já tem número pra 2027: [[vermelho:10,5%]]. Entra no lugar de dois impostos federais que hoje vêm escondidos no preço. Pra uma família, o relator calcula [[verde:7,1%]] na média."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-cbs-105-imposto-novo-2027/print-agencia-brasil-reforma-tributaria-senado-aprova.png",
+          "h": 471,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ],
+  "versao": 1
+}
