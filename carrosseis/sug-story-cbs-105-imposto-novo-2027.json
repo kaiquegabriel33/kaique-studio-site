@@ -6,7 +6,7 @@
   "formato": "story",
   "papel_story": "educa",
   "forca": "media",
-  "criado": "2026-12-10T14:05:00-03:00",
+  "criado": "2026-12-10T13:25:00-03:00",
   "fato_em": "2026-12-09T23:48:00-03:00",
   "vence_em": "2026-12-12T23:59:00-03:00",
   "legenda": "",
@@ -58,5 +58,8 @@
       ]
     }
   ],
-  "versao": 1
+  "versao": 1,
+  "midia_no_metricool": true,
+  "agendado_metricool": {"id": 462681802, "uuid": "1897142677074954404", "para": "2026-12-11T10:00:00-03:00", "tipo": "STORY", "em": "2026-12-10T13:28:00-03:00"},
+  "nota_lote": "AGENDADO no Metricool para 11/12 10:00 (story, sai sozinho): não poste à mão. Agendado pela rotina Quente do dia sem passar por Aprovar (story sai sem o ok desde 17/11)."
 }
