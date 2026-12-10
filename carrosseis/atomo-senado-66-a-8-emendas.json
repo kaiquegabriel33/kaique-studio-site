@@ -1,0 +1,62 @@
+{
+ "id": "atomo-senado-66-a-8-emendas",
+ "carrossel_id": "atomo-senado-66-a-8-emendas",
+ "titulo": "Senado aprova o ajuste por 66 a 8 e o corte das emendas encolhe de R$ 17,2 bi pra R$ 5,7 bi (corte + explicação, 28 s)",
+ "status": "publicado",
+ "formato": "video",
+ "formato_corte": "corte_comentario_ricco",
+ "ab_formato": "puro-x-comentario",
+ "ab_legenda": "fato",
+ "criado": "2026-12-10T14:36:46-03:00",
+ "atualizado": "2026-12-10T14:36:46-03:00",
+ "sugerido_por": "rotina Reels de teste 10/12 (14h20)",
+ "forca": "alta",
+ "prioridade": 1,
+ "assunto": "ajuste fiscal",
+ "politico": "presidente da sessão do Senado (leitura do placar)",
+ "fato_em": "2026-12-10T12:50:00-03:00",
+ "vence_em": "2026-12-12T23:59:00-03:00",
+ "video_url": "https://www.youtube.com/watch?v=usMugqbX3Uw&t=73s",
+ "trecho_txt": "UOL (YouTube, 10/12/2026), plenário do Senado, leitura do placar do 2º turno, de 1:13 a 1:19.",
+ "filtro_6_fortes": "1) quem preside a sessão do Senado proclamando o resultado, com a própria voz; 2) número: o corte das emendas caiu de 30% para 10% e a economia de R$ 17,2 bi para R$ 5,7 bi; 3) manda no grupo quem quer mostrar que o Congresso encolheu o corte do próprio dinheiro",
+ "diferenciacao": "vídeo real do placar lido no plenário, print real do Valor e foto real da votação (Agência Senado), com a conta que a manchete não faz: o limite do governo ficou inteiro e o corte das emendas perdeu dois terços",
+ "opiniao_sugerida": "O tom de 'cortaram o próprio corte' e a pergunta final ('o aperto foi igual pra todo mundo?') são nossos; ele não disse isso. Os números são do Valor, da Agência Senado e da Agência Brasil.",
+ "contas_nossas": "Dois terços: de R$ 17,2 bi para R$ 5,7 bi dá queda de 66,9% (conta nossa, dita na legenda). 30% é o corte do pacote de 07/12 (Agência Brasil); 10% é o que passou (Agência Senado).",
+ "slides": [
+  {
+   "papel": "vídeo",
+   "tema": "escuro",
+   "altura": 1920,
+   "elementos": [
+    {
+     "tipo": "texto",
+     "tam": 52,
+     "texto": "O corte nas emendas encolheu de R$ 17,2 bilhões pra R$ 5,7 bilhões."
+    }
+   ]
+  }
+ ],
+ "legenda": "O corte nas emendas encolheu de R$ 17,2 bilhões pra R$ 5,7 bilhões.\n\nO Senado aprovou a PEC do ajuste fiscal nesta quinta, 10/12: 68 a 7 no primeiro turno e 66 a 8 no segundo. O vídeo é o presidente da sessão lendo o placar.\n\nO pacote que o governo apresentou em 07/12 cortava 30% das emendas parlamentares. O texto que passou corta 10%, de todas elas: individuais, de bancada e de comissão.\n\nO que ficou igual: o limite pro gasto federal crescer no máximo 1,8% acima da inflação quando a dívida estiver subindo.\n\nA PEC ainda passa pela Câmara. Vale olhar se o corte das emendas muda de novo por lá.\n\nConteúdo educativo.\n\nVídeo: UOL (10/12/2026).\nFontes: Valor e Agência Senado (10/12/2026); Agência Brasil (07/12/2026). \"Dois terços\" é conta nossa: de R$ 17,2 bi pra R$ 5,7 bi.\n\n#ajustefiscal #emendas #Senado #orçamento #economia",
+ "fontes": [
+  {
+   "titulo": "UOL (YouTube, 10/12/2026): PEC do ajuste fiscal é aprovada no Senado; texto segue para a Câmara dos Deputados; veja votação (vídeo do corte, 1:13 a 1:19)",
+   "url": "https://www.youtube.com/watch?v=usMugqbX3Uw"
+  },
+  {
+   "titulo": "Valor (10/12/2026, 12h50): Senado aprova PEC do ajuste fiscal; economia com emendas de R$ 17,2 bilhões para R$ 5,7 bilhões; limite de 1,8% mantido",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-em-primeiro-turno.ghtml"
+  },
+  {
+   "titulo": "Agência Senado (10/12/2026, 13h09): Senado aprova PEC do ajuste fiscal; texto vai à Câmara (68 a 7 e 66 a 8; emendas reduzidas em 10%); foto do plenário: Carlos Moura/Agência Senado",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-texto-vai-a-camara"
+  },
+  {
+   "titulo": "Agência Brasil (07/12/2026): pacote fiscal previa 30% a menos de emenda parlamentar",
+   "url": ""
+  }
+ ],
+ "teste_reel": true,
+ "atomo": true,
+ "voz_clonada": true,
+ "duracao_s": 27.9
+}
