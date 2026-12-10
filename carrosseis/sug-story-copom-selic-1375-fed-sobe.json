@@ -1,0 +1,62 @@
+{
+  "id": "sug-story-copom-selic-1375-fed-sobe",
+  "carrossel_id": "sug-story-copom-selic-1375-fed-sobe",
+  "titulo": "Story: Copom segura a Selic em 13,75% pela segunda vez, no dia em que os EUA subiram o juro",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "conteudo_do_dia",
+  "forca": "alta",
+  "criado": "2026-12-10T12:05:00-03:00",
+  "fato_em": "2026-12-09T21:57:00-03:00",
+  "vence_em": "2026-12-11T23:59:00-03:00",
+  "legenda": "",
+  "comentario": "O Copom segurou a Selic em 13,75% pela segunda vez seguida. No mesmo dia, os Estados Unidos subiram o juro, e isso pressiona o dólar aqui. Corte de juro no Brasil ficou mais longe.",
+  "repost_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida",
+  "para_quem": "quem tem financiamento ou dívida pra fazer e esperava o juro voltar a cair",
+  "diferenciacao": "print real da Agência Brasil e a leitura de assessor que junta as duas decisões do mesmo dia (Copom parado, juro americano subindo) numa consequência só",
+  "opiniao_sugerida": "\"Corte de juro no Brasil ficou mais longe\" é leitura sugerida pela rotina, não fala dele; o Copom não deu pista sobre os próximos passos",
+  "sugerido_por": "rotina Quente do dia 10/12 9h15 (rodou 11:57)",
+  "confira_na_previa": [
+    "A decisão foi unânime e é a segunda manutenção seguida (Agência Brasil, 09/12, 21h57).",
+    "O banco central dos Estados Unidos subiu o juro em 0,25 ponto na mesma quarta; a matéria diz que juro mais alto lá pressiona o dólar em país emergente.",
+    "\"Ficou mais longe\" é opinião sugerida: o comunicado não fala em data de corte.",
+    "A foto de fundo é de banco de imagens com licença livre (mesa com papéis à noite), do catálogo."
+  ],
+  "fontes": [
+    {
+      "titulo": "Agência Brasil (09/12/2026, 21h57): Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida. Decisão unânime; comunicado fala em \"serenidade e cautela\" e não dá pistas; Fed elevou os juros em 0,25 ponto percentual na quarta; juros mais altos em economias avançadas pressionam o dólar em emergentes",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida"
+    },
+    {
+      "titulo": "Foto de fundo: mesa com papéis à noite, banco de imagens com licença livre (projetos/fotos-kaique/banco, mesa-noite-papeis.jpg)",
+      "url": ""
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "fundo": {
+        "src": "midia/sug-story-copom-selic-1375-fed-sobe/fundo-mesa-noite-papeis.jpg",
+        "clarear": 0.2
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "O Copom segurou a Selic em [[vermelho:13,75%]] pela segunda vez seguida. No mesmo dia, os Estados Unidos subiram o juro, e isso pressiona o dólar aqui. Corte de juro no Brasil [[vermelho:ficou mais longe]]."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-copom-selic-1375-fed-sobe/print-agencia-brasil-copom-mantem-juros-basicos-em-13.png",
+          "h": 511,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ],
+  "versao": 1
+}

@@ -1,0 +1,61 @@
+{
+  "id": "sug-story-gasolina-imposto-zero-ate-31-dez",
+  "carrossel_id": "sug-story-gasolina-imposto-zero-ate-31-dez",
+  "titulo": "Story: imposto federal zerado da gasolina vai até 31 de dezembro e custa R$ 1,8 bilhão",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "educa",
+  "forca": "alta",
+  "criado": "2026-12-10T12:05:00-03:00",
+  "fato_em": "2026-12-10T08:14:00-03:00",
+  "vence_em": "2026-12-12T23:59:00-03:00",
+  "legenda": "",
+  "comentario": "O governo esticou até 31 de dezembro o imposto federal zerado da gasolina. Na bomba nada muda, porque o desconto já valia. Segurar o preço até o fim do ano custa R$ 1,8 bilhão.",
+  "repost_url": "https://www.cnnbrasil.com.br/economia/governo-prorroga-desoneracao-da-gasolina-e-etanol-ate-31-de-dezembro/",
+  "para_quem": "quem enche o tanque toda semana e viu a manchete achando que a gasolina ia baixar",
+  "diferenciacao": "print real da CNN, a foto da própria matéria e a conta que a manchete não faz: o preço na bomba não cai, só deixa de subir, e isso tem preço",
+  "opiniao_sugerida": "Nenhuma opinião nossa: o story só diz o que o decreto faz e quanto custa, segundo a Fazenda",
+  "sugerido_por": "rotina Quente do dia 10/12 9h15 (rodou 11:57)",
+  "confira_na_previa": [
+    "R$ 1,8 bilhão é o impacto de R$ 1,844 bilhão que a Fazenda estimou para a prorrogação até 31/12, somando gasolina e etanol (CNN). A subvenção do etanol, de R$ 596,51 milhões, é outra conta e ficou fora.",
+    "\"Na bomba nada muda\" porque as alíquotas já estavam zeradas; o decreto só prorroga.",
+    "Só li a CNN Brasil (10/12, 08h14). Folha, Valor, Estadão e UOL deram a mesma manchete; não abri o decreto."
+  ],
+  "fontes": [
+    {
+      "titulo": "CNN Brasil (10/12/2026, 08h14): Governo prorroga desoneração da gasolina e etanol até 31 de dezembro. Decreto de 09/12 mantém zerados PIS/Pasep, Cofins e Cide da gasolina (R$ 0,89 por litro de gasolina A); impacto estimado de R$ 1,844 bilhão, compensado com receitas extraordinárias de petróleo, segundo a Fazenda",
+      "url": "https://www.cnnbrasil.com.br/economia/governo-prorroga-desoneracao-da-gasolina-e-etanol-ate-31-de-dezembro/"
+    },
+    {
+      "titulo": "Foto de fundo: reprodução CNN Brasil (foto da própria matéria, Reuters/Adriano Machado)",
+      "url": ""
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "fundo": {
+        "src": "midia/sug-story-gasolina-imposto-zero-ate-31-dez/governo-prorroga-desoneracao-da-gasolina-e-etano.jpg",
+        "clarear": 0.2
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "O governo esticou até [[verde:31 de dezembro]] o imposto federal zerado da gasolina. Na bomba nada muda, porque o desconto já valia. Segurar o preço até o fim do ano custa [[vermelho:R$ 1,8 bilhão]]."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-gasolina-imposto-zero-ate-31-dez/print-cnn-brasil-governo-prorroga-desoneracao-da.png",
+          "h": 620,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ],
+  "versao": 1
+}
