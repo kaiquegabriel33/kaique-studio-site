@@ -1,0 +1,62 @@
+{
+  "id": "sug-video-renan-filho-tributar-lci-lca",
+  "titulo": "Renan Filho explica o imposto na LCI e na LCA: título do Tesouro “tem menos demanda” (vídeo)",
+  "status": "pronto",
+  "formato": "video",
+  "criado": "2026-12-10T18:40:00-03:00",
+  "atualizado": "2026-12-10T18:40:00-03:00",
+  "video_url": "https://www12.senado.leg.br/multimidia/evento/161116",
+  "trecho_txt": "Vídeo oficial da TV Senado (plenário, 10/12/2026), baixado com crédito: Renan Filho, senador (MDB-AL), relator do PL 6.155/2026. Corte de “o país vai agora, a fim de equilibrar o mercado” até “em detrimento do Tesouro Nacional” (3:01 a 3:57 da fala dele).",
+  "trecho": {
+    "inicio": "o país vai agora, a fim de equilibrar o mercado",
+    "fim": "em detrimento do Tesouro Nacional",
+    "manchete": "RELATOR: LCI E LCA VÃO PAGAR IMPOSTO PORQUE RENDEM MAIS QUE O TESOURO",
+    "aspa_manchete": "tributar LCI, LCA, CRI e CRA",
+    "gancho": "",
+    "contexto": [
+      {
+        "desde": "emitidos para 180 dias",
+        "texto": "5% na fonte, só em título novo (relatório, 10/12)",
+        "cor": "amarelo"
+      }
+    ],
+    "texto": "O país vai agora, a fim de equilibrar o mercado, tributar LCI, LCA, CRI e CRA, como maneira de garantir aos títulos da dívida pública competitividade. Porque, senão, quando o Tesouro Nacional emite um título, ele tem menos demanda, porque um outro título tem uma rentabilidade maior. Eu estava olhando ali, esses títulos hoje, emitidos para 180 dias, rendem 90% do CDI, enquanto um título do Tesouro rende 77,5% do CDI. Ora, quem é detentor do recurso vai aplicar, obviamente, nesse, em detrimento do Tesouro Nacional."
+  },
+  "formato_corte": "tela_cheia_metropoles",
+  "slides": [
+    {
+      "papel": "vídeo",
+      "tema": "escuro",
+      "altura": 1920,
+      "elementos": [
+        {
+          "tipo": "texto",
+          "tam": 50,
+          "corMarca": "#FFD700",
+          "corTextoMarca": "#111111",
+          "texto": "Relator explica o imposto na LCI e na LCA: sem ele, o título do Tesouro ==“tem menos demanda”=="
+        },
+        {
+          "tipo": "video",
+          "h": "resto",
+          "ajuste": "conter",
+          "x": 0,
+          "w": 1080,
+          "raio": 0
+        }
+      ]
+    }
+  ],
+  "legenda": "Sua LCI vai pagar 5% de imposto, e o relator contou o motivo no plenário do Senado.\n\nO Renan Filho (MDB-AL), relator do projeto, disse na quinta, 10/12, que LCI, LCA, CRI e CRA rendem mais que o título do Tesouro. O investidor vai neles, e o governo tem dificuldade pra rolar a dívida.\n\nA conta que ele fez: um título desses de 180 dias paga 90% do CDI (a taxa que serve de régua pra renda fixa), limpo. O do Tesouro fica em 77,5%. Pela nossa conta, é o CDI menos os 22,5% de IR de quem resgata em até 180 dias.\n\nRepara no motivo. Ninguém ali falou que LCI é coisa de rico. O imposto entra pra ela parar de ganhar do Tesouro.\n\nO que foi votado: 5% na fonte, só nas emissões novas. O que você já tem continua isento, segundo o relatório dele. O Senado aprovou por 47 a 25 e mexeu no texto, então ele volta pra Câmara.\n\nVídeo: TV Senado. Fontes: TV Senado e Rádio CBN (10/12/2026).\n\n#lci #lca #rendafixa #imposto #ajustefiscal",
+  "hashtags": "#lci #lca #rendafixa #imposto #ajustefiscal",
+  "fontes": [
+    {
+      "titulo": "TV Senado / Senado Multimídia: continuação da 170ª Sessão Deliberativa Ordinária (10/12/2026), fala do relator Renan Filho (MDB-AL) sobre o PL 6.155/2026; notas taquigráficas",
+      "url": "https://www12.senado.leg.br/multimidia/evento/161116"
+    },
+    {
+      "titulo": "Rádio CBN (YouTube, 10/12/2026): \"Senado aprova projeto que taxa big techs e aumenta imposto sobre bancos; saiba o que muda\" (47 a 25; texto volta à Câmara)",
+      "url": "https://www.youtube.com/watch?v=RQ2Bc98_BPA"
+    }
+  ]
+}
