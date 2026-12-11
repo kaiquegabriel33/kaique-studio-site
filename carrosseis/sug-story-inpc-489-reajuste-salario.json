@@ -1,0 +1,53 @@
+{
+  "id": "sug-story-inpc-489-reajuste-salario",
+  "carrossel_id": "sug-story-inpc-489-reajuste-salario",
+  "titulo": "Story: índice que corrige salário bateu 4,89%; reajuste abaixo disso é perda",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "educa",
+  "forca": "media",
+  "criado": "2026-12-11T14:22:00-03:00",
+  "fato_em": "2026-12-11T11:33:00-03:00",
+  "vence_em": "2026-12-14T23:59:00-03:00",
+  "legenda": "",
+  "comentario": "O índice que corrige salário bateu 4,89% em 12 meses. Reajuste abaixo disso é perda: o holerite sobe, o mercado sobe mais. Só em novembro, a comida subiu 1,73%.",
+  "repost_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inpc-inflacao-que-corrige-salarios-acumula-489-em-12-meses",
+  "para_quem": "CLT que teve ou vai ter reajuste e quer saber se foi aumento de verdade",
+  "diferenciacao": "print real da Agência Brasil e a régua prática que a matéria não dá: comparar o seu reajuste com os 4,89%",
+  "opiniao_sugerida": "\"Reajuste abaixo disso é perda\" é conta, não opinião: reajuste menor que a inflação do período compra menos",
+  "sugerido_por": "rotina Sugestões da manhã 11/12 (rodou 14:03)",
+  "confira_na_previa": [
+    "INPC 0,41% em novembro e 4,89% em 12 meses; produtos alimentícios +1,73% no mês (IBGE, pela Agência Brasil).",
+    "A régua vale para reajuste com data-base agora; categoria com data-base em outro mês usa o acumulado daquele mês.",
+    "Fundo liso: a matéria não tem foto própria e nenhuma foto da biblioteca combina. Só li a Agência Brasil; não abri a página do IBGE."
+  ],
+  "fontes": [
+    {
+      "titulo": "Agência Brasil (11/12/2026, 11h33): INPC: inflação que corrige salários acumula 4,89% em 12 meses. IBGE: 0,41% em novembro; 4,49% em 12 meses até outubro; alimentícios 1,73% no mês; o índice é parâmetro do salário mínimo e de negociações salariais",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inpc-inflacao-que-corrige-salarios-acumula-489-em-12-meses"
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "O índice que corrige salário bateu [[vermelho:4,89%]] em 12 meses. Reajuste abaixo disso é perda: o holerite sobe, o mercado sobe mais. Só em novembro, a comida subiu 1,73%."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-inpc-489-reajuste-salario/print-agencia-brasil-inpc-inflacao-que-corrige-salari.png",
+          "h": 471,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ],
+  "versao": 1
+}

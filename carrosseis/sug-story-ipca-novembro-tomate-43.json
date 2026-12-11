@@ -1,0 +1,53 @@
+{
+  "id": "sug-story-ipca-novembro-tomate-43",
+  "carrossel_id": "sug-story-ipca-novembro-tomate-43",
+  "titulo": "Story: inflação de novembro foi 0,36% e o tomate subiu 43% no mês",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "conteudo",
+  "forca": "alta",
+  "criado": "2026-12-11T14:20:00-03:00",
+  "fato_em": "2026-12-11T10:09:00-03:00",
+  "vence_em": "2026-12-13T23:59:00-03:00",
+  "legenda": "",
+  "comentario": "A inflação de novembro foi 0,36%, e o tomate sozinho subiu 43% no mês. No ano, 172%. Pra inflação de 2026 caber no limite de 4,5%, dezembro teria que dar 0,03%.",
+  "repost_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos",
+  "para_quem": "quem foi ao mercado em novembro e sentiu o preço do tomate e da carne",
+  "diferenciacao": "print real da Agência Brasil e a conta que a manchete não destaca: dezembro precisaria dar 0,03% para o ano caber no limite, dito pelo próprio IBGE",
+  "opiniao_sugerida": "Nenhuma opinião nossa: o story só mostra os números do IBGE",
+  "sugerido_por": "rotina Sugestões da manhã 11/12 (rodou 14:03)",
+  "confira_na_previa": [
+    "Tomate +43,36% em novembro e +172,04% no ano; IPCA de novembro 0,36% e 4,82% em 12 meses (IBGE, pela Agência Brasil).",
+    "\"Dezembro teria que dar 0,03%\" é fala do gerente da pesquisa, Fernando Gonçalves, para o ano fechar dentro do teto de 4,5%.",
+    "Fundo liso: a matéria não tem foto própria e nenhuma foto da biblioteca combina com mercado/comida. Só li a Agência Brasil; não abri a página do IBGE."
+  ],
+  "fontes": [
+    {
+      "titulo": "Agência Brasil (11/12/2026, 10h09): Inflação oficial fica em 0,36% em novembro, puxada por alimentos. IBGE: IPCA 4,82% em 12 meses; alimentação e bebidas 1,70%; tomate 43,36% no mês e 172,04% no ano; carnes 3,54%; meta de 3% com teto de 4,5%; para fechar 2026 no teto da meta, dezembro teria de ficar em no máximo 0,03%",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos"
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "A inflação de novembro foi 0,36%, e o tomate sozinho subiu [[vermelho:43% no mês]]. No ano, 172%. Pra inflação de 2026 caber no limite de 4,5%, dezembro teria que dar [[vermelho:0,03%]]."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-ipca-novembro-tomate-43/print-agencia-brasil-inflacao-oficial-fica-em-0-36-em.png",
+          "h": 471,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ],
+  "versao": 1
+}
