@@ -1,0 +1,68 @@
+{
+  "id": "sug-story-salario-minimo-1743",
+  "carrossel_id": "sug-story-salario-minimo-1743",
+  "titulo": "Story: salário mínimo de 2027 fecha em R$ 1.743 pela conta, R$ 122 a mais",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "educa",
+  "forca": "alta",
+  "criado": "2026-12-14T16:05:00-03:00",
+  "fato_em": "2026-12-14T10:00:00-03:00",
+  "vence_em": "2026-12-15T23:59:00-03:00",
+  "legenda": "",
+  "comentario": "O salário mínimo de 2027 ainda não tem decreto, mas a conta já fechou: inflação de 4,89% mais 2,5% de ganho real. Dá R$ 1.743, R$ 122 a mais por mês.",
+  "repost_url": "https://www.contabeis.com.br/noticias/81757/salario-minimo-2027-sera-de-r-1-743/",
+  "para_quem": "quem ganha o mínimo, aposentado e quem recebe BPC ou seguro-desemprego",
+  "diferenciacao": "print real da matéria e a conta aberta (4,89% + 2,5%), com o aviso de que ainda falta o decreto, que a manchete não dá",
+  "sugerido_por": "rotina Quente do dia 14/12 (rodou 15:27)",
+  "confira_na_previa": [
+    "R$ 1.621 hoje, R$ 1.743 em 2027, INPC de 4,89% e PIB de 2,5%: Portal Contábeis e SBT News/Exame de 14/12. A conta fecha: 1.621 x 1,0489 x 1,025 = 1.742,77.",
+    "O Contábeis diz que o ministério confirmou; o SBT News diz que ainda falta oficializar. Fiquei com o mais cauteloso: falta o decreto.",
+    "A foto de fundo é de banco de imagem (mesa com flor), não é sua."
+  ],
+  "fontes": [
+    {
+      "titulo": "Portal Contábeis (14/12/2026, 10h): Salário mínimo 2027 terá aumento de 7,5% e chega a R$ 1.743 após divulgação do INPC. De R$ 1.621 para R$ 1.743 (R$ 122 a mais); INPC de 4,89% até novembro e ganho real de 2,5% (PIB de 2025, no teto da regra); vale a partir de 01/01/2027",
+      "url": "https://www.contabeis.com.br/noticias/81757/salario-minimo-2027-sera-de-r-1-743/"
+    },
+    {
+      "titulo": "SBT News, com Exame (14/12/2026, 15h56): Salário mínimo: como ficam BPC, seguro-desemprego e pensão do INSS. Mesmo valor e mesma conta; o valor ainda precisa ser oficializado pelo governo federal",
+      "url": "https://sbtnews.sbt.com.br/noticia/economia/salario-minimo-como-ficam-bpc-seguro-desemprego-e-pensao-do-inss"
+    },
+    {
+      "titulo": "Agência Brasil (11/12/2026): INPC acumula 4,89% em 12 meses; mínimo atual de R$ 1.621",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inpc-inflacao-que-corrige-salarios-acumula-489-em-12-meses"
+    },
+    {
+      "titulo": "Foto de fundo: mesa com flor na janela, banco de imagem com licença livre (projetos/fotos-kaique/banco/mesa-janela-flor.jpg)",
+      "url": ""
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "fundo": {
+        "src": "midia/sug-story-salario-minimo-1743/fundo-mesa-janela-flor.jpg",
+        "clarear": 0.2
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "O salário mínimo de 2027 ainda não tem decreto, mas a conta já fechou: inflação de 4,89% mais 2,5% de ganho real. Dá [[verde:R$ 1.743]], R$ 122 a mais por mês."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-salario-minimo-1743/print-www-contabeis-com-br-salario-minimo-2027-tera-aumento.png",
+          "h": 528,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ],
+  "versao": 1
+}
