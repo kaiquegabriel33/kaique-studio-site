@@ -52,5 +52,20 @@
  "opiniao_sugerida": "o conselho de perguntar no CRAS antes de assinar é sugestão nossa, não frase dele",
  "forca": "alta",
  "formato_corte": "corte_comentario_ricco",
- "ab_formato": "puro-x-comentario"
+ "ab_formato": "puro-x-comentario",
+ "agendado_metricool": {
+  "id": 468282667,
+  "uuid": "-8668689605273366852",
+  "para": "2026-12-15T09:40:00-03:00",
+  "tipo": "TRIAL_REEL",
+  "em": "2026-12-14T16:17:00-03:00"
+ },
+ "agendado_tiktok": {
+  "id": 468283210,
+  "uuid": "8293202821333730393",
+  "para": "2026-12-15T10:50:00-03:00",
+  "em": "2026-12-14T16:17:00-03:00"
+ },
+ "midia_no_metricool": true,
+ "midia_no_metricool_em": "2026-12-14T16:17:00-03:00"
 }

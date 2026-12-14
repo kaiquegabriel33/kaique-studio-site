@@ -52,5 +52,20 @@
  "opiniao_sugerida": "\"No meio dessa briga, o que muda pra você é o preço da sua hora\" é leitura sugerida, não frase dele",
  "forca": "alta",
  "formato_corte": "corte_comentario_ricco",
- "ab_formato": "puro-x-comentario"
+ "ab_formato": "puro-x-comentario",
+ "agendado_metricool": {
+  "id": 468282531,
+  "uuid": "6698614179953921788",
+  "para": "2026-12-15T09:00:00-03:00",
+  "tipo": "TRIAL_REEL",
+  "em": "2026-12-14T16:17:00-03:00"
+ },
+ "agendado_tiktok": {
+  "id": 468283043,
+  "uuid": "7575179700809450427",
+  "para": "2026-12-15T09:30:00-03:00",
+  "em": "2026-12-14T16:17:00-03:00"
+ },
+ "midia_no_metricool": true,
+ "midia_no_metricool_em": "2026-12-14T16:17:00-03:00"
 }
