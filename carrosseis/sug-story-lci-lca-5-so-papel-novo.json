@@ -7,25 +7,23 @@
   "papel_story": "educa",
   "forca": "alta",
   "criado": "2026-12-10T12:25:00-03:00",
-  "fato_em": "2026-12-11T20:00:00-03:00",
-  "vence_em": "2026-12-14T23:59:00-03:00",
+  "fato_em": "2026-12-09T23:00:00-03:00",
+  "vence_em": "2026-12-12T23:59:00-03:00",
   "legenda": "",
-  "comentario": "Tem LCI ou LCA? Não precisa sair correndo. O Congresso aprovou 5% de imposto de renda e falta a assinatura do Lula, mas só pega título emitido a partir de 2027. O que você já tem, ou comprar até 31/12, segue isento até vencer.",
+  "comentario": "Tem LCI ou LCA? Não precisa sair correndo. A Câmara aprovou 5% de imposto de renda e o Senado ainda vai votar, mas só pega título emitido a partir de 2027. O que você já tem, ou comprar até 31/12, segue isento até vencer.",
   "repost_url": "https://www.moneytimes.com.br/ir-de-5-em-lci-em-lca-valem-apenas-para-papeis-novos-entenda-as-regras-aprovadas-na-camara-rejk/",
   "para_quem": "quem tem dinheiro em LCI ou LCA e viu a manchete do fim da isenção",
   "diferenciacao": "print real do Money Times, foto real de uma reunião de trabalho dele (mesa com caderno e café) e o recado que ele daria pro cliente que liga assustado com a manchete",
   "opiniao_sugerida": "\"Não precisa sair correndo\" é leitura sugerida pela rotina a partir da regra de transição; não é fala dele",
   "sugerido_por": "rotina Sugestões da manhã 10/12",
   "confira_na_previa": [
-    "Texto atualizado em 13/12: o Congresso concluiu a votação em 11/12 e o projeto (PL 6.155/2026) foi à sanção. A versão que você aprovou dizia que o Senado ainda ia votar.",
-    "\"Comprar até 31/12\" = título emitido e integralizado (dinheiro já dentro) até essa data.",
-    "Trecho ainda pode ser vetado na sanção."
+    "A regra de transição fala em título emitido e integralizado até 31/12/2026 (o dinheiro tem que entrar no título até essa data, não só o pedido de compra). O story resume como \"comprar até 31/12\".",
+    "O Senado pode votar ainda hoje, quinta (10/12). Se mudar o texto ou a data, o story precisa ser revisto antes de sair. Se a sanção ficar pra janeiro, a cobrança tende a ir pra 2028 (Money Times).",
+    "Li o Money Times e o Seu Dinheiro (mesmo autor, 10/12). Não abri o texto do projeto na Câmara.",
+    "\"Não precisa sair correndo\" é sugestão nossa. Se você pensa diferente, mude.",
+    "A foto é de uma mesa de reunião com um caderno do J.P. Morgan, sem rosto. Se não quiser a marca aparecendo, troca na prévia."
   ],
   "fontes": [
-    {
-      "titulo": "Agência Brasil (12/12/2026, 10h): pacote aprovado no Congresso, PL 6.155/2026 encaminhado à sanção; 5% sobre rendimentos de títulos antes isentos; emitidos e integralizados até 31/12/2026 continuam isentos",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal"
-    },
     {
       "titulo": "Money Times (10/12/2026, 10h57): IR de 5% em LCI e LCA vale apenas para papéis novos. Câmara aprovou em 09/12 por 361 a 122; vale para títulos emitidos a partir de 1º/01/2027; emitidos e integralizados até 31/12/2026 seguem isentos até o vencimento, inclusive no mercado secundário; texto vai ao Senado",
       "url": "https://www.moneytimes.com.br/ir-de-5-em-lci-em-lca-valem-apenas-para-papeis-novos-entenda-as-regras-aprovadas-na-camara-rejk/"
@@ -53,7 +51,7 @@
       "elementos": [
         {
           "tipo": "caixa_story",
-          "texto": "Tem LCI ou LCA? Não precisa sair correndo. O Congresso aprovou [[vermelho:5% de imposto de renda]] e falta a assinatura do Lula, mas só pega título emitido a partir de 2027. O que você já tem, ou comprar até 31/12, [[verde:segue isento até vencer]]."
+          "texto": "Tem LCI ou LCA? Não precisa sair correndo. A Câmara aprovou [[vermelho:5% de imposto de renda]] e o Senado ainda vai votar, mas só pega título emitido a partir de 2027. O que você já tem, ou comprar até 31/12, [[verde:segue isento até vencer]]."
         },
         {
           "tipo": "imagem",
@@ -65,5 +63,5 @@
       ]
     }
   ],
-  "versao": 2
+  "versao": 1
 }
