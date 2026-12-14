@@ -1,0 +1,71 @@
+{
+  "id": "sug-video-lula-minimo-900-reais",
+  "titulo": "Lula: sem aumento acima da inflação, ==“o salário mínimo hoje seria R$ 900”==",
+  "status": "pronto",
+  "formato": "video",
+  "criado": "2026-12-14T18:35:00-03:00",
+  "atualizado": "2026-12-14T19:09",
+  "video_url": "https://www.youtube.com/watch?v=Ev3Tv73cB4k&t=2723s",
+  "trecho_txt": "Canal do Lula (YouTube, live de 12/12/2026), fala de 45:24 a 46:05.",
+  "trecho": {
+    "janela": [
+      16,
+      64
+    ],
+    "inicio": "Se eu não tivesse aumentando o salário",
+    "fim": "Esse pecado eu não cometerei",
+    "manchete": "LULA: SEM AUMENTO ACIMA DA INFLAÇÃO, O MÍNIMO “HOJE SERIA R$ 900”",
+    "aspa_manchete": "hoje seria R$ 900",
+    "gancho": false,
+    "metro_inteiro": true,
+    "texto": "Se eu não tivesse aumentando o salário de acordo com o crescimento do PIB, o salário mínimo hoje seria R$ 900. Ele tá em 1.600. Ainda é pouco. Mas veja, se eu não aumento o salário das pessoas que ganham menos, quando você tem gente no Poder Judiciário, no Congresso Nacional ganhando muito dinheiro, quando você tem juízes ganhando muito dinheiro, quando você tem uma classe média alta pública ganhando muito dinheiro, por que que você vai cortar exatamente no cara que ganha menos? Não vou. Não vou. Esse pecado eu não cometerei",
+    "contexto": [
+      {
+        "desde": "Ele tá em 1.600",
+        "texto": "Só com a inflação desde 2003: uns R$ 820 (conta nossa, INPC)",
+        "cor": "amarelo"
+      }
+    ]
+  },
+  "formato_corte": "tela_cheia_metropoles",
+  "slides": [
+    {
+      "papel": "vídeo",
+      "tema": "escuro",
+      "altura": 1920,
+      "elementos": [
+        {
+          "tipo": "texto",
+          "tam": 50,
+          "corMarca": "#FFD700",
+          "corTextoMarca": "#111111",
+          "texto": "Lula: sem aumento acima da inflação, ==“o salário mínimo hoje seria R$ 900”=="
+        },
+        {
+          "tipo": "video",
+          "h": "resto",
+          "ajuste": "conter",
+          "x": 0,
+          "w": 1080,
+          "raio": 0
+        }
+      ]
+    }
+  ],
+  "legenda": "Só com a inflação, o salário mínimo de 2003 valeria uns R$ 820 hoje. Ele está em R$ 1.621.\n\n\"O salário mínimo hoje seria R$ 900\", disse o Lula na live de 12/12, defendendo o aumento junto com o crescimento do PIB. Ele não disse de que ano partiu. Na nossa conta, os R$ 240 de abril de 2003, corrigidos pelo INPC até novembro de 2025, dão R$ 819. Fica abaixo dos R$ 900 dele, e bem longe do valor de hoje.\n\nDo outro lado está a conta da Previdência. O piso da aposentadoria e o BPC (o benefício de um salário pra idoso e pessoa com deficiência de baixa renda) sobem junto com o mínimo, e por isso tem economista que defende corrigir só pela inflação. Foi a essa proposta que ele respondeu.\n\nPara 2027, a conta da regra atual dá R$ 1.743, ainda sem decreto.\n\nVídeo: canal do Lula no YouTube (12/12/2026).\nFontes: IBGE (INPC, série 188 do Banco Central), com conta nossa, e Portal Contábeis (14/12/2026).\n\n#salariominimo #aposentadoria #lula #inflacao #economia",
+  "hashtags": "#salariominimo #aposentadoria #lula #inflacao #economia",
+  "fontes": [
+    {
+      "titulo": "Banco Central, SGS série 188 (INPC mensal, IBGE): acumulado de abril/2003 a novembro/2025 = 3,4135. R$ 240 x 3,4135 = R$ 819,24 (conta nossa)",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.188/dados?formato=json"
+    },
+    {
+      "titulo": "Dieese, nota técnica do salário mínimo (2023): R$ 200 em 2002, R$ 240 em 2003",
+      "url": "https://www.dieese.org.br/notatecnica/2023/notaTec281salarioMinimo.pdf"
+    },
+    {
+      "titulo": "Portal Contábeis (14/12/2026): de R$ 1.621 para R$ 1.743 em 2027",
+      "url": "https://www.contabeis.com.br/noticias/81757/salario-minimo-2027-sera-de-r-1-743/"
+    }
+  ]
+}
