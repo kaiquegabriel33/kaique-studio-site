@@ -1,0 +1,65 @@
+{
+  "id": "sug-story-ata-copom-esfriar",
+  "carrossel_id": "sug-story-ata-copom-esfriar",
+  "titulo": "Story: na ata, o Banco Central diz que a economia esfriar é “elemento essencial” pra inflação baixar",
+  "status": "pronto",
+  "formato": "story",
+  "criado": "2026-12-15T09:50:00-03:00",
+  "fato_em": "2026-12-15T08:00:00-03:00",
+  "vence_em": "2026-12-16T23:59:00-03:00",
+  "forca": "media",
+  "papel_story": "conteudo",
+  "para_quem": "quem tem parcela ou quer financiar e está esperando o juro cair",
+  "comentario": "O Banco Central escreveu na ata do Copom que a economia esfriar é “elemento essencial” pra inflação baixar. Ou seja, a loja vendendo menos faz parte do remédio, e a Selic segue em 13,75% sem data pra cair.",
+  "repost_url": "https://www.moneytimes.com.br/economia-esfria-mas-inflacao-nao-da-tregua-o-recado-do-copom-na-ata-jcav/",
+  "opiniao_sugerida": "\"A loja vendendo menos faz parte do remédio\" é leitura sugerida pela rotina; a ata fala em \"arrefecimento da demanda agregada\"",
+  "sugerido_por": "rotina Sugestões da manhã 15/12 (rodou 9:42)",
+  "diferenciacao": "a frase tirada da própria ata, traduzida pra loja da esquina, com foto sua no fundo",
+  "confira_na_previa": [
+    "\"Elemento essencial\" está no parágrafo 5 da ata, aberta hoje no site do Banco Central.",
+    "\"A loja vendendo menos faz parte do remédio\" é opinião sugerida. Se não for o que você pensa, mude.",
+    "O story do Focus (inflação em 5,2%) também fala da Selic e vence hoje. Melhor sair só um dos dois."
+  ],
+  "legenda": "",
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "semCabecalho": true,
+      "tema": "escuro",
+      "papel": "post",
+      "fundo": {
+        "src": "midia/sug-story-ata-copom-esfriar/fundo-praia-ceu-nuvens.jpg",
+        "clarear": 0.2
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "O Banco Central escreveu na ata do Copom que a economia esfriar é [[vermelho:“elemento essencial”]] pra inflação baixar. Ou seja, a loja vendendo menos faz parte do remédio, e a Selic segue em 13,75% sem data pra cair."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-ata-copom-esfriar/print-money-times-economia-esfria-mas-inflacao-nao.png",
+          "h": 378,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Banco Central, ata da 283ª reunião do Copom (8 e 9/12/2026, publicada em 15/12/2026): § 5, \"o arrefecimento da demanda agregada é um elemento essencial do processo de reequilíbrio entre oferta e demanda da economia e convergência da inflação à meta\"; § 9, restrição \"maior e por mais tempo\"; § 17, Selic mantida em 13,75%",
+      "url": "https://www.bcb.gov.br/content/copom/atascopom/Copom283-not20261209283.pdf"
+    },
+    {
+      "titulo": "Money Times (15/12/2026, 8h21): o Banco Central não indicou quando pode retomar os cortes da Selic",
+      "url": "https://www.moneytimes.com.br/economia-esfria-mas-inflacao-nao-da-tregua-o-recado-do-copom-na-ata-jcav/"
+    },
+    {
+      "titulo": "Foto de fundo: praia com nuvens, da biblioteca dele (projetos/fotos-kaique, praia-ceu-nuvens.jpg)",
+      "url": ""
+    }
+  ],
+  "versao": 1
+}

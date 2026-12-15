@@ -1,0 +1,66 @@
+{
+  "id": "sug-story-fim-do-mes-no-vermelho",
+  "carrossel_id": "sug-story-fim-do-mes-no-vermelho",
+  "titulo": "Story: 55% fecham o mês no zero ou no vermelho, e 56% não têm reserva",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "educa",
+  "forca": "alta",
+  "criado": "2026-12-15T10:25:00-03:00",
+  "fato_em": "2026-12-15T03:00:00-03:00",
+  "vence_em": "2026-12-16T23:59:00-03:00",
+  "legenda": "",
+  "comentario": "55% fecham o mês no zero ou no vermelho, e 56% não têm reserva nenhuma. Aí um pneu furado já vira parcela no cartão. Antes de pensar em onde investir, junta o dinheiro do pneu.",
+  "repost_url": "https://g1.globo.com/economia/noticia/2026/12/15/mais-da-metade-dos-brasileiros-fecha-o-mes-sem-dinheiro-ou-no-vermelho-diz-pesquisa.ghtml",
+  "para_quem": "quem chega no fim do mês sem sobra e acha que é só com ele",
+  "diferenciacao": "o exemplo do pneu e a opinião de quem trabalha com investimento dizendo que investir vem depois",
+  "motivo": "Manchete do g1 hoje, entre as primeiras de Economia no Google Notícias. Ideia: a primeira meta é o imprevisto pequeno, não o investimento. Por que mandariam: pra quem vive pedindo dica de investimento sem ter reserva.",
+  "opiniao_sugerida": "\"Antes de pensar em onde investir, junta o dinheiro do pneu\" é opinião sugerida pela rotina; ele não disse",
+  "sugerido_por": "rotina Quente do dia 15/12 (9h15, rodou 10:08)",
+  "confira_na_previa": [
+    "A pesquisa é da MindMiners, com 1.600 pessoas das classes A, B e C, pela internet, de 30/09 a 28/10/2026; margem de 3,5 pontos. Não inclui as classes D e E.",
+    "\"No zero ou no vermelho\" resume a pergunta: não pagam tudo, ou pagam e não sobra nada. A matéria não separa os dois grupos.",
+    "A foto do bolso vazio é a da matéria do g1, não é sua."
+  ],
+  "fontes": [
+    {
+      "titulo": "g1 (15/12/2026): pesquisa MindMiners; 55% fecham o mês sem dinheiro sobrando ou no vermelho; 56% não têm reserva financeira; 1.600 entrevistas, classes A, B e C, de 30/09 a 28/10/2026, margem de 3,5 pontos",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/15/mais-da-metade-dos-brasileiros-fecha-o-mes-sem-dinheiro-ou-no-vermelho-diz-pesquisa.ghtml"
+    },
+    {
+      "titulo": "Foto de fundo: bolso vazio, reprodução g1",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/15/mais-da-metade-dos-brasileiros-fecha-o-mes-sem-dinheiro-ou-no-vermelho-diz-pesquisa.ghtml"
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "fundo": {
+        "src": "midia/sug-story-fim-do-mes-no-vermelho/55-dos-brasileiros-fecham-o-mes-sem-dinheiro-sob.jpg",
+        "clarear": 0.2,
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "55% fecham o mês [[vermelho:no zero ou no vermelho]], e 56% não têm reserva nenhuma. Aí um pneu furado já vira parcela no cartão. Antes de pensar em onde investir, junta o dinheiro do pneu."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-fim-do-mes-no-vermelho/print-g1-mais-da-metade-dos-brasileiros-f.png",
+          "h": 561,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ],
+  "versao": 1
+}

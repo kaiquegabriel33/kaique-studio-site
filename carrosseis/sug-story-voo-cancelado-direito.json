@@ -1,0 +1,73 @@
+{
+  "id": "sug-story-voo-cancelado-direito",
+  "carrossel_id": "sug-story-voo-cancelado-direito",
+  "titulo": "Story: voo da Latam cancelado? Quem escolhe entre outro voo e o dinheiro de volta é você",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "conteudo",
+  "forca": "alta",
+  "criado": "2026-12-15T10:25:00-03:00",
+  "fato_em": "2026-12-15T09:20:00-03:00",
+  "vence_em": "2026-12-15T23:59:00-03:00",
+  "legenda": "",
+  "comentario": "A Latam cancelou voos hoje em Congonhas. Se o seu caiu, quem escolhe é você: outro voo sem pagar a mais ou o dinheiro de volta. Passou de 2 horas esperando, a comida é por conta da empresa.",
+  "repost_url": "https://sbtnews.sbt.com.br/noticia/brasil/site-e-aplicativo-da-latam-apresentam-instabilidade-e-geram-reclamacoes",
+  "para_quem": "quem vai viajar no fim do ano ou está no aeroporto hoje",
+  "diferenciacao": "a regra lida no texto atual da Anac (mudou em setembro de 2026), e o que pedir no balcão na hora",
+  "motivo": "\"latam fora do ar\" está em alta no Google. Ideia: no cancelamento, a escolha é do passageiro. Por que mandariam: pra quem está no aeroporto agora ou viaja no Natal.",
+  "sugerido_por": "rotina Quente do dia 15/12 (9h15, rodou 10:08)",
+  "confira_na_previa": [
+    "A Latam diz que nenhum voo foi cancelado por causa da falha nos sistemas. O texto fala só dos cancelamentos; o print mostra as duas coisas.",
+    "O reembolso é integral se pedido no aeroporto de origem; se parte da viagem já foi feita e serviu, é proporcional. Não coube no story.",
+    "Quem pede o reembolso integral pode ficar sem a assistência (comida e hotel)."
+  ],
+  "fontes": [
+    {
+      "titulo": "Canaltech (15/12/2026, 9h25, atualizada 10h08): site e app da Latam com instabilidade; mais de 10 voos cancelados em Congonhas; a empresa nega relação entre as duas coisas",
+      "url": "https://canaltech.com.br/internet-e-redes-sociais/latam-fora-do-ar-site-e-app-apresentam-instabilidade-e-voos-sao-cancelados/"
+    },
+    {
+      "titulo": "Plox, citando o g1 (15/12/2026, 9h20): ao menos 16 voos da Latam cancelados em Congonhas",
+      "url": "https://plox.com.br/noticia/15/12/2026/latam-cancela-voos-congonhas-instabilidade-sistemas"
+    },
+    {
+      "titulo": "Anac, Resolução 400/2016 com a redação da Resolução 813/2026 (lida em 15/12/2026): art. 21 (a escolha é do passageiro), art. 27, II (alimentação em espera superior a 2 horas), art. 28 (reacomodação gratuita), art. 30 (reembolso) e art. 31 (crédito só com concordância)",
+      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/resolucoes/resolucoes-2016/resolucao-no-400-13-12-2016"
+    },
+    {
+      "titulo": "Foto de fundo: site da Latam, reprodução Canaltech",
+      "url": "https://canaltech.com.br/internet-e-redes-sociais/latam-fora-do-ar-site-e-app-apresentam-instabilidade-e-voos-sao-cancelados/"
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "fundo": {
+        "src": "midia/sug-story-voo-cancelado-direito/latam-fora-do-ar-site-e-app-apresentam-instabili.jpg",
+        "clarear": 0.2,
+        "foco": {
+          "x": 0.35,
+          "y": 0.5
+        }
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "A Latam cancelou voos hoje em Congonhas. Se o seu caiu, quem escolhe é você: outro voo sem pagar a mais ou [[verde:o dinheiro de volta]]. Passou de 2 horas esperando, a comida é por conta da empresa."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-voo-cancelado-direito/print-sbtnews-sbt-com-br-usuarios-reclamam-de-voos-cancel.png",
+          "h": 595,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ],
+  "versao": 1
+}
