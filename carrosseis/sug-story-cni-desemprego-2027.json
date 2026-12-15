@@ -6,7 +6,7 @@
   "formato": "story",
   "papel_story": "educa",
   "forca": "alta",
-  "criado": "2026-12-15T13:35:00-03:00",
+  "criado": "2026-12-15T13:23:00-03:00",
   "fato_em": "2026-12-15T12:00:00-03:00",
   "vence_em": "2026-12-16T23:59:00-03:00",
   "legenda": "",
@@ -62,5 +62,13 @@
       ]
     }
   ],
-  "versao": 1
+  "versao": 1,
+  "agendado_metricool": {
+    "id": 469750363,
+    "uuid": "5990442485569112288",
+    "para": "2026-12-16T10:00:00-03:00",
+    "tipo": "STORY",
+    "em": "2026-12-15T13:25:00-03:00"
+  },
+  "midia_no_metricool": true
 }
