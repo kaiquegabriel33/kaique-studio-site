@@ -1,71 +1,72 @@
 {
- "id": "atomo-corte-wellington-vaga-natal",
- "titulo": "Ministro: emprego temporário não corta o Bolsa Família na hora; a regra de R$ 706 por pessoa",
- "status": "pronto",
- "formato": "video",
- "criado": "2026-12-14T16:14:47",
- "atualizado": "2026-12-14T16:14:47",
- "slides": [
-  {
-   "papel": "vídeo",
-   "tema": "escuro",
-   "altura": 1920,
-   "elementos": [
+  "id": "atomo-corte-wellington-vaga-natal",
+  "titulo": "Ministro: emprego temporário não corta o Bolsa Família na hora; a regra de R$ 706 por pessoa",
+  "status": "pronto",
+  "formato": "video",
+  "criado": "2026-12-14T16:14:47",
+  "atualizado": "2026-12-14T16:14:47",
+  "slides": [
     {
-     "tipo": "texto",
-     "tam": 52,
-     "texto": "\"Hoje nós não tiramos mais\" por causa de uma renda alta em um, dois, três ou quatro meses, disse o ministro Wellington D"
+      "papel": "vídeo",
+      "tema": "escuro",
+      "altura": 1920,
+      "elementos": [
+        {
+          "tipo": "texto",
+          "tam": 52,
+          "texto": "\"Hoje nós não tiramos mais\" por causa de uma renda alta em um, dois, três ou quatro meses, disse o ministro Wellington D"
+        }
+      ]
     }
-   ]
-  }
- ],
- "legenda": "\"Hoje nós não tiramos mais\" por causa de uma renda alta em um, dois, três ou quatro meses, disse o ministro Wellington Dias sobre o emprego temporário e o Bolsa Família.\n\nO exemplo dele foi a colheita do café: R$ 4 mil por mês durante três meses, e depois nada.\n\nSó que a regra escrita continua tendo limite. Até R$ 218 por pessoa da casa, o benefício fica inteiro. De R$ 218 a R$ 706, a família recebe metade, por até 18 meses. Acima de R$ 706, pode sair.\n\nOs R$ 2.824 do vídeo são conta nossa: R$ 706 vezes 4 pessoas. Entra o salário de todo mundo da casa, e não só o da vaga nova.\n\nA entrevista não explicou como o cadastro trata cada caso acima do limite. Por isso vale perguntar no CRAS antes e atualizar o Cadastro Único quando a renda mudar.\n\nConteúdo educativo.\n\nVídeo: CanalGov, Bom Dia, Ministro (10/12/2026).\nFontes: Agência Brasil, via Sul21 (10/12/2026), Sou Brasília (10/12/2026) e meutudo (11/12/2026).\n\n#bolsafamilia #empregotemporario #carteiraassinada #renda #trabalho",
- "fontes": [
-  {
-   "titulo": "CanalGov, Bom Dia, Ministro (10/12/2026): R$ 706 por pessoa e até 18 meses, ditos pelo ministro (29:48 a 30:39)",
-   "url": "https://www.youtube.com/watch?v=2DEhFnmWX6Y&t=2052s"
+  ],
+  "legenda": "\"Hoje nós não tiramos mais\" por causa de uma renda alta em um, dois, três ou quatro meses, disse o ministro Wellington Dias sobre o emprego temporário e o Bolsa Família.\n\nO exemplo dele foi a colheita do café: R$ 4 mil por mês durante três meses, e depois nada.\n\nSó que a regra escrita continua tendo limite. Até R$ 218 por pessoa da casa, o benefício fica inteiro. De R$ 218 a R$ 706, a família recebe metade, por até 18 meses. Acima de R$ 706, pode sair.\n\nOs R$ 2.824 do vídeo são conta nossa: R$ 706 vezes 4 pessoas. Entra o salário de todo mundo da casa, e não só o da vaga nova.\n\nA entrevista não explicou como o cadastro trata cada caso acima do limite. Por isso vale perguntar no CRAS antes e atualizar o Cadastro Único quando a renda mudar.\n\nConteúdo educativo.\n\nVídeo: CanalGov, Bom Dia, Ministro (10/12/2026).\nFontes: Agência Brasil, via Sul21 (10/12/2026), Sou Brasília (10/12/2026) e meutudo (11/12/2026).\n\n#bolsafamilia #empregotemporario #carteiraassinada #renda #trabalho",
+  "fontes": [
+    {
+      "titulo": "CanalGov, Bom Dia, Ministro (10/12/2026): R$ 706 por pessoa e até 18 meses, ditos pelo ministro (29:48 a 30:39)",
+      "url": "https://www.youtube.com/watch?v=2DEhFnmWX6Y&t=2052s"
+    },
+    {
+      "titulo": "Agência Brasil, via Sul21 (10/12/2026)",
+      "url": "https://sul21.com.br/noticias/politica/2026/12/trabalho-temporario-nao-implica-perda-do-bolsa-familia-diz-ministro/"
+    },
+    {
+      "titulo": "Sou Brasília (10/12/2026)",
+      "url": "https://soubrasilia.com/bolsa-familia-emprego-temporario-regra-protecao-limite-706/"
+    },
+    {
+      "titulo": "meutudo (11/12/2026)",
+      "url": "https://meutudo.com.br/blog/noticias/2026/12/11/trabalho-temporario-nao-corta-o-bolsa-familia-diz-ministro-entenda-a-regra-de-protecao/"
+    }
+  ],
+  "teste_reel": true,
+  "atomo": true,
+  "voz_clonada": true,
+  "duracao_s": 29.1,
+  "politico": "Wellington Dias (ministro do Desenvolvimento Social)",
+  "assunto": "Bolsa Família e emprego temporário",
+  "ab_legenda": "aspa",
+  "fato_em": "2026-12-10T08:30:00-03:00",
+  "vence_em": "2026-12-24T23:59:00-03:00",
+  "diferenciacao": "a conta da casa de 4 pessoas (R$ 2.824) e o limite que a fala do ministro não disse, com a voz dele",
+  "contas_nossas": "706 x 4 = 2.824",
+  "opiniao_sugerida": "o conselho de perguntar no CRAS antes de assinar é sugestão nossa, não frase dele",
+  "forca": "alta",
+  "formato_corte": "corte_comentario_ricco",
+  "ab_formato": "puro-x-comentario",
+  "agendado_metricool": {
+    "id": 468282667,
+    "uuid": "-8668689605273366852",
+    "para": "2026-12-15T09:40:00-03:00",
+    "tipo": "TRIAL_REEL",
+    "em": "2026-12-14T16:17:00-03:00"
   },
-  {
-   "titulo": "Agência Brasil, via Sul21 (10/12/2026)",
-   "url": "https://sul21.com.br/noticias/politica/2026/12/trabalho-temporario-nao-implica-perda-do-bolsa-familia-diz-ministro/"
+  "agendado_tiktok": {
+    "id": 468283210,
+    "uuid": "8293202821333730393",
+    "para": "2026-12-15T10:50:00-03:00",
+    "em": "2026-12-14T16:17:00-03:00"
   },
-  {
-   "titulo": "Sou Brasília (10/12/2026)",
-   "url": "https://soubrasilia.com/bolsa-familia-emprego-temporario-regra-protecao-limite-706/"
-  },
-  {
-   "titulo": "meutudo (11/12/2026)",
-   "url": "https://meutudo.com.br/blog/noticias/2026/12/11/trabalho-temporario-nao-corta-o-bolsa-familia-diz-ministro-entenda-a-regra-de-protecao/"
-  }
- ],
- "teste_reel": true,
- "atomo": true,
- "voz_clonada": true,
- "duracao_s": 29.1,
- "politico": "Wellington Dias (ministro do Desenvolvimento Social)",
- "assunto": "Bolsa Família e emprego temporário",
- "ab_legenda": "aspa",
- "fato_em": "2026-12-10T08:30:00-03:00",
- "vence_em": "2026-12-24T23:59:00-03:00",
- "diferenciacao": "a conta da casa de 4 pessoas (R$ 2.824) e o limite que a fala do ministro não disse, com a voz dele",
- "contas_nossas": "706 x 4 = 2.824",
- "opiniao_sugerida": "o conselho de perguntar no CRAS antes de assinar é sugestão nossa, não frase dele",
- "forca": "alta",
- "formato_corte": "corte_comentario_ricco",
- "ab_formato": "puro-x-comentario",
- "agendado_metricool": {
-  "id": 468282667,
-  "uuid": "-8668689605273366852",
-  "para": "2026-12-15T09:40:00-03:00",
-  "tipo": "TRIAL_REEL",
-  "em": "2026-12-14T16:17:00-03:00"
- },
- "agendado_tiktok": {
-  "id": 468283210,
-  "uuid": "8293202821333730393",
-  "para": "2026-12-15T10:50:00-03:00",
-  "em": "2026-12-14T16:17:00-03:00"
- },
- "midia_no_metricool": true,
- "midia_no_metricool_em": "2026-12-14T16:17:00-03:00"
+  "midia_no_metricool": true,
+  "midia_no_metricool_em": "2026-12-14T16:17:00-03:00",
+  "postado_em": "2026-12-15T09:40:00-03:00"
 }

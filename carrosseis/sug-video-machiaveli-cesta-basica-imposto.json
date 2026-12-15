@@ -61,5 +61,24 @@
       "titulo": "CanalGov (15/12/2026): Bom Dia, Ministra, Fernanda Machiaveli",
       "url": "https://www.youtube.com/watch?v=gn81xZXosCU&t=194s"
     }
-  ]
+  ],
+  "agendado_metricool": {
+    "id": 469868556,
+    "uuid": "-7437056406216815095",
+    "para": "2026-12-17T09:40:00-03:00",
+    "tipo": "TRIAL_REEL"
+  },
+  "agendado_tiktok": {
+    "id": 469868673,
+    "uuid": "-2445122332097362871",
+    "para": "2026-12-15T18:40:00-03:00"
+  },
+  "agendado_youtube": {
+    "id": 469868788,
+    "uuid": "-7944526333556535602",
+    "para": "2026-12-16T12:30:00-03:00"
+  },
+  "midia_no_metricool": true,
+  "midia_no_metricool_em": "2026-12-15T14:44:00-03:00",
+  "teste_reel": true
 }

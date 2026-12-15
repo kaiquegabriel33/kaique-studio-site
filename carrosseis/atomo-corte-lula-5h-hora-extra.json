@@ -1,71 +1,72 @@
 {
- "id": "atomo-corte-lula-5h-hora-extra",
- "titulo": "Lula e o fim da 6x1: a hora extra de quem ganha R$ 3 mil vai de R$ 20,45 pra R$ 21,43",
- "status": "pronto",
- "formato": "video",
- "criado": "2026-12-14T16:14:44",
- "atualizado": "2026-12-14T16:14:44",
- "slides": [
-  {
-   "papel": "vídeo",
-   "tema": "escuro",
-   "altura": 1920,
-   "elementos": [
+  "id": "atomo-corte-lula-5h-hora-extra",
+  "titulo": "Lula e o fim da 6x1: a hora extra de quem ganha R$ 3 mil vai de R$ 20,45 pra R$ 21,43",
+  "status": "pronto",
+  "formato": "video",
+  "criado": "2026-12-14T16:14:44",
+  "atualizado": "2026-12-14T16:14:44",
+  "slides": [
     {
-     "tipo": "texto",
-     "tam": 52,
-     "texto": "Quem ganha R$ 3 mil passa a ter hora extra de R$ 21,43. Hoje ela vale R$ 20,45."
+      "papel": "vídeo",
+      "tema": "escuro",
+      "altura": 1920,
+      "elementos": [
+        {
+          "tipo": "texto",
+          "tam": 52,
+          "texto": "Quem ganha R$ 3 mil passa a ter hora extra de R$ 21,43. Hoje ela vale R$ 20,45."
+        }
+      ]
     }
-   ]
-  }
- ],
- "legenda": "Quem ganha R$ 3 mil passa a ter hora extra de R$ 21,43. Até 15/12, ela vale R$ 20,45.\n\n\"Não tem que levantar às 5 horas da manhã\", disse o Lula na live de sábado (12/12), falando dos empresários que foram ao Supremo contra o prazo do fim da 6x1.\n\nDo outro lado, as confederações do comércio e da indústria dizem que o prazo é curto demais pra adaptar as escalas, e a Procuradoria-Geral pediu adiamento. Até a tarde de segunda (14/12), o placar estava em 3 a 0 pra manter a data. A votação vai até terça (15/12), 23h59.\n\nDe onde sai a conta: o salário era dividido por 220 pra achar o valor da hora. Com a semana de 42 horas, o decreto manda dividir por 210. A conta da hora extra é nossa, com o adicional mínimo de 50%.\n\nO salário do mês continua o mesmo. Quem já trabalha 40 horas ou menos não tem essa redução.\n\nConteúdo educativo.\n\nVídeo: canal do Lula no YouTube (12/12/2026).\nFontes: Emenda Constitucional 141/2026, Decreto 13.173/2026, Ministério do Trabalho e Poder360 (14/12/2026).\n\n#escala6x1 #horaextra #clt #salario #trabalho",
- "fontes": [
-  {
-   "titulo": "Emenda Constitucional 141/2026",
-   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm"
+  ],
+  "legenda": "Quem ganha R$ 3 mil passa a ter hora extra de R$ 21,43. Até 15/12, ela vale R$ 20,45.\n\n\"Não tem que levantar às 5 horas da manhã\", disse o Lula na live de sábado (12/12), falando dos empresários que foram ao Supremo contra o prazo do fim da 6x1.\n\nDo outro lado, as confederações do comércio e da indústria dizem que o prazo é curto demais pra adaptar as escalas, e a Procuradoria-Geral pediu adiamento. Até a tarde de segunda (14/12), o placar estava em 3 a 0 pra manter a data. A votação vai até terça (15/12), 23h59.\n\nDe onde sai a conta: o salário era dividido por 220 pra achar o valor da hora. Com a semana de 42 horas, o decreto manda dividir por 210. A conta da hora extra é nossa, com o adicional mínimo de 50%.\n\nO salário do mês continua o mesmo. Quem já trabalha 40 horas ou menos não tem essa redução.\n\nConteúdo educativo.\n\nVídeo: canal do Lula no YouTube (12/12/2026).\nFontes: Emenda Constitucional 141/2026, Decreto 13.173/2026, Ministério do Trabalho e Poder360 (14/12/2026).\n\n#escala6x1 #horaextra #clt #salario #trabalho",
+  "fontes": [
+    {
+      "titulo": "Emenda Constitucional 141/2026",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm"
+    },
+    {
+      "titulo": "Decreto 13.173/2026 (divisor 210)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13173.htm"
+    },
+    {
+      "titulo": "Poder360 (14/12/2026)",
+      "url": "https://www.poder360.com.br/poder-justica/stf-tem-3-votos-a-0-para-manter-fim-da-6-x-1-na-4a/"
+    },
+    {
+      "titulo": "Canal do Lula no YouTube (12/12/2026), 50:44 a 50:52",
+      "url": "https://www.youtube.com/watch?v=Ev3Tv73cB4k&t=3039s"
+    }
+  ],
+  "teste_reel": true,
+  "atomo": true,
+  "voz_clonada": true,
+  "duracao_s": 28.2,
+  "politico": "Lula",
+  "assunto": "escala 6x1 e 5x2",
+  "ab_legenda": "fato",
+  "fato_em": "2026-12-12T11:00:00-03:00",
+  "vence_em": "2026-12-15T23:59:00-03:00",
+  "diferenciacao": "a conta da hora extra antes e depois, feita por nós, com a voz dele",
+  "contas_nossas": "3.000/220x1,5 = 20,45; 3.000/210x1,5 = 21,43 (divisores do Decreto 13.173/2026)",
+  "opiniao_sugerida": "\"No meio dessa briga, o que muda pra você é o preço da sua hora\" é leitura sugerida, não frase dele",
+  "forca": "alta",
+  "formato_corte": "corte_comentario_ricco",
+  "ab_formato": "puro-x-comentario",
+  "agendado_metricool": {
+    "id": 468762387,
+    "uuid": "6698614179953921788",
+    "para": "2026-12-15T09:00:00-03:00",
+    "tipo": "TRIAL_REEL",
+    "em": "2026-12-14T16:17:00-03:00"
   },
-  {
-   "titulo": "Decreto 13.173/2026 (divisor 210)",
-   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13173.htm"
+  "agendado_tiktok": {
+    "id": 468762455,
+    "uuid": "7575179700809450427",
+    "para": "2026-12-15T09:30:00-03:00",
+    "em": "2026-12-14T16:17:00-03:00"
   },
-  {
-   "titulo": "Poder360 (14/12/2026)",
-   "url": "https://www.poder360.com.br/poder-justica/stf-tem-3-votos-a-0-para-manter-fim-da-6-x-1-na-4a/"
-  },
-  {
-   "titulo": "Canal do Lula no YouTube (12/12/2026), 50:44 a 50:52",
-   "url": "https://www.youtube.com/watch?v=Ev3Tv73cB4k&t=3039s"
-  }
- ],
- "teste_reel": true,
- "atomo": true,
- "voz_clonada": true,
- "duracao_s": 28.2,
- "politico": "Lula",
- "assunto": "escala 6x1 e 5x2",
- "ab_legenda": "fato",
- "fato_em": "2026-12-12T11:00:00-03:00",
- "vence_em": "2026-12-15T23:59:00-03:00",
- "diferenciacao": "a conta da hora extra antes e depois, feita por nós, com a voz dele",
- "contas_nossas": "3.000/220x1,5 = 20,45; 3.000/210x1,5 = 21,43 (divisores do Decreto 13.173/2026)",
- "opiniao_sugerida": "\"No meio dessa briga, o que muda pra você é o preço da sua hora\" é leitura sugerida, não frase dele",
- "forca": "alta",
- "formato_corte": "corte_comentario_ricco",
- "ab_formato": "puro-x-comentario",
- "agendado_metricool": {
-  "id": 468762387,
-  "uuid": "6698614179953921788",
-  "para": "2026-12-15T09:00:00-03:00",
-  "tipo": "TRIAL_REEL",
-  "em": "2026-12-14T16:17:00-03:00"
- },
- "agendado_tiktok": {
-  "id": 468762455,
-  "uuid": "7575179700809450427",
-  "para": "2026-12-15T09:30:00-03:00",
-  "em": "2026-12-14T16:17:00-03:00"
- },
- "midia_no_metricool": true,
- "midia_no_metricool_em": "2026-12-14T16:17:00-03:00"
+  "midia_no_metricool": true,
+  "midia_no_metricool_em": "2026-12-14T16:17:00-03:00",
+  "postado_em": "2026-12-15T09:00:00-03:00"
 }

@@ -62,5 +62,24 @@
       "titulo": "Canal do Lula (10/12/2026): diplomação no TSE",
       "url": "https://www.youtube.com/watch?v=DPV92-CGz3c&t=1977s"
     }
-  ]
+  ],
+  "agendado_metricool": {
+    "id": 469868946,
+    "uuid": "-4839680093658134253",
+    "para": "2026-12-18T19:40:00-03:00",
+    "tipo": "TRIAL_REEL"
+  },
+  "agendado_tiktok": {
+    "id": 469869092,
+    "uuid": "-1225729194368807109",
+    "para": "2026-12-18T20:10:00-03:00"
+  },
+  "agendado_youtube": {
+    "id": 469869185,
+    "uuid": "7262473845649002471",
+    "para": "2026-12-18T20:45:00-03:00"
+  },
+  "midia_no_metricool": true,
+  "midia_no_metricool_em": "2026-12-15T14:44:00-03:00",
+  "teste_reel": true
 }
