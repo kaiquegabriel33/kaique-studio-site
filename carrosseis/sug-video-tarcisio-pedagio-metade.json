@@ -78,5 +78,34 @@
       "url": "https://tribunadejundiai.com.br/mais/brasil/pedagio-free-flow-anchieta-imigrantes/"
     }
   ],
-  "atualizado": "2026-12-15T10:43"
+  "atualizado": "2026-12-15T10:43",
+  "teste_reel": true,
+  "ab_legenda": "fato",
+  "ab_formato": "puro-x-comentario",
+  "forca": "alta",
+  "nota_lote": "AGENDADO no Metricool: TikTok 15/12 17:10, Short 15/12 17:45 e Reel de teste 16/12 10:40; não poste à mão. Ninguém ouviu o áudio.",
+  "agendado_metricool": {
+    "id": 469481838,
+    "uuid": "2167784763163561408",
+    "para": "2026-12-16T10:40:00-03:00",
+    "tipo": "TRIAL_REEL",
+    "em": "2026-12-15T10:46:00-03:00"
+  },
+  "agendado_tiktok": {
+    "id": 469482352,
+    "uuid": "-2527091217661146459",
+    "para": "2026-12-15T17:10:00-03:00",
+    "em": "2026-12-15T10:46:00-03:00"
+  },
+  "agendado_youtube": {
+    "id": 469482079,
+    "uuid": "-7008349702302973422",
+    "para": "2026-12-15T17:45:00-03:00",
+    "em": "2026-12-15T10:46:00-03:00",
+    "duracao_s": 23,
+    "tipo": "corte",
+    "briga": "sem adversário"
+  },
+  "midia_no_metricool": true,
+  "midia_no_metricool_em": "2026-12-15T10:48:00-03:00"
 }

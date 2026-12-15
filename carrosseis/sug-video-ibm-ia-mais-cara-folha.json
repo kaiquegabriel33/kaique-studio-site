@@ -1,0 +1,86 @@
+{
+  "id": "sug-video-ibm-ia-mais-cara-folha",
+  "carrossel_id": "sug-video-ibm-ia-mais-cara-folha",
+  "titulo": "Presidente da IBM Brasil: empresas grandes já gastam com IA ==“maior do que a sua folha de pagamento”==",
+  "status": "pronto",
+  "formato": "video",
+  "criado": "2026-12-15T12:50:00-03:00",
+  "video_url": "https://www.youtube.com/watch?v=74dszlM55js&t=36s",
+  "trecho_txt": "UOL (YouTube, 14/12/2026), UOL Líderes, fala de Marcelo Braga de 0:36 a 0:58.",
+  "politico": "Marcelo Braga (presidente da IBM Brasil)",
+  "trecho": {
+    "inicio": "Empresas grandes tendo custos",
+    "fim": "sem agregar tanto resultado",
+    "janela": [
+      7,
+      31
+    ],
+    "manchete": "A IA JÁ CUSTA MAIS QUE A FOLHA DE PAGAMENTO EM EMPRESA GRANDE, DIZ IBM",
+    "aspa_manchete": "maior do que a sua folha de pagamento",
+    "cta": false,
+    "girar": "nao",
+    "crop": [
+      1080,
+      1290,
+      0,
+      90
+    ],
+    "enquadrar": false,
+    "metro_inteiro": true,
+    "contexto": [
+      {
+        "desde": "maior do que a sua folha de pagamento",
+        "texto": "Token: a empresa paga pelo que a IA lê e escreve",
+        "cor": "amarelo"
+      }
+    ],
+    "gancho": "Empresas grandes tendo custos de token"
+  },
+  "formato_corte": "tela_cheia_metropoles",
+  "slides": [
+    {
+      "papel": "vídeo",
+      "tema": "escuro",
+      "altura": 1920,
+      "elementos": [
+        {
+          "tipo": "texto",
+          "tam": 50,
+          "corMarca": "#FFD700",
+          "corTextoMarca": "#111111",
+          "texto": "Presidente da IBM Brasil: empresas grandes já gastam com IA ==“maior do que a sua folha de pagamento”=="
+        },
+        {
+          "tipo": "video",
+          "h": "resto",
+          "ajuste": "conter",
+          "x": 0,
+          "w": 1080,
+          "raio": 0
+        }
+      ]
+    }
+  ],
+  "legenda": "\"Empresas grandes tendo custos de token de IA maior do que a sua folha de pagamento.\"\n\nQuem disse foi o Marcelo Braga, presidente da IBM Brasil, ao UOL.\n\nToken é o pedacinho de texto que a IA lê e escreve. A empresa paga por quantidade, então quanto mais gente usa, maior fica a fatura.\n\nEle não citou quais empresas nem quantas são. E a IBM vende projeto de IA, então tem interesse na conversa: na mesma entrevista ele defende que, bem usada, a tecnologia reduz custo.\n\nFora daqui já apareceu caso parecido. Em abril, Bryan Catanzaro, da Nvidia, contou que no time dele o gasto com computação passou o gasto com as pessoas. É o time dele, e não a Nvidia inteira.\n\nNa sua empresa já deram IA pra equipe usar? Alguém controla o gasto?\n\nConteúdo educativo.\n\nVídeo: UOL Líderes (14/12/2026).\nFontes: UOL, Forbes Brasil (04/12/2026) e Tom's Hardware (30/04/2026).\n\n#inteligenciaartificial #trabalho #emprego #chatgpt #empresas",
+  "hashtags": "#inteligenciaartificial #trabalho #emprego #chatgpt #empresas",
+  "fontes": [
+    {
+      "titulo": "UOL (YouTube, 14/12/2026): Marcelo Braga, CEO da IBM Brasil",
+      "url": "https://www.youtube.com/watch?v=74dszlM55js"
+    },
+    {
+      "titulo": "Forbes Brasil (04/12/2026)",
+      "url": "https://forbes.com.br/forbes-tech/2026/12/projeto-de-ia-tem-que-ter-objetivo-e-dar-retorno-diz-marcelo-braga-presidente-da-ibm-brasil/"
+    },
+    {
+      "titulo": "Tom's Hardware (30/04/2026)",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/talent-over-tokens-ai-models-are-becoming-more-expensive-to-run-and-productivity-gains-are-limited-efficient-workers-might-be-the-solution-to-strained-budgets"
+    }
+  ],
+  "teste_reel": false,
+  "ab_legenda": "aspa",
+  "ab_formato": "puro-x-comentario",
+  "forca": "alta",
+  "nota_lote": "Short de corte 15/12 19:00",
+  "atualizado": "2026-12-15T12:54"
+}

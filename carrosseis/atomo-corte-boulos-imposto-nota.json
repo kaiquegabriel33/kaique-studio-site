@@ -1,0 +1,47 @@
+{
+  "id": "atomo-corte-boulos-imposto-nota",
+  "titulo": "Boulos: o trabalhador paga muito imposto. De cada R$ 100 arrecadados, mais de R$ 40 vêm do que a gente compra",
+  "status": "pronto",
+  "formato": "video",
+  "criado": "2026-12-15T12:54:09",
+  "atualizado": "2026-12-15T12:54:09",
+  "slides": [
+    {
+      "papel": "vídeo",
+      "tema": "escuro",
+      "altura": 1920,
+      "elementos": [
+        {
+          "tipo": "texto",
+          "tam": 52,
+          "texto": "De cada R$ 100 de imposto arrecadados no Brasil em 2025, R$ 42,50 vieram de bens e serviços."
+        }
+      ]
+    }
+  ],
+  "legenda": "De cada R$ 100 de imposto arrecadados no Brasil em 2025, R$ 42,50 vieram de bens e serviços.\n\n\"O trabalhador brasileiro paga muito imposto\", disse o ministro Guilherme Boulos na quarta passada (09/12). Ele falava pra defender o aumento de imposto sobre bancos e grandes empresas de tecnologia, que está no pacote do governo.\n\nDo outro lado, a conta total também bateu recorde no governo de que ele faz parte: os impostos somaram 32,4% de tudo que o país produziu em 2025, o maior nível desde 2010. No mesmo ano, a parte que vem do consumo caiu um pouco, de 13,87% pra 13,78% do PIB, e a da renda subiu.\n\nNa nota do mercado, procura a linha \"valor aproximado dos tributos\". É uma estimativa do total da compra, e a lei que manda mostrar é de 2012.\n\nOs R$ 42,50 são conta nossa em cima dos números do Tesouro: R$ 1,755 trilhão de R$ 4,127 trilhões.\n\nConteúdo educativo.\n\nVídeo: CanalGov, Bom Dia, Ministro (09/12/2026).\nFontes: Tesouro Nacional (Boletim da Carga Tributária Bruta 2025), InfoMoney e Idec (Lei 12.741/2012).\n\n#imposto #notafiscal #boulos #supermercado #economia",
+  "fontes": [
+    {
+      "titulo": "Tesouro Nacional (Boletim da Carga Tributária Bruta 2025)"
+    },
+    {
+      "titulo": "InfoMoney e Idec (Lei 12.741/2012)."
+    }
+  ],
+  "teste_reel": true,
+  "atomo": true,
+  "voz_clonada": true,
+  "duracao_s": 21.9,
+  "forca": "alta",
+  "politico": "Guilherme Boulos (ministro)",
+  "assunto": "imposto no consumo",
+  "ab_formato": "puro-x-comentario",
+  "ab_legenda": "fato",
+  "formato_corte": "corte_comentario_ricco",
+  "contas_nossas": "1.755.056 / 4.127.232 = 42,5%; mil e seiscentos (perto do mínimo de R$ 1.621) e vinte mil são exemplo",
+  "fato_em": "2026-12-09T08:30:00-03:00",
+  "prioridade": 1,
+  "video_url": "https://www.youtube.com/watch?v=0g0xd0cSv5w&t=2690s",
+  "opiniao_sugerida": "o conselho de olhar a linha dos tributos na nota é sugestão nossa, não frase dele",
+  "diferenciacao": "a conta do Tesouro e o sabão em pó, que a fala do ministro não diz, com a voz dele"
+}
