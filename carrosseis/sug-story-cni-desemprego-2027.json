@@ -1,0 +1,66 @@
+{
+  "id": "sug-story-cni-desemprego-2027",
+  "carrossel_id": "sug-story-cni-desemprego-2027",
+  "titulo": "Story: a indústria prevê a primeira alta do desemprego desde a pandemia",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "educa",
+  "forca": "alta",
+  "criado": "2026-12-15T13:35:00-03:00",
+  "fato_em": "2026-12-15T12:00:00-03:00",
+  "vence_em": "2026-12-16T23:59:00-03:00",
+  "legenda": "",
+  "comentario": "A indústria calcula que o desemprego sobe em 2027, de 5,1% pra 5,4%. Ainda é baixo. Só que a segunda parcela do 13º cai até sexta, e eu guardaria um pedaço dela agora, enquanto o salário tá entrando.",
+  "repost_url": "https://valor.globo.com/brasil/noticia/2026/12/15/cni-estima-primeira-alta-do-desemprego-desde-a-pandemia.ghtml",
+  "para_quem": "quem tem carteira assinada e recebe a segunda parcela do 13º nesta semana",
+  "diferenciacao": "liga a previsão da indústria ao 13º que cai na mesma semana, com a opinião de quem trabalha com investimento",
+  "motivo": "Saiu hoje no Valor e na Agência Brasil. Ideia: reserva se faz enquanto o emprego está bom. Por que mandariam: pra quem já gastou o 13º na cabeça antes de receber.",
+  "opiniao_sugerida": "\"Eu guardaria um pedaço dela agora\" é opinião sugerida pela rotina; ele não disse",
+  "sugerido_por": "rotina Quente do dia 15/12 (13h15)",
+  "confira_na_previa": [
+    "É projeção da CNI, que representa a indústria e é contra o prazo do fim da 6x1. A entidade culpa a economia mais fraca e a mudança na jornada; o story não entra nessa briga.",
+    "Sexta é 18/12: o prazo legal da segunda parcela é 20/12, que cai num domingo.",
+    "A foto de fundo é a da matéria do Valor, não é sua."
+  ],
+  "fontes": [
+    {
+      "titulo": "Valor (15/12/2026): CNI estima primeira alta do desemprego desde a pandemia; 5,4% em 2027, ante 5,1% no fim de 2026",
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/15/cni-estima-primeira-alta-do-desemprego-desde-a-pandemia.ghtml"
+    },
+    {
+      "titulo": "Agência Brasil (15/12/2026): PIB de 0,5% em 2027 e desemprego de 5,4%, contra 5,1% em 2026, projeta CNI",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pib-do-brasil-deve-crescer-05-em-2027-projeta-cni"
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "fundo": {
+        "src": "midia/sug-story-cni-desemprego-2027/cni-estima-primeira-alta-do-desemprego-desde-a-p.jpg",
+        "clarear": 0.2,
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "A indústria calcula que o [[vermelho:desemprego sobe em 2027]], de 5,1% pra 5,4%. Ainda é baixo. Só que a segunda parcela do 13º cai até sexta, e eu [[verde:guardaria um pedaço dela agora]], enquanto o salário tá entrando."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-cni-desemprego-2027/print-valor-cni-estima-primeira-alta-do-dese.png",
+          "h": 382,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ],
+  "versao": 1
+}
