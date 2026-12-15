@@ -27,6 +27,10 @@
       "url": "https://canaltech.com.br/internet-e-redes-sociais/latam-fora-do-ar-site-e-app-apresentam-instabilidade-e-voos-sao-cancelados/"
     },
     {
+      "titulo": "SBT News (15/12/2026): Usuários reclamam de voos cancelados e Latam fala em instabilidade (print do story)",
+      "url": "https://sbtnews.sbt.com.br/noticia/brasil/site-e-aplicativo-da-latam-apresentam-instabilidade-e-geram-reclamacoes"
+    },
+    {
       "titulo": "Plox, citando o g1 (15/12/2026, 9h20): ao menos 16 voos da Latam cancelados em Congonhas",
       "url": "https://plox.com.br/noticia/15/12/2026/latam-cancela-voos-congonhas-instabilidade-sistemas"
     },
@@ -69,5 +73,13 @@
       ]
     }
   ],
-  "versao": 1
+  "versao": 1,
+  "agendado_metricool": {
+    "id": 469460806,
+    "uuid": "2800050226068213259",
+    "para": "2026-12-15T12:30:00-03:00",
+    "tipo": "STORY",
+    "em": "2026-12-15T10:31:00-03:00"
+  },
+  "midia_no_metricool": true
 }
