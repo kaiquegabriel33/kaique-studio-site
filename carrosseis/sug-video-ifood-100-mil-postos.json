@@ -1,0 +1,79 @@
+{
+  "id": "sug-video-ifood-100-mil-postos",
+  "titulo": "CEO do iFood sobre o imposto novo: ==“100 mil famílias vão perder a capacidade de gerar renda”==",
+  "status": "pronto",
+  "formato": "video",
+  "criado": "2026-12-14T23:35:00-03:00",
+  "atualizado": "2026-12-14T23:52",
+  "video_url": "https://www.youtube.com/watch?v=SzSlGu6GIMo&t=65s",
+  "trecho_txt": "Poder360 (YouTube, 10/12/2026), vídeo do Instagram do Diego Barreto, CEO do iFood, fala de 1:07 a 1:34.",
+  "trecho": {
+    "inicio": "o impacto de um aumento de 50%",
+    "gancho": false,
+    "fim": "em função desse impacto",
+    "manchete": "CEO DO IFOOD SOBRE O IMPOSTO NOVO: “100 MIL FAMÍLIAS VÃO PERDER” RENDA",
+    "aspa_manchete": "100 mil famílias vão perder",
+    "metro_inteiro": true,
+    "enquadrar": false,
+    "girar": "nao",
+    "crop": [
+      600,
+      735,
+      660,
+      0
+    ],
+    "texto": "O impacto de um aumento de 50% nos tributos que incidem sobre a receita de uma empresa como o iFood vai ter um impacto direto na nossa plataforma em 100 mil postos de trabalho. 100 mil famílias vão perder a capacidade de gerar renda em função desse impacto.",
+    "contexto": [
+      {
+        "desde": "100 mil postos de trabalho",
+        "texto": "Projeto foi à sanção; conta é da empresa",
+        "cor": "amarelo"
+      }
+    ]
+  },
+  "formato_corte": "tela_cheia_metropoles",
+  "slides": [
+    {
+      "papel": "vídeo",
+      "tema": "escuro",
+      "altura": 1920,
+      "elementos": [
+        {
+          "tipo": "texto",
+          "tam": 50,
+          "corMarca": "#FFD700",
+          "corTextoMarca": "#111111",
+          "texto": "CEO do iFood sobre o imposto novo: ==“100 mil famílias vão perder a capacidade de gerar renda”=="
+        },
+        {
+          "tipo": "video",
+          "h": "resto",
+          "ajuste": "conter",
+          "x": 0,
+          "w": 1080,
+          "raio": 0
+        }
+      ]
+    }
+  ],
+  "legenda": "O imposto de 5% sobre os grandes aplicativos passou na Câmara e no Senado. Falta a assinatura do presidente.\n\n\"100 mil famílias vão perder a capacidade de gerar renda\", disse Diego Barreto, CEO do iFood. O número é projeção da própria empresa, e ele não mostrou a conta no vídeo.\n\nO que a fala não conta: o projeto deixa reduzir a cobrança em até 75% pra empresa que emprega muita gente com carteira assinada no Brasil. Só que isso depende de um regulamento que ainda não saiu, então hoje ninguém sabe se o iFood entra no desconto.\n\nOs 5% são cobrados sobre o que o aplicativo recebe, que no caso do iFood é a comissão do restaurante e as taxas. Quem paga essa conta no fim (a empresa, o restaurante ou você no pedido) ainda está em aberto.\n\nConteúdo educativo.\n\nVídeo: Instagram de Diego Barreto, via Poder360 (10/12/2026).\nFontes: Câmara dos Deputados (PL 6.155/2026, enviado à sanção em 11/12), Mobile Time (10/12/2026) e GeradorDanfe (13/12/2026).\n\n#ifood #imposto #delivery #entregador #economia",
+  "hashtags": "#ifood #imposto #delivery #entregador #economia",
+  "fontes": [
+    {
+      "titulo": "Câmara dos Deputados, ficha do PL 6.155/2026: emendas do Senado votadas em 10/12; remetido à sanção em 11/12/2026",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662639"
+    },
+    {
+      "titulo": "Mobile Time (10/12/2026): Senado aprova CIDE-Digital, mas texto volta à Câmara",
+      "url": "https://www.mobiletime.com.br/noticias/10/12/2026/cide-digital-senado/"
+    },
+    {
+      "titulo": "GeradorDanfe (13/12/2026): redução de até 75% para mão de obra com carteira, nos termos de regulamento que ainda não existe; base é a receita da plataforma",
+      "url": "https://www.geradordanfe.com.br/artigos/cide-digital-pl-6155-2026"
+    },
+    {
+      "titulo": "Poder360 (YouTube): CEO do iFood diz estar surpreso com Cide-Digital",
+      "url": "https://www.youtube.com/watch?v=SzSlGu6GIMo"
+    }
+  ]
+}

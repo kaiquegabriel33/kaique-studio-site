@@ -3,7 +3,13 @@
   "carrossel_id": "sug-story-salario-minimo-1743",
   "titulo": "Story: salário mínimo de 2027 fecha em R$ 1.743 pela conta, R$ 122 a mais",
   "status": "pronto",
-  "agendado_metricool": {"id": 468216007, "uuid": "-2517111838964429670", "para": "2026-12-14T18:00:00-03:00", "tipo": "STORY", "em": "2026-12-14T15:34:00-03:00"},
+  "agendado_metricool": {
+    "id": 468216007,
+    "uuid": "-2517111838964429670",
+    "para": "2026-12-14T18:00:00-03:00",
+    "tipo": "STORY",
+    "em": "2026-12-14T15:34:00-03:00"
+  },
   "midia_no_metricool": true,
   "formato": "story",
   "papel_story": "educa",
@@ -66,5 +72,6 @@
       ]
     }
   ],
-  "versao": 1
+  "versao": 1,
+  "postado_em": "2026-12-14T18:00:00-03:00"
 }
