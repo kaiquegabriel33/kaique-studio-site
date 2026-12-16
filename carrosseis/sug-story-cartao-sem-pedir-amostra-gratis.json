@@ -1,0 +1,55 @@
+{
+  "id": "sug-story-cartao-sem-pedir-amostra-gratis",
+  "carrossel_id": "sug-story-cartao-sem-pedir-amostra-gratis",
+  "status": "pronto",
+  "formato": "story",
+  "titulo": "Story: chegou cartão ou seguro que você não pediu? A lei trata como amostra grátis",
+  "criado": "2026-12-09T22:45:00-03:00",
+  "atualizado": "2026-12-09T22:45:00-03:00",
+  "vence_em": "2027-01-08T23:59:00-03:00",
+  "reserva": true,
+  "sempre_verde": true,
+  "forca": "media",
+  "papel_story": "educa",
+  "para_quem": "quem recebeu cartão, seguro ou assinatura que nunca pediu",
+  "comentario": "Chegou cartão, seguro ou assinatura que você nunca pediu? O Código do Consumidor trata como amostra grátis: você não é obrigado a pagar. Não desbloqueia, liga e manda cancelar.",
+  "repost_url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+  "legenda": "",
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "semCabecalho": true,
+      "tema": "escuro",
+      "papel": "post",
+      "fundo": {
+        "src": "midia/sug-story-cartao-sem-pedir-amostra-gratis/fundo-sobremesa-restaurante.png",
+        "clarear": 0.2
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "Chegou cartão, seguro ou assinatura que você nunca pediu? O Código do Consumidor trata como [[verde:amostra grátis]]: você não é obrigado a pagar. Não desbloqueia, liga e manda cancelar."
+        }
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Código de Defesa do Consumidor, Lei 8.078/1990 (consulta no Planalto em 09/12/2026): art. 39, III, é vedado enviar ou entregar ao consumidor, sem solicitação prévia, qualquer produto, ou fornecer qualquer serviço; parágrafo único, o que for enviado assim equipara-se a amostra grátis, sem obrigação de pagamento",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+    },
+    {
+      "titulo": "Foto de fundo: sobremesa num restaurante, da biblioteca dele (projetos/fotos-kaique, sobremesa-restaurante.jpg)",
+      "url": ""
+    }
+  ],
+  "motivo": "Prateleira story (5 de 12, abaixo da metade), reserva sempre-verde de banco e direito do consumidor. CDC aberto hoje no Planalto: art. 39, III e parágrafo único. Ideia: o que chega sem pedido não vira conta. Por que alguém manda: pro pai ou a mãe que recebeu cartão pelo correio e ficou com medo da anuidade. Diferenciação: foto real da biblioteca dele no fundo e a conversa de quem já viu cliente pagando seguro que nunca contratou. Lição do resumo vivo: uma ação só, que a pessoa faz na hora (não desbloquear e mandar cancelar).",
+  "confira_na_previa": [
+    "Vale para o que chegou sem pedido nenhum (art. 39, III). Se a pessoa pediu ou aceitou a oferta, a regra não se aplica.",
+    "Quem desbloqueia e usa o cartão muda a discussão: o story manda não desbloquear.",
+    "\"Assinatura\" entra como exemplo de serviço; o artigo fala em qualquer produto ou serviço."
+  ],
+  "revisar_antes_da_voz": [],
+  "versao": 1
+}

@@ -1,0 +1,65 @@
+{
+  "id": "sug-video-alban-parcelar-cartao",
+  "carrossel_id": "sug-video-alban-parcelar-cartao",
+  "titulo": "Presidente da CNI sobre parcelar no cartão: ==“isso gera uma bola de neve”==",
+  "status": "pronto",
+  "formato": "video",
+  "criado": "2026-12-16T18:40:00-03:00",
+  "atualizado": "2026-12-16T18:32",
+  "assunto": "cartão parcelado",
+  "video_url": "https://www.youtube.com/watch?v=PEi0uZFxbyc&t=155s",
+  "trecho_txt": "UOL (YouTube), UOL Entrevista, 16/12/2026, Ricardo Alban, fala de 2:35 a 3:01.",
+  "politico": "Ricardo Alban",
+  "trecho": {
+    "inicio": "temos que rediscutir os conceitos de financiamento",
+    "fim": "rolagem dos financiamentos",
+    "manchete": "PRESIDENTE DA CNI SOBRE PARCELAR NO CARTÃO: “GERA UMA BOLA DE NEVE”",
+    "aspa_manchete": "gera uma bola de neve",
+    "cta": false,
+    "metro_inteiro": true,
+    "texto": "Temos que rediscutir os conceitos de financiamento, de parcelamento de cartão de crédito pela cultura que o Brasil tem. E, afinal de contas, no mundo inteiro quase ninguém parcela cartão de crédito com os juros absurdos que tem. Isso gera uma bola de neve. Se nós olharmos que hoje talvez 29% seja o endividamento, o comprometimento da renda das famílias, se a gente olhar nessa composição desses 29% deve ter muito juros sobre juros, rolagem dos financiamentos."
+  },
+  "formato_corte": "tela_cheia_metropoles",
+  "slides": [
+    {
+      "papel": "vídeo",
+      "tema": "escuro",
+      "altura": 1920,
+      "elementos": [
+        {
+          "tipo": "texto",
+          "tam": 50,
+          "corMarca": "#FFD700",
+          "corTextoMarca": "#111111",
+          "texto": "Presidente da CNI sobre parcelar no cartão: ==“isso gera uma bola de neve”=="
+        },
+        {
+          "tipo": "video",
+          "h": "resto",
+          "ajuste": "conter",
+          "x": 0,
+          "w": 1080,
+          "raio": 0
+        }
+      ]
+    }
+  ],
+  "legenda": "R$ 1.000 de fatura parcelada em 12 vezes viram uns R$ 1.710 no juro médio do cartão.\n\n\"Isso gera uma bola de neve\", disse Ricardo Alban, presidente da CNI, a confederação da indústria, em entrevista ao UOL em 16/12. Ele quer rever o jeito que o brasileiro parcela no cartão.\n\nOs 29% que ele cita batem com o Banco Central: em setembro, as famílias gastavam 29% da renda pagando dívida.\n\nSó que parcelar no cartão são duas coisas. A compra em 10 vezes sem juros não cobra juro na fatura, e às vezes o custo já veio no preço. O parcelamento da fatura, aquele que o banco oferece quando você não consegue pagar tudo, cobrou em média 194% ao ano em outubro. No trecho ele não separa uma da outra.\n\nAntes de aceitar a oferta do aplicativo, olha o total no fim, e não o valor da parcela.\n\nConta nossa: 12 parcelas iguais, com 194,68% ao ano, sem imposto nem tarifa.\n\nConteúdo educativo.\n\nVídeo: UOL Entrevista (16/12/2026).\nFontes: Banco Central, séries 22023 (outubro de 2026) e 29034 (setembro de 2026).\n\n#cartaodecredito #parcelamento #dividas #juros #financaspessoais",
+  "hashtags": "#cartaodecredito #parcelamento #dividas #juros #financaspessoais",
+  "fontes": [
+    {
+      "titulo": "UOL (16/12/2026): entrevista de Ricardo Alban, presidente da CNI",
+      "url": "https://www.youtube.com/watch?v=PEi0uZFxbyc&t=155s"
+    },
+    {
+      "titulo": "Banco Central, série 22023, juros do cartão parcelado, pessoas físicas: 194,68% ao ano em outubro de 2026",
+      "url": "https://dadosabertos.bcb.gov.br/dataset/22023-taxa-media-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---cartao-d"
+    },
+    {
+      "titulo": "Banco Central, série 29034, comprometimento de renda das famílias: 29,02% em setembro de 2026",
+      "url": "https://dadosabertos.bcb.gov.br/dataset/29034-comprometimento-de-renda-das-familias-com-o-servico-da-divida-com-o-sistema-financeiro-nacion"
+    }
+  ],
+  "contas_nossas": "194,68% ao ano = 9,42% ao mês; R$ 1.000 em 12 parcelas iguais = R$ 142,6 por mês, total de R$ 1.711",
+  "teste_reel": true
+}
