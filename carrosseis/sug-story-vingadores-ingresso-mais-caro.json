@@ -30,7 +30,10 @@
       "fundo": {
         "src": "midia/sug-story-vingadores-ingresso-mais-caro/taxa-para-vingadores-cinemas-cobram-mais-caro-po.jpg",
         "clarear": 0.2,
-        "foco": {"x": 0.7, "y": 0.5}
+        "foco": {
+          "x": 0.7,
+          "y": 0.5
+        }
       },
       "elementos": [
         {
@@ -53,5 +56,12 @@
       "url": "https://www.bloomberglinea.com.br/estilo-de-vida/taxa-para-vingadores-cinemas-cobram-mais-caro-por-filmes-disputados-nos-eua/"
     }
   ],
-  "versao": 1
+  "versao": 1,
+  "agendado_metricool": {
+    "id": 471345886,
+    "uuid": "-5912141293144551728",
+    "para": "2026-12-18T10:00:00-03:00",
+    "tipo": "STORY",
+    "em": "2026-12-16T12:28:00-03:00"
+  }
 }

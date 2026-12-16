@@ -14,7 +14,10 @@
   "figurinha": {
     "tipo": "enquete",
     "pergunta": "Gasto do pet:",
-    "opcoes": ["Sei o valor", "Nem quero somar"]
+    "opcoes": [
+      "Sei o valor",
+      "Nem quero somar"
+    ]
   },
   "para_quem": "quem tem cachorro ou gato e nunca somou ração, banho e veterinário",
   "diferenciacao": "o seu cachorro na sua varanda",
@@ -35,7 +38,10 @@
       "fundo": {
         "src": "midia/sug-story-conversa-gasto-pet/fundo-cachorro-varanda.jpg",
         "clarear": 0.1,
-        "foco": {"x": 0.45, "y": 0.5}
+        "foco": {
+          "x": 0.45,
+          "y": 0.5
+        }
       },
       "elementos": [
         {
@@ -53,5 +59,13 @@
       "url": ""
     }
   ],
-  "versao": 1
+  "versao": 1,
+  "agendado_metricool": {
+    "id": 471345837,
+    "uuid": "1386787582316398733",
+    "para": "2026-12-17T21:00:00-03:00",
+    "tipo": "STORY",
+    "em": "2026-12-16T12:28:00-03:00",
+    "autoPublish": false
+  }
 }

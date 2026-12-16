@@ -43,5 +43,20 @@
   "prioridade": 1,
   "opiniao_sugerida": "\"se alguém cobrar taxa, desconfia\" é conselho sugerido, ele não disse",
   "diferenciacao": "a conta da dívida velha (R$ 5 mil viram R$ 500) e o aviso contra taxa, que a fala do relator não traz, na voz dele",
-  "vence_em": "2026-12-19T23:59:00-03:00"
+  "vence_em": "2026-12-19T23:59:00-03:00",
+  "agendado_metricool": {
+    "id": 471345601,
+    "uuid": "4905807222276900245",
+    "para": "2026-12-17T09:00:00-03:00",
+    "tipo": "TRIAL_REEL",
+    "em": "2026-12-16T12:28:00-03:00"
+  },
+  "agendado_tiktok": {
+    "id": 471346015,
+    "uuid": "7347951779661696070",
+    "para": "2026-12-17T09:30:00-03:00",
+    "em": "2026-12-16T12:28:00-03:00"
+  },
+  "midia_no_metricool": true,
+  "nota_lote": "AGENDADO no Metricool: Reel de teste 17/12 9:00 e TikTok 9:30, com marcação de IA; não poste à mão. Ninguém ouviu o áudio."
 }

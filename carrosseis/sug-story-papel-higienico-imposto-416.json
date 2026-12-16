@@ -33,7 +33,10 @@
       "fundo": {
         "src": "midia/sug-story-papel-higienico-imposto-416/papel-higienico-pode-ficar-mais-caro-em-2027-ent.jpg",
         "clarear": 0.2,
-        "foco": {"x": 0.5, "y": 0.5}
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
       },
       "elementos": [
         {
@@ -56,5 +59,12 @@
       "url": "https://www.folhavitoria.com.br/economia/papel-higienico-pode-ficar-mais-caro-em-2027-entenda-a-mudanca-no-imposto/"
     }
   ],
-  "versao": 1
+  "versao": 1,
+  "agendado_metricool": {
+    "id": 471345789,
+    "uuid": "5648186755201320174",
+    "para": "2026-12-17T10:00:00-03:00",
+    "tipo": "STORY",
+    "em": "2026-12-16T12:28:00-03:00"
+  }
 }
