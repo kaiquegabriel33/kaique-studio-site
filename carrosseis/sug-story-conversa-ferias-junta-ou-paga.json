@@ -1,0 +1,64 @@
+{
+  "id": "sug-story-conversa-ferias-junta-ou-paga",
+  "carrossel_id": "sug-story-conversa-ferias-junta-ou-paga",
+  "titulo": "Story (21h, conversa): nas férias, você junta antes ou paga depois?",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "conversa",
+  "forca": "media",
+  "criado": "2026-12-16T14:50:00-03:00",
+  "atualizado": "2026-12-16T14:50:00-03:00",
+  "vence_em": "2027-01-31T23:59:00-03:00",
+  "reserva": true,
+  "sempre_verde": true,
+  "comentario": "Nas férias, tem quem junta o ano inteiro pra viajar e tem quem viaja e passa o ano pagando. Qual dos dois é você?",
+  "figurinha": {
+    "tipo": "enquete",
+    "pergunta": "Férias:",
+    "opcoes": [
+      "Junto antes",
+      "Pago depois"
+    ]
+  },
+  "para_quem": "quem vai viajar em janeiro e ainda não fechou a conta",
+  "diferenciacao": "foto sua no mar, e uma pergunta que cada um responde sobre a própria viagem",
+  "confira_na_previa": [
+    "A foto é sua no mar, sem camisa, de perfil. Se preferir outra, é só não postar e me dizer.",
+    "Precisa da figurinha de enquete na hora de postar."
+  ],
+  "motivo": "Conversa das 21:00 de sexta, 18/12, que estava vazia. Semana em que todo mundo fala de férias. Por que mandariam: pro amigo que ainda paga a viagem do ano passado. Sem número nem regra, então não tem fonte.",
+  "sugerido_por": "rotina Produção 16/12 14h",
+  "legenda": "",
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": false,
+      "semCabecalho": true,
+      "tema": "escuro",
+      "papel": "post",
+      "fundo": {
+        "src": "midia/sug-story-conversa-ferias-junta-ou-paga/fundo-mar-veleiros.jpg",
+        "clarear": 0.05,
+        "foco": {
+          "x": 0.6,
+          "y": 0.5
+        }
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "tam": 52,
+          "y": 330,
+          "texto": "Nas férias, tem quem [[verde:junta o ano inteiro]] pra viajar e tem quem viaja e [[vermelho:passa o ano pagando]]. Qual dos dois é você?"
+        }
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Foto de fundo: ele no mar, da biblioteca (projetos/fotos-kaique, mar-veleiros-1.jpg)",
+      "url": ""
+    }
+  ],
+  "versao": 1
+}
