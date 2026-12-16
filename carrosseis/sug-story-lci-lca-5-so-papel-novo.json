@@ -1,41 +1,38 @@
 {
   "id": "sug-story-lci-lca-5-so-papel-novo",
   "carrossel_id": "sug-story-lci-lca-5-so-papel-novo",
-  "titulo": "Story: 5% de imposto na LCI e na LCA só pega título novo; o que você já tem segue isento",
+  "titulo": "Story: virou lei, 5% de imposto na LCI e na LCA nova; e a que renova sozinha no banco?",
   "status": "pronto",
   "formato": "story",
   "papel_story": "educa",
   "forca": "alta",
   "criado": "2026-12-10T12:25:00-03:00",
-  "fato_em": "2026-12-11T20:00:00-03:00",
-  "vence_em": "2026-12-14T23:59:00-03:00",
+  "fato_em": "2026-12-16T00:00:00-03:00",
+  "vence_em": "2026-12-17T23:59:00-03:00",
   "legenda": "",
-  "comentario": "Tem LCI ou LCA? Não precisa sair correndo. O Congresso aprovou 5% de imposto de renda e falta a assinatura do Lula, mas só pega título emitido a partir de 2027. O que você já tem, ou comprar até 31/12, segue isento até vencer.",
-  "repost_url": "https://www.moneytimes.com.br/ir-de-5-em-lci-em-lca-valem-apenas-para-papeis-novos-entenda-as-regras-aprovadas-na-camara-rejk/",
+  "comentario": "Virou lei: LCI e LCA emitidas a partir de janeiro pagam 5% de imposto de renda. A que você já tem segue isenta até vencer. Só que a lei não fala da que renova sozinha no banco. Eu perguntaria antes de ela vencer.",
+  "repost_url": "https://www.seudinheiro.com/2026/renda-fixa/ir-em-lci-e-lca-vira-lei-e-quem-tem-renovacao-automatica-no-banco-pode-cair-na-regra-sem-perceber-rmjk/",
   "para_quem": "quem tem dinheiro em LCI ou LCA e viu a manchete do fim da isenção",
-  "diferenciacao": "print real do Money Times, foto real de uma reunião de trabalho dele (mesa com caderno e café) e o recado que ele daria pro cliente que liga assustado com a manchete",
-  "opiniao_sugerida": "\"Não precisa sair correndo\" é leitura sugerida pela rotina a partir da regra de transição; não é fala dele",
+  "diferenciacao": "a dúvida da renovação automática, que quase nenhuma manchete trouxe, e o conselho dito como conversa",
+  "opiniao_sugerida": "\"Eu perguntaria antes de ela vencer\" é opinião sugerida pela rotina; ele não disse",
   "sugerido_por": "rotina Sugestões da manhã 10/12",
   "confira_na_previa": [
-    "Texto atualizado em 13/12: o Congresso concluiu a votação em 11/12 e o projeto (PL 6.155/2026) foi à sanção. A versão que você aprovou dizia que o Senado ainda ia votar.",
-    "\"Comprar até 31/12\" = título emitido e integralizado (dinheiro já dentro) até essa data.",
-    "Trecho ainda pode ser vetado na sanção."
+    "Texto refeito em 16/12: a lei foi sancionada sem vetos e publicada hoje. A versão que você aprovou em 12/12 dizia que o Senado ainda ia votar.",
+    "\"Emitida a partir de janeiro\" = a partir de 1º/01/2027. Fica isento o título emitido e com o dinheiro dentro até 31/12/2026.",
+    "A dúvida da renovação automática é de uma advogada ouvida pelo Seu Dinheiro: falta a Receita dizer. Não abri o texto da lei no Diário Oficial.",
+    "A foto de fundo agora é a da matéria do Seu Dinheiro: a da mesa de reunião mostrava a marca do J.P. Morgan."
   ],
   "fontes": [
     {
-      "titulo": "Agência Brasil (12/12/2026, 10h): pacote aprovado no Congresso, PL 6.155/2026 encaminhado à sanção; 5% sobre rendimentos de títulos antes isentos; emitidos e integralizados até 31/12/2026 continuam isentos",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal"
+      "titulo": "Seu Dinheiro (16/12/2026, 11h): IR em LCI e LCA vira lei (Lei 15.588); títulos emitidos a partir de 1º de janeiro pagam 5%; os da carteira seguem isentos até o vencimento; a lei não trata da renovação automática",
+      "url": "https://www.seudinheiro.com/2026/renda-fixa/ir-em-lci-e-lca-vira-lei-e-quem-tem-renovacao-automatica-no-banco-pode-cair-na-regra-sem-perceber-rmjk/"
     },
     {
-      "titulo": "Money Times (10/12/2026, 10h57): IR de 5% em LCI e LCA vale apenas para papéis novos. Câmara aprovou em 09/12 por 361 a 122; vale para títulos emitidos a partir de 1º/01/2027; emitidos e integralizados até 31/12/2026 seguem isentos até o vencimento, inclusive no mercado secundário; texto vai ao Senado",
-      "url": "https://www.moneytimes.com.br/ir-de-5-em-lci-em-lca-valem-apenas-para-papeis-novos-entenda-as-regras-aprovadas-na-camara-rejk/"
+      "titulo": "Canal Rural (16/12/2026, 10h49): tributação começa em 1º de janeiro de 2027; isentos os emitidos e integralizados até 31/12/2026",
+      "url": "https://www.canalrural.com.br/economia/lei-sancionada-passa-a-tributar-lca-e-cra-a-partir-de-2027/"
     },
     {
-      "titulo": "Seu Dinheiro (10/12/2026, 10h22): Fim da isenção de LCI e LCA passa na Câmara; o que já está definido e o que depende do Senado e da Receita",
-      "url": "https://www.seudinheiro.com/2026/financas-pessoais/fim-da-isencao-de-lci-e-lca-passa-na-camara-o-que-ja-esta-definido-e-o-que-depende-do-senado-e-da-receita/"
-    },
-    {
-      "titulo": "Foto de fundo: mesa de reunião, da biblioteca dele (projetos/fotos-kaique, sala-reuniao-cheia.jpg)",
+      "titulo": "Foto de fundo: a da matéria do Seu Dinheiro (iStock/Rmcarvalho)",
       "url": ""
     }
   ],
@@ -47,23 +44,23 @@
       "semCabecalho": true,
       "tema": "escuro",
       "fundo": {
-        "src": "midia/sug-story-lci-lca-5-so-papel-novo/fundo-sala-reuniao-cheia.jpg",
+        "src": "midia/sug-story-lci-lca-5-so-papel-novo/ir-em-lci-e-lca-vira-lei-e-quem-tem-renovacao-au.jpg",
         "clarear": 0.2
       },
       "elementos": [
         {
           "tipo": "caixa_story",
-          "texto": "Tem LCI ou LCA? Não precisa sair correndo. O Congresso aprovou [[vermelho:5% de imposto de renda]] e falta a assinatura do Lula, mas só pega título emitido a partir de 2027. O que você já tem, ou comprar até 31/12, [[verde:segue isento até vencer]]."
+          "texto": "Virou lei: LCI e LCA emitidas a partir de janeiro pagam [[vermelho:5% de imposto de renda]]. A que você já tem [[verde:segue isenta até vencer]]. Só que a lei não fala da que renova sozinha no banco. Eu perguntaria antes de ela vencer."
         },
         {
           "tipo": "imagem",
-          "src": "midia/sug-story-lci-lca-5-so-papel-novo/print-money-times-ir-de-5-em-lci-e-lca-vale-apenas.png",
-          "h": 562,
+          "src": "midia/sug-story-lci-lca-5-so-papel-novo/print-seu-dinheiro-ir-em-lci-e-lca-vira-lei-e-quem.png",
+          "h": 500,
           "ajuste": "conter",
           "raio": 18
         }
       ]
     }
   ],
-  "versao": 2
+  "versao": 3
 }

@@ -1,0 +1,75 @@
+{
+  "id": "sug-story-5x2-hora-extra",
+  "carrossel_id": "sug-story-5x2-hora-extra",
+  "titulo": "Story: a 5x2 começou hoje e a hora extra ficou mais cara",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "educa",
+  "forca": "alta",
+  "criado": "2026-12-16T12:30:00-03:00",
+  "fato_em": "2026-12-16T00:00:00-03:00",
+  "vence_em": "2026-12-17T23:59:00-03:00",
+  "legenda": "",
+  "comentario": "A semana de 42 horas começou hoje, com o mesmo salário, e a hora extra sobe. Quem ganha R$ 2.640 recebia R$ 18 por hora extra, agora são R$ 18,86. Confere no próximo holerite.",
+  "repost_url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/hora-extra-calculadora-5x2.ghtml",
+  "para_quem": "quem tem carteira assinada, cumpria 44 horas e faz hora extra",
+  "diferenciacao": "a conta da hora extra com um salário de verdade e a linha do holerite que a pessoa confere",
+  "motivo": "Começou a valer hoje, o assunto com mais busca no radar. Ideia: o salário fica igual, mas a hora extra sobe, e dá pra conferir. Por que mandariam: pro colega de trabalho que faz hora extra.",
+  "opiniao_sugerida": "",
+  "sugerido_por": "rotina Quente do dia 16/12 (13h15)",
+  "confira_na_previa": [
+    "A conta é pra quem cumpria 44 horas (salário dividido por 220; agora por 210), com adicional de 50%. Quem já tinha jornada menor por acordo segue a conta do acordo.",
+    "R$ 12 e R$ 12,57 por hora são da Agência Brasil, com tabela do Ministério do Trabalho. Os R$ 18 e R$ 18,86 são conta nossa: a hora mais 50%.",
+    "Valor bruto, por hora extra.",
+    "A foto da carteira de trabalho é a da matéria do g1 (Marcelo Camargo, Agência Brasil)."
+  ],
+  "fontes": [
+    {
+      "titulo": "g1 (16/12/2026): Escala 5x2: hora extra fica mais cara a partir desta quarta; divisor cai de 220 para 210 e cada hora extra fica cerca de 4,8% mais cara nesta etapa",
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/hora-extra-calculadora-5x2.ghtml"
+    },
+    {
+      "titulo": "Agência Brasil (16/12/2026, 6h35), com tabela do Ministério do Trabalho: salário de R$ 2.640, hora de R$ 12 (divisor 220) para R$ 12,57 (divisor 210); hora extra com adicional mínimo de 50%",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-veja-o-que-muda-partir-desta-quarta-feira"
+    },
+    {
+      "titulo": "Agência Brasil (16/12/2026, 10h29): STF conclui julgamento por 8 a 2 e mantém o início da escala 5x2",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-conclui-julgamento-sobre-escala-5x2-com-flexibilizacao-de-regra"
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "fundo": {
+        "src": "midia/sug-story-5x2-hora-extra/escala-5x2-hora-extra-fica-mais-cara-a-partir-de.jpg",
+        "clarear": 0.2,
+        "foco": {
+          "x": 0.85,
+          "y": 0.5
+        }
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "A semana de 42 horas começou hoje, com o mesmo salário, e [[verde:a hora extra sobe]]. Quem ganha R$ 2.640 recebia R$ 18 por hora extra, agora são [[verde:R$ 18,86]]. Confere no próximo holerite."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-5x2-hora-extra/print-g1-escala-5x2-hora-extra-fica-mais.png",
+          "h": 560,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ],
+  "versao": 1,
+  "contas_nossas": [
+    "Semana de 44 para 42 horas. R$ 2.640 ÷ 220 = R$ 12,00; mais 50% = R$ 18,00.",
+    "R$ 2.640 ÷ 210 = R$ 12,57; mais 50% = R$ 18,86."
+  ]
+}
