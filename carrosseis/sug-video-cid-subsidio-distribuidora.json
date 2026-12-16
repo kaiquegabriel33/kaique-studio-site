@@ -63,5 +63,23 @@
       "url": "https://www.youtube.com/watch?v=sucf8y89qeA&t=3983s"
     }
   ],
-  "teste_reel": true
+  "teste_reel": true,
+  "agendado_metricool": {
+    "id": 470444083,
+    "uuid": "6576940078643825842",
+    "para": "2026-12-18T09:40:00-03:00",
+    "tipo": "TRIAL_REEL"
+  },
+  "agendado_tiktok": {
+    "id": 470444177,
+    "uuid": "5081751793858793085",
+    "para": "2026-12-16T17:10:00-03:00"
+  },
+  "agendado_youtube": {
+    "id": 470444297,
+    "uuid": "3015162761338572688",
+    "para": "2026-12-16T17:45:00-03:00"
+  },
+  "midia_no_metricool": true,
+  "midia_no_metricool_em": "2026-12-15T22:30:00-03:00"
 }
