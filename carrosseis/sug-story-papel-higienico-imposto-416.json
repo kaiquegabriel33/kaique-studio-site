@@ -1,0 +1,60 @@
+{
+  "id": "sug-story-papel-higienico-imposto-416",
+  "carrossel_id": "sug-story-papel-higienico-imposto-416",
+  "titulo": "Story: o imposto do papel higiênico sobe em janeiro, e a conta dá uns 65 centavos num pacote de R$ 20",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "educa",
+  "forca": "alta",
+  "criado": "2026-12-16T12:45:00-03:00",
+  "fato_em": "2026-12-16T12:06:00-03:00",
+  "vence_em": "2026-12-20T23:59:00-03:00",
+  "comentario": "O imposto federal do papel higiênico sai de 0,925% pra 4,16% em janeiro. Num pacote de R$ 20, dá uns 65 centavos, se repassarem tudo. Pode guardar o carrinho, ainda não precisa estocar.",
+  "repost_url": "https://www.folhavitoria.com.br/economia/papel-higienico-pode-ficar-mais-caro-em-2027-entenda-a-mudanca-no-imposto/",
+  "para_quem": "quem viu a manchete do \"aumento de 350%\" e achou que o pacote ia triplicar de preço",
+  "diferenciacao": "traduz os 350% da manchete em centavos no pacote, com piada",
+  "opiniao_sugerida": "\"Ainda não precisa estocar\" é piada sugerida pela rotina; ele não disse",
+  "contas_nossas": [
+    "4,16% − 0,925% = 3,235 pontos; 3,235% de R$ 20 = R$ 0,65 (65 centavos), se todo o imposto for repassado e o resto do preço não mudar. É aproximação: o imposto novo é calculado de outro jeito e a empresa tem créditos."
+  ],
+  "confira_na_previa": [
+    "Os 0,925% valem para parte das vendas. Empresa em outro regime paga 0,365% hoje, e aí a diferença é um pouco maior.",
+    "Ninguém anunciou aumento de preço. A foto de fundo é a da matéria, não é sua."
+  ],
+  "sugerido_por": "rotina Sugestões da manhã 16/12 (rodou 12:07)",
+  "legenda": "",
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "semCabecalho": true,
+      "tema": "escuro",
+      "papel": "post",
+      "fundo": {
+        "src": "midia/sug-story-papel-higienico-imposto-416/papel-higienico-pode-ficar-mais-caro-em-2027-ent.jpg",
+        "clarear": 0.2,
+        "foco": {"x": 0.5, "y": 0.5}
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "O imposto federal do papel higiênico sai de 0,925% pra 4,16% em janeiro. Num pacote de R$ 20, dá [[vermelho:uns 65 centavos]], se repassarem tudo. Pode guardar o carrinho, ainda não precisa estocar."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-papel-higienico-imposto-416/print-folha-vitoria-papel-higienico-pode-ficar-mais.png",
+          "h": 296,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Folha Vitória (16/12/2026): alíquota federal de 4,16% em 2027 (40% da alíquota padrão de 10,4%), contra 0,925% de PIS e Cofins em parte das vendas; até março de 2026 era zero; os 350% comparam alíquotas, não preço",
+      "url": "https://www.folhavitoria.com.br/economia/papel-higienico-pode-ficar-mais-caro-em-2027-entenda-a-mudanca-no-imposto/"
+    }
+  ],
+  "versao": 1
+}

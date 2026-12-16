@@ -1,0 +1,57 @@
+{
+  "id": "sug-story-conversa-gasto-pet",
+  "carrossel_id": "sug-story-conversa-gasto-pet",
+  "titulo": "Story (21h, conversa): você sabe quanto o seu pet custa por mês?",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "conversa",
+  "forca": "media",
+  "criado": "2026-12-16T12:45:00-03:00",
+  "vence_em": "2027-01-15T23:59:00-03:00",
+  "reserva": true,
+  "sempre_verde": true,
+  "comentario": "Esse aqui come, passeia e nunca perguntou o preço da ração. Você sabe quanto o seu custa por mês ou prefere nem somar?",
+  "figurinha": {
+    "tipo": "enquete",
+    "pergunta": "Gasto do pet:",
+    "opcoes": ["Sei o valor", "Nem quero somar"]
+  },
+  "para_quem": "quem tem cachorro ou gato e nunca somou ração, banho e veterinário",
+  "diferenciacao": "o seu cachorro na sua varanda",
+  "opiniao_sugerida": "a piada da ração é sugerida pela rotina; ele não disse",
+  "confira_na_previa": [
+    "É o seu cachorro na varanda. Se quiser pôr o nome dele, me diga qual é.",
+    "Precisa da figurinha de enquete na hora de postar."
+  ],
+  "sugerido_por": "rotina Sugestões da manhã 16/12 (rodou 12:07)",
+  "legenda": "",
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": false,
+      "semCabecalho": true,
+      "tema": "escuro",
+      "papel": "post",
+      "fundo": {
+        "src": "midia/sug-story-conversa-gasto-pet/fundo-cachorro-varanda.jpg",
+        "clarear": 0.1,
+        "foco": {"x": 0.45, "y": 0.5}
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "tam": 52,
+          "y": 930,
+          "texto": "Esse aqui come, passeia e nunca perguntou o preço da ração. Você sabe [[vermelho:quanto o seu custa por mês]] ou prefere nem somar?"
+        }
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Foto de fundo: o cachorro dele na varanda, da biblioteca (projetos/fotos-kaique, cachorro-varanda.jpg)",
+      "url": ""
+    }
+  ],
+  "versao": 1
+}

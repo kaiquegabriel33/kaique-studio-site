@@ -1,0 +1,58 @@
+{
+  "id": "sug-story-registrato-cpf",
+  "carrossel_id": "sug-story-registrato-cpf",
+  "titulo": "Story: dá pra ver de graça se abriram conta, Pix ou empréstimo no seu CPF",
+  "status": "pronto",
+  "formato": "story",
+  "criado": "2026-12-15T09:50:00-03:00",
+  "vence_em": "2027-01-14T23:59:00-03:00",
+  "forca": "media",
+  "papel_story": "educa",
+  "reserva": true,
+  "sempre_verde": true,
+  "para_quem": "quem tem medo de golpe no CPF, ou tem pai e mãe que caem fácil",
+  "comentario": "Dá pra ver de graça se abriram conta, chave Pix ou empréstimo no seu CPF. Chama Registrato, fica no site do Banco Central e entra com a conta gov.br. Faz o teu hoje e depois senta com o teu pai pra fazer o dele.",
+  "repost_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-02/ferramenta-do-bc-supera-100-milhoes-de-relatorios-de-dados-financeiros",
+  "sugerido_por": "rotina Sugestões da manhã 15/12 (rodou 9:42)",
+  "diferenciacao": "foto sua no fundo e o passo concreto: sentar com o pai e fazer junto, no login dele",
+  "confira_na_previa": [
+    "Precisa de conta gov.br prata ou ouro, com verificação em duas etapas ligada. Não coube no story.",
+    "O relatório é sigiloso e só a própria pessoa pode pedir: por isso o story diz pra fazer do lado dele, no login dele.",
+    "A foto é da rua que dá na praia. Se preferir outra, troca na prévia."
+  ],
+  "legenda": "",
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "semCabecalho": true,
+      "tema": "escuro",
+      "papel": "post",
+      "fundo": {
+        "src": "midia/sug-story-registrato-cpf/fundo-rua-para-praia.jpg",
+        "clarear": 0.2
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "Dá pra ver de graça se abriram conta, chave Pix ou empréstimo no seu CPF. Chama [[verde:Registrato]], fica no site do Banco Central e entra com a conta gov.br. Faz o teu hoje e depois senta com o teu pai pra fazer o dele."
+        }
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Agência Brasil (24/02/2026): o Registrato permite consultar gratuitamente se um fraudador abriu conta, chave Pix ou contratou crédito em seu nome; área Meu BC, conta gov.br prata ou ouro com verificação em duas etapas",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-02/ferramenta-do-bc-supera-100-milhoes-de-relatorios-de-dados-financeiros"
+    },
+    {
+      "titulo": "gov.br, Emitir Relatório de Empréstimos e Financiamentos (SCR) (consulta em 15/12/2026): mostra as dívidas com bancos e financeiras e serve para conferir dívida que a pessoa não contratou; o relatório é sigiloso e só o titular ou alguém autorizado pode pedir",
+      "url": "https://www.gov.br/pt-br/servicos/obter-relatorio-do-sistema-de-informacoes-de-credito-scr"
+    },
+    {
+      "titulo": "Foto de fundo: rua que leva à praia, da biblioteca dele (projetos/fotos-kaique, rua-para-praia.jpg)",
+      "url": ""
+    }
+  ],
+  "versao": 1
+}

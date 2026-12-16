@@ -1,0 +1,57 @@
+{
+  "id": "sug-story-vingadores-ingresso-mais-caro",
+  "carrossel_id": "sug-story-vingadores-ingresso-mais-caro",
+  "titulo": "Story: nos EUA, o ingresso de Vingadores custa mais que o de Duna no mesmo cinema",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "educa",
+  "forca": "media",
+  "criado": "2026-12-16T12:45:00-03:00",
+  "fato_em": "2026-12-12T11:09:00-03:00",
+  "vence_em": "2026-12-20T23:59:00-03:00",
+  "comentario": "Num cinema dos EUA, Vingadores custa US$ 25,99 e Duna, 15 minutos depois, US$ 22,49. Quando todo mundo quer o mesmo filme, o preço sobe, igual passagem aérea em feriado.",
+  "repost_url": "https://www.bloomberglinea.com.br/estilo-de-vida/taxa-para-vingadores-cinemas-cobram-mais-caro-por-filmes-disputados-nos-eua/",
+  "para_quem": "quem vai ver Vingadores na estreia e nem olhou o preço",
+  "diferenciacao": "explica o preço que sobe com a procura usando o filme da semana e a passagem aérea, que todo mundo já sentiu",
+  "confira_na_previa": [
+    "É o caso de um cinema em Indianápolis. Na média dos EUA, a diferença é de cerca de US$ 1.",
+    "Não achei nada igual no Brasil: o story fala só dos EUA.",
+    "A foto de fundo é a da matéria (apresentação do filme), não é sua."
+  ],
+  "sugerido_por": "rotina Sugestões da manhã 16/12 (rodou 12:07)",
+  "legenda": "",
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "semCabecalho": true,
+      "tema": "escuro",
+      "papel": "post",
+      "fundo": {
+        "src": "midia/sug-story-vingadores-ingresso-mais-caro/taxa-para-vingadores-cinemas-cobram-mais-caro-po.jpg",
+        "clarear": 0.2,
+        "foco": {"x": 0.7, "y": 0.5}
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "Num cinema dos EUA, Vingadores custa [[vermelho:US$ 25,99]] e Duna, 15 minutos depois, US$ 22,49. Quando todo mundo quer o mesmo filme, o preço sobe, igual passagem aérea em feriado."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-vingadores-ingresso-mais-caro/print-bloomberg-linea-taxa-para-vingadores-cinemas-cob.png",
+          "h": 577,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Bloomberg Línea (12/12/2026): Regal UA Galaxy, em Indianápolis, US$ 25,99 para Vingadores às 19h de 18/12 e US$ 22,49 para Duna 15 minutos depois; em média, cerca de US$ 1 a mais nos EUA",
+      "url": "https://www.bloomberglinea.com.br/estilo-de-vida/taxa-para-vingadores-cinemas-cobram-mais-caro-por-filmes-disputados-nos-eua/"
+    }
+  ],
+  "versao": 1
+}
