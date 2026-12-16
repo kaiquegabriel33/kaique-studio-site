@@ -1,0 +1,55 @@
+{
+  "id": "sug-story-venda-casada-seguro",
+  "carrossel_id": "sug-story-venda-casada-seguro",
+  "status": "pronto",
+  "formato": "story",
+  "titulo": "Story: banco que empurra seguro junto com o empréstimo faz venda casada",
+  "criado": "2026-11-17T19:35:00-03:00",
+  "atualizado": "2026-11-17T19:35:00-03:00",
+  "vence_em": "2026-12-17T23:59:00-03:00",
+  "reserva": true,
+  "sempre_verde": true,
+  "forca": "media",
+  "papel_story": "educa",
+  "para_quem": "quem vai pegar empréstimo, financiamento ou cartão no banco",
+  "comentario": "Banco que só libera o empréstimo se você levar o seguro junto tá fazendo venda casada, e o Código de Defesa do Consumidor proíbe. Recusa o seguro e pede o contrato sem ele.",
+  "repost_url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+  "legenda": "",
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "semCabecalho": true,
+      "tema": "escuro",
+      "papel": "post",
+      "fundo": {
+        "src": "midia/sug-story-venda-casada-seguro/fundo-cafe-da-manha.png",
+        "clarear": 0.2
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "Banco que só libera o empréstimo se você levar o seguro junto tá fazendo [[vermelho:venda casada]], e o Código de Defesa do Consumidor proíbe. Recusa o seguro e pede o contrato sem ele."
+        }
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Código de Defesa do Consumidor, Lei 8.078/1990 (consulta no Planalto em 17/11/2026): art. 39, I, é vedado ao fornecedor condicionar o fornecimento de produto ou serviço ao fornecimento de outro produto ou serviço",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+    },
+    {
+      "titulo": "Foto de fundo: café da manhã dele numa mesa de rua (biblioteca projetos/fotos-kaique, cafe-da-manha.jpg)",
+      "url": ""
+    }
+  ],
+  "motivo": "Prateleira story (4 de 12, abaixo da metade), reserva sempre-verde de crédito/direito do consumidor. Ideia: seguro empurrado no empréstimo tem nome e é proibido. Por que alguém manda: pro pai ou a mãe que vai pegar consignado no gerente. Diferenciação: foto real do café da manhã dele, a conversa de quem já viu isso em contrato de cliente. Lição do resumo vivo: uma ação só, que a pessoa faz na hora (recusar e pedir o contrato sem o seguro).",
+  "confira_na_previa": [
+    "O banco pode oferecer o seguro; o que é proibido é condicionar o empréstimo a ele (art. 39, I).",
+    "Recusar o seguro não obriga o banco a aprovar o crédito: ele ainda pode negar por análise de risco.",
+    "A foto mostra a mão dele, sem rosto."
+  ],
+  "revisar_antes_da_voz": [],
+  "versao": 1
+}

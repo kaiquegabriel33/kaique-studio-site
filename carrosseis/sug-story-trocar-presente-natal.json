@@ -1,0 +1,55 @@
+{
+  "id": "sug-story-trocar-presente-natal",
+  "carrossel_id": "sug-story-trocar-presente-natal",
+  "titulo": "Story: o presente não serviu? A loja só é obrigada a trocar se prometeu na venda",
+  "status": "pronto",
+  "formato": "story",
+  "criado": "2026-12-15T09:50:00-03:00",
+  "vence_em": "2027-01-05T23:59:00-03:00",
+  "forca": "media",
+  "papel_story": "educa",
+  "reserva": true,
+  "sempre_verde": true,
+  "para_quem": "quem vai comprar presente de Natal em loja física nesta semana",
+  "comentario": "Comprou presente na loja e não serviu? Ela só é obrigada a trocar por tamanho ou gosto se prometeu isso na venda. Antes de pagar, pede o prazo de troca escrito na nota. Pela internet, são 7 dias pra desistir.",
+  "repost_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2022-12/procon-orienta-consumidores-sobre-trocas-de-presentes-de-natal",
+  "sugerido_por": "rotina Sugestões da manhã 15/12 (rodou 9:42)",
+  "diferenciacao": "foto sua no fundo e uma ação que a pessoa faz no caixa, antes de pagar",
+  "confira_na_previa": [
+    "Vale para presente sem defeito. Com defeito a regra é outra: a loja tem 30 dias pra resolver.",
+    "A orientação do Procon-SP que eu li é de dezembro de 2022, na Agência Brasil. O site do Planalto não abriu hoje, então não reli o Código do Consumidor.",
+    "Os 7 dias contam da compra ou do recebimento.",
+    "A foto é do drink no bar. Não tem a ver com presente: se preferir outra, troca na prévia."
+  ],
+  "legenda": "",
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "semCabecalho": true,
+      "tema": "escuro",
+      "papel": "post",
+      "fundo": {
+        "src": "midia/sug-story-trocar-presente-natal/fundo-drink-bar-noite.jpg",
+        "clarear": 0.2
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "Comprou presente na loja e não serviu? Ela só é obrigada a trocar por tamanho ou gosto se prometeu isso na venda. Antes de pagar, pede o prazo de troca [[verde:escrito na nota]]. Pela internet, são 7 dias pra desistir."
+        }
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Agência Brasil, com o Procon-SP (26/12/2022): o Código do Consumidor não obriga a troca por gosto ou tamanho, só se a loja se comprometeu na venda; compra fora da loja, como pela internet, tem direito de arrependimento em até sete dias; defeito, até 30 dias para resolver",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2022-12/procon-orienta-consumidores-sobre-trocas-de-presentes-de-natal"
+    },
+    {
+      "titulo": "Foto de fundo: drink num bar, da biblioteca dele (projetos/fotos-kaique, drink-bar-noite.jpg)",
+      "url": ""
+    }
+  ],
+  "versao": 1
+}

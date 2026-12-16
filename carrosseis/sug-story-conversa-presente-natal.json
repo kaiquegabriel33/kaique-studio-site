@@ -1,0 +1,53 @@
+{
+  "id": "sug-story-conversa-presente-natal",
+  "carrossel_id": "sug-story-conversa-presente-natal",
+  "status": "pronto",
+  "formato": "story",
+  "titulo": "Story (21h, conversa): presente de Natal à vista ou parcelado no cartão?",
+  "criado": "2026-12-14T15:30:00-03:00",
+  "vence_em": "2026-12-23T23:59:00-03:00",
+  "forca": "media",
+  "papel_story": "conversa",
+  "para_quem": "quem segue e ainda vai comprar presente de Natal",
+  "comentario": "Presente de Natal esse ano: você paga à vista ou divide no cartão e deixa pra janeiro resolver?",
+  "figurinha": {
+    "tipo": "enquete",
+    "pergunta": "Presente de Natal:",
+    "opcoes": [
+      "À vista",
+      "Parcelo"
+    ]
+  },
+  "sugerido_por": "rotina Sugestões da manhã 14/12 (rodou 15:17)",
+  "confira_na_previa": [
+    "A foto é das placas coloridas na praia, sua, sem rosto. Não tem a ver com presente: se preferir outra, troca na prévia."
+  ],
+  "legenda": "",
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "semCabecalho": true,
+      "tema": "escuro",
+      "papel": "post",
+      "fundo": {
+        "src": "midia/sug-story-conversa-presente-natal/fundo-praia-placas-coloridas.jpg",
+        "clarear": 0.2
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "tam": 56,
+          "texto": "Presente de Natal esse ano: você paga [[verde:à vista]] ou divide no cartão e deixa pra janeiro resolver?"
+        }
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Foto de fundo: placas coloridas na praia, da biblioteca dele (projetos/fotos-kaique, praia-placas-coloridas.jpg)",
+      "url": ""
+    }
+  ],
+  "versao": 1
+}
