@@ -1,44 +1,69 @@
 {
- "id": "atomo-corte-cleitinho-ipva",
- "titulo": "Átomo corte-cleitinho-ipva",
- "status": "pronto",
- "formato": "video",
- "criado": "2026-12-16T14:44:00",
- "atualizado": "2026-12-16T14:44:00",
- "slides": [
-  {
-   "papel": "vídeo",
-   "tema": "escuro",
-   "altura": 1920,
-   "elementos": [
+  "id": "atomo-corte-cleitinho-ipva",
+  "titulo": "Átomo corte-cleitinho-ipva",
+  "status": "pronto",
+  "formato": "video",
+  "criado": "2026-12-16T14:44:00",
+  "atualizado": "2026-12-16T14:44:00",
+  "slides": [
     {
-     "tipo": "texto",
-     "tam": 52,
-     "texto": "R$ 500 a menos por ano num carro de R$ 50 mil. Era a conta da promessa de baixar o IPVA em Minas, e ela não tem mais dat"
+      "papel": "vídeo",
+      "tema": "escuro",
+      "altura": 1920,
+      "elementos": [
+        {
+          "tipo": "texto",
+          "tam": 52,
+          "texto": "R$ 500 a menos por ano num carro de R$ 50 mil. Era a conta da promessa de baixar o IPVA em Minas, e ela não tem mais dat"
+        }
+      ]
     }
-   ]
-  }
- ],
- "legenda": "R$ 500 a menos por ano num carro de R$ 50 mil. Era a conta da promessa de baixar o IPVA em Minas, e ela não tem mais data.\n\n\"Eu não posso abrir mão de receita\", disse o governador eleito, Cleitinho, num podcast em 08/12. Ele citou a dívida do estado, que passou de R$ 200 bilhões, e o risco de responder por improbidade se cortar o imposto agora. Disse também que segue querendo acabar com o IPVA, em quatro ou oito anos.\n\nNa campanha, a ideia era cair de 4% pra 3%. Pra compensar, ele defendia rever benefício fiscal de empresa.\n\nTem um projeto parado na Assembleia, do governador atual, Mateus Simões, que deixaria o próximo governo cortar até 75% do imposto. No limite, a cobrança cairia pra 1%. Cleitinho não apoia esse texto e diz que vai mandar o dele.\n\nOutra parte da história: é dele a emenda que livrou do IPVA o carro com 20 anos ou mais, aprovada em 2025.\n\nVocê é de Minas? Estava contando com esse desconto?\n\nConta nossa: 4% e 3% de R$ 50 mil.\n\nConteúdo educativo.\n\nVídeo: IronTalks (08/12/2026).\nFontes: Poços Já (10/12/2026), Sul de Minas Online (09/12/2026), O Fator e Diário do Comércio (16/10/2026), Click Petróleo e Gás, com o Estado de Minas (20/10/2026).\n\n#ipva #minasgerais #cleitinho #imposto #carro",
- "fontes": [
-  {
-   "titulo": "Poços Já (10/12/2026)"
+  ],
+  "legenda": "R$ 500 a menos por ano num carro de R$ 50 mil. Era a conta da promessa de baixar o IPVA em Minas, e ela não tem mais data.\n\n\"Eu não posso abrir mão de receita\", disse o governador eleito, Cleitinho, num podcast em 08/12. Ele citou a dívida do estado, que passou de R$ 200 bilhões, e o risco de responder por improbidade se cortar o imposto agora. Disse também que segue querendo acabar com o IPVA, em quatro ou oito anos.\n\nNa campanha, a ideia era cair de 4% pra 3%. Pra compensar, ele defendia rever benefício fiscal de empresa.\n\nTem um projeto parado na Assembleia, do governador atual, Mateus Simões, que deixaria o próximo governo cortar até 75% do imposto. No limite, a cobrança cairia pra 1%. Cleitinho não apoia esse texto e diz que vai mandar o dele.\n\nOutra parte da história: é dele a emenda que livrou do IPVA o carro com 20 anos ou mais, aprovada em 2025.\n\nVocê é de Minas? Estava contando com esse desconto?\n\nConta nossa: 4% e 3% de R$ 50 mil.\n\nConteúdo educativo.\n\nVídeo: IronTalks (08/12/2026).\nFontes: Poços Já (10/12/2026), Sul de Minas Online (09/12/2026), O Fator e Diário do Comércio (16/10/2026), Click Petróleo e Gás, com o Estado de Minas (20/10/2026).\n\n#ipva #minasgerais #cleitinho #imposto #carro",
+  "fontes": [
+    {
+      "titulo": "Poços Já (10/12/2026)"
+    },
+    {
+      "titulo": "Sul de Minas Online (09/12/2026)"
+    },
+    {
+      "titulo": "O Fator e Diário do Comércio (16/10/2026)"
+    },
+    {
+      "titulo": "Click Petróleo e Gás"
+    },
+    {
+      "titulo": "com o Estado de Minas (20/10/2026)."
+    }
+  ],
+  "teste_reel": true,
+  "atomo": true,
+  "voz_clonada": true,
+  "duracao_s": 22.2,
+  "ab_formato": "puro-x-comentario",
+  "ab_legenda": "fato",
+  "formato_corte": "corte_comentario_ricco",
+  "forca": "alta",
+  "midia_no_metricool": true,
+  "midia_no_metricool_em": "2026-12-16T14:47:00-03:00",
+  "politico": "Cleitinho Azevedo (governador eleito de Minas)",
+  "assunto": "IPVA",
+  "fato_em": "2026-12-08T19:00:00-03:00",
+  "vence_em": "2026-12-31T23:59:00-03:00",
+  "video_url": "https://www.youtube.com/watch?v=YKjRD9pFe7U&t=1348s",
+  "agendado_metricool": {
+    "id": 471569425,
+    "uuid": "3544054573947766198",
+    "para": "2026-12-19T09:00:00-03:00",
+    "tipo": "TRIAL_REEL",
+    "em": "2026-12-16T14:47:00-03:00"
   },
-  {
-   "titulo": "Sul de Minas Online (09/12/2026)"
+  "agendado_tiktok": {
+    "id": 471569605,
+    "uuid": "6203512331927569169",
+    "para": "2026-12-17T18:00:00-03:00",
+    "em": "2026-12-16T14:47:00-03:00"
   },
-  {
-   "titulo": "O Fator e Diário do Comércio (16/10/2026)"
-  },
-  {
-   "titulo": "Click Petróleo e Gás"
-  },
-  {
-   "titulo": "com o Estado de Minas (20/10/2026)."
-  }
- ],
- "teste_reel": true,
- "atomo": true,
- "voz_clonada": true,
- "duracao_s": 22.2
+  "nota_lote": "AGENDADO no Metricool: TikTok 17/12 18:00 e Reel de teste sábado 19/12 9:00, com marcação de IA; não poste à mão. Ninguém ouviu o áudio."
 }

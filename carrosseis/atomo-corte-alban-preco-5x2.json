@@ -1,38 +1,62 @@
 {
- "id": "atomo-corte-alban-preco-5x2",
- "titulo": "Átomo corte-alban-preco-5x2",
- "status": "pronto",
- "formato": "video",
- "criado": "2026-12-16T14:25:53",
- "atualizado": "2026-12-16T14:25:53",
- "slides": [
-  {
-   "papel": "vídeo",
-   "tema": "escuro",
-   "altura": 1920,
-   "elementos": [
+  "id": "atomo-corte-alban-preco-5x2",
+  "titulo": "Átomo corte-alban-preco-5x2",
+  "status": "pronto",
+  "formato": "video",
+  "criado": "2026-12-16T14:25:53",
+  "atualizado": "2026-12-16T14:25:53",
+  "slides": [
     {
-     "tipo": "texto",
-     "tam": 52,
-     "texto": "R$ 6 a mais numa compra de R$ 100, ou menos de R$ 1? As duas contas sobre a semana de 40 horas existem, e quem vai usar "
+      "papel": "vídeo",
+      "tema": "escuro",
+      "altura": 1920,
+      "elementos": [
+        {
+          "tipo": "texto",
+          "tam": 52,
+          "texto": "R$ 6 a mais numa compra de R$ 100, ou menos de R$ 1? As duas contas sobre a semana de 40 horas existem, e quem vai usar "
+        }
+      ]
     }
-   ]
-  }
- ],
- "legenda": "R$ 6 a mais numa compra de R$ 100, ou menos de R$ 1? As duas contas sobre a semana de 40 horas existem, e quem vai usar cada uma tem lado.\n\n\"Quem paga sempre o aumento de carga tributária termina sendo o consumidor\", disse Ricardo Alban, presidente da CNI, a confederação da indústria, nesta quarta (16/12). A pergunta era se o custo da 5x2 ia parar no preço. Ele falou de imposto e completou que a empresa só deixa de repassar quando produz mais com o mesmo gasto.\n\nOs 6,2% são da própria CNI, de abril. A conta supõe que a empresa contrata gente pra cobrir as horas que faltam e que o aumento passa por toda a cadeia.\n\nO Ipea publicou a dele em fevereiro. A hora de trabalho fica 7,84% mais cara, só que salário é uma parte pequena do custo na indústria e no comércio, e o total sobe menos de 1%. Em vigilância, chega a 6,6%.\n\nAs duas falam de 40 horas, que só chegam em dezembro de 2027. Agora a semana caiu de 44 pra 42.\n\nOs R$ 6 e o menos de R$ 1 são conta nossa, supondo que tudo vá pro preço.\n\nConteúdo educativo.\n\nVídeo: UOL Entrevista (16/12/2026).\nFontes: CNI (01/04/2026), SBT News e Ipea, via Agência Gov (10/02/2026).\n\n#escala5x2 #fimda6x1 #precos #supermercado #economia",
- "fontes": [
-  {
-   "titulo": "CNI (01/04/2026)"
+  ],
+  "legenda": "R$ 6 a mais numa compra de R$ 100, ou menos de R$ 1? As duas contas sobre a semana de 40 horas existem, e quem vai usar cada uma tem lado.\n\n\"Quem paga sempre o aumento de carga tributária termina sendo o consumidor\", disse Ricardo Alban, presidente da CNI, a confederação da indústria, nesta quarta (16/12). A pergunta era se o custo da 5x2 ia parar no preço. Ele falou de imposto e completou que a empresa só deixa de repassar quando produz mais com o mesmo gasto.\n\nOs 6,2% são da própria CNI, de abril. A conta supõe que a empresa contrata gente pra cobrir as horas que faltam e que o aumento passa por toda a cadeia.\n\nO Ipea publicou a dele em fevereiro. A hora de trabalho fica 7,84% mais cara, só que salário é uma parte pequena do custo na indústria e no comércio, e o total sobe menos de 1%. Em vigilância, chega a 6,6%.\n\nAs duas falam de 40 horas, que só chegam em dezembro de 2027. Agora a semana caiu de 44 pra 42.\n\nOs R$ 6 e o menos de R$ 1 são conta nossa, supondo que tudo vá pro preço.\n\nConteúdo educativo.\n\nVídeo: UOL Entrevista (16/12/2026).\nFontes: CNI (01/04/2026), SBT News e Ipea, via Agência Gov (10/02/2026).\n\n#escala5x2 #fimda6x1 #precos #supermercado #economia",
+  "fontes": [
+    {
+      "titulo": "CNI (01/04/2026)"
+    },
+    {
+      "titulo": "SBT News e Ipea"
+    },
+    {
+      "titulo": "via Agência Gov (10/02/2026)."
+    }
+  ],
+  "teste_reel": true,
+  "atomo": true,
+  "voz_clonada": true,
+  "duracao_s": 22.3,
+  "ab_formato": "puro-x-comentario",
+  "ab_legenda": "fato",
+  "formato_corte": "corte_comentario_ricco",
+  "forca": "alta",
+  "midia_no_metricool": true,
+  "midia_no_metricool_em": "2026-12-16T14:47:00-03:00",
+  "politico": "Ricardo Alban (presidente da CNI)",
+  "assunto": "escala 5x2",
+  "fato_em": "2026-12-16T11:00:00-03:00",
+  "vence_em": "2026-12-23T23:59:00-03:00",
+  "agendado_metricool": {
+    "id": 471540839,
+    "uuid": "8004549542980177886",
+    "para": "2026-12-18T09:00:00-03:00",
+    "tipo": "TRIAL_REEL",
+    "em": "2026-12-16T14:47:00-03:00"
   },
-  {
-   "titulo": "SBT News e Ipea"
+  "agendado_tiktok": {
+    "id": 471541014,
+    "uuid": "5104791849193525140",
+    "para": "2026-12-17T11:00:00-03:00",
+    "em": "2026-12-16T14:47:00-03:00"
   },
-  {
-   "titulo": "via Agência Gov (10/02/2026)."
-  }
- ],
- "teste_reel": true,
- "atomo": true,
- "voz_clonada": true,
- "duracao_s": 22.3
+  "nota_lote": "AGENDADO no Metricool: TikTok 17/12 11:00 e Reel de teste 18/12 9:00, com marcação de IA; não poste à mão. Ninguém ouviu o áudio."
 }

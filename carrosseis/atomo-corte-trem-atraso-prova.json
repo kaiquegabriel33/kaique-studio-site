@@ -1,41 +1,65 @@
 {
- "id": "atomo-corte-trem-atraso-prova",
- "titulo": "Átomo corte-trem-atraso-prova",
- "status": "pronto",
- "formato": "video",
- "criado": "2026-12-16T14:25:53",
- "atualizado": "2026-12-16T14:25:53",
- "slides": [
-  {
-   "papel": "vídeo",
-   "tema": "escuro",
-   "altura": 1920,
-   "elementos": [
+  "id": "atomo-corte-trem-atraso-prova",
+  "titulo": "Átomo corte-trem-atraso-prova",
+  "status": "pronto",
+  "formato": "video",
+  "criado": "2026-12-16T14:25:53",
+  "atualizado": "2026-12-16T14:25:53",
+  "slides": [
     {
-     "tipo": "texto",
-     "tam": 52,
-     "texto": "30 passagens, uns R$ 162: foi o que o Ministério Público de São Paulo propôs pra quem ficou preso em falha grave nas lin"
+      "papel": "vídeo",
+      "tema": "escuro",
+      "altura": 1920,
+      "elementos": [
+        {
+          "tipo": "texto",
+          "tam": 52,
+          "texto": "30 passagens, uns R$ 162: foi o que o Ministério Público de São Paulo propôs pra quem ficou preso em falha grave nas lin"
+        }
+      ]
     }
-   ]
-  }
- ],
- "legenda": "30 passagens, uns R$ 162: foi o que o Ministério Público de São Paulo propôs pra quem ficou preso em falha grave nas linhas 8 e 9 de trem.\n\nA proposta é de 25/11, e a ViaMobilidade ficou de responder em até 30 dias. Pequeno atraso não entra, e ainda falta definir como a pessoa vai provar que estava lá.\n\nNa terça (15/12), o governador Tarcísio de Freitas anunciou a intervenção por 180 dias. São 108 processos por infração contra a concessionária em 2026, contra 27 em 2025.\n\nA empresa reconhece os transtornos e diz que herdou uma estrutura com décadas de desgaste. O contrato continua valendo.\n\nSobre o trabalho: a declaração de ocorrência mostra a linha e o horário da falha. Ela justifica o atraso, mas não obriga a empresa a abonar. Isso depende da regra de cada uma.\n\nQuanto tempo você já perdeu nessas linhas?\n\nConta nossa: 30 x R$ 5,40.\n\nConteúdo educativo.\n\nVídeo: UOL (15/12/2026).\nFontes: Metrópoles e Terra/Estadão (11/2026), InfoMoney (15/12/2026), NC News (07/12/2026), Viva (27/10/2025) e CNN Brasil (tarifa de 2026).\n\n#trem #viamobilidade #cptm #saopaulo #tarcisio",
- "fontes": [
-  {
-   "titulo": "Metrópoles e Terra/Estadão (11/2026)"
+  ],
+  "legenda": "30 passagens, uns R$ 162: foi o que o Ministério Público de São Paulo propôs pra quem ficou preso em falha grave nas linhas 8 e 9 de trem.\n\nA proposta é de 25/11, e a ViaMobilidade ficou de responder em até 30 dias. Pequeno atraso não entra, e ainda falta definir como a pessoa vai provar que estava lá.\n\nNa terça (15/12), o governador Tarcísio de Freitas anunciou a intervenção por 180 dias. São 108 processos por infração contra a concessionária em 2026, contra 27 em 2025.\n\nA empresa reconhece os transtornos e diz que herdou uma estrutura com décadas de desgaste. O contrato continua valendo.\n\nSobre o trabalho: a declaração de ocorrência mostra a linha e o horário da falha. Ela justifica o atraso, mas não obriga a empresa a abonar. Isso depende da regra de cada uma.\n\nQuanto tempo você já perdeu nessas linhas?\n\nConta nossa: 30 x R$ 5,40.\n\nConteúdo educativo.\n\nVídeo: UOL (15/12/2026).\nFontes: Metrópoles e Terra/Estadão (11/2026), InfoMoney (15/12/2026), NC News (07/12/2026), Viva (27/10/2025) e CNN Brasil (tarifa de 2026).\n\n#trem #viamobilidade #cptm #saopaulo #tarcisio",
+  "fontes": [
+    {
+      "titulo": "Metrópoles e Terra/Estadão (11/2026)"
+    },
+    {
+      "titulo": "InfoMoney (15/12/2026)"
+    },
+    {
+      "titulo": "NC News (07/12/2026)"
+    },
+    {
+      "titulo": "Viva (27/10/2025) e CNN Brasil (tarifa de 2026)."
+    }
+  ],
+  "teste_reel": true,
+  "atomo": true,
+  "voz_clonada": true,
+  "duracao_s": 26.2,
+  "ab_formato": "puro-x-comentario",
+  "ab_legenda": "fato",
+  "formato_corte": "corte_comentario_ricco",
+  "forca": "alta",
+  "midia_no_metricool": true,
+  "midia_no_metricool_em": "2026-12-16T14:47:00-03:00",
+  "politico": "Tarcísio de Freitas (governador de SP)",
+  "assunto": "trem de São Paulo",
+  "fato_em": "2026-12-15T18:00:00-03:00",
+  "vence_em": "2026-12-20T23:59:00-03:00",
+  "agendado_metricool": {
+    "id": 471540505,
+    "uuid": "-4041579487073188213",
+    "para": "2026-12-17T10:40:00-03:00",
+    "tipo": "TRIAL_REEL",
+    "em": "2026-12-16T14:47:00-03:00"
   },
-  {
-   "titulo": "InfoMoney (15/12/2026)"
+  "agendado_tiktok": {
+    "id": 471540685,
+    "uuid": "4852594342300566426",
+    "para": "2026-12-16T18:30:00-03:00",
+    "em": "2026-12-16T14:47:00-03:00"
   },
-  {
-   "titulo": "NC News (07/12/2026)"
-  },
-  {
-   "titulo": "Viva (27/10/2025) e CNN Brasil (tarifa de 2026)."
-  }
- ],
- "teste_reel": true,
- "atomo": true,
- "voz_clonada": true,
- "duracao_s": 26.2
+  "nota_lote": "AGENDADO no Metricool: TikTok 16/12 18:30 e Reel de teste 17/12 10:40, com marcação de IA; não poste à mão. Ninguém ouviu o áudio."
 }
