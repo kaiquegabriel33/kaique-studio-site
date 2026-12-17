@@ -4,7 +4,7 @@
   "status": "pronto",
   "formato": "video",
   "criado": "2026-12-16T14:35:48",
-  "atualizado": "2026-12-16T14:36:50",
+  "atualizado": "2026-12-17T10:02:42",
   "slides": [
     {
       "papel": "vídeo",
@@ -14,26 +14,31 @@
         {
           "tipo": "texto",
           "tam": 52,
-          "texto": "\"O vale refeição é discutível. Tem que ser discutido no acordo coletivo. Pode mudar\", disse o ministro do Trabalho, Luiz"
+          "texto": "Num vale de R$ 30 por dia, são R$ 120 a menos no mês se a empresa descontar a folga nova da 5x2."
         }
       ]
     }
   ],
-  "legenda": "\"O vale refeição é discutível. Tem que ser discutido no acordo coletivo. Pode mudar\", disse o ministro do Trabalho, Luiz Marinho, no primeiro dia da escala 5x2 (16/12).\n\nNum vale de R$ 30 por dia, são R$ 120 a menos no mês se a empresa descontar a folga nova. Na mesma conversa ele falou que, se fosse empresário, não mexeria, e que seria \"muita mesquinharia\".\n\nO motivo da conta: o vale-refeição costuma seguir os dias trabalhados, e quem fazia 6x1 ganhou mais uma folga por semana. O vale-alimentação, o do mercado, é por mês.\n\nDo lado da empresa, o custo da hora subiu e o salário não pode cair. O vale é um dos lugares onde dá pra tentar compensar. Só que, segundo o ministro, isso passa por acordo ou convenção nova, dentro dos 90 dias que o Supremo deu pra renegociar.\n\nOlha no holerite qual dos dois você recebe. Se for por dia, é esse que entra na conversa.\n\nConta nossa: 4 dias a menos no mês x R$ 30. Quem já trabalhava 5 dias não perde nada com essa mudança.\n\nConteúdo educativo.\n\nVídeo: CanalGov (16/12/2026). A frase do vale é da conversa com jornalistas, não deste trecho.\nFontes: CNN Brasil e Metrópoles (16/12/2026).\n\n#valerefeicao #escala5x2 #fimda6x1 #clt #salario",
+  "legenda": "Num vale de R$ 30 por dia, são R$ 120 a menos no mês se a empresa descontar a folga nova da 5x2.\n\n\"O vale-refeição é discutível\", disse o ministro do Trabalho, Luiz Marinho, em 16/12, no primeiro dia da escala nova. Pra ele, mudar depende de acordo coletivo. Logo depois falou que não mexeria e que seria \"muita mesquinharia\".\n\nO motivo da conta: o vale-refeição costuma seguir os dias trabalhados, e quem fazia 6x1 ganhou mais uma folga por semana. O vale-alimentação, o do mercado, é por mês.\n\nDo lado da empresa, o custo da hora subiu e o salário não pode cair. O vale é um dos lugares onde dá pra tentar compensar, dentro dos 90 dias que o Supremo deu pra renegociar os acordos.\n\nOlha no holerite qual dos dois você recebe. Se for por dia, é esse que entra na conversa.\n\nConta nossa: 4 dias a menos no mês x R$ 30. Quem já trabalhava 5 dias não perde nada com essa mudança.\n\nConteúdo educativo.\n\nVídeo: CNN Brasil Money (16/12/2026).\nFontes: CNN Brasil e Metrópoles (16/12/2026).\n\n#valerefeicao #escala5x2 #fimda6x1 #clt #salario",
   "fontes": [
     {
-      "titulo": "CNN Brasil e Metrópoles (16/12/2026)."
+      "titulo": "CNN Brasil (16/12/2026), com o vídeo da CNN Brasil Money",
+      "url": "https://www.youtube.com/watch?v=o4-jA378uvc"
+    },
+    {
+      "titulo": "Metrópoles (16/12/2026)",
+      "url": "https://www.metropoles.com/brasil/marinho-diz-que-empresas-nao-devem-reduzir-vale-alimentacao-com-escala-5x2"
     }
   ],
   "teste_reel": true,
   "atomo": true,
   "voz_clonada": true,
-  "duracao_s": 22.4,
+  "duracao_s": 22.1,
   "forca": "alta",
   "politico": "Luiz Marinho (ministro do Trabalho)",
   "assunto": "escala 5x2",
   "ab_formato": "puro-x-comentario",
-  "ab_legenda": "aspa",
+  "ab_legenda": "fato",
   "formato_corte": "corte_comentario_ricco",
   "contas_nossas": "4 dias a menos no mês x R$ 30 = R$ 120",
   "fato_em": "2026-12-16T11:00:00-03:00",
@@ -54,6 +59,5 @@
     "para": "2026-12-18T11:10:00-03:00",
     "em": "2026-12-16T14:38:00-03:00"
   },
-  "midia_no_metricool": true,
   "nota_lote": "AGENDADO no Metricool: Reel de teste 18/12 10:40 e TikTok 11:10, com marcação de IA; não poste à mão. Ninguém ouviu o áudio."
 }
