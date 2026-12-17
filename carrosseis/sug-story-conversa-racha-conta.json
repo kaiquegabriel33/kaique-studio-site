@@ -1,0 +1,65 @@
+{
+  "id": "sug-story-conversa-racha-conta",
+  "carrossel_id": "sug-story-conversa-racha-conta",
+  "titulo": "Story (21h, conversa): no jantar de fim de ano, racha igual ou cada um paga o seu?",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "conversa",
+  "forca": "media",
+  "criado": "2026-12-17T03:50:00-03:00",
+  "atualizado": "2026-12-17T03:50:00-03:00",
+  "vence_em": "2027-01-10T23:59:00-03:00",
+  "reserva": true,
+  "sempre_verde": true,
+  "comentario": "Jantar de fim de ano com a turma: racha a conta igual ou cada um paga o que pediu? Quem só tomou água sabe a resposta.",
+  "figurinha": {
+    "tipo": "enquete",
+    "pergunta": "A conta:",
+    "opcoes": [
+      "Racha igual",
+      "Cada um o seu"
+    ]
+  },
+  "para_quem": "quem tem confraternização neste fim de ano",
+  "diferenciacao": "foto do seu jantar no fundo",
+  "opiniao_sugerida": "\"Quem só tomou água sabe a resposta\" é piada sugerida pela rotina; ele não disse",
+  "confira_na_previa": [
+    "A foto é do seu jantar no restaurante, recortada pra tirar a plaquinha com o nome da casa.",
+    "Precisa da figurinha de enquete na hora de postar."
+  ],
+  "motivo": "Conversa das 21:00 de sábado, 19/12, que estava vazia, na semana das confraternizações. Por que mandariam: no grupo da turma, pra cutucar quem pede o prato mais caro e quer dividir. Sem número nem regra, então não tem fonte.",
+  "sugerido_por": "rotina Produção 16/12 22h (rodou 17/12 3h35)",
+  "legenda": "",
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": false,
+      "semCabecalho": true,
+      "tema": "escuro",
+      "papel": "post",
+      "fundo": {
+        "src": "midia/sug-story-conversa-racha-conta/fundo-jantar.jpg",
+        "clarear": 0.05,
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "tam": 52,
+          "y": 330,
+          "texto": "Jantar de fim de ano com a turma: [[verde:racha a conta igual]] ou [[vermelho:cada um paga o que pediu]]? Quem só tomou água sabe a resposta."
+        }
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Foto de fundo: jantar num restaurante, da biblioteca (projetos/fotos-kaique, restaurante-jantar.jpg)",
+      "url": ""
+    }
+  ],
+  "versao": 1
+}

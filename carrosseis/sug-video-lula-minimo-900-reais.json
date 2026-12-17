@@ -28,9 +28,28 @@
     ]
   },
   "formato_corte": "tela_cheia_metropoles",
-  "agendado_metricool": {"id": 468528039, "uuid": "6282578679838297517", "para": "2026-12-16T19:40:00-03:00", "tipo": "TRIAL_REEL", "em": "2026-12-14T19:12:00-03:00"},
-  "agendado_tiktok": {"id": 468528314, "uuid": "481060317501014361", "para": "2026-12-16T20:10:00-03:00", "em": "2026-12-14T19:13:00-03:00"},
-  "agendado_youtube": {"id": 468528473, "uuid": "550535258690373274", "para": "2026-12-16T20:45:00-03:00", "em": "2026-12-14T19:13:00-03:00", "duracao_s": 38, "tipo": "corte", "briga": "sem adversário"},
+  "agendado_metricool": {
+    "id": 468528039,
+    "uuid": "6282578679838297517",
+    "para": "2026-12-16T19:40:00-03:00",
+    "tipo": "TRIAL_REEL",
+    "em": "2026-12-14T19:12:00-03:00"
+  },
+  "agendado_tiktok": {
+    "id": 468528314,
+    "uuid": "481060317501014361",
+    "para": "2026-12-16T20:10:00-03:00",
+    "em": "2026-12-14T19:13:00-03:00"
+  },
+  "agendado_youtube": {
+    "id": 468528473,
+    "uuid": "550535258690373274",
+    "para": "2026-12-16T20:45:00-03:00",
+    "em": "2026-12-14T19:13:00-03:00",
+    "duracao_s": 38,
+    "tipo": "corte",
+    "briga": "sem adversário"
+  },
   "midia_no_metricool": true,
   "midia_no_metricool_em": "2026-12-14T19:14:00-03:00",
   "slides": [
@@ -72,5 +91,6 @@
       "titulo": "Portal Contábeis (14/12/2026): de R$ 1.621 para R$ 1.743 em 2027",
       "url": "https://www.contabeis.com.br/noticias/81757/salario-minimo-2027-sera-de-r-1-743/"
     }
-  ]
+  ],
+  "postado_em": "2026-12-16T19:40:00-03:00"
 }
