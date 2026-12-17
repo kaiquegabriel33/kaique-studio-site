@@ -1,0 +1,61 @@
+{
+  "id": "sug-story-carro-alagado-franquia-prefeitura",
+  "carrossel_id": "sug-story-carro-alagado-franquia-prefeitura",
+  "titulo": "Story: carro alagado em SP, o que faz o seguro negar e como pedir a franquia de volta",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "educa",
+  "forca": "alta",
+  "criado": "2026-12-17T14:00:00-03:00",
+  "fato_em": "2026-12-17T13:17:00-03:00",
+  "vence_em": "2026-12-20T23:59:00-03:00",
+  "legenda": "",
+  "comentario": "Avançar na rua alagada pode fazer o seguro negar. E, se você provar que a falha foi da Prefeitura de SP, dá pra pedir a franquia de volta pelo SP156. Eu tiraria foto de tudo antes do guincho.",
+  "repost_url": "https://www.infomoney.com.br/minhas-financas/carro-alagado-seguro-indenizacao-prefeitura-sp/",
+  "para_quem": "quem tem carro em São Paulo e mora ou passa em rua que alaga",
+  "diferenciacao": "tira da matéria longa só as duas coisas que mexem no bolso e fecha no que fazer na hora, antes do guincho",
+  "motivo": "Chove forte em São Paulo e a matéria saiu hoje no InfoMoney. Ideia: o erro de um minuto custa o seguro, e a franquia pode ter volta. Por que mandariam: pra quem está com o carro na rua.",
+  "opiniao_sugerida": "\"Eu tiraria foto de tudo antes do guincho\" é conselho sugerido pela rotina; ele não disse",
+  "sugerido_por": "rotina Quente do dia 17/12 (13h15)",
+  "confira_na_previa": [
+    "O seguro não nega sempre: cada caso passa por perícia, e depende de ter cobertura de alagamento.",
+    "Só o temporal não garante dinheiro da Prefeitura: precisa provar a falha do serviço público.",
+    "A foto de fundo é a da matéria."
+  ],
+  "fontes": [
+    {
+      "titulo": "InfoMoney (17/12/2026, 13h17), com FenSeg e site da Prefeitura de São Paulo",
+      "url": "https://www.infomoney.com.br/minhas-financas/carro-alagado-seguro-indenizacao-prefeitura-sp/"
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "fundo": {
+        "src": "midia/sug-story-carro-alagado-franquia-prefeitura/chuvas-em-sp-quem-paga-o-prejuizo-do-carro-alaga.jpg",
+        "clarear": 0.2,
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "Avançar na rua alagada [[vermelho:pode fazer o seguro negar]]. E, se você provar que a falha foi da Prefeitura de SP, dá pra pedir [[verde:a franquia de volta]] pelo SP156. Eu tiraria foto de tudo antes do guincho."
+        },
+        {
+          "tipo": "noticia",
+          "veiculo": "InfoMoney",
+          "data": "17/12/2026",
+          "manchete": "Chuvas em SP: quem paga o prejuízo do carro alagado, o seguro ou a Prefeitura?"
+        }
+      ]
+    }
+  ],
+  "versao": 1
+}
