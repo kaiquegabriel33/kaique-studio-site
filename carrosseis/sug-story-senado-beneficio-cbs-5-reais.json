@@ -2,7 +2,7 @@
   "status": "pronto",
   "formato": "story",
   "papel_story": "educa",
-  "criado": "2026-12-17T14:50:00-03:00",
+  "criado": "2026-12-17T14:20:00-03:00",
   "legenda": "",
   "versao": 1,
   "sugerido_por": "rotina Produção 17/12 14h",
@@ -68,5 +68,12 @@
         }
       ]
     }
-  ]
+  ],
+  "agendado_metricool": {
+    "id": 473218377,
+    "uuid": "-2805640765464032886",
+    "para": "2026-12-19T10:00:00-03:00",
+    "tipo": "STORY",
+    "em": "2026-12-17T14:25:00-03:00"
+  }
 }
