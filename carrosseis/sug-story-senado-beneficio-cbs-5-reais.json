@@ -1,0 +1,72 @@
+{
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "educa",
+  "criado": "2026-12-17T14:50:00-03:00",
+  "legenda": "",
+  "versao": 1,
+  "sugerido_por": "rotina Produção 17/12 14h",
+  "id": "sug-story-senado-beneficio-cbs-5-reais",
+  "carrossel_id": "sug-story-senado-beneficio-cbs-5-reais",
+  "forca": "alta",
+  "titulo": "Story: o Senado aliviou o imposto de alguns setores, e o dos outros pode subir 0,5 ponto",
+  "fato_em": "2026-12-17T13:17:00-03:00",
+  "vence_em": "2026-12-20T23:59:00-03:00",
+  "comentario": "O Senado aliviou o imposto do agro, de imóvel e de filantrópica. Ainda passa pela Câmara, mas o ministro da Fazenda diz que o dos outros pode subir 0,5 ponto: uns R$ 5 numa compra de R$ 1.000.",
+  "repost_url": "https://infomoney.com.br/politica/senado-aprova-projeto-que-adia-cobranca-de-ibs-e-cbs-sobre-produtos-agropecuarios",
+  "para_quem": "quem faz compra e não tem setor forte pedindo desconto de imposto por ele",
+  "diferenciacao": "transforma o 0,5 ponto do ministro em R$ 5 numa compra de R$ 1.000",
+  "motivo": "Votação de 16/12, e a conta do ministro saiu hoje em poucos veículos. Ideia: quando um setor paga menos, o resto divide a conta. Por que mandariam: pra reclamar de quem consegue desconto em Brasília. Prateleira story, notícia com bolso.",
+  "contas_nossas": [
+    "0,5% de R$ 1.000 = R$ 5, se o imposto for todo pro preço. É aproximação: o imposto novo não incide sobre ele mesmo."
+  ],
+  "confira_na_previa": [
+    "O 0,5 ponto é estimativa do ministro Durigan, que é contra o projeto. O efeito ficaria pra 2027 ou 2028.",
+    "Pelo projeto, o agro adia o pagamento; a InfoMoney diz que o texto não reduz alíquota nem muda a carga final. Por isso o story escreve 'aliviou', e não 'cortou'.",
+    "O projeto ainda passa pela Câmara.",
+    "A foto do plenário é a da matéria."
+  ],
+  "fontes": [
+    {
+      "titulo": "InfoMoney (17/12/2026): Senado aprova por 48 a 8 o PLP 342/2026",
+      "url": "https://infomoney.com.br/politica/senado-aprova-projeto-que-adia-cobranca-de-ibs-e-cbs-sobre-produtos-agropecuarios"
+    },
+    {
+      "titulo": "Gazeta Brasil (17/12/2026): Durigan fala em 0,5 ponto a mais na CBS, em 2027 ou 2028; cita agro, filantrópicas e setor imobiliário",
+      "url": "https://gazetabrasil.com.br/economia/2026/12/17/cbs-pode-ter-aumento-de-05-ponto-percentual-apos-aprovacao-de-beneficios-pelo-senado/"
+    },
+    {
+      "titulo": "Rádio CBN (17/12/2026): áudio do ministro, 'vocês vão impactar em 0,5%' a alíquota",
+      "url": "https://www.youtube.com/watch?v=xGmTcJOgpQ0"
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "fundo": {
+        "src": "midia/sug-story-senado-beneficio-cbs-5-reais/senado-aprova-projeto-que-adia-cobranca-de-ibs-e.jpg",
+        "clarear": 0.2,
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "O Senado aliviou o imposto do agro, de imóvel e de filantrópica. Ainda passa pela Câmara, mas o ministro da Fazenda diz que o dos outros pode subir 0,5 ponto: [[vermelho:uns R$ 5 numa compra de R$ 1.000]]."
+        },
+        {
+          "tipo": "noticia",
+          "veiculo": "InfoMoney",
+          "data": "17/12/2026",
+          "manchete": "Senado aprova projeto que adia cobrança de IBS e CBS sobre produtos agropecuários"
+        }
+      ]
+    }
+  ]
+}
