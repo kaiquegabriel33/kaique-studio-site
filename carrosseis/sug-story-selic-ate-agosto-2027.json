@@ -1,0 +1,62 @@
+{
+  "id": "sug-story-selic-ate-agosto-2027",
+  "carrossel_id": "sug-story-selic-ate-agosto-2027",
+  "titulo": "Story: o corte da Selic que era esperado pra janeiro foi pra depois de agosto",
+  "status": "pronto",
+  "formato": "story",
+  "criado": "2026-12-17T09:55:00-03:00",
+  "comentario": "Em setembro, o cenário do Banco Central tinha a Selic caindo em janeiro. Agora, só depois de agosto de 2027. Se você esperava isso pra trocar uma dívida cara, simula a troca agora.",
+  "legenda": "",
+  "sugerido_por": "rotina Sugestões da manhã 17/12 (rodou 9:30)",
+  "versao": 1,
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "semCabecalho": true,
+      "tema": "escuro",
+      "papel": "post",
+      "fundo": {
+        "src": "midia/sug-story-selic-ate-agosto-2027/bc-considera-cenario-de-selic-mantida-em-13-75-p.jpg",
+        "clarear": 0.2
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "Em setembro, o cenário do Banco Central tinha a Selic caindo em janeiro. Agora, só [[vermelho:depois de agosto de 2027]]. Se você esperava isso pra trocar uma dívida cara, simula a troca agora."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-selic-ate-agosto-2027/print-infomoney-bc-considera-cenario-de-selic-ma.png",
+          "h": 495,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ],
+  "papel_story": "educa",
+  "forca": "alta",
+  "fato_em": "2026-12-17T08:00:00-03:00",
+  "vence_em": "2026-12-20T23:59:00-03:00",
+  "repost_url": "https://www.infomoney.com.br/mercados/bc-considera-cenario-de-selic-mantida-em-1375-pelo-menos-ate-agosto-de-2027/",
+  "para_quem": "quem tem dívida cara e tá esperando o juro cair",
+  "diferenciacao": "compara o cenário de setembro com o de dezembro e transforma em uma ação pra quem tem dívida",
+  "opiniao_sugerida": "\"Simula a troca agora\" é orientação geral sugerida pela rotina; ele não disse",
+  "confira_na_previa": [
+    "É o cenário que o Banco Central usa nas contas, com a expectativa do mercado. Não é decisão nem promessa de quando a Selic cai.",
+    "Usa o mesmo relatório do post da inflação: melhor sair em dias diferentes."
+  ],
+  "motivo": "Prateleira story, notícia de hoje. Ideia: quem esperava o juro cair em janeiro ganhou uns sete meses de espera. Por que mandariam: pro parente que tá empurrando a dívida. Diferenciação: setembro contra dezembro, com uma ação no fim.",
+  "fontes": [
+    {
+      "titulo": "InfoMoney (17/12/2026, 9h27): no Relatório de Política Monetária, a trajetória considerada mantém a Selic em 13,75% até agosto de 2027 e vai a 13,00% no fim do ano; em setembro, voltaria a cair a partir da reunião de janeiro de 2027. Foto da sede do BC: Agência Brasil, via InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/bc-considera-cenario-de-selic-mantida-em-1375-pelo-menos-ate-agosto-de-2027/"
+    },
+    {
+      "titulo": "Banco Central, Relatório de Política Monetária de dezembro de 2026, p. 64 (PDF aberto em 17/12/2026)",
+      "url": "https://www.bcb.gov.br/content/ri/relatorioinflacao/202612/rpm202612p.pdf"
+    }
+  ],
+  "atualizado": "2026-12-17T10:35:00-03:00"
+}

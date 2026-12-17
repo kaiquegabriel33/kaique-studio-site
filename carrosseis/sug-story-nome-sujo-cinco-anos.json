@@ -1,0 +1,55 @@
+{
+  "id": "sug-story-nome-sujo-cinco-anos",
+  "carrossel_id": "sug-story-nome-sujo-cinco-anos",
+  "status": "pronto",
+  "formato": "story",
+  "titulo": "Story: nome sujo não fica no cadastro por mais de cinco anos",
+  "criado": "2026-12-09T22:45:00-03:00",
+  "atualizado": "2026-12-17T10:35:00-03:00",
+  "vence_em": "2027-01-08T23:59:00-03:00",
+  "reserva": true,
+  "sempre_verde": true,
+  "forca": "media",
+  "papel_story": "educa",
+  "para_quem": "quem tem ou já teve o nome negativado por uma dívida antiga",
+  "comentario": "Dívida antiga não deixa o nome sujo pra sempre. Você continua devendo, mas depois de cinco anos ela tem que sair do cadastro. Ainda tá lá? Pede a retirada pro Serasa ou pro SPC.",
+  "repost_url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+  "legenda": "",
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "semCabecalho": true,
+      "tema": "escuro",
+      "papel": "post",
+      "fundo": {
+        "src": "midia/sug-story-nome-sujo-cinco-anos/fundo-praia-predios-cidade.png",
+        "clarear": 0.2
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "Dívida antiga não deixa o nome sujo pra sempre. Você continua devendo, mas depois de [[verde:cinco anos]] ela tem que sair do cadastro. Ainda tá lá? Pede a retirada pro Serasa ou pro SPC."
+        }
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Código de Defesa do Consumidor, Lei 8.078/1990 (consulta no Planalto em 09/12/2026): art. 43, § 1º, os cadastros de consumidores não podem conter informações negativas referentes a período superior a cinco anos",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+    },
+    {
+      "titulo": "Foto de fundo: praia com os prédios da cidade, da biblioteca dele (projetos/fotos-kaique, praia-predios-cidade.jpg)",
+      "url": ""
+    }
+  ],
+  "motivo": "Prateleira story (5 de 12, abaixo da metade), reserva sempre-verde de crédito e direito do consumidor. CDC aberto hoje no Planalto: art. 43, § 1º. Ideia: o cadastro tem prazo, e pouca gente sabe que pode pedir a retirada. Por que alguém manda: pro parente que acha que nunca mais vai conseguir crédito por causa de uma dívida velha. Diferenciação: foto real da biblioteca dele no fundo e a regra lida no artigo, do jeito que ele explica pra cliente. Lição do resumo vivo: uma ideia só e uma ação que a pessoa faz no mesmo dia.",
+  "confira_na_previa": [
+    "O prazo de cinco anos é do cadastro (art. 43, § 1º). O artigo não diz que a dívida deixa de existir; a última frase do story avisa isso.",
+    "Serasa e SPC entram como exemplos de cadastro; o artigo fala em cadastros de consumidores, sem citar nomes.",
+    "Só li o CDC no Planalto. Não conferi a regra de cada birô para o pedido de retirada."
+  ],
+  "revisar_antes_da_voz": [],
+  "versao": 1
+}
