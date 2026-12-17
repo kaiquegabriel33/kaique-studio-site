@@ -1,0 +1,55 @@
+{
+  "id": "sug-story-gondola-caixa-menor-preco",
+  "carrossel_id": "sug-story-gondola-caixa-menor-preco",
+  "status": "pronto",
+  "formato": "story",
+  "titulo": "Story: preço da prateleira diferente do caixa? Pela lei, você paga o menor",
+  "criado": "2026-12-17T18:50:00-03:00",
+  "atualizado": "2026-12-17T18:50:00-03:00",
+  "vence_em": "2027-01-16T23:59:00-03:00",
+  "reserva": true,
+  "sempre_verde": true,
+  "forca": "media",
+  "papel_story": "educa",
+  "para_quem": "quem faz a compra do Natal neste fim de semana e não confere o caixa",
+  "comentario": "Na prateleira era um preço e no caixa passou outro? A lei manda cobrar o menor. Eu tiraria foto da etiqueta do que é mais caro no carrinho e olharia a tela do caixa.",
+  "repost_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.962.htm",
+  "legenda": "",
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "semCabecalho": true,
+      "tema": "escuro",
+      "papel": "post",
+      "fundo": {
+        "src": "midia/sug-story-gondola-caixa-menor-preco/fundo-mercado.jpg",
+        "clarear": 0.2,
+        "foco": {"x": 0.55, "y": 0.5}
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "Na prateleira era um preço e no caixa passou outro? A lei manda cobrar [[verde:o menor]]. Eu tiraria foto da etiqueta do que é mais caro no carrinho e olharia a tela do caixa."
+        }
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Lei 10.962/2004, art. 5º (lida no Planalto em 17/12/2026): no caso de divergência de preços para o mesmo produto entre os sistemas de informação de preços do estabelecimento, o consumidor pagará o menor dentre eles",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.962.htm"
+    },
+    {
+      "titulo": "Foto de fundo: Moscow, Paveletskaya Plaza Feb.2025 - greens 01, CC0, Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Moscow,_Paveletskaya_Plaza_Feb.2025_-_greens_01.jpg"
+    }
+  ],
+  "diferenciacao": "a regra lida na lei, virada no que a pessoa faz na compra do Natal",
+  "opiniao_sugerida": "\"Eu tiraria foto da etiqueta\" é conselho sugerido pela rotina; ele não disse",
+  "motivo": "Último fim de semana antes do Natal, com carrinho cheio. Por que mandariam: no grupo da família, pra quem vai ao mercado.",
+  "confira_na_previa": [
+    "A foto é de banco livre (Wikimedia Commons), não é sua."
+  ],
+  "versao": 1
+}

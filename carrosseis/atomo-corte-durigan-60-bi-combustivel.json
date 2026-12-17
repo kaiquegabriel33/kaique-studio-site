@@ -1,38 +1,63 @@
 {
- "id": "atomo-corte-durigan-60-bi-combustivel",
- "titulo": "Átomo corte-durigan-60-bi-combustivel",
- "status": "pronto",
- "formato": "video",
- "criado": "2026-12-17T18:28:33",
- "atualizado": "2026-12-17T18:28:33",
- "slides": [
-  {
-   "papel": "vídeo",
-   "tema": "escuro",
-   "altura": 1920,
-   "elementos": [
+  "id": "atomo-corte-durigan-60-bi-combustivel",
+  "titulo": "Quem não tem carro paga? R$ 280 por brasileiro pra segurar a gasolina e o diesel em 2026",
+  "status": "pronto",
+  "formato": "video",
+  "criado": "2026-12-17T18:28:33",
+  "atualizado": "2026-12-17T18:28:33",
+  "slides": [
     {
-     "tipo": "texto",
-     "tam": 52,
-     "texto": "R$ 280 por brasileiro. É a conta do combustível mais barato em 2026, e ela vale até pra quem anda de ônibus."
+      "papel": "vídeo",
+      "tema": "escuro",
+      "altura": 1920,
+      "elementos": [
+        {
+          "tipo": "texto",
+          "tam": 52,
+          "texto": "R$ 280 por brasileiro. É a conta do combustível mais barato em 2026, e ela vale até pra quem anda de ônibus."
+        }
+      ]
     }
-   ]
-  }
- ],
- "legenda": "R$ 280 por brasileiro. É a conta do combustível mais barato em 2026, e ela vale até pra quem anda de ônibus.\n\nO governo deve gastar uns R$ 60 bilhões pra segurar o preço, entre o desconto de R$ 2,12 por litro de diesel e o imposto zerado da gasolina e do etanol. Sem isso, segundo o ministro da Fazenda, Dario Durigan, as contas do ano fechariam no azul. Com isso, devem fechar com um rombo de R$ 50 bilhões a R$ 60 bilhões.\n\nQuem defende a medida lembra que o diesel está no frete, e o frete está no preço da comida. Quem não tem carro também sentiria a alta. O valor final ainda depende dos pagamentos de dezembro.\n\nO que acontece em janeiro ninguém anunciou. O governo pode prorrogar, reduzir aos poucos ou parar.\n\nVocê acha que valeu a pena?\n\nConta nossa: R$ 60 bilhões divididos por 214,2 milhões de habitantes.\n\nConteúdo educativo.\n\nVídeo: CNN Brasil, com imagens do Canal Gov (17/12/2026).\nFontes: BM&C News, A Crítica e Melhor Investimento (17/12/2026), CNN Brasil (10/12/2026) e IBGE (08/2026).\n\n#gasolina #diesel #combustivel #imposto #economia",
- "fontes": [
-  {
-   "titulo": "BM&C News"
+  ],
+  "legenda": "R$ 280 por brasileiro. É a conta do combustível mais barato em 2026, e ela vale até pra quem anda de ônibus.\n\nO governo deve gastar uns R$ 60 bilhões pra segurar o preço, entre o desconto de R$ 2,12 por litro de diesel e o imposto zerado da gasolina e do etanol. Sem isso, segundo o ministro da Fazenda, Dario Durigan, as contas do ano fechariam no azul. Com isso, devem fechar com um rombo de R$ 50 bilhões a R$ 60 bilhões.\n\nQuem defende a medida lembra que o diesel está no frete, e o frete está no preço da comida. Quem não tem carro também sentiria a alta. O valor final ainda depende dos pagamentos de dezembro.\n\nO que acontece em janeiro ninguém anunciou. O governo pode prorrogar, reduzir aos poucos ou parar.\n\nVocê acha que valeu a pena?\n\nConta nossa: R$ 60 bilhões divididos por 214,2 milhões de habitantes.\n\nConteúdo educativo.\n\nVídeo: CNN Brasil, com imagens do Canal Gov (17/12/2026).\nFontes: BM&C News, A Crítica e Melhor Investimento (17/12/2026), CNN Brasil (10/12/2026) e IBGE (08/2026).\n\n#gasolina #diesel #combustivel #imposto #economia",
+  "fontes": [
+    {
+      "titulo": "BM&C News"
+    },
+    {
+      "titulo": "A Crítica e Melhor Investimento (17/12/2026)"
+    },
+    {
+      "titulo": "CNN Brasil (10/12/2026) e IBGE (08/2026)."
+    }
+  ],
+  "teste_reel": true,
+  "atomo": true,
+  "voz_clonada": true,
+  "duracao_s": 30.3,
+  "ab_formato": "puro-x-comentario",
+  "ab_legenda": "fato",
+  "formato_corte": "corte_comentario_ricco",
+  "forca": "alta",
+  "politico": "Dario Durigan (ministro da Fazenda)",
+  "assunto": "custo do combustível",
+  "fato_em": "2026-12-17T09:00:00-03:00",
+  "vence_em": "2026-12-30T23:59:00-03:00",
+  "video_url": "https://www.youtube.com/watch?v=NcCJ96EF4tE&t=76s",
+  "midia_no_metricool": true,
+  "midia_no_metricool_em": "2026-12-17T18:31:00-03:00",
+  "agendado_metricool": {
+    "id": 473553916,
+    "uuid": "-1209261215830554131",
+    "para": "2026-12-18T09:40:00-03:00",
+    "tipo": "TRIAL_REEL",
+    "em": "2026-12-17T18:30:00-03:00"
   },
-  {
-   "titulo": "A Crítica e Melhor Investimento (17/12/2026)"
+  "agendado_tiktok": {
+    "id": 473554093,
+    "uuid": "8675471630890388522",
+    "para": "2026-12-17T21:00:00-03:00",
+    "em": "2026-12-17T18:30:00-03:00"
   },
-  {
-   "titulo": "CNN Brasil (10/12/2026) e IBGE (08/2026)."
-  }
- ],
- "teste_reel": true,
- "atomo": true,
- "voz_clonada": true,
- "duracao_s": 30.3
+  "nota_lote": "AGENDADO no Metricool: TikTok 17/12 21:00 e Reel de teste sexta 18/12 9:40, com marcação de IA; não poste à mão. Ninguém ouviu o áudio."
 }
