@@ -1,0 +1,70 @@
+{
+  "id": "sug-story-luz-itaipu-baterias",
+  "carrossel_id": "sug-story-luz-itaipu-baterias",
+  "titulo": "Story: Itaipu pode baixar a conta de luz, e na mesma quarta a Câmara aprovou dividir o custo das baterias",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "educa",
+  "forca": "alta",
+  "criado": "2026-12-17T10:05:00-03:00",
+  "fato_em": "2026-12-16T21:00:00-03:00",
+  "vence_em": "2026-12-18T23:59:00-03:00",
+  "legenda": "",
+  "comentario": "Itaipu baixou: numa conta de luz de R$ 200, até R$ 4,80 a menos. No mesmo dia, a Câmara aprovou dividir o custo das baterias com todo mundo. Falta o Senado. Segura esses R$ 4,80.",
+  "repost_url": "https://www.infomoney.com.br/minhas-financas/aneel-reduz-tarifa-de-itaipu-em-277-para-2027-e-conta-de-luz-pode-cair/",
+  "para_quem": "quem paga conta de luz no Sul, Sudeste e Centro-Oeste",
+  "diferenciacao": "junta as duas decisões do mesmo dia, que saíram em matérias separadas, e traduz os 2,4% em reais na conta",
+  "motivo": "Energia elétrica está entre as buscas em alta hoje. Ideia: uma decisão tira da conta e a outra pode pôr de volta. Por que mandariam: pro grupo da família, com quem já viu a manchete de que a luz vai cair.",
+  "opiniao_sugerida": "\"Segura esses R$ 4,80\" é piada sugerida pela rotina; ele não disse",
+  "sugerido_por": "rotina Quente do dia 17/12 (9h15)",
+  "confira_na_previa": [
+    "Os 2,4% são estimativa da consultoria TR Soluções, o teto, só para Sul, Sudeste e Centro-Oeste. Não é número da Aneel.",
+    "O valor de Itaipu é provisório, até o Brasil fechar com o Paraguai.",
+    "Não achei quanto as baterias vão pesar na conta. Os geradores dizem que repassariam esse custo de todo jeito.",
+    "A foto da usina é a da matéria."
+  ],
+  "fontes": [
+    {
+      "titulo": "InfoMoney, com Reuters (17/12/2026, 0h04): Aneel reduz tarifa de Itaipu em 27,7% para 2027; TR Soluções estima até 2,4% a menos no Sul, Sudeste e Centro-Oeste",
+      "url": "https://www.infomoney.com.br/minhas-financas/aneel-reduz-tarifa-de-itaipu-em-277-para-2027-e-conta-de-luz-pode-cair/"
+    },
+    {
+      "titulo": "InfoMoney, com Reuters (17/12/2026, 9h33): Câmara aprova na noite de 16/12 o PL 3716/26; custo das baterias passa dos geradores para todos os usuários; vai ao Senado",
+      "url": "https://www.infomoney.com.br/brasil/camara-aprova-projeto-sobre-custos-de-baterias-do-setor-eletrico-com-consumidores/"
+    }
+  ],
+  "contas_nossas": [
+    "2,4% de R$ 200 = R$ 4,80."
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "fundo": {
+        "src": "midia/sug-story-luz-itaipu-baterias/aneel-reduz-tarifa-de-itaipu-em-27-7-para-2027-e.jpg",
+        "clarear": 0.2,
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "Itaipu baixou: numa conta de luz de R$ 200, [[verde:até R$ 4,80 a menos]]. No mesmo dia, a Câmara aprovou [[vermelho:dividir o custo das baterias]] com todo mundo. Falta o Senado. Segura esses R$ 4,80."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-luz-itaipu-baterias/print-infomoney-aneel-reduz-tarifa-de-itaipu-em.png",
+          "h": 656,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ],
+  "versao": 1
+}

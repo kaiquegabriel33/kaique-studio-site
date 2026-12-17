@@ -1,0 +1,69 @@
+{
+  "id": "sug-story-bc-inflacao-6-fevereiro",
+  "carrossel_id": "sug-story-bc-inflacao-6-fevereiro",
+  "titulo": "Story: o Banco Central espera inflação de 6,05% em fevereiro, e o reajuste menor que isso encolhe o salário",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "educa",
+  "forca": "alta",
+  "criado": "2026-12-17T10:05:00-03:00",
+  "fato_em": "2026-12-17T08:00:00-03:00",
+  "vence_em": "2026-12-18T23:59:00-03:00",
+  "legenda": "",
+  "comentario": "O Banco Central espera inflação de 6,05% em fevereiro. O que custava R$ 1.000 um ano antes passa a custar, na média, uns R$ 1.060. Se o seu reajuste vier menor, seu salário encolheu.",
+  "repost_url": "https://www.infomoney.com.br/economia/ipca-deve-acelerar-nos-proximos-meses-e-bater-em-605-anuais-em-fevereiro-diz-bc/",
+  "para_quem": "quem recebe reajuste no começo do ano e acha que ganhou aumento",
+  "diferenciacao": "a projeção virou R$ 1.000 que passam a R$ 1.060 e uma régua pra pessoa comparar com o próprio reajuste",
+  "motivo": "Saiu hoje cedo no relatório do Banco Central, um dos assuntos mais quentes do radar. Ideia: aumento de salário só é aumento se passar da inflação. Por que mandariam: pro colega que está esperando o reajuste.",
+  "opiniao_sugerida": "\"Se o seu reajuste vier menor, seu salário encolheu\" é leitura sugerida pela rotina; ele não disse",
+  "sugerido_por": "rotina Quente do dia 17/12 (9h15)",
+  "confira_na_previa": [
+    "É projeção do Banco Central para os 12 meses até fevereiro de 2027, não é número fechado.",
+    "Os R$ 1.060 são média de tudo que entra no índice; cada família sente diferente.",
+    "A foto do mercado é a da matéria, não é sua."
+  ],
+  "fontes": [
+    {
+      "titulo": "InfoMoney (17/12/2026, 8h56): IPCA deve acelerar nos próximos meses e bater em 6,05% anuais em fevereiro, diz BC",
+      "url": "https://www.infomoney.com.br/economia/ipca-deve-acelerar-nos-proximos-meses-e-bater-em-605-anuais-em-fevereiro-diz-bc/"
+    },
+    {
+      "titulo": "Valor (17/12/2026), só o título: Inflação acumulada em 12 meses deve superar 6% em fevereiro, diz BC",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/17/inflacao-acumulada-em-12-meses-deve-superar-6percent-em-fevereiro-diz-bc.ghtml"
+    }
+  ],
+  "contas_nossas": [
+    "R$ 1.000 x 1,0605 = R$ 1.060,50, uns R$ 1.060."
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "fundo": {
+        "src": "midia/sug-story-bc-inflacao-6-fevereiro/ipca-deve-acelerar-nos-proximos-meses-e-bater-em.jpg",
+        "clarear": 0.2,
+        "foco": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "O Banco Central espera inflação de 6,05% em fevereiro. O que custava R$ 1.000 um ano antes passa a custar, na média, [[vermelho:uns R$ 1.060]]. Se o seu reajuste vier menor, seu salário encolheu."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-bc-inflacao-6-fevereiro/print-infomoney-ipca-deve-acelerar-nos-proximos.png",
+          "h": 656,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ],
+  "versao": 1
+}
