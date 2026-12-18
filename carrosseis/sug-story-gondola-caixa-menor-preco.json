@@ -25,7 +25,10 @@
       "fundo": {
         "src": "midia/sug-story-gondola-caixa-menor-preco/fundo-mercado.jpg",
         "clarear": 0.2,
-        "foco": {"x": 0.55, "y": 0.5}
+        "foco": {
+          "x": 0.55,
+          "y": 0.5
+        }
       },
       "elementos": [
         {
@@ -51,5 +54,13 @@
   "confira_na_previa": [
     "A foto é de banco livre (Wikimedia Commons), não é sua."
   ],
-  "versao": 1
+  "versao": 1,
+  "agendado_metricool": {
+    "id": 473560707,
+    "uuid": "4172581340699052667",
+    "para": "2026-12-19T15:00:00-03:00",
+    "tipo": "STORY",
+    "em": "2026-12-17T18:35:00-03:00"
+  },
+  "nota_lote": "AGENDADO no Metricool: story sábado 19/12, 15:00. Não poste à mão."
 }

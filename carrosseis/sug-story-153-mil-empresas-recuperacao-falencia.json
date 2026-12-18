@@ -1,0 +1,63 @@
+{
+  "id": "sug-story-153-mil-empresas-recuperacao-falencia",
+  "carrossel_id": "sug-story-153-mil-empresas-recuperacao-falencia",
+  "titulo": "Story: Brasil deve fechar 2026 com 15,3 mil empresas em recuperação judicial ou falência, recorde",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "educa",
+  "forca": "alta",
+  "criado": "2026-12-18T14:05:00-03:00",
+  "fato_em": "2026-12-18T09:31:00-03:00",
+  "vence_em": "2026-12-20T23:59:00-03:00",
+  "legenda": "",
+  "comentario": "O Brasil deve fechar 2026 com 15,3 mil empresas em recuperação judicial ou falência. É recorde. Casas Bahia e Oi estão nessa lista. Na prática: título de empresa paga mais que o Tesouro porque a empresa pode não pagar, e debênture, CRI e CRA não têm a garantia do FGC.",
+  "repost_url": "https://bpmoney.com.br/economia/brasil-recorde-empresas-recuperacao-falencia-2026/",
+  "para_quem": "quem compra debênture, CRI ou CRA porque a taxa é maior que a do Tesouro",
+  "diferenciacao": "print real da matéria e a ligação com a carteira de quem investe (título de empresa não tem FGC), que a manchete não faz; é o assunto do dia a dia dele na assessoria, sem dado de cliente",
+  "opiniao_sugerida": "\"Título de empresa paga mais que o Tesouro porque a empresa pode não pagar\" é frase da rotina; ele não disse",
+  "sugerido_por": "rotina Quente do dia 18/12 (rodou 13:20)",
+  "confira_na_previa": [
+    "15,3 mil (9,2 mil em recuperação judicial + 6,1 mil em falência) é estimativa da PreservaCred até 15/12, dada ao Estadão/Broadcast; li no BPMoney, não abri o levantamento original. \"Recorde\" é do título do Estadão.",
+    "Casas Bahia (recuperação judicial desde 16/08, R$ 28,3 bilhões) e Oi (falência desde 25/08, R$ 44,8 bilhões) estão na mesma matéria. Raízen e Braskem ficaram fora do story porque são recuperação extrajudicial, outra conta.",
+    "\"Debênture não tem FGC\" não está na matéria: é regra do FGC, que não cobre debênture, CRI nem CRA.",
+    "A foto de fundo é a da matéria (prédio da Caixa, maior credora das empresas em recuperação)."
+  ],
+  "fontes": [
+    {
+      "titulo": "BPMoney, com Estadão/Broadcast (18/12/2026, 9h31): Brasil termina 2026 com 15,3 mil empresas em recuperação ou falência e R$ 250 bi em dívidas. Levantamento da PreservaCred de 1º/01 a 15/12: 9,2 mil em recuperação judicial (+29%) e 6,1 mil em falência (+25%); juros altos citados em 66% dos pedidos; Casas Bahia em recuperação judicial desde 16/08 e Oi em falência desde 25/08",
+      "url": "https://bpmoney.com.br/economia/brasil-recorde-empresas-recuperacao-falencia-2026/"
+    },
+    {
+      "titulo": "Estadão (18/12/2026): Brasil fecha o ano com recorde de 15,3 mil empresas em recuperação e falência e R$ 250 bi em dívidas (só o título, visto no Google Notícias; a matéria não foi aberta)",
+      "url": ""
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "fundo": {
+        "src": "midia/sug-story-153-mil-empresas-recuperacao-falencia/brasil-termina-2026-com-15-3-mil-empresas-em-rec.jpg",
+        "clarear": 0.2
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "O Brasil deve fechar 2026 com [[vermelho:15,3 mil empresas]] em recuperação judicial ou falência. É recorde. Casas Bahia e Oi estão nessa lista. Na prática: título de empresa paga mais que o Tesouro porque a empresa pode não pagar, e debênture, CRI e CRA não têm a garantia do FGC."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-153-mil-empresas-recuperacao-falencia/print-bpmoney-com-br-recorde-empresas-recuperacao-fal.png",
+          "h": 544,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ],
+  "versao": 1,
+  "motivo": "Quente do dia 18/12 à tarde: recorde de empresas em recuperação judicial ou falência (Estadão, 7+ veículos no radar). Ideia: juro maior no título de empresa é o preço do risco de calote. Opinião sugerida: a frase do meio é da rotina."
+}
