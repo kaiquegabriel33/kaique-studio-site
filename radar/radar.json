@@ -1,65 +1,40 @@
 {
- "atualizado": "2026-12-17T21:06-03:00",
+ "atualizado": "2026-12-17T21:20-03:00",
  "em_alta": [
   {
-   "termo": "condenado",
-   "trafego": "100+",
+   "termo": "minha casa minha vida",
+   "trafego": "200+",
    "temas": [
+    "mercado",
     "politica"
    ],
    "video": false,
    "noticias": [
     {
-     "titulo": "Moraes reduz penas de 37 condenados pelo 8/1 após STF validar Dosimetria",
-     "url": "https://www.cnnbrasil.com.br/politica/moraes-reduz-penas-de-37-condenados-pelo-8-1-apos-stf-validar-dosimetria/",
-     "veiculo": "CNN Brasil"
-    },
-    {
-     "titulo": "Moraes prioriza penas menores ao aplicar Lei da Dosimetria e deve analisar a de Bolsonaro por último",
-     "url": "https://www1.folha.uol.com.br/poder/2026/12/moraes-prioriza-penas-menores-ao-aplicar-lei-da-dosimetria-e-deve-analisar-a-de-bolsonaro-por-ultimo.shtml",
-     "veiculo": "Folha de S.Paulo"
-    },
-    {
-     "titulo": "STF começa a analisar reduções de pena na trama golpista e afirma que lei veta anistia ou perdão",
-     "url": "https://oglobo.globo.com/politica/noticia/2026/12/17/condenados-na-trama-golpista-comecam-a-pedir-reducao-de-pena-apos-stf-validar-lei-da-dosimetria.ghtml",
+     "titulo": "FGTS corta juros do Minha Casa, Minha Vida para classe média",
+     "url": "https://oglobo.globo.com/economia/noticia/2026/12/17/fgts-corta-juros-do-minha-casa-minha-vida-para-classe-media.ghtml",
      "veiculo": "O GLOBO"
-    }
-   ],
-   "publicado": "2026-12-17T15:30:00-08:00"
-  },
-  {
-   "termo": "dividendo",
-   "trafego": "1000+",
-   "temas": [
-    "mercado"
-   ],
-   "video": false,
-   "noticias": [
-    {
-     "titulo": "Marcopolo aprova dividendos de R$ 0,08 por ação",
-     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/17/marcopolo-aprova-dividendos-de-r-008-por-acao.ghtm",
-     "veiculo": "UOL Economia"
     },
     {
-     "titulo": "Marcopolo (POMO4) aprova dividendos; veja quem recebe",
-     "url": "https://www.moneytimes.com.br/marcopolo-pomo4-aprova-dividendos-veja-quem-recebe/",
-     "veiculo": "Money Times"
+     "titulo": "DIRR3, TEND3 e CURY3: ações sobem forte com decisões do Conselho do FGTS sobre MCMV",
+     "url": "https://www.infomoney.com.br/mercados/dirr3-tend3-e-mais-construtoras-saltam-com-decisoes-do-conselho-do-fgts-sobre-mcmv/",
+     "veiculo": "InfoMoney"
     },
     {
-     "titulo": "Marcopolo vai pagar R$ 0,08 por ação em dividendos; veja data-com e data ex",
-     "url": "https://www.spacemoney.com.br/investimentos/acoes/proventos/dividendos/marcopolo-pomo3-dividendos-data-com-2026-12-22/",
-     "veiculo": "SpaceMoney"
+     "titulo": "Governo reduz juros do Minha Casa, Minha Vida e eleva teto dos imóveis",
+     "url": "https://veja.abril.com.br/economia/governo-reduz-juros-do-minha-casa-minha-vida-e-eleva-teto-dos-imoveis/",
+     "veiculo": "VEJA"
     }
    ],
-   "publicado": "2026-12-17T15:20:00-08:00"
+   "publicado": "2026-12-17T16:00:00-08:00"
   }
  ],
  "pautas": [
   {
-   "id": "c9d800fdf1",
-   "titulo": "Ministro do TSE suspende diplomação de Deltan Dallagnol",
-   "url": "https://www.cnnbrasil.com.br/politica/tse-suspende-diplomacao-de-deltan-dallagnol/",
-   "veiculo": "CNN Brasil",
+   "id": "a52acc57cc",
+   "titulo": "Dallagnol se ajoelha e ora durante diplomação como senador",
+   "url": "https://www.youtube.com/watch?v=HBlq563FF5Q",
+   "veiculo": "Poder360",
    "publicado": "2026-12-18T00:05:27+00:00",
    "temas": [
     "mercado",
@@ -67,8 +42,8 @@
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Ministro+TSE+suspende+diploma%C3%A7%C3%A3o+Deltan+Dallagnol",
-   "veiculos": 14,
+   "busca_video": "https://www.youtube.com/results?search_query=Dallagnol+ajoelha+ora+durante+diploma%C3%A7%C3%A3o+como+senador",
+   "veiculos": 10,
    "rotina": false,
    "outras": [
     {
@@ -92,125 +67,55 @@
      "url": "https://www.youtube.com/watch?v=VebmAO9nTv4"
     }
    ],
-   "score": 53.0,
+   "score": 58.9,
    "video_url": "https://www.youtube.com/watch?v=VebmAO9nTv4",
    "video_canal": "CNN Brasil",
-   "video_por_hora": 58064,
-   "video_acima_mediana": 97.1,
+   "video_por_hora": 51061,
+   "video_acima_mediana": 70.4,
    "videos": [
     {
      "canal": "CNN Brasil",
      "titulo": "AO VIVO: TSE FORMA MAIORIA E SUSPENDE DIPLOMAÇÃO DE DELTAN DALLAGNOL COMO SENADOR | HORA H",
      "url": "https://www.youtube.com/watch?v=VebmAO9nTv4",
-     "por_hora": 58064
+     "por_hora": 51061
     },
     {
-     "canal": "UOL",
-     "titulo": "Ministro do TSE concede liminar e suspende diplomação de Deltan Dallagnol",
-     "url": "https://www.youtube.com/watch?v=Z4BKaFAN6PY",
-     "por_hora": 16000
-    },
-    {
-     "canal": "Record News",
-     "titulo": "TSE suspende diplomação de Deltan Dallagnol como senador",
-     "url": "https://www.youtube.com/watch?v=DmPGwMTwsqw",
-     "por_hora": 10967
+     "canal": "CNN Brasil",
+     "titulo": "TSE forma maioria e suspende diplomação de Deltan Dallagnol como senador | HORA H",
+     "url": "https://www.youtube.com/watch?v=ZPl2XrS1Rzk",
+     "por_hora": 30000
     },
     {
      "canal": "SBT News",
      "titulo": "Ministro do TSE suspende diplomação de Deltan Dallagnol | #PoderExpresso",
      "url": "https://www.youtube.com/watch?v=tAwTDcGBAiQ",
-     "por_hora": 8993
+     "por_hora": 13500
     },
     {
-     "canal": "CNN Brasil",
-     "titulo": "Dino determina que TRE-PR explique diplomação de Deltan Dallagnol | HORA H",
-     "url": "https://www.youtube.com/watch?v=NiVqYhea3IU",
-     "por_hora": 8365
+     "canal": "UOL",
+     "titulo": "Ministro do TSE concede liminar e suspende diplomação de Deltan Dallagnol",
+     "url": "https://www.youtube.com/watch?v=Z4BKaFAN6PY",
+     "por_hora": 11500
+    },
+    {
+     "canal": "Record News",
+     "titulo": "TSE suspende diplomação de Deltan Dallagnol como senador",
+     "url": "https://www.youtube.com/watch?v=DmPGwMTwsqw",
+     "por_hora": 10114
     },
     {
      "canal": "Band Jornalismo",
      "titulo": "TSE forma maioria para barrar posse de Deltan Dallagnol no Senado",
      "url": "https://www.youtube.com/watch?v=Y6KJyILlgUo",
-     "por_hora": 8354
+     "por_hora": 7614
     }
    ]
   },
   {
-   "id": "ceb1cca697",
-   "titulo": "Suzano prev� R$ 10 bilh�es em investimentos para 2027",
-   "url": "https://economia.uol.com.br/noticias/redacao/2026/12/17/suzano-mantem-capex-de-r-113-bilhoes-em-2026-e-preve-r-10-bilhoes-para-2027.ghtm",
-   "veiculo": "UOL Economia",
-   "publicado": "2026-12-17T22:02:16+00:00",
-   "temas": [
-    "economia",
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Suzano+prev+bilh+investimentos+para+2027",
-   "veiculos": 15,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Money Times",
-     "titulo": "Suzano (SUZB3) prevê investimentos de R$ 10 bilhões em 2027, queda de 11,5% em relação a 2026",
-     "url": "https://www.moneytimes.com.br/suzano-suzb3-preve-investimentos-de-r-10-bilhoes-em-2027-queda-de-115-em-relacao-a-2026/"
-    },
-    {
-     "veiculo": "Money Times",
-     "titulo": "Suzano (SUZB3) prevê investimentos de R$ 10 bilhões em 2027, queda de 11,5% em relação a 2026",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWHgyRzNQMlh3ZDN5NU5iOUk3MU1UbEp2VEJFQU9COEV1SkpkYzFhQnlYZXZRbGZrdmsyRjZkNjNFRTZKbkprVjF1dTF1S0NCMXB0MXVwRTFNSGFxVFp3eVJ0Z3YtWVNIcnpTemVnQzRqWk9QM3hPNVpfTDZWTDNRN2JTYVlwNV9rb0ZoMWNmTDQxYkxfMGt0Nzg0MDNQM3FVZ1dXbzVvWlFQak1xUC1xQmhhVG50Y1cxMVE?oc=5"
-    },
-    {
-     "veiculo": "Record News",
-     "titulo": "Orçamento de 2027 prevê R$ 68,7 bilhões em emendas",
-     "url": "https://www.youtube.com/watch?v=rhAbEltYSH0"
-    },
-    {
-     "veiculo": "A Crítica de Campo Grande",
-     "titulo": "Comissão aprova Orçamento de 2027 com recorde de R$ 68,9 bilhões em emendas",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONjF5ZXhQcnE3MUpJd2ZyN3BCTXJfcmFhRzBoYUJCUmNJbWZ2SEJXcjNJUzlCaWxhdVVzMWNneE9HUWFhdWN0enhLQV9NZElGMmhxYm9iaTZ5NnhPTE5oVFM2QnNERGYzdnJWXzhPaFg0c3JUVGtyT2diLUhqVmEzZ0VKQkFsLUp6UWc?oc=5"
-    }
-   ],
-   "score": 48.7,
-   "video_url": "https://www.youtube.com/watch?v=35Hp5-NRMLQ",
-   "video_canal": "TV Senado",
-   "video_por_hora": 1521,
-   "video_acima_mediana": 97.8,
-   "videos": [
-    {
-     "canal": "TV Senado",
-     "titulo": "Comissão Mista do Orçamento vota Projeto de Lei Orçamentária de 2027 - 17/12/26",
-     "url": "https://www.youtube.com/watch?v=35Hp5-NRMLQ",
-     "por_hora": 1521
-    },
-    {
-     "canal": "Record News",
-     "titulo": "Orçamento de 2027 prevê R$ 68,7 bilhões em emendas",
-     "url": "https://www.youtube.com/watch?v=rhAbEltYSH0",
-     "por_hora": 1360
-    },
-    {
-     "canal": "CNN Brasil",
-     "titulo": "AO VIVO: COMISSÃO APROVA ORÇAMENTO COM RECORDE DE EMENDAS PARLAMENTARES | CNN PRIME TIME",
-     "url": "https://www.youtube.com/watch?v=dyCkgaNDDaI",
-     "por_hora": 598
-    },
-    {
-     "canal": "SBT News",
-     "titulo": "Relatório do Orçamento eleva emendas parlamentares para R$ 68 bilhões | #NewsManhã",
-     "url": "https://www.youtube.com/watch?v=pGPhymvpdRA",
-     "por_hora": 278
-    }
-   ]
-  },
-  {
-   "id": "bf075947fe",
-   "titulo": "Orçamento 2027: Congresso usa LDO para flexibilizar gatilhos do pacote de ajuste fiscal",
-   "url": "https://www.estadao.com.br/economia/orcamento-2027-congresso-usa-ldo-para-flexibilizar-gatilhos-do-pacote-de-ajuste-fiscal/",
-   "veiculo": "Estadão",
+   "id": "f979ef1a57",
+   "titulo": "Comissão aprova Orçamento com superávit de R$ 35,3 bi e texto vai ao plenário",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/congresso-amplia-previsao-de-receitas-em-r-31-bi-no-orcamento-de-2027-e-emendas-vao-a-r-69-bi.shtml",
+   "veiculo": "Folha",
    "publicado": "2026-12-17T23:37:13+00:00",
    "temas": [
     "economia",
@@ -219,7 +124,7 @@
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Or%C3%A7amento+2027+Congresso+usa+LDO+para+flexibilizar+gatilhos+pacote",
+   "busca_video": "https://www.youtube.com/results?search_query=Comiss%C3%A3o+aprova+Or%C3%A7amento+com+super%C3%A1vit+35%2C3+texto+vai+plen%C3%A1rio",
    "veiculos": 13,
    "rotina": false,
    "outras": [
@@ -227,6 +132,11 @@
      "veiculo": "Band Jornalismo",
      "titulo": "Congresso debate orçamento de R$ 7,4 trilhões para 2027",
      "url": "https://www.youtube.com/watch?v=FBQjnoZ8OG8"
+    },
+    {
+     "veiculo": "Estadão",
+     "titulo": "Orçamento 2027: Congresso usa LDO para flexibilizar gatilhos do pacote de ajuste fiscal",
+     "url": "https://www.estadao.com.br/economia/orcamento-2027-congresso-usa-ldo-para-flexibilizar-gatilhos-do-pacote-de-ajuste-fiscal/"
     },
     {
      "veiculo": "Folha de Curitiba",
@@ -237,24 +147,25 @@
      "veiculo": "MT Agora",
      "titulo": "Comissão conclui Orçamento de 2027, que será votado hoje pelo Congresso",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2l2SG5xcmktTXVId05QTFE1VEJDcnF4Snc3bFRuRnd1MV9CWDRTbXo2dDhvcWVIWHE1WWhua2ExekpGTVFLVS01anRHdUhzSzZHT1FqVk84am5kMHo4cERUeUNFZWtzUWxsU19rYUtuQmFPdTdhYzd5RmsxbjdBbWpZajRpZlB3cGpxd1ptYWJwTTluZ2pvdVRnSG1JOVZJYUdWUmlfQVdWX3U1?oc=5"
-    },
-    {
-     "veiculo": "mossoró news",
-     "titulo": "Comissão do Congresso aprova Orçamento de 2027 com recorde de R$ 68,7 bilhões em emendas",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTEo4SEJYd1lWVXRtNTlaMTIzWkIyRDE2dDVNNzg5UmZEVWdsbTNtM1ZnZmVuLVVOVXpKalRxUkhFQWY5Q182dGxSZ24tY0hfamlYMDNYSzNYeXpHYzc0YnBPWjB3TF9sWnp1Sms4WEVGMGJHNng1VmkwSERXUW5qUGFYaXFXYlFmTjBrNE9xSERwaW5MdDczT1NzN3JFT1hOUFFLUXQwWFg1S3VTbl9adWoybkI?oc=5"
     }
    ],
-   "score": 47.9,
+   "score": 49.9,
    "video_url": "https://www.youtube.com/watch?v=FBQjnoZ8OG8",
    "video_canal": "Band Jornalismo",
-   "video_por_hora": 2664,
-   "video_acima_mediana": 10.0,
+   "video_por_hora": 2904,
+   "video_acima_mediana": 10.1,
    "videos": [
     {
      "canal": "Band Jornalismo",
      "titulo": "Congresso debate orçamento de R$ 7,4 trilhões para 2027",
      "url": "https://www.youtube.com/watch?v=FBQjnoZ8OG8",
-     "por_hora": 2664
+     "por_hora": 2904
+    },
+    {
+     "canal": "TV Senado",
+     "titulo": "Comissão Mista do Orçamento vota Projeto de Lei Orçamentária de 2027 - 17/12/26",
+     "url": "https://www.youtube.com/watch?v=35Hp5-NRMLQ",
+     "por_hora": 1461
     },
     {
      "canal": "Jovem Pan News",
@@ -266,7 +177,7 @@
      "canal": "Câmara dos Deputados",
      "titulo": "Orçamento 2027: Congresso pode votar LDO, LOA e vetos nesta quinta - #DiretodaCâmara - 17/12/26",
      "url": "https://www.youtube.com/watch?v=qv4ifoHgeGE",
-     "por_hora": 262
+     "por_hora": 251
     },
     {
      "canal": "TV Senado",
@@ -314,17 +225,17 @@
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR0lEb2Y4djFkR3NtSTRobUM2VkVCRW1WV0dibDd1VEd3Z3p2cnduWURjRGh3bjlkcl9OeWVHcDdlakZiQTVWeXNDcjAxdU05QkhjOS0yamJiZzViNk9nVVhBdVh0bGlKZ0lWdXVIcGJCUE1Wb3VlLUk4Y1U3N3pFVWRWc2lFYW5RUjlsVjBjMlJsemJ6?oc=5"
     }
    ],
-   "score": 44.8,
+   "score": 44.7,
    "video_url": "https://www.youtube.com/watch?v=QdqUhxvqpwI",
    "video_canal": "Band Jornalismo",
-   "video_por_hora": 344,
-   "video_acima_mediana": 1.3,
+   "video_por_hora": 288,
+   "video_acima_mediana": 1.0,
    "videos": [
     {
      "canal": "Band Jornalismo",
      "titulo": "Banco Central reduz previsão de crescimento da economia para 2027",
      "url": "https://www.youtube.com/watch?v=QdqUhxvqpwI",
-     "por_hora": 344
+     "por_hora": 288
     }
    ]
   },
@@ -364,7 +275,7 @@
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc21LalI1eDM3VTN4Zy15ZDdFbEhIaFV0NURCeVpnVG56S3d2S0dWUURIT2hCX19rbWhtNkh1MzJTUnMwVHM3b3NxdVh1NHYyOHRzVVhZX1BRSk5wRzk2SXoyaHJUaU1vTldHZVFSZm5ZU0Z5Q3Mzc1g3SWFFdU1fRnFHU2xDWkRhN2J3eEFYcWc?oc=5"
     }
    ],
-   "score": 44.5,
+   "score": 44.4,
    "video_url": "https://www.youtube.com/watch?v=o_jbfzBKacM",
    "video_canal": "InfoMoney",
    "video_por_hora": 48,
@@ -419,20 +330,20 @@
    "score": 44.3,
    "video_url": "https://www.youtube.com/watch?v=g7udHMGnll4",
    "video_canal": "SBT News",
-   "video_por_hora": 1667,
-   "video_acima_mediana": 3.9,
+   "video_por_hora": 1900,
+   "video_acima_mediana": 4.3,
    "videos": [
     {
      "canal": "SBT News",
      "titulo": "Comissão mista aprova relatório do Orçamento de 2027 | #PoderExpresso",
      "url": "https://www.youtube.com/watch?v=g7udHMGnll4",
-     "por_hora": 1667
+     "por_hora": 1900
     },
     {
      "canal": "CNN Brasil",
      "titulo": "Comissão aprova Orçamento de 2027 com recorde de emendas | HORA H",
      "url": "https://www.youtube.com/watch?v=g8x2TFep3c8",
-     "por_hora": 963
+     "por_hora": 1373
     }
    ]
   },
@@ -449,7 +360,7 @@
    "video": false,
    "declaracao": true,
    "busca_video": "https://www.youtube.com/results?search_query=Subir+juros+n%C3%A3o+vai+sensibilizar+Trump+abrir+estreito+Hormuz",
-   "veiculos": 9,
+   "veiculos": 8,
    "rotina": false,
    "outras": [
     {
@@ -473,7 +384,140 @@
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83dGhXWHFJV2Raczc2T1Q4TEZfdVJCTzNmQWZIMC1uR2RLYXVKS3BLRkhHWGh2V0lOa1dCc0s5X3JOR0o2ZzVQOEJWX2dUTllvQWhnVHcyWGZ1OFZnVDJBN1F3NUd6cUJmckdjMWo3cFV4LUtzcUFxMWg3bzc?oc=5"
     }
    ],
-   "score": 44.0
+   "score": 43.9
+  },
+  {
+   "id": "ceb1cca697",
+   "titulo": "Suzano prev� R$ 10 bilh�es em investimentos para 2027",
+   "url": "https://economia.uol.com.br/noticias/redacao/2026/12/17/suzano-mantem-capex-de-r-113-bilhoes-em-2026-e-preve-r-10-bilhoes-para-2027.ghtm",
+   "veiculo": "UOL Economia",
+   "publicado": "2026-12-17T22:02:16+00:00",
+   "temas": [
+    "economia",
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Suzano+prev+bilh+investimentos+para+2027",
+   "veiculos": 15,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Money Times",
+     "titulo": "Suzano (SUZB3) prevê investimentos de R$ 10 bilhões em 2027, queda de 11,5% em relação a 2026",
+     "url": "https://www.moneytimes.com.br/suzano-suzb3-preve-investimentos-de-r-10-bilhoes-em-2027-queda-de-115-em-relacao-a-2026/"
+    },
+    {
+     "veiculo": "Money Times",
+     "titulo": "Suzano (SUZB3) prevê investimentos de R$ 10 bilhões em 2027, queda de 11,5% em relação a 2026",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWHgyRzNQMlh3ZDN5NU5iOUk3MU1UbEp2VEJFQU9COEV1SkpkYzFhQnlYZXZRbGZrdmsyRjZkNjNFRTZKbkprVjF1dTF1S0NCMXB0MXVwRTFNSGFxVFp3eVJ0Z3YtWVNIcnpTemVnQzRqWk9QM3hPNVpfTDZWTDNRN2JTYVlwNV9rb0ZoMWNmTDQxYkxfMGt0Nzg0MDNQM3FVZ1dXbzVvWlFQak1xUC1xQmhhVG50Y1cxMVE?oc=5"
+    },
+    {
+     "veiculo": "Record News",
+     "titulo": "Orçamento de 2027 prevê R$ 68,7 bilhões em emendas",
+     "url": "https://www.youtube.com/watch?v=rhAbEltYSH0"
+    },
+    {
+     "veiculo": "cadernomercado.com.br",
+     "titulo": "Comissão aprova Orçamento de 2027 com R$ 68,7 bilhões em emendas e foco social",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaVBsWU5NaFNOa2dBU0xYQURMbjl4WlliY2NmWVY1emhYZl9KQ0tvQmNBZGs2Y3ZaNmpKempyVzd3VGdmWFZjd3pMNWY3NHR4SXhhQlVvU3NMR2JUQ3U4VU5sV2s2MG5ZMHFnNFd1MVVWQ3hrcnhpdHJkUFB2N253dlZMZkRlVmNvcC1GYzBHek9PRVRFdWhTS2xhbVMwaW5sOFA2ZVBvNl9NTnhzZDVMdDNsV3E0YkJjaFRQbnhmajRxbDRzb2pTMGFubHJmR1JfQ2c?oc=5"
+    }
+   ],
+   "score": 42.6,
+   "video_url": "https://www.youtube.com/watch?v=rhAbEltYSH0",
+   "video_canal": "Record News",
+   "video_por_hora": 1440,
+   "video_acima_mediana": 6.1,
+   "videos": [
+    {
+     "canal": "Record News",
+     "titulo": "Orçamento de 2027 prevê R$ 68,7 bilhões em emendas",
+     "url": "https://www.youtube.com/watch?v=rhAbEltYSH0",
+     "por_hora": 1440
+    },
+    {
+     "canal": "CNN Brasil",
+     "titulo": "AO VIVO: COMISSÃO APROVA ORÇAMENTO COM RECORDE DE EMENDAS PARLAMENTARES | CNN PRIME TIME",
+     "url": "https://www.youtube.com/watch?v=dyCkgaNDDaI",
+     "por_hora": 690
+    },
+    {
+     "canal": "SBT News",
+     "titulo": "Relatório do Orçamento eleva emendas parlamentares para R$ 68 bilhões | #NewsManhã",
+     "url": "https://www.youtube.com/watch?v=pGPhymvpdRA",
+     "por_hora": 250
+    }
+   ]
+  },
+  {
+   "id": "c98550839e",
+   "titulo": "Deltan Dallagnol é diplomado pelo TRE do Paraná",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/17/deltan-dallagnol-diplomado-pelo-tre-do-paran.ghtml",
+   "veiculo": "Valor",
+   "publicado": "2026-12-18T00:15:27+00:00",
+   "temas": [
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Deltan+Dallagnol+diplomado+pelo+TRE+Paran%C3%A1",
+   "veiculos": 13,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Jovem Pan News",
+     "titulo": "Fux derruba decisão que impedia diplomação de Deltan Dallagnol",
+     "url": "https://www.youtube.com/watch?v=XymMR_KfM7E"
+    },
+    {
+     "veiculo": "Metrópoles",
+     "titulo": "Fux derruba decisão do TSE e mantém validade da diplomação de Dallagnol",
+     "url": "https://www.metropoles.com/colunas/manoela-alcantara/fux-derruba-decisao-do-tse-que-suspendeu-diplomacao-de-deltan-dallagnol"
+    },
+    {
+     "veiculo": "Poder360",
+     "titulo": "Fux derruba decisão de Floriano e mantém diploma de Deltan",
+     "url": "https://www.poder360.com.br/poder-justica/fux-derruba-decisao-de-floriano-e-mantem-diploma-de-deltan/"
+    },
+    {
+     "veiculo": "CNN Brasil",
+     "titulo": "Ministro do TSE suspende diplomação de Deltan Dallagnol",
+     "url": "https://www.cnnbrasil.com.br/politica/tse-suspende-diplomacao-de-deltan-dallagnol/"
+    }
+   ],
+   "score": 41.6,
+   "video_url": "https://www.youtube.com/watch?v=qxrBh4ot0Xs",
+   "video_canal": "GloboNews",
+   "video_por_hora": 6519,
+   "video_acima_mediana": 20.6,
+   "videos": [
+    {
+     "canal": "GloboNews",
+     "titulo": "Deltan Dallagnol é diplomado senador, mas mandato pode ser cassado pelo TSE",
+     "url": "https://www.youtube.com/watch?v=qxrBh4ot0Xs",
+     "por_hora": 6519
+    },
+    {
+     "canal": "SBT News",
+     "titulo": "Entrevista: Deltan Dallagnol acusa manobra política para barrar diplomação no Senado | #NewsManhã",
+     "url": "https://www.youtube.com/watch?v=9VP52pkY1Sg",
+     "por_hora": 2636
+    },
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Deltan Dallagnol pode perder vaga no Senado? Mehero analisa julgamento no TSE",
+     "url": "https://www.youtube.com/watch?v=80vF9sss2Qc",
+     "por_hora": 2000
+    },
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Fux derruba decisão que impedia diplomação de Deltan Dallagnol",
+     "url": "https://www.youtube.com/watch?v=XymMR_KfM7E",
+     "por_hora": 1922
+    }
+   ]
   },
   {
    "id": "97570106c3",
@@ -513,46 +557,138 @@
      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQnpmYUNOSjBnT3kzLUZyRG54YUhJN0VvT3Rrd2VqdV8wYWczNUF1STdTMWVpOElCczdmeTR0SW5GYjlIS05vRlo4RGdHS1V0YXoxdk4ydHR0V1BZZkx3MzhhMFN6YnBGQ0VrWFpKaUwxSGZNTGNheFRlU3I3TVMxM21UbFFGMGZzUWxRWGNlekhBRXdqMlBXS0xKWUl0Z1F2TnBBLTFWdG5hdWJMZ0RwOHBtWUJwNFQwSk1pUGo5YWluRlYtWENPRE5OdmY5TDlSNnVzYWNMTmtRWENhZktXUG1GTEY1OUNfbkHSAfgBQVVfeXFMUE83TTdWVmsyeHFPczBMTEtIc1phaGVVZFZ0VTFUZ0U4OXNoSm8yMzUzN2QyTjliM2Jrdktsa3A5NmZGVW5BcmtmYjh0c2xHYWUtWjJnaFM2QXVsenJuMklFclAtRmNOWXlQY3Q4UHQtNDU3UFlGdllLM0VReUd1V3hkRWVjdlRSMVJxX3pYeTd4a1d5YmpOUmI5cXV0NHk4aE9RZW83WWNKV0hFUmp1MkhCdG40QXp4dEU5clF3eThieTJSRl82S282elZpUXktbk1DT0k3dEtSTVZ1X1lITEw1REZ4MWpTNk9CNHV2YlNBMWdQQVI4LWg?oc=5"
     }
    ],
-   "score": 40.5
+   "score": 40.4
   },
   {
-   "id": "303a375380",
-   "titulo": "Novo pacote fiscal do governo representa melhora, diz Galípolo",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUV9SNUNEWFp0QXZ2MU1qOGpwZmp6cWxDNnhqdmpLdlRVQUVNNzlzSmI0dHhhX2lYekxnQVhWdGlIYmNDZEhTcTRVSFlMbHgydVVHYWhKQjJUVFlLU2dmaFRoSk5vQ25DQXo3RXNnRDBSNDh3NTVmRlFod2dNMlZXZEZxZF91bklyX25tbmdJZ0h6YWlxVFlrSHJhVDBONm9pdGE1WDhoSmc?oc=5",
+   "id": "2bd9d04897",
+   "titulo": "Subir juros não resolve o El Niño, diz Galípolo sobre combater inflação",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMDVBb0R1ZUZmZnIyM2E5cGhXY3ZNZVRDYlNPVGhMQ1YwWS1ROFB3TkVILWlReXZIWXBoRjRFano4ajRZYUVNTG1ZQ1VtLWVQSGwtcS1XaFNQYkJHTnJ1bHA2bjZmUy05SHlkaG1oTldYM2NNajZoaUNqcnhWa0lJT0pIMGJwUFlFSTRkVE4weGVsbGJkc0QyODBOdWlUREd6RlBSZEx5Q2dqVWdnOU9fYWIxNjM?oc=5",
    "veiculo": "Poder360",
-   "publicado": "2026-12-17T20:32:00+00:00",
+   "publicado": "2026-12-18T00:01:56+00:00",
    "temas": [
     "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=Subir+juros+n%C3%A3o+resolve+Ni%C3%B1o%2C+diz+Gal%C3%ADpolo+sobre+combater",
+   "veiculos": 4,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Claudio Dantas",
+     "titulo": "Galípolo ironiza tese de Lara Resende sobre juros e inflação",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iQWIwYUEzYmNMaHJhTUZZeVVtLWcwVU9WNW9hV05wVG9xSFgzZ1NkdHZRUjAzRWNwNDFhLXdRNXRJdnRkdHBfVjltV21KU0U0NnpadGx0ZDFCbFY4V04zMldfMjQ2NlVRdzEyZDhNck51MmVNMm03Wk53?oc=5"
+    },
+    {
+     "veiculo": "Poder360",
+     "titulo": "Subir juros não resolve o El Niño, diz Galípolo sobre combater inflação",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMDVBb0R1ZUZmZnIyM2E5cGhXY3ZNZVRDYlNPVGhMQ1YwWS1ROFB3TkVILWlReXZIWXBoRjRFano4ajRZYUVNTG1ZQ1VtLWVQSGwtcS1XaFNQYkJHTnJ1bHA2bjZmUy05SHlkaG1oTldYM2NNajZoaUNqcnhWa0lJT0pIMGJwUFlFSTRkVE4weGVsbGJkc0QyODBOdWlUREd6RlBSZEx5Q2dqVWdnOU9fYWIxNjM?oc=5"
+    },
+    {
+     "veiculo": "Poder360",
+     "titulo": "Galípolo ironiza tese sobre juros e inflação defendida por Lara Resende",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX3pPTDljZVM5X2tIZ0RJNTZ2ejNjbGJIRDlod0hvMnlFdVlyRDNFRGJMVDJYZWJ0Nlg3WU9fNDBWODdhak5XLUd3b2NpNDVlZ2RLLTUyNkdnb0VkYm1zVjR3eXlyTWwzM0dpNm16X2ZZSmo0Q2FEMUxkbjBIM3pmY3F6X0hkQmwzQ0RrUUxMMjhuLWNDODJqQzJFdUpyRDNQSHNGaW56UXozbVFlcjlydUlOZl9sdw?oc=5"
+    },
+    {
+     "veiculo": "UOL Economia",
+     "titulo": "'Subir juros não resolve o El Niño', diz Galípolo sobre combate à inflação",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSTJJcjNaUzBVMXozWTl2cTZ5bTZ5ZnB5RWNaODZhbHFaRzJJanY4S192TlBRSkxFSGJFdUM1Z18tcTI4TUhGSFEtajBtUG9EWXh6VVBaOVdDR0VtdGhqYlpsV0EyanFHVGVGWnltMk1jajVqTHdpMHRreUUtSGNvMHJMYnY?oc=5"
+    }
+   ],
+   "score": 38.9
+  },
+  {
+   "id": "a78bb72b53",
+   "titulo": "Trump se diz decepcionado com Warsh no Fed e afirma que cortes nos juros poderiam ajudar a pagar dívida",
+   "url": "https://valor.globo.com/financas/noticia/2026/12/17/trump-se-diz-decepcionado-com-warsh-no-fed-e-afirma-que-cortes-nos-juros-poderiam-ajudar-a-pagar-dvida.ghtml",
+   "veiculo": "Valor",
+   "publicado": "2026-12-17T23:53:21+00:00",
+   "temas": [
+    "economia",
+    "mercado",
     "politica"
    ],
    "video": false,
    "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=Novo+pacote+fiscal+governo+representa+melhora%2C+diz+Gal%C3%ADpolo",
-   "veiculos": 11,
+   "busca_video": "https://www.youtube.com/results?search_query=Trump+diz+decepcionado+com+Warsh+Fed+afirma+que+cortes",
+   "veiculos": 8,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Diário do Poder",
-     "titulo": "Pressão popular dificulta ajuste fiscal, afirma Galípolo",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTElkQ2ozQ1ZDdDgwVG8wT1ZfaDdmTTlOajlmbnU2U0VlbG5OZjN5eVJ3UFJBNXN4VTk5b2licnh1Y05talM2bG1KYnlhVWtLYUZ2Q0dvVDgtcllELXktYzFQSnhmT18xb2lxSVVTQUQxS1JUcGx1Y3ZkaVNJWWFLUmJXQXg5QXlteVVOOW5nUWE5Sk9CQWJHdVNkSXctR29aTlJ1U3BWN3pxaE9SQzd4bEdR0gG3AUFVX3lxTFBsVGRDWFlvOU1uV0VjU0RYSHhPSnNHN1FQTnQ4V0RVWGhlVjJBZWg4MXZPblFGamQzZmFfdVVCZ2ROejRBY2VpTW81bkRHYXprWGtZbWp6QkZub3d5dW9NVjZJdU9qQ3otU2VRb0lTaU5pVU9PZXp5YTRSMVQzUzQ1TGYxc0FJTmxHV3ZHQjJLZGFxMXYxdUFEd3h5cTBVelFpaUhRc085VGZOaVI2UmpzZk1Xb0p1aw?oc=5"
+     "veiculo": "TV Sim Brasil",
+     "titulo": "Trump diz estar decepcionado com Warsh e quer juros mais baixos no Fed",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc3FSSGNIZzVqeEpRbTk0V1JnUXYtMDNwNnNUZ25fdFhBcHdGdEdzek5kbXlVeGdDSmdZa1k1WEk4bkZqZkE1Q1VaQkQ2dWJINGU4Rnh2ZXhnNFNKV1hCSVFwQmtSZUg5S3MwWllrRjktZHBQa2NUUXZrSXd2NkdESl8wbzZ1TURjZzVWb0piWTRWODMzSklWbnRwbkgtQUZiRVdoRkE0WThyZFZN?oc=5"
     },
     {
-     "veiculo": "ativovirtual.com.br",
-     "titulo": "Galípolo: ajuste fiscal é difícil e sem estimativa",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeTV5bGpGQWMxTWd5Q29Bd1FHQWlkVV9mV0VtbzBtX0s2a0g4SXVrVDgxcXJxS1NLSkZKVFJMcHZEaENZa29JaHJsX2RmR0dsUjRXREw2SkU1QVVBNThVZ0Y1UlpnYTNrZlAwUWV5NEFJWXdMRmlIdzVmVC11MnpTUFRqMXMtLVlUTlpabGZwbHkySnJBdEozT3BoRU0?oc=5"
+     "veiculo": "InfoMoney",
+     "titulo": "Trump diz estar “decepcionado” com presidente do Fed e defende juros mais baixos",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTG1HSDE1WTFZLUtpSERxb09uVEx3T1JQUG83dXlQRDc5czRfNi1xM1VPSWdhY1pYNjUyY3VKVHpYbVpUald2MTV4REl5QmVnOHlxX08xNjNncDdoN09NeG9ZV3hNWjZwOE1qX2ZuRXF4aExWSUh0ZC1qUXZsWWQxUzV4UFJ4Y3dNdjlxR2NHSUpiSHlxMnpxQ092ejhEeVFqM3lJSVBuZWlkakJ2RjhpbzFVU1XSAboBQVVfeXFMTW14d19vU2cyY1VJOVdFVG5ZQ1JUSU9hT1lMRU5mMGVObFhFeVdFU3J4YlFLWVJyUm1LT0JiRnYweVZkOGRLMUpHUVUtajhyOE9fUHFxMWxWekRNZmQ3dHdsbnJxX2RybFFxZ2pvUEc3YlRBYk55eWVFdVllZXdaM2hLV041X2tmRzRLZkFNM0REcmkydEZ4cnZVdnBQLURMZU1OT0hJZHh3RkFodXFlR0Z4N1ZFTTVYSDZ3?oc=5"
     },
     {
-     "veiculo": "TrendsCE",
-     "titulo": "Galípolo aponta pressão social como obstáculo ao ajuste fiscal",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVmt3SXNPdnlOQ1FOQnJGMEdtZk9EMlJhSk9XNEFhRnJhdEhUMGhyOWpoTVZKZXRhcmV6TUYxM3AyQ2UyU1lfNWJoNGQ0UGpLYTRCbGotN3dMdlNPblpZU2dfRjdfalNsejVJVG1OUWlRNEd5MmxZcEY4eHExNUtnTDBWcWk?oc=5"
+     "veiculo": "TradingView",
+     "titulo": "Trump se diz decepcionado com Warsh no Fed e afirma que cortes nos juros poderiam ajudar a pagar dívida",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81X1htOXJzZ25XYnAtVzhFZ19xQTNpYVNJY05QQTRnNVk0TlJwamFhUVZ5eXJGVUUyNnYwMk45LTg1MzJ4djg5WkhYc0Iyb2JfaW5ocGxfRndlMDJmNGVWRVAtZEpFb0ZseXdYWHdxUXV1UDRIOTFZ?oc=5"
     },
     {
-     "veiculo": "SBT News",
-     "titulo": "Galípolo aponta rigidez do Orçamento como entrave ao ajuste fiscal",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSXhwSy1FLW9oeTUyV25jRnNic3FGbUc1cG9zYkUtWkpLRnMzZUtxclB5MS1DMHRVekRxbVpHVlpzdWhnX3NQY29lWmg2cDVTUm0xT3FMS2dRQUh0T21aZ29pUkFzc0tqajR4Y2V6U0V5QjF0V19LSGlqcXdvYW5MZnBfTkwwa1hVcEp6bDR5THVFa3BzTlpucVQtM2hfWGQ1SkJFZHY2eFY0bTU0b2hN?oc=5"
+     "veiculo": "Valor Econômico",
+     "titulo": "Trump se diz decepcionado com Warsh no Fed e afirma que cortes nos juros poderiam ajudar a pagar dívida",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOLUVIZnhJejl1cW9QV3d0bGdNOUVqaWx4OWdXaTlrdlRicm5EX0dmTlpsc3JHREJsWjV3Z1Rja21uQ1hleXZVX1NvdmYwN19pcWdNWVRyN1NGQl9aOU1KQTlIRjcybUN5REJoODJSZ1JQc0RqdkliSzJEcHo0RG9mb21RWTN6RS05ZDBucGRicnNQNURKdjBYWmFueE9Va2c0SUFEelRMQmpINHlBSUlzckhsMHlZVzNLNXF2SnQwNnVnb0pkYzM0dV9qTzlsVU1RTnlpVnA0VURJbDNFN2ptT2ExcXNuX0VtdDZ5ZzAyRk9Bd9IBgAJBVV95cUxNMDYyOHlid01CMF9MbmtLalkxNkNrY0t2eWdkbi14YWJJZ05nWWhHaDBwT2stTVNfejBJWkxrczJCdjJHcWtvTFdrbDJGUWRUWXNfVE9RbHRkSUstYXNRSlVEblpRRDhlOVRwQkVLc0pycjFmaWotc0NHdTdNa3M1aUdLLWZ4aTVnaUc1NGdTd1JfdEQzR21ZTGFkdktkRDRGa1dHQTNsUjJVQ2xTdlhkUUREalNlRmJIOXZKaGZQeUVMRVNuNHdxM3d5anUtOGN4aEVKRFhycmw0ZFJLdHJacDdGSDAxX29qQk5OcDRwX1dEQzVPZF92bFlDUUkydlJD?oc=5"
     }
    ],
-   "score": 38.5
+   "score": 38.8
+  },
+  {
+   "id": "e50af30a7e",
+   "titulo": "Congresso derruba vetos de Lula a reajustes salariais de servidores",
+   "url": "https://www.infomoney.com.br/politica/congresso-derruba-vetos-de-lula-a-reajustes-salariais-de-servidores/",
+   "veiculo": "InfoMoney",
+   "publicado": "2026-12-18T00:19:43.787828+00:00",
+   "temas": [
+    "economia",
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Congresso+derruba+vetos+Lula+reajustes+salariais+servidores",
+   "veiculos": 7,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "UOL",
+     "titulo": "Congresso derruba vetos de Lula e confirma aumento a servidores do Judiciário, Senado, MP e TCU",
+     "url": "https://www.youtube.com/watch?v=pmeWgMporCk"
+    },
+    {
+     "veiculo": "Valor",
+     "titulo": "Congresso derruba vetos de Lula e mantém aumento a servidores do Senado, Judiciário, MP e TCU",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/17/congresso-derruba-vetos-de-lula-e-mantem-aumento-a-servidores-do-senado-judiciario-mp-e-tcu.ghtml"
+    },
+    {
+     "veiculo": "Poder360",
+     "titulo": "Congresso derruba vetos e libera reajuste a funcionários do Judiciário",
+     "url": "https://www.poder360.com.br/poder-congresso/congresso-derruba-vetos-e-libera-reajuste-a-funcionarios-do-judiciario/"
+    },
+    {
+     "veiculo": "Exame",
+     "titulo": "Congresso derruba vetos de Lula e concede reajustes a servidores do Judiciário, do TCU e do MPU",
+     "url": "https://exame.com/brasil/congresso-derruba-vetos-de-lula-e-concede-reajustes-a-servidores-do-judiciario-do-tcu-e-do-mpu/"
+    }
+   ],
+   "score": 37.0,
+   "video_url": "https://www.youtube.com/watch?v=pmeWgMporCk",
+   "video_canal": "UOL",
+   "video_por_hora": 2,
+   "video_acima_mediana": 0.0,
+   "videos": [
+    {
+     "canal": "UOL",
+     "titulo": "Congresso derruba vetos de Lula e confirma aumento a servidores do Judiciário, Senado, MP e TCU",
+     "url": "https://www.youtube.com/watch?v=pmeWgMporCk",
+     "por_hora": 2
+    }
+   ]
   },
   {
    "id": "5477ca1bd5",
@@ -592,13 +728,13 @@
      "url": "https://g1.globo.com/economia/noticia/2026/12/17/governo-deve-fechar-2026-com-deficit-de-ate-r-60-bilhoes-estima-durigan.ghtml"
     }
    ],
-   "score": 36.9
+   "score": 36.8
   },
   {
-   "id": "8a9d3a01a5",
-   "titulo": "Dólar fecha em forte queda, a R$ 5,68, com maior apetite global por risco; Bolsa sobe com Petrobras",
-   "url": "https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-queda-acompanhando-movimento-no-exterior.shtml",
-   "veiculo": "Folha",
+   "id": "ce558ea60f",
+   "titulo": "Dólar à vista tem queda forte com exterior favorável e suporte de ‘panda bonds’",
+   "url": "https://valor.globo.com/financas/noticia/2026/12/17/dolar-a-vista-tem-queda-forte-com-exterior-favoravel-e-suporte-de-panda-bonds.ghtml",
+   "veiculo": "Valor",
    "publicado": "2026-12-17T23:35:00+00:00",
    "temas": [
     "economia",
@@ -606,8 +742,8 @@
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=D%C3%B3lar+fecha+forte+queda%2C+5%2C68%2C+com+maior+apetite+global",
-   "veiculos": 19,
+   "busca_video": "https://www.youtube.com/results?search_query=D%C3%B3lar+vista+tem+queda+forte+com+exterior+favor%C3%A1vel+suporte",
+   "veiculos": 21,
    "rotina": true,
    "outras": [
     {
@@ -621,9 +757,9 @@
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb19QZjJFUktaWC1wM2NtQjBsMjloZEtmWFZzSkVHYmxvTzVZZF9sZUgzWFVaY3UydjNyMUtGWEV6UFM2dk9QN1JxanNCWml2OTRQQjB4a1V6cVM3aGZGOHZRanpCUWVqd251YnFpM1BfbUI5QjNKbURQZlBEbkRxeERGWGlxMTQ5ZWlBbmVB?oc=5"
     },
     {
-     "veiculo": "Midiamax",
-     "titulo": "Dólar fecha abaixo de R$ 5,70 com apetite a risco no exterior e ‘panda bonds’",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbWl3dEs5ZEdJaVRNRGd6NEVtS0wyZjBxelYtbnZla052S05Sek9TODYycGlObVNTTFlGUXdvREZVVVJKNk1wb0tkNGlodVhBUFRGY0JZS1Z2ckE5dnpKOFBsZjRsVnZEM1RBQ2RZbEU0VTdnb1N0NzV3d2V6QXVYX0k2TGdXWmV1NzhSdmJyMlRDdk9VSkExaU5kd0xwYWRoQ0kxVTJTTFBMSThN?oc=5"
+     "veiculo": "TNOnline",
+     "titulo": "Dólar fecha abaixo de R$ 5,70 com apetite a risco no exterior e 'panda bonds'",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObko4alRqUXpvZ2NyNnlBMTNZN09Bb3pjRlNWMmFvLUZpbEhfMDFyamNzUnFoN1J5M242ZTVQUmtKSWNtWFRwVThqN2xSS1BsYnhjNmVreE5lTU1aZHhldXVpSU9KY3BvUVhuQlhmdUtEQkN4d0pOV3E2RDZkTVA4a0R1cGFLQWFhUmVzVVVmbm5TZkZ1YVhCaV9NcFEzWVV0bWtfVWd4QjdVRnEtZkE5NlUySWxfT25JRDhHMDlsR2J4VlR4b3fSAdABQVVfeXFMUG1HS2JmS3h4RlBwLXlSbGd4aTBpNFdyOWJiVHhJNVBuaFhSY2M0dldEUkk4N2ZqdWlLRHVyV1J5LWR0M2Y1M2d2Y2pmUU5XSGpMRzJOZWgwUlpnV2xmODNNOWJydzg5Umw4VVN3NDlnTFB3cG54TFBGU2hVZ1pHOFpPVlZEb2VsbF8tVDRuQ3ZVWXFwWVQxTGREcnJNeVNUZlhKS1g1WDd4QUI4X2J0eTNhOHlMZnRmS1dMc2ttUmxqZFNMRXRIVHlrSTMwaXhPRA?oc=5"
     },
     {
      "veiculo": "BPMoney",
@@ -631,7 +767,7 @@
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd0xLaDZfZHVjOHQ3RkRrbEM5YzdBMEdacUhwU0ZYd1ZFZ1M0UXc4UGlZeEJkcFNQZWUxdlppWGZEMUpUWlB1c0lydWhKTXREMjNiVnl0dERJbXB1dEFYUExnR3J6b3Y5TVhycmV2MV9yYXlTTUNvU0tKWDBEbWNGTXNDbF9vOTExVnFrX09R?oc=5"
     }
    ],
-   "score": 36.8
+   "score": 36.7
   },
   {
    "id": "df33215432",
@@ -669,89 +805,136 @@
      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPdTBpTzY1cjFVaWlOd3YzcGpqOF8xNE5QZTlXMC1FU0pyekpSQmwyUTY2RW5xWFFZWmFPTXAyXzBjVXJXb0I5SURmN19OcXZCeUJpMnFON3ZMSlUyek1RQ2ZpYzJVQzB2TDFqQWVfRjJQcDlZbEt2bXJfcWJ1V3FXbVJuMnNMLTg5R0dmSVZ3MnJ5bW5vTzdZLVh5bGpJWks2M1llbkp5OXRHbUgxMWJDZ1ZGLWdXTUR2QUtCWTNaVlRMejNsVmhSODdSQVNkT2NqTUc1bXRVYnJlU1Axak5GQ0lhRUVKY2dBYlQ4MEdqOG56bFRScFUyVmp6YkJkY2JvN2prTkJ2Yw?oc=5"
     }
    ],
-   "score": 36.6
+   "score": 36.5
   },
   {
-   "id": "4d47d26662",
-   "titulo": "Defesa de Bolsonaro pede redução da pena de 27 para 22 anos no STF | InfoMoney News",
-   "url": "https://www.youtube.com/watch?v=ipAV4eKxroQ",
-   "veiculo": "InfoMoney",
-   "publicado": "2026-12-17T21:39:04+00:00",
+   "id": "303a375380",
+   "titulo": "Novo pacote fiscal do governo representa melhora, diz Galípolo",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUV9SNUNEWFp0QXZ2MU1qOGpwZmp6cWxDNnhqdmpLdlRVQUVNNzlzSmI0dHhhX2lYekxnQVhWdGlIYmNDZEhTcTRVSFlMbHgydVVHYWhKQjJUVFlLU2dmaFRoSk5vQ25DQXo3RXNnRDBSNDh3NTVmRlFod2dNMlZXZEZxZF91bklyX25tbmdJZ0h6YWlxVFlrSHJhVDBONm9pdGE1WDhoSmc?oc=5",
+   "veiculo": "Poder360",
+   "publicado": "2026-12-17T20:32:00+00:00",
    "temas": [
-    "comportamento",
-    "mercado",
+    "economia",
+    "politica"
+   ],
+   "video": false,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=Novo+pacote+fiscal+governo+representa+melhora%2C+diz+Gal%C3%ADpolo",
+   "veiculos": 9,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Diário do Poder",
+     "titulo": "Pressão popular dificulta ajuste fiscal, afirma Galípolo",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTElkQ2ozQ1ZDdDgwVG8wT1ZfaDdmTTlOajlmbnU2U0VlbG5OZjN5eVJ3UFJBNXN4VTk5b2licnh1Y05talM2bG1KYnlhVWtLYUZ2Q0dvVDgtcllELXktYzFQSnhmT18xb2lxSVVTQUQxS1JUcGx1Y3ZkaVNJWWFLUmJXQXg5QXlteVVOOW5nUWE5Sk9CQWJHdVNkSXctR29aTlJ1U3BWN3pxaE9SQzd4bEdR0gG3AUFVX3lxTFBsVGRDWFlvOU1uV0VjU0RYSHhPSnNHN1FQTnQ4V0RVWGhlVjJBZWg4MXZPblFGamQzZmFfdVVCZ2ROejRBY2VpTW81bkRHYXprWGtZbWp6QkZub3d5dW9NVjZJdU9qQ3otU2VRb0lTaU5pVU9PZXp5YTRSMVQzUzQ1TGYxc0FJTmxHV3ZHQjJLZGFxMXYxdUFEd3h5cTBVelFpaUhRc085VGZOaVI2UmpzZk1Xb0p1aw?oc=5"
+    },
+    {
+     "veiculo": "TrendsCE",
+     "titulo": "Galípolo aponta pressão social como obstáculo ao ajuste fiscal",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVmt3SXNPdnlOQ1FOQnJGMEdtZk9EMlJhSk9XNEFhRnJhdEhUMGhyOWpoTVZKZXRhcmV6TUYxM3AyQ2UyU1lfNWJoNGQ0UGpLYTRCbGotN3dMdlNPblpZU2dfRjdfalNsejVJVG1OUWlRNEd5MmxZcEY4eHExNUtnTDBWcWk?oc=5"
+    },
+    {
+     "veiculo": "SBT News",
+     "titulo": "Galípolo aponta rigidez do Orçamento como entrave ao ajuste fiscal",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSXhwSy1FLW9oeTUyV25jRnNic3FGbUc1cG9zYkUtWkpLRnMzZUtxclB5MS1DMHRVekRxbVpHVlpzdWhnX3NQY29lWmg2cDVTUm0xT3FMS2dRQUh0T21aZ29pUkFzc0tqajR4Y2V6U0V5QjF0V19LSGlqcXdvYW5MZnBfTkwwa1hVcEp6bDR5THVFa3BzTlpucVQtM2hfWGQ1SkJFZHY2eFY0bTU0b2hN?oc=5"
+    },
+    {
+     "veiculo": "Vero Notícias",
+     "titulo": "Galípolo afirma que pacote de ajuste fiscal do governo Lula é \"um passo na direção correta\"",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSjlOcjAwSjRrRTlsTEpKbTBoREZ3am8zUUR4STlqdzJENU1PWjBBazNjQjJuaEI1UldHaUM1RUJQd3R1UnFCUHVxdHFBZ3RVMlphNzgyaHlTVmJfaXhtU0xycEp2cHk3RDhtcVplUkk3ak1sbHRaSWZWRjVLV3N1a0lZd2pGX2JqQWU1Q3phc1c1b0VHd3gtMkNRTFdZaEprN04zbG5iOW5yc2NFSmR2SDhwaUtRSS1BTW95QVM0LVdTUQ?oc=5"
+    }
+   ],
+   "score": 36.4
+  },
+  {
+   "id": "ce68b0bd94",
+   "titulo": "Galípolo vê direção certa de pacote fiscal, mas aponta desafios a Trabuco | #CentraldeNotícias",
+   "url": "https://www.youtube.com/watch?v=7y0jbu7dqEU",
+   "veiculo": "SBT News",
+   "publicado": "2026-12-17T20:20:43.787828+00:00",
+   "temas": [
+    "economia",
     "politica"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Defesa+Bolsonaro+pede+redu%C3%A7%C3%A3o+pena+para+anos+STF+InfoMoney",
-   "veiculos": 4,
+   "busca_video": "https://www.youtube.com/results?search_query=Gal%C3%ADpolo+dire%C3%A7%C3%A3o+certa+pacote+fiscal%2C+mas+aponta+desafios+Trabuco",
+   "veiculos": 6,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "SBT News",
-     "titulo": "Após dosimetria, defesa pede redução de pena de Bolsonaro para 22 anos | #PoderExpresso",
-     "url": "https://www.youtube.com/watch?v=CQYm-miWtAE"
+     "veiculo": "n3news.com.br",
+     "titulo": "Galípolo elogia Trabuco mas prevê pressões",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcFFkcjRURHBkbnZOR29jaTV5VXdfUk5nVUhGZVFmdDRxRFBqclFUd1U1YmE1WFBXYXJDeXlZVk5WWFVxeHdFVVZUcUl5Y1hsSDBHN2hMajJwcmNsMzY1QUtRMkZRMVJRWFpzOXFvSWo2THZtcWx2VUpUU2g0TFJ0XzRn?oc=5"
     },
     {
-     "veiculo": "Jovem Pan News",
-     "titulo": "BOLSONARO PEDE REDUÇÃO DE PENA APÓS STF CONFIRMAR DOSIMETROA | 3 EM 1 - 17/12/2026",
-     "url": "https://www.youtube.com/watch?v=EafkoqNGm8Y"
+     "veiculo": "UOL Economia",
+     "titulo": "Trabuco é gentil, mas vamos continuar a receber críticas e pressões, diz Galípolo",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeUVHZVRXMjFIbWg0OWczWmJ1THE5VEZSNWR5YmlmTF9ybmdhajRGN0RXTE05Q0NGQ1pnaVVwV2RMdDRKN1ZVT1MzSkMzSDZ4TkFPby1KeEx1Rkw2c0VYd3pUNHdRZmZ2U3ZBZHNZWEdRZk5rSFNCRTdEZGJwZGVNR2EtcFVxQm5mcWdHRDlLNnlIN290V2s0ZEN3MDhTeXZoTTRCRHlTcGxybzNHcmZ5SXZrU0RDYnl6aVM1T2F4RHlqNV9DM1l2akIyU2pXdDQ0cEl6RkpiUDBEYzNvR0RsWlVn?oc=5"
     },
     {
-     "veiculo": "Record News",
-     "titulo": "Defesa de Bolsonaro pede a Moraes revisão da pena no STF",
-     "url": "https://www.youtube.com/watch?v=Pm2Nr9vMEUE"
+     "veiculo": "UOL Economia",
+     "titulo": "Trabuco é gentil, mas vamos continuar a receber críticas e pressões, diz Galípolo",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeUVHZVRXMjFIbWg0OWczWmJ1THE5VEZSNWR5YmlmTF9ybmdhajRGN0RXTE05Q0NGQ1pnaVVwV2RMdDRKN1ZVT1MzSkMzSDZ4TkFPby1KeEx1Rkw2c0VYd3pUNHdRZmZ2U3ZBZHNZWEdRZk5rSFNCRTdEZGJwZGVNR2EtcFVxQm5mcWdHRDlLNnlIN290V2s0ZEN3MDhTeXZoTTRCRHlTcGxybzNHcmZ5SXZrU0RDYnl6aVM1T2F4RHlqNV9DM1l2akIyU2pXdDQ0cEl6RkpiUDBEYzNvR0RsWlVn?oc=5"
     },
     {
-     "veiculo": "SBT News",
-     "titulo": "Pena de Bolsonaro pode cair 5 anos, mas redução não é automática; entenda | #RadarNews",
-     "url": "https://www.youtube.com/watch?v=jVFsJ-ExigQ"
+     "veiculo": "Money Times",
+     "titulo": "‘Não somos sommeliers de política fiscal’: Galípolo fala sobre pacote do governo e expõe desafios de Trabuco",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUUp3OFRmbjllblVPZl9MV1dEUDlTVUE5RVNCSUlEcmNfVkowc2gwOTVDUkpGejV0V0pxc2RPcS1LZ0VmdWU4NWgyQmc5Y0xMNWFrZDI1U2FZcU1JbktIVHVCOXNudGYxdUxMdUxsdzhITnItWjlDN0lhcDRFX3JMZ05hN2tHbmpJTW9wc2VfZnBBUkQ1RUpCMl81LTh6WUg2RHRzZjhxbkI0WHpQVTktZEtIVmFYcXlaMVcxTUs4LVAzMzVJd0IzbWZyLVA2ZXRzMEhPNDlUUXA?oc=5"
     }
    ],
-   "score": 35.8,
-   "video_url": "https://www.youtube.com/watch?v=EafkoqNGm8Y",
-   "video_canal": "Jovem Pan News",
-   "video_por_hora": 6979,
-   "video_acima_mediana": 19.9,
+   "score": 35.4,
+   "video_url": "https://www.youtube.com/watch?v=7y0jbu7dqEU",
+   "video_canal": "SBT News",
+   "video_por_hora": 187,
+   "video_acima_mediana": 0.4,
    "videos": [
     {
-     "canal": "Jovem Pan News",
-     "titulo": "BOLSONARO PEDE REDUÇÃO DE PENA APÓS STF CONFIRMAR DOSIMETROA | 3 EM 1 - 17/12/2026",
-     "url": "https://www.youtube.com/watch?v=EafkoqNGm8Y",
-     "por_hora": 6979
-    },
-    {
-     "canal": "InfoMoney",
-     "titulo": "Defesa de Bolsonaro pede redução da pena de 27 para 22 anos no STF | InfoMoney News",
-     "url": "https://www.youtube.com/watch?v=ipAV4eKxroQ",
-     "por_hora": 1680
-    },
-    {
      "canal": "SBT News",
-     "titulo": "Pena de Bolsonaro pode cair 5 anos, mas redução não é automática; entenda | #RadarNews",
-     "url": "https://www.youtube.com/watch?v=jVFsJ-ExigQ",
-     "por_hora": 1571
-    },
-    {
-     "canal": "Record News",
-     "titulo": "Defesa de Bolsonaro pede a Moraes revisão da pena no STF",
-     "url": "https://www.youtube.com/watch?v=Pm2Nr9vMEUE",
-     "por_hora": 1200
-    },
-    {
-     "canal": "SBT News",
-     "titulo": "Após dosimetria, defesa pede redução de pena de Bolsonaro para 22 anos | #PoderExpresso",
-     "url": "https://www.youtube.com/watch?v=CQYm-miWtAE",
-     "por_hora": 677
-    },
-    {
-     "canal": "SBT News",
-     "titulo": "Após dosimetria, defesa pede redução de pena de Bolsonaro para 22 anos | #RadarNews",
-     "url": "https://www.youtube.com/watch?v=BJ64-0HITw8",
-     "por_hora": 212
+     "titulo": "Galípolo vê direção certa de pacote fiscal, mas aponta desafios a Trabuco | #CentraldeNotícias",
+     "url": "https://www.youtube.com/watch?v=7y0jbu7dqEU",
+     "por_hora": 187
     }
    ]
+  },
+  {
+   "id": "05fec9a472",
+   "titulo": "FGTS reduz juros do Minha Casa, Minha Vida para classe média",
+   "url": "https://exame.com/economia/fgts-reduz-juros-do-minha-casa-minha-vida-para-classe-media/",
+   "veiculo": "Exame",
+   "publicado": "2026-12-17T21:22:41+00:00",
+   "temas": [
+    "mercado",
+    "politica"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=FGTS+reduz+juros+Minha+Casa%2C+Minha+Vida+para+classe",
+   "veiculos": 7,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Money Times",
+     "titulo": "Conselho do FGTS reduz juros do Minha Casa, Minha Vida e reajusta valor máximo de imóveis",
+     "url": "https://www.moneytimes.com.br/conselho-do-fgts-reduz-juros-do-minha-casa-minha-vida-e-reajusta-valor-maximo-de-imoveis/"
+    },
+    {
+     "veiculo": "Agência Brasil",
+     "titulo": "Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/conselho-do-fgts-eleva-limite-e-reduz-juros-do-minha-casa-minha-vida"
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Conselho do FGTS reduz juros do Minha Casa, Minha Vida e aumenta teto de valor para imóveis",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/17/conselho-do-fgts-reduz-juros-do-minha-casa-minha-vida-e-aumenta-teto-de-valor-para-imoveis.ghtml"
+    },
+    {
+     "veiculo": "Folha",
+     "titulo": "FGTS reduz juros do Minha Casa, Minha Vida para parte da classe média",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/fgts-reduz-juros-do-minha-casa-minha-vida-para-parte-da-classe-media.shtml"
+    }
+   ],
+   "score": 34.8
   },
   {
    "id": "938671ac20",
@@ -791,45 +974,7 @@
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOXzJRcXhjQ3F2eVdVbVhKVUFMM2xXT3EzVHh3Q1BSLXNXSENnZkQzNnFBVnJ3cmhzakZZNVpETHJPcWxZSUtuNy1ISldxcVFBYTI4MkpEOGd4a0R2TFlVTms0SHhxQzlBVDFvQS1GZ0o4VXIzdjhscm11UmVYOXRQZXlHZEprbU5uN0p2RGkxT1RZMWpCZHlGZV9ISTU5dS1GLVFHa2hhSUFMcTQ3aldZVkl4cEJUVW8?oc=5"
     }
    ],
-   "score": 34.8
-  },
-  {
-   "id": "a9b331c6d1",
-   "titulo": "Nikolas deixa de seguir três filhos de Bolsonaro",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOaU5ndXlXOEdNY2ljcGM4cUZTYUFvWGMyQzNJVUVaS3NrTUFIRVZUOExIRVNha1F6TDhRZVUtek91dWR0LVNsTWNBU1NuaUZOcDA2em1sSXdMRWNxbTd4WVVzRThESk0wVEZyQW9sVUs1anhjZXZWN3pUc2ZfYkZEd2VWemU5ejEzM19zb1c3UmlfQkV3ZHpGLWhFUFNleDlPeWRIZEl6bU5vLTZtclhfbVBDS01oN2JwMDFHQVZVNlAyc2JjQjhhaEZjWWNCWDJIc2U3MnNSb1lnMmZaTmt1cGZyUEdkNUpjamstUU02YTJvRmN3R0pyMENhR2rSAfwBQVVfeXFMTmlOZ3V5VzhHTWNpY3BjOHFGU2FBb1hjMkMzSVVFWktza01BSEVWVDhMSEVTYWtRekw4UWVVLXpPdXVkdC1TbE1jQVNTbmlGTnAwNnptbEl3TEVjcW03eFlVc0U4REpNMFRGckFvbFVLNWp4Y2V2Vjd6VHNmX2JGRHdlVnplOXoxMzNfc29XN1JpX0JFd2R6Ri1oRVBTZXg5T3lkSGRJem1Oby02bXJYX21QQ0tNaDdicDAxR0FWVTZQMnNiY0I4YWhGY1ljQlgySHNlNzJzUm9ZZzJmWk5rdXBmclBHZDVKY2prLVFNNmEyb0Zjd0dKcjBDYUdq?oc=5",
-   "veiculo": "GP1",
-   "publicado": "2026-12-17T23:46:19+00:00",
-   "temas": [
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Nikolas+deixa+seguir+tr%C3%AAs+filhos+Bolsonaro",
-   "veiculos": 7,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "UOL Notícias",
-     "titulo": "Nikolas diz por que deixou de seguir Bolsonaros: 'Caminho não faz sentido'",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMG5feXBVMW16VnJQR1RGNDlYNnR4c1BHVktELXhwN0M1dklrZnBMeE5RRmgxNE5TeENnMG5ZYVFHbDJOXy16RmkxOVcwaWh6WHJERUpxMGMzaV96YkthTUU3NkMxVzBqemZwakJhMWZSR1ZsSlRza2drVmtYMnJURmVtNDVTeTRjX25QUlRDU0VDMmcxNkZIeGNpMFFEM1FUeThRRTFPZGQtWFdpaWd2UWZOemV4TThTbkZVcE9TVlVNMWZFOC1hVGd5dw?oc=5"
-    },
-    {
-     "veiculo": "Rede 98",
-     "titulo": "'Não faz mais sentido’, diz Nikolas Ferreira sobre irmãos de Flávio",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYThCRmN3LWg3OS1QYnhURnNpOUlybFpoa0FibEI4M0t1bk4zaWxVVlZNZGFHemNZRmREaFo1azhXenI5SjBZeWVOSGQwLS1MdWFBbWxiLW9zb2g5WE13Y0NCWS1QOFhhYl91dm9naDJzWEVKZUJSc09uTDJNS245LVNGZzZNYXBkS0hKOC12ZThmQ2JSdkt2eWVMT2RfWHFSMDVqaDVMSk9OX2FvNnR5WWpMaDJiSVA0aWdhWg?oc=5"
-    },
-    {
-     "veiculo": "Estado de Minas",
-     "titulo": "Nikolas explica unfollow nos filhos de Bolsonaro: ‘Caminho não faz sentido’",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZHFPc25Zb3d5Wi1ScDFObnVvclJONFdTOTdLM2VPZDIwd0dKRE1RUTdtS2luZnZySXFrWmpUWWhRS1I2QTRUQkJlME9ZbENyamliUXF1N3QxcHptTWg2b3ZvQkZ2UWFhMzlERWJadGdfdlFVUFdzazFkOUdKUWd4bllCbmxlc2hObmwyckZoRGJ3T28ycE9GZ0h3dG9WVlplN1BQWERjRFRLd2FyMWUwUHhzQ3BKeGNIcXFRMURHWEhMQdIBxwFBVV95cUxPMTFpVGo5Q2NCVkRiM1F3bEZmODZId1lfMm1lY3hsT3UzRjdZS2xOdXlKb2MtbkFhb3daTjU5c2FXRGcwWE5GUG4tMUZjb1Mxb0lkYzhPN0szLW9pMTI3ZVFqdGJjd1JuVjhnNWpkaEtSU1dyZGxZY3F5VTI5SWZGQ1U0WEpSNi0xbXpqZTU2ZWR5SlEyVjNrMWt6M3BxWkFya1FGVUJzbnJnZnY5ekVwdmpIVWF0dDFULUU2TU9MbVZudjJhenlz?oc=5"
-    },
-    {
-     "veiculo": "Diário do Estado",
-     "titulo": "Flávio Bolsonaro monitora relação com Nikolas Ferreira",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQk9maS1BRy12U01SRlU2ZHJvcWpuWWdDSlhmM0xPMk9iWWhqZF95TWxwd3BOWXlBTG9UX3N3TnBfY2R4SVBqWG53blB1b3l6V2JaRW1Md0hILUhlVkdxXzNBck1JVlFHcVZZY2JfUHFrbG5wZmdKX0toREpGNzBOTHpxR0xPbUhVcXV3Yml4Mno?oc=5"
-    }
-   ],
-   "score": 33.9
+   "score": 34.7
   },
   {
    "id": "6e8cfec9f7",
@@ -871,14 +1016,14 @@
    "score": 33.4,
    "video_url": "https://www.youtube.com/watch?v=wOlvu-ArAiY",
    "video_canal": "CNN Brasil",
-   "video_por_hora": 262,
-   "video_acima_mediana": 0.4,
+   "video_por_hora": 343,
+   "video_acima_mediana": 0.5,
    "videos": [
     {
      "canal": "CNN Brasil",
      "titulo": "Banco Central prevê desaceleração econômica e alta do IPCA; veja no Fechamento de Mercado | HORA H",
      "url": "https://www.youtube.com/watch?v=wOlvu-ArAiY",
-     "por_hora": 262
+     "por_hora": 343
     }
    ]
   },
@@ -918,46 +1063,7 @@
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOajJWOFBSTmI5cW5XbENKeHFIWXhYZFZTR2pfQVh2ZDFHenU3VGRwOUZ3eFBra0hTZWUwZDF5am9PV2xpSkpDNmMyX3RHYXhhQmdwMVRReG5uamZKSWNaQU9rZTY1blBWWkwzV01BelFUdlBZeDdseEREUldMcDZfd0NYMFhTdjJjZmhXcUczd2xwN0huQ183YmswSzEwM3hnaFNJOUc4bUJsLUoxaVlid0tpTEZDUjB2ZHRsQldSU1FZWkdvcXZfZXJabDBKRzF0Ulk5Rk9tMkhrelE?oc=5"
     }
    ],
-   "score": 33.4
-  },
-  {
-   "id": "05fec9a472",
-   "titulo": "FGTS reduz juros do Minha Casa, Minha Vida para classe média",
-   "url": "https://exame.com/economia/fgts-reduz-juros-do-minha-casa-minha-vida-para-classe-media/",
-   "veiculo": "Exame",
-   "publicado": "2026-12-17T21:22:41+00:00",
-   "temas": [
-    "mercado",
-    "politica"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=FGTS+reduz+juros+Minha+Casa%2C+Minha+Vida+para+classe",
-   "veiculos": 6,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Money Times",
-     "titulo": "Conselho do FGTS reduz juros do Minha Casa, Minha Vida e reajusta valor máximo de imóveis",
-     "url": "https://www.moneytimes.com.br/conselho-do-fgts-reduz-juros-do-minha-casa-minha-vida-e-reajusta-valor-maximo-de-imoveis/"
-    },
-    {
-     "veiculo": "Agência Brasil",
-     "titulo": "Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/conselho-do-fgts-eleva-limite-e-reduz-juros-do-minha-casa-minha-vida"
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Conselho do FGTS reduz juros do Minha Casa, Minha Vida e aumenta teto de valor para imóveis",
-     "url": "https://g1.globo.com/economia/noticia/2026/12/17/conselho-do-fgts-reduz-juros-do-minha-casa-minha-vida-e-aumenta-teto-de-valor-para-imoveis.ghtml"
-    },
-    {
-     "veiculo": "Folha",
-     "titulo": "FGTS reduz juros do Minha Casa, Minha Vida para parte da classe média",
-     "url": "https://www1.folha.uol.com.br/mercado/2026/12/fgts-reduz-juros-do-minha-casa-minha-vida-para-parte-da-classe-media.shtml"
-    }
-   ],
-   "score": 31.9
+   "score": 33.3
   },
   {
    "id": "e2f3fe5b0b",
@@ -966,6 +1072,7 @@
    "veiculo": "Poder360",
    "publicado": "2026-12-17T21:10:43+00:00",
    "temas": [
+    "mercado",
     "politica"
    ],
    "video": true,
@@ -980,9 +1087,9 @@
      "url": "https://www.youtube.com/watch?v=iKnA4vU1Z3M"
     },
     {
-     "veiculo": "Jovem Pan News",
-     "titulo": "Gilmar pede sessão extraordinária no STF após diplomação de Dallagnol",
-     "url": "https://www.youtube.com/watch?v=r56OJMQWu9A"
+     "veiculo": "Valor",
+     "titulo": "Após caso Dallagnol, Gilmar Mendes propõe que ministros sejam proibidos de derrubar liminares de colegas no STF",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/17/apos-caso-dallagnol-gilmar-mendes-propoe-que-ministros-sejam-proibidos-de-derrubar-liminares-de-colegas-no-stf.ghtml"
     },
     {
      "veiculo": "Plantão Brasil",
@@ -990,70 +1097,234 @@
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbE5NWGtfYnNGVGNGaDd0ZzNvaHQza2ZkRzRPSUdsV21LZUhFNGk4S0h2UFd4X0p4enI3ZG03OExfeFZGRXBHZzc4Zl91eEFsTng1NXhDU1doZGJzZUpkVU16dnBBOHotSU1iZ18wYjNPM1dMeHJ1RTg5eGxHNnN4bXFSX2FRTk1BaGVBV00tbndOdEJZV3JRSFlxSmMxd0hhZkFOQ1ZmNXdUamYwRmFNbHR4LXZBakt5ZTFEMFNVZE5DQQ?oc=5"
     }
    ],
-   "score": 31.6,
-   "video_url": "https://www.youtube.com/watch?v=r56OJMQWu9A",
-   "video_canal": "Jovem Pan News",
-   "video_por_hora": 14500,
-   "video_acima_mediana": 41.4,
+   "score": 32.8,
+   "video_url": "https://www.youtube.com/watch?v=iKnA4vU1Z3M",
+   "video_canal": "GloboNews",
+   "video_por_hora": 10357,
+   "video_acima_mediana": 32.7,
    "videos": [
-    {
-     "canal": "Jovem Pan News",
-     "titulo": "Gilmar pede sessão extraordinária no STF após diplomação de Dallagnol",
-     "url": "https://www.youtube.com/watch?v=r56OJMQWu9A",
-     "por_hora": 14500
-    },
     {
      "canal": "GloboNews",
      "titulo": "Gilmar Mendes pede sessão no STF para discutir guerra de liminares após caso Dallagnol",
      "url": "https://www.youtube.com/watch?v=iKnA4vU1Z3M",
-     "por_hora": 10225
+     "por_hora": 10357
     },
     {
      "canal": "Poder360",
      "titulo": "Nunes Marques nega “guerra de liminares” no STF por causa de Dallagnol",
      "url": "https://www.youtube.com/watch?v=YSlkOo3icMA",
-     "por_hora": 199
+     "por_hora": 200
     }
    ]
   },
   {
-   "id": "e50af30a7e",
-   "titulo": "Congresso derruba vetos de Lula a reajustes salariais de servidores",
-   "url": "https://www.infomoney.com.br/politica/congresso-derruba-vetos-de-lula-a-reajustes-salariais-de-servidores/",
-   "veiculo": "InfoMoney",
-   "publicado": "2026-12-17T23:34:16+00:00",
+   "id": "d8856fa306",
+   "titulo": "Dino manda TRE-PR explicar diplomação de Deltan Dallagnol",
+   "url": "https://www.poder360.com.br/poder-justica/dino-manda-tre-pr-explicar-diplomacao-de-deltan-dallagnol/",
+   "veiculo": "Poder360",
+   "publicado": "2026-12-17T23:03:34+00:00",
    "temas": [
-    "economia",
+    "mercado",
     "politica"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Congresso+derruba+vetos+Lula+reajustes+salariais+servidores",
+   "busca_video": "https://www.youtube.com/results?search_query=Dino+manda+TRE+explicar+diploma%C3%A7%C3%A3o+Deltan+Dallagnol",
+   "veiculos": 3,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Valor",
+     "titulo": "Flávio Dino dá 24 horas para TRE do Paraná explicar diplomação de Dallagnol",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/17/flavio-dino-da-24-horas-para-tre-do-parana-explicar-diplomacao-de-dallagnol.ghtml"
+    },
+    {
+     "veiculo": "CNN Brasil",
+     "titulo": "Dino determina que TRE-PR explique diplomação de Deltan Dallagnol",
+     "url": "https://www.cnnbrasil.com.br/politica/dino-determina-que-tre-pr-explique-diplomacao-de-deltan-dallagnol/"
+    }
+   ],
+   "score": 32.5
+  },
+  {
+   "id": "ebbbe15aaa",
+   "titulo": "Maioria do STF rejeita adiamento da reforma tributária",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/maioria-do-stf-rejeita-adiamento-da-reforma-tributaria.shtml",
+   "veiculo": "Folha",
+   "publicado": "2026-12-17T23:37:32+00:00",
+   "temas": [
+    "economia",
+    "mercado",
+    "politica"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Maioria+STF+rejeita+adiamento+reforma+tribut%C3%A1ria",
    "veiculos": 5,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Poder360",
-     "titulo": "Congresso derruba vetos e libera reajuste a funcionários do Judiciário",
-     "url": "https://www.poder360.com.br/poder-congresso/congresso-derruba-vetos-e-libera-reajuste-a-funcionarios-do-judiciario/"
+     "veiculo": "Valor",
+     "titulo": "Maioria no STF vota para manter cronograma da reforma tributária",
+     "url": "https://valor.globo.com/legislacao/noticia/2026/12/17/maioria-no-stf-vota-para-manter-cronograma-da-reforma-tributria.ghtml"
     },
     {
-     "veiculo": "Exame",
-     "titulo": "Congresso derruba vetos de Lula e concede reajustes a servidores do Judiciário, do TCU e do MPU",
-     "url": "https://exame.com/brasil/congresso-derruba-vetos-de-lula-e-concede-reajustes-a-servidores-do-judiciario-do-tcu-e-do-mpu/"
+     "veiculo": "Estadão",
+     "titulo": "STF forma maioria para manter início da reforma tributária em 1º de janeiro",
+     "url": "https://www.estadao.com.br/economia/stf-forma-maioria-para-manter-inicio-da-reforma-tributaria-em-1-de-janeiro/"
+    },
+    {
+     "veiculo": "Poder360",
+     "titulo": "STF tem maioria para manter cronograma da reforma tributária",
+     "url": "https://www.poder360.com.br/poder-justica/stf-tem-maioria-para-manter-cronograma-da-reforma-tributaria/"
+    },
+    {
+     "veiculo": "melhorinvestimento.net",
+     "titulo": "Reforma tributária em 2027: STF julga até sexta se mantém CBS em janeiro; veja o que muda",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VSDAtb0NkNUo0cW9tb2NNeWFnZ0gyV0d3M1I2NDZFY2ZMenF1WkNDYTR5ci1rOHhtWVZ5b3JETk9WT0lhUVI3Nk1vRmRpWEcwZlpZQzhNVzBIU2NCek5UNHFWZENvWDlzVFhxOXNwbzdROW9fbDVyNmhR?oc=5"
+    }
+   ],
+   "score": 31.7
+  },
+  {
+   "id": "a9035dd8fa",
+   "titulo": "Galípolo diz que equilibrar contas públicas é 'muito difícil', mas vê melhora após pacotes fiscais",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/17/presidente-do-banco-central-diz-desafio-de-reequilibrar-contas-publicas-e-dificil-mas-aponta-melhora-com-os-pacotes-fiscais.ghtml",
+   "veiculo": "g1",
+   "publicado": "2026-12-17T18:30:07+00:00",
+   "temas": [
+    "economia"
+   ],
+   "video": false,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=Gal%C3%ADpolo+diz+que+equilibrar+contas+p%C3%BAblicas+muito+dif%C3%ADcil+mas",
+   "veiculos": 6,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Expressão Rondônia",
+     "titulo": "Galípolo diz que equilibrar contas públicas é ‘muito difícil’, mas vê melhora após pacotes fiscais",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMl9ncE1WRFZfR0F3dGJSaWtLNW1JcG43b3BqREdIRC0xRHVzVFZXbGVkOWhGdjZwdGMtYTFuM2M1WndGdDdjNV9mWmtOWGg3dUVRcWlXdVVVM2NhZ2pzZklzNTRUeGNYYm0xY1NsWFRGcTktQjlKZnFsSS1jTFRHWFZPMWR4Wk92QWhTcEVtOTBuZDRXRXJGRC0wNFR6enU3SGxtVl9xdVNWTENxR3VSbDZCU0hnR0Zwb2VoX21jU0t2a0lUNUw1Sg?oc=5"
+    },
+    {
+     "veiculo": "cadernomercado.com.br",
+     "titulo": "Gabriel galípolo aponta que equilibrar contas públicas é desafio complexo",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeVJRbW8zVWVJalFZeWlSY2JuQlJEbHhtMFVUaGY1emlMeTBBQlJybjR4dEtzRkt0cE16UlI3RXVwandaUnVyUU1IWW1mVXo4Q3o1VGFIN3V3WUt1SFk0SjB6UnRHNHE5MnlPd3d1Q1p6aHdQRDh5d0hvTmpoRV80d2NOdlRtd3NVVU9JWjROMVBjTDE3M29YOEVnaW54R1U2eE40bmlwb3RzQkFOYWZDVER0aXd6Q2hJaVY4YTNmV1hDRThBXzFxTlBDcl9CQnhE?oc=5"
     },
     {
      "veiculo": "CNN Brasil",
-     "titulo": "Congresso derruba vetos e retoma reajustes para o Judiciário, Senado e TCU",
-     "url": "https://www.cnnbrasil.com.br/politica/congresso-derruba-vetos-e-retoma-reajustes-para-o-judiciario-senado-e-tcu/"
+     "titulo": "Galípolo: Medidas são positivas, mas desafio fiscal é “muito difícil”",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQURpRGlnREg4SjFFYVdDQ1RSYzBJX29yc0Ezczg4bC1yTkJKUnJ1ZjluUnJYSGhwLXg0SUhGeXlGMUNXY2xPQ0JHRE85aXBIMnotTHcweU9kMlIzN0hLT3FoVUFCZVg2Vk1LRFlrNTVST3VrYXZWelhWeXJ0dEdMcVExaW5laGZVS2ZjbDQ5NEI1Mzl4STI5eEh1T0JrN1kzbzR5OEtublZwejcwWTdhSVk1WEZSOE1FTk95YzExUW1vZw?oc=5"
     },
     {
-     "veiculo": "Folha",
-     "titulo": "Congresso derruba vetos de Lula e confirma aumento salarial a servidores do Judiciário, Senado, MP e TCU",
-     "url": "https://www1.folha.uol.com.br/mercado/2026/12/congresso-derruba-vetos-de-lula-e-confirma-aumento-salarial-a-servidores-do-judiciario-senado-mp-e-tcu.shtml"
+     "veiculo": "CNN Brasil",
+     "titulo": "Galípolo: Medidas são positivas, mas desafio fiscal é “muito difícil”",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQURpRGlnREg4SjFFYVdDQ1RSYzBJX29yc0Ezczg4bC1yTkJKUnJ1ZjluUnJYSGhwLXg0SUhGeXlGMUNXY2xPQ0JHRE85aXBIMnotTHcweU9kMlIzN0hLT3FoVUFCZVg2Vk1LRFlrNTVST3VrYXZWelhWeXJ0dEdMcVExaW5laGZVS2ZjbDQ5NEI1Mzl4STI5eEh1T0JrN1kzbzR5OEtublZwejcwWTdhSVk1WEZSOE1FTk95YzExUW1vZw?oc=5"
     }
    ],
-   "score": 30.8
+   "score": 31.6
+  },
+  {
+   "id": "21e91a837c",
+   "titulo": "Ibovespa pega carona com Wall Street e fecha em alta de 0,87%",
+   "url": "https://www.moneytimes.com.br/ibovespa-pega-carona-com-wall-street-e-fecha-em-alta-de-087-davs/",
+   "veiculo": "Money Times",
+   "publicado": "2026-12-17T22:33:00+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Ibovespa+pega+carona+com+Wall+Street+fecha+alta+0%2C87%25",
+   "veiculos": 12,
+   "rotina": true,
+   "outras": [
+    {
+     "veiculo": "SpaceMoney",
+     "titulo": "Ibovespa avança 0,87% com Petrobras, Wall Street e juros",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY1k2ZEYwcXBZY3Q0TV83MnkyaXRkZmkxM0NBUWZXQ0w5cHU1OWFzVE8zbjVXUlBmQnpDajhDTjdjMWZURHgzeWZqNDhkdF9HVVY4X2JzRFhCZUVjLVVYVlR6ZUswcHVEQml4RUNBdy1PeU9BTjBYYmhwd1FJYWZBekNXS1JaNkJsTVJrbERRZGVOdzY3RF9mZjV3VVB4enpzQ0ZtbEVmSDdHekE4MmxnR3l0YnE?oc=5"
+    },
+    {
+     "veiculo": "SpaceMoney",
+     "titulo": "Ibovespa avança 0,87% com Petrobras, Wall Street e juros",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY1k2ZEYwcXBZY3Q0TV83MnkyaXRkZmkxM0NBUWZXQ0w5cHU1OWFzVE8zbjVXUlBmQnpDajhDTjdjMWZURHgzeWZqNDhkdF9HVVY4X2JzRFhCZUVjLVVYVlR6ZUswcHVEQml4RUNBdy1PeU9BTjBYYmhwd1FJYWZBekNXS1JaNkJsTVJrbERRZGVOdzY3RF9mZjV3VVB4enpzQ0ZtbEVmSDdHekE4MmxnR3l0YnE?oc=5"
+    },
+    {
+     "veiculo": "Monitor do Mercado",
+     "titulo": "Ibovespa: Bolsa sobe 0,87% com Petrobras e Wall Street",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON1o4RlZ0Y3dNdURtNUktRFRZemFCLWxLeTl1LVNDU1BGQ2FUZTljM08zc3NzS3MyQVd1cXVUTm9QcmFsTTE1OGFJWFd5dU1aM1B1NDJYRHhydUJsVnhQeV9TUWlweERiVThMcHMwNGpobHc1bVZOQkl1M3FpNEFueDdabElrM1F3cnZYN1gxX0hQS0steEpBRDByOFRiSDFtTEE?oc=5"
+    },
+    {
+     "veiculo": "Gazeta do Povo",
+     "titulo": "Ibovespa sobe 0,87% com Petrobras; Merval avança 3,79%",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZnN2dklXdUxuMTJWUUFKV2tuTnFJT3Z2VHdDaG40cG10QjRRekdlblMyMkJFSWJaWlZHd0NQZm96TGRqOHZ0NjcwMDIzYlpVcVc0eXZQUjN4MVkyY3UwRXpvSkhnWENINnJRZ0FWRDA1RmM5QzFMb0hZbVBnREtKZU5RblVJTk9RUHViQVp3aXFHXzBmNXBoS25zYURlTzdGN1djQk0wWEZvUFl5Z2ZpcA?oc=5"
+    }
+   ],
+   "score": 30.3
+  },
+  {
+   "id": "ce7bc051ef",
+   "titulo": "Governo Lula anuncia Márcio Elias Rosa na Defesa | InfoMoney News",
+   "url": "https://www.youtube.com/watch?v=jxId-AT_QQw",
+   "veiculo": "InfoMoney",
+   "publicado": "2026-12-17T23:16:21+00:00",
+   "temas": [
+    "economia",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Governo+Lula+anuncia+M%C3%A1rcio+Elias+Rosa+Defesa+InfoMoney+News",
+   "veiculos": 4,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Band Jornalismo",
+     "titulo": "Márcio Elias Rosa é nomeado ministro da Defesa",
+     "url": "https://www.youtube.com/watch?v=Y4-P2WHeDO4"
+    },
+    {
+     "veiculo": "Valor",
+     "titulo": "Elias Rosa participa de 1ª agenda como futuro ministro da Defesa e conversa com comandantes das Forças Armadas",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/17/elias-rosa-participa-de-1-agenda-como-futuro-ministro-da-defesa-e-conversa-com-comandantes-das-foras-armadas.ghtml"
+    },
+    {
+     "veiculo": "UOL",
+     "titulo": "Elias Rosa na Defesa mostra força política de Alckmin; Josias, Sakamoto e Marcela Mattos analisam",
+     "url": "https://www.youtube.com/watch?v=bD4k5JynqcU"
+    },
+    {
+     "veiculo": "InfoMoney",
+     "titulo": "Lula confirma Márcio Elias Rosa como novo ministro da Defesa",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT2JCdVJmT0YyMjc5ZVlyNjk3NUNsbE9VckdRamJVTzVJM3JXWnFJejdBUWVYVjljQUV3dDNsdm5MR0xXVURDZ1NIUExBWVBMYThjbkVKU3F4bnpyTEhKV1RlYTZDVFc0OXdvSWtTRnlXbkxhdllCLVhYU2w1VXEyWE1qUncxa1lsdGc2aGktU2pQZ1ozWDRENFdOQy1jd1dt0gGmAUFVX3lxTE1Nc3VGOHBSdHNabmpuaWdEbzl3T0l3V05VT2ZiR3BZNUZNR3pzY19hRUdHRUNnVWhtRXMybzg1UmtOcmpBdGhIRFZYSENUbEZNYUd0UTF4UktISzdJbjVRNUs2b2FFTGdFdGpySGU2MEJKMmM2N2lNYXZRSVRFbS14R0dYVzRRTjNjXzdYa1I5UVF2WVZZQ0RoelVOb3ZaYXVrMkpUUWc?oc=5"
+    }
+   ],
+   "score": 30.1,
+   "video_url": "https://www.youtube.com/watch?v=Y4-P2WHeDO4",
+   "video_canal": "Band Jornalismo",
+   "video_por_hora": 1480,
+   "video_acima_mediana": 5.1,
+   "videos": [
+    {
+     "canal": "Band Jornalismo",
+     "titulo": "Márcio Elias Rosa é nomeado ministro da Defesa",
+     "url": "https://www.youtube.com/watch?v=Y4-P2WHeDO4",
+     "por_hora": 1480
+    },
+    {
+     "canal": "UOL",
+     "titulo": "Elias Rosa na Defesa mostra força política de Alckmin; Josias, Sakamoto e Marcela Mattos analisam",
+     "url": "https://www.youtube.com/watch?v=bD4k5JynqcU",
+     "por_hora": 1343
+    },
+    {
+     "canal": "InfoMoney",
+     "titulo": "Governo Lula anuncia Márcio Elias Rosa na Defesa | InfoMoney News",
+     "url": "https://www.youtube.com/watch?v=jxId-AT_QQw",
+     "por_hora": 629
+    }
+   ]
   },
   {
    "id": "f180b0ac09",
@@ -1091,45 +1362,6 @@
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNelpIV1g3WTR4YndFOFNEaU5NYjlzYTZJemdZdXJVRmVMdUFfQnlBbDVkOGpaS2N5MnFQN1lNWmdvSGRlbzAxb3R2OGdFQjBkNlFTR3VvU3g0RTgzWktJWThIclJHcURnbzdPMGVHNzhwdEtGem1zeEtuQzg0YWNnNVNsUUk3T3I1dlpiWWRMNVpkZURuaWdsanVQX3hWWk53OThDckliTC1hVW9FSk9fem9tRjJhVlFWb1E?oc=5"
     }
    ],
-   "score": 30.2
-  },
-  {
-   "id": "dc010f27cf",
-   "titulo": "Dólar cai 1,72% a R$ 5,677 e Bolsa sobe com otimismo externo",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ0I5QW5TcjNtUzN0OHZhekdRSG1rcmk3NDNFWjBsMXZhcEhPODJXQzQ2VEpLaE1vR3duTExlSTNfdWJMMGRuSkVhWWNPZkJLWWtNOWhvWlBJZ3JEN2J3NG4taXlvYWRHRW5JNzFUS29USEQ1VXV0T01WS1dIM1otSy1QN3haVzFENm1FZ0hWdm9qSHByMGtQUWQ1MVpITWhmRnc?oc=5",
-   "veiculo": "Poder360",
-   "publicado": "2026-12-17T21:58:02+00:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=D%C3%B3lar+cai+1%2C72%25+5%2C677+Bolsa+sobe+com+otimismo+externo",
-   "veiculos": 7,
-   "rotina": true,
-   "outras": [
-    {
-     "veiculo": "Jornal O Sul",
-     "titulo": "Dólar cai para R$ 5,67 com enfraquecimento da moeda americana no exterior e Bolsa sobe 0,86%",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRTl0X0lhX1MxOTQzemdDSUV4Tm1YcVBRaDY5VVVGOGYxRHg3T2RCS3FjZXZxTUF4eE1PUXFOU2NWODhpWWY2WklORno3SHdtbklpWUE0Yk45R0hjenBPT2xjS2RMZDNmdy1oOUxfODdVbGxPRVZaZ2ZOVVBydWNzd25qWWtoeEFrZkRDWmJPcG5oTDNjYnlKUjVmX2JpODlKenhMOWE3WWkyXzBmV0Rpa1dlRXjSAboBQVVfeXFMUDNWRklIUUcxbVQ5N00zMEdPY3IwUDFVTEZ0ZUh6cFctdUJVNmtBRFpsY0VJS08yUkllWGhtN2VBSXBaNm9QZ2QwS0RQaDlUTlBQUW5YN2RSSHg3X3NSYlNzeTFUUHBPS0xFNVBqdTk1dk0zNFlmbTdUTGxYaXZZbDNoRHVkZTc4UlViZGVvWWxWZERzU2VIT2dsclNYTlVWaDI3ZG5lZ2s0UDNUZDdvbDd0M2NPaHBQVDlR?oc=5"
-    },
-    {
-     "veiculo": "Jornal O Sul",
-     "titulo": "Dólar cai para R$ 5,67 com enfraquecimento da moeda americana no exterior e Bolsa sobe 0,86%",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRTl0X0lhX1MxOTQzemdDSUV4Tm1YcVBRaDY5VVVGOGYxRHg3T2RCS3FjZXZxTUF4eE1PUXFOU2NWODhpWWY2WklORno3SHdtbklpWUE0Yk45R0hjenBPT2xjS2RMZDNmdy1oOUxfODdVbGxPRVZaZ2ZOVVBydWNzd25qWWtoeEFrZkRDWmJPcG5oTDNjYnlKUjVmX2JpODlKenhMOWE3WWkyXzBmV0Rpa1dlRXjSAboBQVVfeXFMUDNWRklIUUcxbVQ5N00zMEdPY3IwUDFVTEZ0ZUh6cFctdUJVNmtBRFpsY0VJS08yUkllWGhtN2VBSXBaNm9QZ2QwS0RQaDlUTlBQUW5YN2RSSHg3X3NSYlNzeTFUUHBPS0xFNVBqdTk1dk0zNFlmbTdUTGxYaXZZbDNoRHVkZTc4UlViZGVvWWxWZERzU2VIT2dsclNYTlVWaDI3ZG5lZ2s0UDNUZDdvbDd0M2NPaHBQVDlR?oc=5"
-    },
-    {
-     "veiculo": "O GLOBO",
-     "titulo": "Dólar cai 1,72% e Bolsa sobe com falas de Galípolo e forte recuperação de Wall Street",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQlI5dm1GOF9hZ3prTEhyYnV2dTdSbFNIV3p3VEt3eEwwU3pSb1d0ajVDUkpGVmdLVVNHQU94S1NCeHpjNzV1UGl5VUxObGw5MW8yRlBiT29ZdkVINnlJRk9tOHRwdDlONDZEZEljLU9oMG10dndsT0lpRmVaNTFMNGtaRlgtU3B2a0dKU1hVbF9ma3cyZEJtRmZHeDJVRzQ3Mktyb0NhWkRPdHpEYnlQZnU5X0F4ZXg5Z25rbTdxNzBYQmJ6dTVnMjZKQTBzUXFwNDE3UHRvelFNbEtibnF1NURQdTZBZ1BseFBvMlU4QdIB_gFBVV95cUxQRW95cDZieEpZNENZM0l6eEhKVi1ncnN6RzJuRzdMT1JzaERuNmEzRUJzRXczZ0hZTnkwbkZJNXlDVURZOFFubk54RXIyaXRTeEx4SU9OVDY2Mi1XYXJFMS13b2lYdVFWakFQVjFjZkRadEV4am15UTc2dDlhLUdLUGZKai1BZmtndTBpeEdWUXREY0hzakNCZWJ2M21wSGY4NGQxVFdPLXZEZGJYcTRkYUNoa25WaE9tcUxrWk9WU1JRS096Z3ZRNDBCN1FWcmItdmpvUTB0cDBXamd2OUN6WEx4Yy04NDNNc0NaV1hKX250Ym8ybEpKcTZFQzBoUQ?oc=5"
-    },
-    {
-     "veiculo": "O GLOBO",
-     "titulo": "Dólar cai 1,72% e Bolsa sobe com falas de Galípolo e forte recuperação de Wall Street",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQlI5dm1GOF9hZ3prTEhyYnV2dTdSbFNIV3p3VEt3eEwwU3pSb1d0ajVDUkpGVmdLVVNHQU94S1NCeHpjNzV1UGl5VUxObGw5MW8yRlBiT29ZdkVINnlJRk9tOHRwdDlONDZEZEljLU9oMG10dndsT0lpRmVaNTFMNGtaRlgtU3B2a0dKU1hVbF9ma3cyZEJtRmZHeDJVRzQ3Mktyb0NhWkRPdHpEYnlQZnU5X0F4ZXg5Z25rbTdxNzBYQmJ6dTVnMjZKQTBzUXFwNDE3UHRvelFNbEtibnF1NURQdTZBZ1BseFBvMlU4QdIB_gFBVV95cUxQRW95cDZieEpZNENZM0l6eEhKVi1ncnN6RzJuRzdMT1JzaERuNmEzRUJzRXczZ0hZTnkwbkZJNXlDVURZOFFubk54RXIyaXRTeEx4SU9OVDY2Mi1XYXJFMS13b2lYdVFWakFQVjFjZkRadEV4am15UTc2dDlhLUdLUGZKai1BZmtndTBpeEdWUXREY0hzakNCZWJ2M21wSGY4NGQxVFdPLXZEZGJYcTRkYUNoa25WaE9tcUxrWk9WU1JRS096Z3ZRNDBCN1FWcmItdmpvUTB0cDBXamd2OUN6WEx4Yy04NDNNc0NaV1hKX250Ym8ybEpKcTZFQzBoUQ?oc=5"
-    }
-   ],
    "score": 30.1
   },
   {
@@ -1147,97 +1379,86 @@
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 29.8,
+   "score": 29.7,
    "video_url": "https://www.youtube.com/watch?v=f_-TuJWJ0rA",
    "video_canal": "Band Jornalismo",
-   "video_por_hora": 129414,
-   "video_acima_mediana": 484.7,
+   "video_por_hora": 104336,
+   "video_acima_mediana": 362.7,
    "videos": [
     {
      "canal": "Band Jornalismo",
      "titulo": "PROGRAMA COMPLETO: Lula anuncia mudanças na Defesa e Segurança | JORNAL DA BAND - 17/12/2026",
      "url": "https://www.youtube.com/watch?v=f_-TuJWJ0rA",
-     "por_hora": 129414
+     "por_hora": 104336
     }
    ]
   },
   {
-   "id": "677605c29e",
-   "titulo": "DELTAN É DIPLOMADO SENADOR / MORAES INICIA REVISÃO DE PENAS | OS PINGOS NOS IS - 17/12/2026",
-   "url": "https://www.youtube.com/watch?v=WIwoYoEOuMU",
-   "veiculo": "Jovem Pan News",
-   "publicado": "2026-12-17T23:21:47+00:00",
+   "id": "98a87cb073",
+   "titulo": "Moraes concede prisão domiciliar a Rodrigo Bacellar",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/17/moraes-concede-prisao-domiciliar-a-rodrigo-bacellar.ghtml",
+   "veiculo": "Valor",
+   "publicado": "2026-12-18T00:04:46+00:00",
    "temas": [
+    "mercado",
     "politica"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=DELTAN+DIPLOMADO+SENADOR+MORAES+INICIA+REVIS%C3%83O+PENAS+PINGOS+NOS",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 29.7,
-   "video_url": "https://www.youtube.com/watch?v=WIwoYoEOuMU",
-   "video_canal": "Jovem Pan News",
-   "video_por_hora": 33845,
-   "video_acima_mediana": 96.7,
-   "videos": [
-    {
-     "canal": "Jovem Pan News",
-     "titulo": "DELTAN É DIPLOMADO SENADOR / MORAES INICIA REVISÃO DE PENAS | OS PINGOS NOS IS - 17/12/2026",
-     "url": "https://www.youtube.com/watch?v=WIwoYoEOuMU",
-     "por_hora": 33845
-    }
-   ]
-  },
-  {
-   "id": "c2e29e56d2",
-   "titulo": "Fux derruba decisão de Floriano e mantém diploma de Deltan",
-   "url": "https://www.poder360.com.br/poder-justica/fux-derruba-decisao-de-floriano-e-mantem-diploma-de-deltan/",
-   "veiculo": "Poder360",
-   "publicado": "2026-12-18T00:04:17+00:00",
-   "temas": [
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Fux+derruba+decis%C3%A3o+Floriano+mant%C3%A9m+diploma+Deltan",
-   "veiculos": 4,
+   "busca_video": "https://www.youtube.com/results?search_query=Moraes+concede+pris%C3%A3o+domiciliar+Rodrigo+Bacellar",
+   "veiculos": 5,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Metrópoles",
-     "titulo": "Fux derruba decisão do TSE que suspendeu diplomação de Deltan Dallagnol",
-     "url": "https://www.metropoles.com/colunas/manoela-alcantara/fux-derruba-decisao-do-tse-que-suspendeu-diplomacao-de-deltan-dallagnol"
+     "veiculo": "SBT News",
+     "titulo": "Moraes concede prisão domiciliar a Rodrigo Bacellar | #SBTBrasil",
+     "url": "https://www.youtube.com/watch?v=-z7tLQUYMs0"
     },
     {
-     "veiculo": "InfoMoney",
-     "titulo": "Deltan Dallagnol é diplomado senador, mas pode perder mandato após decisão do TSE | InfoMoney News",
-     "url": "https://www.youtube.com/watch?v=Df4qqhpLyos"
+     "veiculo": "CNN Brasil",
+     "titulo": "Bacellar, ex-presidente da ALERJ, tem prisão domiciliar autorizada por Moraes | HORA H",
+     "url": "https://www.youtube.com/watch?v=r_oMdn1yTjI"
+    },
+    {
+     "veiculo": "UOL",
+     "titulo": "Moraes concede prisão domiciliar a Rodrigo Bacellar para cuidados médicos após cirurgia bariátrica",
+     "url": "https://www.youtube.com/watch?v=5EU2TQsiQ_4"
     },
     {
      "veiculo": "GloboNews",
-     "titulo": "Deltan Dallagnol é diplomado senador, mas mandato pode ser cassado pelo TSE",
-     "url": "https://www.youtube.com/watch?v=qxrBh4ot0Xs"
+     "titulo": "Moraes concede prisão domiciliar a Bacellar, ex-presidente da Alerj, por causa de bariátrica",
+     "url": "https://www.youtube.com/watch?v=wKuuubMSc5o"
     }
    ],
-   "score": 29.3,
-   "video_url": "https://www.youtube.com/watch?v=qxrBh4ot0Xs",
+   "score": 29.2,
+   "video_url": "https://www.youtube.com/watch?v=wKuuubMSc5o",
    "video_canal": "GloboNews",
-   "video_por_hora": 5867,
-   "video_acima_mediana": 18.8,
+   "video_por_hora": 744,
+   "video_acima_mediana": 2.4,
    "videos": [
     {
      "canal": "GloboNews",
-     "titulo": "Deltan Dallagnol é diplomado senador, mas mandato pode ser cassado pelo TSE",
-     "url": "https://www.youtube.com/watch?v=qxrBh4ot0Xs",
-     "por_hora": 5867
+     "titulo": "Moraes concede prisão domiciliar a Bacellar, ex-presidente da Alerj, por causa de bariátrica",
+     "url": "https://www.youtube.com/watch?v=wKuuubMSc5o",
+     "por_hora": 744
     },
     {
-     "canal": "InfoMoney",
-     "titulo": "Deltan Dallagnol é diplomado senador, mas pode perder mandato após decisão do TSE | InfoMoney News",
-     "url": "https://www.youtube.com/watch?v=Df4qqhpLyos",
-     "por_hora": 175
+     "canal": "CNN Brasil",
+     "titulo": "Bacellar, ex-presidente da ALERJ, tem prisão domiciliar autorizada por Moraes | HORA H",
+     "url": "https://www.youtube.com/watch?v=r_oMdn1yTjI",
+     "por_hora": 600
+    },
+    {
+     "canal": "UOL",
+     "titulo": "Moraes concede prisão domiciliar a Rodrigo Bacellar para cuidados médicos após cirurgia bariátrica",
+     "url": "https://www.youtube.com/watch?v=5EU2TQsiQ_4",
+     "por_hora": 325
+    },
+    {
+     "canal": "SBT News",
+     "titulo": "Moraes concede prisão domiciliar a Rodrigo Bacellar | #SBTBrasil",
+     "url": "https://www.youtube.com/watch?v=-z7tLQUYMs0",
+     "por_hora": 118
     }
    ]
   },
@@ -1273,7 +1494,7 @@
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSHpDU0RSemRVZnRtMll5c2hSdWo4ZU55Mm9nd2ZDN2xOM3Z5eU12TmppUHB5Q2FwT3Z4NXRFQTJ6bEozR0Y3UzJ4clZaN3ZSakZjbDZVaFl2WkM2MzE2UzFMbzlKTGItMVYtR2lwSFVaRUR3UzdJS0FrRXgyRW1LMmE5UTEySW96d2ZQcnp2d0pkZDBPUjg5ei1fc2pGQ09kRmJRMlQ4dUVSVTlaYmJveUp0WUJNdFg0b0plMWVFQkt1Tmp4aHNLV0JhYkpzdw?oc=5"
     }
    ],
-   "score": 29.3
+   "score": 29.2
   },
   {
    "id": "5ab50d5a76",
@@ -1296,11 +1517,11 @@
      "url": "https://www.youtube.com/watch?v=o_nTQDaThuI"
     }
    ],
-   "score": 29.2,
+   "score": 29.1,
    "video_url": "https://www.youtube.com/watch?v=Ggv9LJDr5CQ",
    "video_canal": "Poder360",
    "video_por_hora": 708,
-   "video_acima_mediana": 3.6,
+   "video_acima_mediana": 3.5,
    "videos": [
     {
      "canal": "Poder360",
@@ -1312,127 +1533,134 @@
      "canal": "InfoMoney",
      "titulo": "Lula critica Trump por dar abrigo a “milicianos” nos EUA | InfoMoney News",
      "url": "https://www.youtube.com/watch?v=o_nTQDaThuI",
-     "por_hora": 70
+     "por_hora": 228
     }
    ]
   },
   {
-   "id": "ebbbe15aaa",
-   "titulo": "Maioria do STF rejeita adiamento da reforma tributária",
-   "url": "https://www1.folha.uol.com.br/mercado/2026/12/maioria-do-stf-rejeita-adiamento-da-reforma-tributaria.shtml",
-   "veiculo": "Folha",
-   "publicado": "2026-12-17T23:31:46+00:00",
+   "id": "677605c29e",
+   "titulo": "DELTAN É DIPLOMADO SENADOR / MORAES INICIA REVISÃO DE PENAS | OS PINGOS NOS IS - 17/12/2026",
+   "url": "https://www.youtube.com/watch?v=WIwoYoEOuMU",
+   "veiculo": "Jovem Pan News",
+   "publicado": "2026-12-17T23:21:47+00:00",
    "temas": [
-    "economia",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=DELTAN+DIPLOMADO+SENADOR+MORAES+INICIA+REVIS%C3%83O+PENAS+PINGOS+NOS",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 28.8,
+   "video_url": "https://www.youtube.com/watch?v=WIwoYoEOuMU",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 27974,
+   "video_acima_mediana": 79.9,
+   "videos": [
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "DELTAN É DIPLOMADO SENADOR / MORAES INICIA REVISÃO DE PENAS | OS PINGOS NOS IS - 17/12/2026",
+     "url": "https://www.youtube.com/watch?v=WIwoYoEOuMU",
+     "por_hora": 27974
+    }
+   ]
+  },
+  {
+   "id": "1e3fdda5dd",
+   "titulo": "Michelle Bolsonaro declara apoio a Marinho para presidência do Senado",
+   "url": "https://www.cnnbrasil.com.br/politica/michelle-bolsonaro-declara-apoio-a-marinho-para-presidencia-do-senado/",
+   "veiculo": "CNN Brasil",
+   "publicado": "2026-12-18T00:00:33+00:00",
+   "temas": [
     "mercado",
     "politica"
    ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Maioria+STF+rejeita+adiamento+reforma+tribut%C3%A1ria",
+   "video": true,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=Michelle+Bolsonaro+declara+apoio+Marinho+para+presid%C3%AAncia+Senado",
    "veiculos": 4,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Estadão",
-     "titulo": "STF forma maioria para manter início da reforma tributária em 1º de janeiro",
-     "url": "https://www.estadao.com.br/economia/stf-forma-maioria-para-manter-inicio-da-reforma-tributaria-em-1-de-janeiro/"
+     "veiculo": "InfoMoney",
+     "titulo": "Michelle Bolsonaro escolhe candidato para a presidência do Senado | InfoMoney News",
+     "url": "https://www.youtube.com/watch?v=qD9dT7wTjKo"
     },
     {
-     "veiculo": "Poder360",
-     "titulo": "STF tem maioria para manter cronograma da reforma tributária",
-     "url": "https://www.poder360.com.br/poder-justica/stf-tem-maioria-para-manter-cronograma-da-reforma-tributaria/"
+     "veiculo": "Valor",
+     "titulo": "Michelle Bolsonaro declara apoio à candidatura de Rogério Marinho para presidência do Senado",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/17/michelle-bolsonaro-declara-apoio-a-candidatura-de-rogerio-marinho-para-presidencia-do-senado.ghtml"
     },
     {
-     "veiculo": "melhorinvestimento.net",
-     "titulo": "Reforma tributária em 2027: STF julga até sexta se mantém CBS em janeiro; veja o que muda",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VSDAtb0NkNUo0cW9tb2NNeWFnZ0gyV0d3M1I2NDZFY2ZMenF1WkNDYTR5ci1rOHhtWVZ5b3JETk9WT0lhUVI3Nk1vRmRpWEcwZlpZQzhNVzBIU2NCek5UNHFWZENvWDlzVFhxOXNwbzdROW9fbDVyNmhR?oc=5"
+     "veiculo": "PL",
+     "titulo": "O Brasil quer Rogério Marinho na Presidência do Senado!",
+     "url": "https://www.youtube.com/watch?v=eyBfLn-MpJU"
     }
    ],
-   "score": 28.8
-  },
-  {
-   "id": "a9035dd8fa",
-   "titulo": "Galípolo diz que equilibrar contas públicas é 'muito difícil', mas vê melhora após pacotes fiscais",
-   "url": "https://g1.globo.com/economia/noticia/2026/12/17/presidente-do-banco-central-diz-desafio-de-reequilibrar-contas-publicas-e-dificil-mas-aponta-melhora-com-os-pacotes-fiscais.ghtml",
-   "veiculo": "g1",
-   "publicado": "2026-12-17T18:30:07+00:00",
-   "temas": [
-    "economia"
-   ],
-   "video": false,
-   "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=Gal%C3%ADpolo+diz+que+equilibrar+contas+p%C3%BAblicas+muito+dif%C3%ADcil+mas",
-   "veiculos": 5,
-   "rotina": false,
-   "outras": [
+   "score": 27.9,
+   "video_url": "https://www.youtube.com/watch?v=qD9dT7wTjKo",
+   "video_canal": "InfoMoney",
+   "video_por_hora": 32,
+   "video_acima_mediana": 0.6,
+   "videos": [
     {
-     "veiculo": "Expressão Rondônia",
-     "titulo": "Galípolo diz que equilibrar contas públicas é ‘muito difícil’, mas vê melhora após pacotes fiscais",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMl9ncE1WRFZfR0F3dGJSaWtLNW1JcG43b3BqREdIRC0xRHVzVFZXbGVkOWhGdjZwdGMtYTFuM2M1WndGdDdjNV9mWmtOWGg3dUVRcWlXdVVVM2NhZ2pzZklzNTRUeGNYYm0xY1NsWFRGcTktQjlKZnFsSS1jTFRHWFZPMWR4Wk92QWhTcEVtOTBuZDRXRXJGRC0wNFR6enU3SGxtVl9xdVNWTENxR3VSbDZCU0hnR0Zwb2VoX21jU0t2a0lUNUw1Sg?oc=5"
+     "canal": "InfoMoney",
+     "titulo": "Michelle Bolsonaro escolhe candidato para a presidência do Senado | InfoMoney News",
+     "url": "https://www.youtube.com/watch?v=qD9dT7wTjKo",
+     "por_hora": 32
     },
     {
-     "veiculo": "cadernomercado.com.br",
-     "titulo": "Gabriel galípolo aponta que equilibrar contas públicas é desafio complexo",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeVJRbW8zVWVJalFZeWlSY2JuQlJEbHhtMFVUaGY1emlMeTBBQlJybjR4dEtzRkt0cE16UlI3RXVwandaUnVyUU1IWW1mVXo4Q3o1VGFIN3V3WUt1SFk0SjB6UnRHNHE5MnlPd3d1Q1p6aHdQRDh5d0hvTmpoRV80d2NOdlRtd3NVVU9JWjROMVBjTDE3M29YOEVnaW54R1U2eE40bmlwb3RzQkFOYWZDVER0aXd6Q2hJaVY4YTNmV1hDRThBXzFxTlBDcl9CQnhE?oc=5"
-    },
-    {
-     "veiculo": "G1",
-     "titulo": "Galípolo diz que equilibrar contas públicas é 'muito difícil', mas vê melhora após pacotes fiscais",
-     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNOTNHTW4tWTZvbUpXNFRwOC02N2xwbmtoLXg1TlhGdVIwOFlqYW51M1JKTTQ3WURseVdGNzdqOTl4RW9QLVAyNkFVbzdlRExDaVNBX2NRSkllMlRMNDUxbmloNzdUWU55LTEyV1VNSDBFUjl0MlF0eUh4OUZHak4xRkdlU0xjTDg4ano1RUpvam9zQlBka0liX3VzUHJBUWs3bklMLWppVDlsY2s1azdIS2JPSjF1RUJUQUZ5WHk5TE5FbHN0T1JvejF3Xzg3aVI5aTNUUW5uT0FmcUU5RFJoODFpQ25wcEQ2QjZfcmc5QmFjZW5lODI3M2swY1huSDZ0LWY2WWxsOTZIUdIBmAJBVV95cUxNRWI4bWhFcUxUZWtGWDFYY19PNWNRZ0ltSHl2RmFQMnd1dWw3bXpoYjJqWWJFZldVbk4yaTFIS20xUlQxUzZicmZMeXJHQ0w5bnlyYndHamhfWGkyTVIwUGo2aDVFOWtDcmMwaEJBZTVYMTFnejhHZ1gyOEZCMk1rUkU4MGlxRk5nQzNxQ25aQlIyWG1LbmhsRVlobFI3WjRtbHQ4YXlsSmJsNDRnTFY4TGJ4cXF6ZjBvNDF0dktZUGwyUXF2eE5Pa3FxU3VoNzB3SlRqWDdQNFBjcWYyRGxMUTBMQlphRDB4dWJ5Q2VNY1otT1BGdG5GdTJNc0JLWThpaUJiLS04NjM1dUlIVlZjRll3SXZrSHBa?oc=5"
-    },
-    {
-     "veiculo": "G1",
-     "titulo": "Galípolo diz que equilibrar contas públicas é 'muito difícil', mas vê melhora após pacotes fiscais",
-     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNOTNHTW4tWTZvbUpXNFRwOC02N2xwbmtoLXg1TlhGdVIwOFlqYW51M1JKTTQ3WURseVdGNzdqOTl4RW9QLVAyNkFVbzdlRExDaVNBX2NRSkllMlRMNDUxbmloNzdUWU55LTEyV1VNSDBFUjl0MlF0eUh4OUZHak4xRkdlU0xjTDg4ano1RUpvam9zQlBka0liX3VzUHJBUWs3bklMLWppVDlsY2s1azdIS2JPSjF1RUJUQUZ5WHk5TE5FbHN0T1JvejF3Xzg3aVI5aTNUUW5uT0FmcUU5RFJoODFpQ25wcEQ2QjZfcmc5QmFjZW5lODI3M2swY1huSDZ0LWY2WWxsOTZIUdIBmAJBVV95cUxNRWI4bWhFcUxUZWtGWDFYY19PNWNRZ0ltSHl2RmFQMnd1dWw3bXpoYjJqWWJFZldVbk4yaTFIS20xUlQxUzZicmZMeXJHQ0w5bnlyYndHamhfWGkyTVIwUGo2aDVFOWtDcmMwaEJBZTVYMTFnejhHZ1gyOEZCMk1rUkU4MGlxRk5nQzNxQ25aQlIyWG1LbmhsRVlobFI3WjRtbHQ4YXlsSmJsNDRnTFY4TGJ4cXF6ZjBvNDF0dktZUGwyUXF2eE5Pa3FxU3VoNzB3SlRqWDdQNFBjcWYyRGxMUTBMQlphRDB4dWJ5Q2VNY1otT1BGdG5GdTJNc0JLWThpaUJiLS04NjM1dUlIVlZjRll3SXZrSHBa?oc=5"
+     "canal": "PL",
+     "titulo": "O Brasil quer Rogério Marinho na Presidência do Senado!",
+     "url": "https://www.youtube.com/watch?v=eyBfLn-MpJU",
+     "por_hora": 32
     }
-   ],
-   "score": 28.7
+   ]
   },
   {
-   "id": "8dbd44e82b",
-   "titulo": "Congresso aprova Desenrola 3.0 com renegociação de dívidas para MEIs",
-   "url": "https://www1.folha.uol.com.br/mercado/2026/12/senado-aprova-desenrola-30-com-versao-para-meis-texto-volta-a-camara.shtml",
-   "veiculo": "Folha",
-   "publicado": "2026-12-17T21:39:00+00:00",
+   "id": "2d7c97cf0d",
+   "titulo": "Flávio Bolsonaro monitora relação com Nikolas Ferreira",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQk9maS1BRy12U01SRlU2ZHJvcWpuWWdDSlhmM0xPMk9iWWhqZF95TWxwd3BOWXlBTG9UX3N3TnBfY2R4SVBqWG53blB1b3l6V2JaRW1Md0hILUhlVkdxXzNBck1JVlFHcVZZY2JfUHFrbG5wZmdKX0toREpGNzBOTHpxR0xPbUhVcXV3Yml4Mno?oc=5",
+   "veiculo": "Diário do Estado",
+   "publicado": "2026-12-17T23:46:19+00:00",
    "temas": [
-    "economia",
     "politica"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Congresso+aprova+Desenrola+3.0+com+renegocia%C3%A7%C3%A3o+d%C3%ADvidas+para+MEIs",
+   "busca_video": "https://www.youtube.com/results?search_query=Fl%C3%A1vio+Bolsonaro+monitora+rela%C3%A7%C3%A3o+com+Nikolas+Ferreira",
    "veiculos": 5,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Sudeste Agora",
-     "titulo": "Congresso aprova Desenrola Brasil 3.0 e prorroga Gás do Povo até 2031",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRVZMNGhORHBLai15d3dXbVRnU0JIQnBneHQtSDdhNE42TUlGNTRfdlpjdkd6aHlDOVpHU0x2SWRUNXQxT09CN2RXYzFxVU5JVnBFcHd4bFQ5OE9QTjIzTHRRRy1IUGdvc3JKZG9BWGNmZkZzeUF6X0V4Vl9NVlZPUDFoS0RwaGZSRllCTjBfQk1LTFdpcmtsai1GY1VHM0lwY1p4UHRoUVNJTzhGYmNNbtIBpwFBVV95cUxPVjJVSnFkR1owbTlUcmJQSWFaSDd5aHY3d21xT21URkxrZUdST05qNnpGY1NIQjlHb0JmSndZaVJHajJsY2ZQTTBnbm45S1V1bkxQQ2k4TWNBS2FLNE9zMFBxbkV4ajgxMjNuVmhoYmlLR2w3dlg5SkduT2ZiR085MTVWdVV4eFdsTkpXWEtHLWVmeF96T0U4MDRPU0lXQmtTZGNMT1I0SQ?oc=5"
+     "veiculo": "UOL Notícias",
+     "titulo": "Nikolas diz por que deixou de seguir Bolsonaros: 'Caminho não faz sentido'",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMG5feXBVMW16VnJQR1RGNDlYNnR4c1BHVktELXhwN0M1dklrZnBMeE5RRmgxNE5TeENnMG5ZYVFHbDJOXy16RmkxOVcwaWh6WHJERUpxMGMzaV96YkthTUU3NkMxVzBqemZwakJhMWZSR1ZsSlRza2drVmtYMnJURmVtNDVTeTRjX25QUlRDU0VDMmcxNkZIeGNpMFFEM1FUeThRRTFPZGQtWFdpaWd2UWZOemV4TThTbkZVcE9TVlVNMWZFOC1hVGd5dw?oc=5"
     },
     {
-     "veiculo": "Brasil 247",
-     "titulo": "Congresso aprova programa Desenrola 3.0 do governo Lula e prorroga Gás do Povo até 2031",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbEx6YklwRFZSNGV6ZXFmSVNsbDhsZHJOak9WeHdJY2pIc0ZmazdPNlJCaHZ5ZHVQWFBHVzA1bEpnWlA2Nmd4aF9TaDJjYkxfYnpiejFWcHBIRFBsMVM5a1VUN1RteVoxaEU0X1N2WGFLV1FhQldwRUZmUDJMZThmeWxOcFhmYUg5REs1Y1p2dXVqV213NDdNWlRIQWJmZVBrLUVUQXFJNFRQOWx0QzBseTFEZndsMllaNHlKX0NR?oc=5"
+     "veiculo": "Rede 98",
+     "titulo": "'Não faz mais sentido’, diz Nikolas Ferreira sobre irmãos de Flávio",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYThCRmN3LWg3OS1QYnhURnNpOUlybFpoa0FibEI4M0t1bk4zaWxVVlZNZGFHemNZRmREaFo1azhXenI5SjBZeWVOSGQwLS1MdWFBbWxiLW9zb2g5WE13Y0NCWS1QOFhhYl91dm9naDJzWEVKZUJSc09uTDJNS245LVNGZzZNYXBkS0hKOC12ZThmQ2JSdkt2eWVMT2RfWHFSMDVqaDVMSk9OX2FvNnR5WWpMaDJiSVA0aWdhWg?oc=5"
     },
     {
-     "veiculo": "Estadão",
-     "titulo": "Senado aprova MP do Desenrola 3 com trecho para prorrogar Gás do Povo até 2031; texto volta à Câmara",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQenA4a0hNcWQyTGRqd21EcWJNYXdrX0owdzYxaHd5REVza2Y1NG1ILS1TbmQxTWczWFpwVWhBOHNMLThfOEEwMjRic2NsTkk1T2VLYzdqV290NjlFMUVQOXpSejlHVllteFdpSUEzWl9tWXRsZmpQTmNGa0ZzT2pINFlHOVY1Zmt2T2NpTjhSLUh3VGxIbzBINTItYWVIN0NfaTZIYmg2dGhuc2czczcxOHJrTktqYl9wSXlud3FTc3FGS3RVZDJaWGd1bDAwaG5BZEE?oc=5"
+     "veiculo": "Estado de Minas",
+     "titulo": "Nikolas explica unfollow nos filhos de Bolsonaro: ‘Caminho não faz sentido’",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZHFPc25Zb3d5Wi1ScDFObnVvclJONFdTOTdLM2VPZDIwd0dKRE1RUTdtS2luZnZySXFrWmpUWWhRS1I2QTRUQkJlME9ZbENyamliUXF1N3QxcHptTWg2b3ZvQkZ2UWFhMzlERWJadGdfdlFVUFdzazFkOUdKUWd4bllCbmxlc2hObmwyckZoRGJ3T28ycE9GZ0h3dG9WVlplN1BQWERjRFRLd2FyMWUwUHhzQ3BKeGNIcXFRMURHWEhMQdIBxwFBVV95cUxPMTFpVGo5Q2NCVkRiM1F3bEZmODZId1lfMm1lY3hsT3UzRjdZS2xOdXlKb2MtbkFhb3daTjU5c2FXRGcwWE5GUG4tMUZjb1Mxb0lkYzhPN0szLW9pMTI3ZVFqdGJjd1JuVjhnNWpkaEtSU1dyZGxZY3F5VTI5SWZGQ1U0WEpSNi0xbXpqZTU2ZWR5SlEyVjNrMWt6M3BxWkFya1FGVUJzbnJnZnY5ekVwdmpIVWF0dDFULUU2TU9MbVZudjJhenlz?oc=5"
     },
     {
-     "veiculo": "BOL",
-     "titulo": "Senado aprova texto-base do Desenrola 3.0 com mudanças; MP volta à Câmara",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVU9YdGZDUFMtT0NxbUcwN0drX2k2bkdYektablJQTUEzY1Rmd1p5bjJ4V04zUmxrbzlRSVFkdEN4SHl5SEd2NWJCLTVtVHZfTHlxb0U1WHhQeXNHR2FoSjkxYnM1YkVjWDd2d3dZZU5aWk5kcGhfSDBlVHZSZFdtRUJPaDBjVnJWMkZiY1BLWkVZekhXQUpDZ3h0SktXS0dEeTRyN2FuRWhQUdIBqgFBVV95cUxQVU9YdGZDUFMtT0NxbUcwN0drX2k2bkdYektablJQTUEzY1Rmd1p5bjJ4V04zUmxrbzlRSVFkdEN4SHl5SEd2NWJCLTVtVHZfTHlxb0U1WHhQeXNHR2FoSjkxYnM1YkVjWDd2d3dZZU5aWk5kcGhfSDBlVHZSZFdtRUJPaDBjVnJWMkZiY1BLWkVZekhXQUpDZ3h0SktXS0dEeTRyN2FuRWhQUQ?oc=5"
+     "veiculo": "O GLOBO",
+     "titulo": "Dos EUA, Flávio Bolsonaro monitora o humor de Nikolas Ferreira",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcU9HaEoydFRaa0NFUXF1SER3anB5STZWUjZQVnVTRzBjSDh4VksyMGswTDA5T1ZPaHcxOV8ySHNIVGVYMTVmYnBMX1lFZG55RGpoMkRTc1MwSFk3WnFFRDFJQlZUOWk2aWlyWjVRbTg0TGFCUDQ2LThkajFoT3NVNlNVNHU5dFRBajNlaWtVYXhIYXBBZ3puSG5RZjQwZnI5a0VKd2tkb05sSHVPV2RVZVUxZklPSm1KdjRiM3hPNVbSAc8BQVVfeXFMUFZlVElFX3psMWVZS0E5UGdDaGtrb245ejZoeUMteUdJRXNEQjJ6WWE4eEZBRUFPdENfMnBVLURfYVFldzJqWWlUbVItZlFOclpxd2dtZlZVZFVNMElvRGtyYVQ2Q0Z1QndLbjRsaG53THE3ZGxqOW9HSkdiZU1tV2hIejNoa2ZTY1FlYlN0emhPZHpDbklHbEFkWGx5aGI4VE42TG5IVEt3ZDV3REtFUk1Od2xQRVhTWlhnb3dKRWpFcmVOV0h1WXI5dlB6WDE4?oc=5"
     }
    ],
-   "score": 28.0
+   "score": 27.8
   },
   {
-   "id": "586582de13",
-   "titulo": "Ibovespa sobe 0,87% com Petrobras; Merval avança 3,79%",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZnN2dklXdUxuMTJWUUFKV2tuTnFJT3Z2VHdDaG40cG10QjRRekdlblMyMkJFSWJaWlZHd0NQZm96TGRqOHZ0NjcwMDIzYlpVcVc0eXZQUjN4MVkyY3UwRXpvSkhnWENINnJRZ0FWRDA1RmM5QzFMb0hZbVBnREtKZU5RblVJTk9RUHViQVp3aXFHXzBmNXBoS25zYURlTzdGN1djQk0wWEZvUFl5Z2ZpcA?oc=5",
-   "veiculo": "Gazeta do Povo",
+   "id": "1c66c3f22f",
+   "titulo": "Bitcoin sobe com maior apetite por risco e alívio no dólar",
+   "url": "https://www.cnnbrasil.com.br/economia/money/mercado/criptomoedas-bitcoin-sobe-com-maior-apetite-por-risco-e-alivio-no-dolar/",
+   "veiculo": "CNN Brasil",
    "publicado": "2026-12-17T23:31:03+00:00",
    "temas": [
     "economia",
@@ -1440,8 +1668,8 @@
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Ibovespa+sobe+0%2C87%25+com+Petrobras+Merval+avan%C3%A7a+3%2C79%25",
-   "veiculos": 33,
+   "busca_video": "https://www.youtube.com/results?search_query=Bitcoin+sobe+com+maior+apetite+por+risco+al%C3%ADvio+d%C3%B3lar",
+   "veiculos": 31,
    "rotina": true,
    "outras": [
     {
@@ -1455,9 +1683,9 @@
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52WWUwS3JTQWozbWlFT3ZuZmFNeThGcGlPQWhBdVpncUtWS2d4X1NxNUZlXzQ2dzZsRmdmRWVJa0xGWXFrT0RtalVmQXpXOWtILUdDQkRnWW0yMmhFam10TnN0VkRYRy13Tk1VS3JwelVHODFpYUsw?oc=5"
     },
     {
-     "veiculo": "Exame",
-     "titulo": "Ibovespa recupera os 165 mil pontos com alta da Petrobras e de NY; dólar desaba 1,72%",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XMm1jbFVLUldoNkl2ZGc2TG0zNUU0NVZGN0VEdHVSMWkwc2NMbng0RXk2cUpUc1g4Sm0xQjB5UHdDb1JnaE5KQ3lUdjc4R1ZDWXdaWDN6NklWQWc0bTNuNWF1R3hUaTZlTEpj?oc=5"
+     "veiculo": "Valor",
+     "titulo": "Ibovespa sobe e dólar fecha em forte baixa em dia de maior apetite ao risco",
+     "url": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml"
     },
     {
      "veiculo": "Exame",
@@ -1465,7 +1693,7 @@
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XMm1jbFVLUldoNkl2ZGc2TG0zNUU0NVZGN0VEdHVSMWkwc2NMbng0RXk2cUpUc1g4Sm0xQjB5UHdDb1JnaE5KQ3lUdjc4R1ZDWXdaWDN6NklWQWc0bTNuNWF1R3hUaTZlTEpj?oc=5"
     }
    ],
-   "score": 27.8
+   "score": 27.7
   },
   {
    "id": "65ec50a62b",
@@ -1489,80 +1717,99 @@
      "url": "https://www.youtube.com/watch?v=N2ynU603LhE"
     }
    ],
-   "score": 27.7,
+   "score": 27.6,
    "video_url": "https://www.youtube.com/watch?v=N2ynU603LhE",
    "video_canal": "CNN Brasil",
-   "video_por_hora": 2202,
-   "video_acima_mediana": 3.7,
+   "video_por_hora": 2173,
+   "video_acima_mediana": 3.0,
    "videos": [
     {
      "canal": "CNN Brasil",
      "titulo": "Congresso infla emendas parlamentares apesar de pressão por ajuste | CNN PRIME TIME",
      "url": "https://www.youtube.com/watch?v=N2ynU603LhE",
-     "por_hora": 2202
+     "por_hora": 2173
     },
     {
      "canal": "Estadão",
      "titulo": "Congresso infla emendas e escapa de ajuste fiscalLegenda",
      "url": "https://www.youtube.com/watch?v=XouTMyP9Fxs",
-     "por_hora": 30
+     "por_hora": 32
     }
    ]
   },
   {
-   "id": "d8856fa306",
-   "titulo": "Dino manda TRE-PR explicar diplomação de Deltan Dallagnol",
-   "url": "https://www.poder360.com.br/poder-justica/dino-manda-tre-pr-explicar-diplomacao-de-deltan-dallagnol/",
+   "id": "71d6848748",
+   "titulo": "Congresso dos EUA aprova lei que barra carros chineses até 2042",
+   "url": "https://www.poder360.com.br/poder-china/congresso-dos-eua-aprova-lei-que-barra-carros-chineses-ate-2042/",
    "veiculo": "Poder360",
-   "publicado": "2026-12-17T23:03:34+00:00",
+   "publicado": "2026-12-17T22:37:18+00:00",
    "temas": [
+    "economia",
+    "mercado",
     "politica"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Dino+manda+TRE+explicar+diploma%C3%A7%C3%A3o+Deltan+Dallagnol",
-   "veiculos": 3,
+   "busca_video": "https://www.youtube.com/results?search_query=Congresso+dos+EUA+aprova+lei+que+barra+carros+chineses",
+   "veiculos": 4,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Valor",
+     "titulo": "Congresso dos EUA aprova projeto que proíbe carros chineses no país até pelo menos 2042",
+     "url": "https://valor.globo.com/empresas/noticia/2026/12/17/congresso-dos-eua-aprova-projeto-que-proibe-carros-chineses-no-pais-ate-pelo-menos-2042.ghtml"
+    },
+    {
+     "veiculo": "Folha",
+     "titulo": "Senado dos EUA aprova proibição de importação de carros da China até 2042",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/senado-dos-eua-aprova-proibicao-de-importacao-de-carros-da-china-ate-2042.shtml"
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Senado dos EUA aprova proibição de carros chineses no país até pelo menos 2042",
+     "url": "https://g1.globo.com/carros/noticia/2026/12/16/senado-dos-eua-aprova-proibicao-de-carros-chineses-no-pais-ate-pelo-menos-2042.ghtml"
+    }
+   ],
+   "score": 27.3
+  },
+  {
+   "id": "38d1f8dd82",
+   "titulo": "Dallagnol é diplomado como senador no Paraná em meio a impasse no TSE e STF",
+   "url": "https://www.youtube.com/watch?v=jtTNX2vaNEU",
+   "veiculo": "CNN Brasil",
+   "publicado": "2026-12-17T23:07:08+00:00",
+   "temas": [
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Dallagnol+diplomado+como+senador+Paran%C3%A1+meio+impasse+TSE+STF",
+   "veiculos": 1,
    "rotina": false,
    "outras": [
     {
      "veiculo": "CNN Brasil",
-     "titulo": "Dino determina que TRE-PR explique diplomação de Deltan Dallagnol",
-     "url": "https://www.cnnbrasil.com.br/politica/dino-determina-que-tre-pr-explique-diplomacao-de-deltan-dallagnol/"
-    },
-    {
-     "veiculo": "Portal Agora Tocantins",
-     "titulo": "Fux manda TRE do Paraná diplomar Deltan Dallagnol como senador",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMDhWYnpyTG1VYVpnQU9ZVExkcXBnamUtMG42SVozN1haT2o4THdvRmZyZkpDTzZOSmYwODVNb2hHem9LY185S2VRRkQwT0RYRGg1YWRfbXlVX0UwVlhQWkNfQS14MVJhWEdDaHRDdk1yTDNrZ0ZnOVJQSzYzRFBNTzBFbFk0NDIzSTlnYkMzR24?oc=5"
+     "titulo": "Veja momento em que Dallagnol é diplomado senador em meio a impasse no TSE e STF | CNN 360°",
+     "url": "https://www.youtube.com/watch?v=DkmHB3YGw7U"
     }
    ],
-   "score": 27.6
-  },
-  {
-   "id": "2bc6ed6ae0",
-   "titulo": "JORNAL DO SBT NEWS | 17/12/2026",
-   "url": "https://www.youtube.com/watch?v=_caUX4SVbl0",
-   "veiculo": "SBT News",
-   "publicado": "2026-12-17T23:35:28+00:00",
-   "temas": [
-    "economia"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=JORNAL+SBT+NEWS+2026",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 27.3,
-   "video_url": "https://www.youtube.com/watch?v=_caUX4SVbl0",
-   "video_canal": "SBT News",
-   "video_por_hora": 26327,
-   "video_acima_mediana": 61.9,
+   "score": 27.1,
+   "video_url": "https://www.youtube.com/watch?v=DkmHB3YGw7U",
+   "video_canal": "CNN Brasil",
+   "video_por_hora": 19000,
+   "video_acima_mediana": 26.2,
    "videos": [
     {
-     "canal": "SBT News",
-     "titulo": "JORNAL DO SBT NEWS | 17/12/2026",
-     "url": "https://www.youtube.com/watch?v=_caUX4SVbl0",
-     "por_hora": 26327
+     "canal": "CNN Brasil",
+     "titulo": "Veja momento em que Dallagnol é diplomado senador em meio a impasse no TSE e STF | CNN 360°",
+     "url": "https://www.youtube.com/watch?v=DkmHB3YGw7U",
+     "por_hora": 19000
+    },
+    {
+     "canal": "CNN Brasil",
+     "titulo": "Dallagnol é diplomado como senador no Paraná em meio a impasse no TSE e STF",
+     "url": "https://www.youtube.com/watch?v=jtTNX2vaNEU",
+     "por_hora": 2104
     }
    ]
   },
@@ -1593,182 +1840,15 @@
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR2hCdjVtNTVVYzQzbGxnQmF4a0QxMkpIVEctbC1uWDE4d1BhdmNraEdkM2dOVEYtZEx1akVYcXdyUFozQWVTRk81TlZKOVFhRFZmVF9zdGVNaDZKYW1XMVdCQzVWeFNKTDV2RWQwajhTTWNhVVNpWDd0Z2plRTBYRURiZUVnUkFVdmN0WXBNdUE4ekhmOE5reg?oc=5"
     }
    ],
-   "score": 27.2
-  },
-  {
-   "id": "f922ab0f2d",
-   "titulo": "Lojas Renner (LREN3) anuncia pagamento de R$ 233,9 milhões em JCP",
-   "url": "https://www.moneytimes.com.br/lojas-renner-lren3-anuncia-pagamento-de-r-2339-milhoes-em-jcp/",
-   "veiculo": "Money Times",
-   "publicado": "2026-12-17T21:16:48+00:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Lojas+Renner+LREN3+anuncia+pagamento+233%2C9+milh%C3%B5es+JCP",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Visno Invest",
-     "titulo": "Lojas Renner (LREN3) aprova JCP de R$ 0,2485 por ação; data com em 22/12",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMVlaRjRVb3pLMlluRmhJYWNwckxseTJKb0UyQkpyUlRyY05oV1c2SUhmdW9MZWgtR21wYnhMamFDUzBubGJoQTdBbnVid29nMTVubVFRUTBUWWdSNlh2SnoxNFdPTFVlVXFkeXhpVjU0V1Fad2FsVERhWjhGTUIxSDJnVlpFd3R4M0FiOTB5RHgwbzhFY3VOU0owT1lqWEtIUm9SN3o3U1M?oc=5"
-    }
-   ],
-   "score": 26.8
-  },
-  {
-   "id": "05540f925e",
-   "titulo": "Galípolo vê risco em punir bancos por recusarem serviços a políticos",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/galipolo-ve-risco-em-punir-bancos-por-recusarem-servicos-politicos",
-   "veiculo": "Agência Brasil",
-   "publicado": "2026-12-17T23:07:00+00:00",
-   "temas": [
-    "economia"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Gal%C3%ADpolo+risco+punir+bancos+por+recusarem+servi%C3%A7os+pol%C3%ADticos",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Metrô News Jornal",
-     "titulo": "Preocupações do Banco Central sobre punições a bancos por serviços a políticos",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeUNBRWxLYnFERGtfaFRJdEtETTUtYmFpOFBiaGtTdmNUbTg2ajN6bXNZZVNaSUpWV2swRXZNUHJTSWkyam5QNzdVTTVQNVZOdFRyZ1VESWtkeURaNjhrRWdhczZYSVg0T0hnVEJKTFN6Y3Q4c09CQUhfcHBrS0tJWkx4Ri1GOUdYZWhDZmtXb2lQelAybG0yak9OLW94RzlLRWFOTWV3NA?oc=5"
-    },
-    {
-     "veiculo": "Metrô News Jornal",
-     "titulo": "Gabriel Galípolo alerta sobre riscos de punir bancos por negarem serviços a políticos",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTExXbW85cGhNTVNJczktWDNkN202RDlsWW1BYkVfNi1yeFQ5LS0tUWdxLTVCX3l3NE1UVlpZakN6OFlQbHhpdHBpTFlkeEFvN3V3Ym13dWZRdVpJZ1J4ZjZvYXRNdUkxMFVONlo5RmQwZFhKSDB2bmJyUWdJZFlDb0tkLVJCWXdpNGJPQ0MzRnJzX0k2ZjdvTWljVTRvLXZIUG56RlNoSlF4aVd1N2Y4UQ?oc=5"
-    },
-    {
-     "veiculo": "Agência Brasil",
-     "titulo": "Galípolo vê risco em punir bancos por recusar serviços a políticos",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdmVKNDJXb0lLVkpSMTlKTl9YeFdOb2VlSjlVTFNLYWliLXJGNUUyelNqN2lHVjBvSUw0Q05QV2R3XzNGMGNRMFA0c1c3aWloeHBObV9tTzlKTFJxVHRFREhtRGhLS2RoenVpbjZ6SzIyaXVjS2VSYk0wNTRvelEtV2tWX0JBQkplNkc4cmZuUEs3dks5cEM5YWV0SlVNTmtqY2pfRjBzR0FXRFZvcTRDVkdNRUQtSTQ4dEVwczlWMA?oc=5"
-    }
-   ],
-   "score": 26.6
-  },
-  {
-   "id": "efeb90ec6a",
-   "titulo": "Moraes concede prisão domiciliar a Rodrigo Bacellar | #SBTBrasil",
-   "url": "https://www.youtube.com/watch?v=-z7tLQUYMs0",
-   "veiculo": "SBT News",
-   "publicado": "2026-12-18T00:05:11.697663+00:00",
-   "temas": [
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Moraes+concede+pris%C3%A3o+domiciliar+Rodrigo+Bacellar+SBTBrasil",
-   "veiculos": 4,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "O Hoje",
-     "titulo": "Moraes concede prisão domiciliar a Rodrigo Bacellar",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRTkxVGVuVC12THdMaDd3THFnUERQa3VtdUU4aHAxc1JoMGdDbk9YcXU5ZDM5ZElmYVJzT1BRVUttNnNlWGt3Mkl2dmE0amVwWlVTM01Hd2lpUVY5VXRPTmZ1RGpFd001aERQNFhfMkRCQUdLVlhpSHFYNTdkU2NMRUZsYnVqMzBE?oc=5"
-    },
-    {
-     "veiculo": "UOL",
-     "titulo": "Moraes concede prisão domiciliar a Rodrigo Bacellar para cuidados médicos após cirurgia bariátrica",
-     "url": "https://www.youtube.com/watch?v=5EU2TQsiQ_4"
-    },
-    {
-     "veiculo": "GloboNews",
-     "titulo": "Moraes concede prisão domiciliar a Bacellar, ex-presidente da Alerj, por causa de bariátrica",
-     "url": "https://www.youtube.com/watch?v=wKuuubMSc5o"
-    }
-   ],
-   "score": 26.3,
-   "video_url": "https://www.youtube.com/watch?v=wKuuubMSc5o",
-   "video_canal": "GloboNews",
-   "video_por_hora": 765,
-   "video_acima_mediana": 2.4,
-   "videos": [
-    {
-     "canal": "GloboNews",
-     "titulo": "Moraes concede prisão domiciliar a Bacellar, ex-presidente da Alerj, por causa de bariátrica",
-     "url": "https://www.youtube.com/watch?v=wKuuubMSc5o",
-     "por_hora": 765
-    },
-    {
-     "canal": "UOL",
-     "titulo": "Moraes concede prisão domiciliar a Rodrigo Bacellar para cuidados médicos após cirurgia bariátrica",
-     "url": "https://www.youtube.com/watch?v=5EU2TQsiQ_4",
-     "por_hora": 325
-    },
-    {
-     "canal": "SBT News",
-     "titulo": "Moraes concede prisão domiciliar a Rodrigo Bacellar | #SBTBrasil",
-     "url": "https://www.youtube.com/watch?v=-z7tLQUYMs0",
-     "por_hora": 0
-    }
-   ]
-  },
-  {
-   "id": "05540f925e",
-   "titulo": "Galípolo vê risco em punir bancos por recusarem serviços a políticos",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdFVORF9DVVZZZDRocVFHQkVPNkRJd0M3Y0VvNjFRQ2MtdVpFZlFvQmlBZ0tNTFBQWjhHVXlEUTJYQ0wxa0FGM0FvMHBlei1rdUNRSGJaZFB6Qjl1em5EdkVhOC1NZGFfejlfLTcyakNyWWV5RTNvbGxEMmViOTJQaUJDR0NfZEQ5VVZoM3Z0ai1FT2FpUmpSVkRWTmFxLXdDYkpBNzM5bkRzZw?oc=5",
-   "veiculo": "panoramagocomunicacao.com.br",
-   "publicado": "2026-12-17T22:25:00+00:00",
-   "temas": [
-    "economia"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Gal%C3%ADpolo+risco+punir+bancos+por+recusarem+servi%C3%A7os+pol%C3%ADticos",
-   "veiculos": 3,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Folha de S.Paulo",
-     "titulo": "Galípolo cita preocupação com regras para punir bancos que restringirem serviços a políticos",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMktpQkljVU5HYXFSMHlVRUhDdGVlc2hCUlF3MkNrdFVhTUt2Undyak90Tjk2X1h3VmxBczhSMVE0MlM0YXRIVnVlQlRRN0NWR1pzekRWV2FXazl1V3h6aGVrbHhBaDR6VUdXalZZVWZocmFULVg4b2s2WXJNSXRxd1Q5ZmdLLWdzZEU3aVI5WWI4VU9yZ1prVkNKaWRtMXh5Q1lNNlVQSHM2bVVoWTZxLVBOMklkclU1bGpOdXpDVElvdWFWQjVKRjcyTVBVY2hJczdkOTVDUzhidw?oc=5"
-    },
-    {
-     "veiculo": "Repórter PB",
-     "titulo": "Galípolo cita preocupação com regras para punir bancos que restringirem serviços a políticos",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYy16VS14TE9hN2FsT0lLdDY0VEFwbk0xZnVUYTcwTXdmaG1ZNVVWeWVMTWN4YzV4X0VoLXE1SjVWdzZ1UzZxWlA1ZzE4VUVKNnpnV29hY2dYaXFmdm9PckVtZmFyeGtFckp5VzBDOFpZUnpqRHJVQXhVbWViUmQ0cmxEUWV2WE9jbDRMWDlNVE5iLVY0THVGZkwtNGpFUWRfY1h0X0xXMmxPS0d4dTNhejhydTA0QzBidXVCdVdMRkJKdEFwVDk3SFp6UFdaVDdpb05wQ1hVMVNQVzA5bG9pNW5nelpaaEFCQWNjbmIxdl8?oc=5"
-    }
-   ],
-   "score": 26.3
-  },
-  {
-   "id": "a1cb12dd90",
-   "titulo": "Quanto o novo imposto sobre CRIs pode tirar dos dividendos dos FIIs de papel",
-   "url": "https://www.seudinheiro.com/2026/bolsa-dolar/nova-tributacao-dos-cris-ameaca-os-dividendos-dos-fiis-de-papel-analista-faz-as-contas-igdl/",
-   "veiculo": "Seu Dinheiro",
-   "publicado": "2026-12-17T17:46:18+00:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Quanto+novo+imposto+sobre+CRIs+pode+tirar+dos+dividendos",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Seu Dinheiro",
-     "titulo": "Quanto o novo imposto sobre CRIs pode tirar dos dividendos dos FIIs de papel",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdEgtMGVTZ0xUWXVMMVVDM0h5dE1UX2JYU1Q3c09PNE9zVmNQZ2M3TTZQOTRzWVQxVEJOdS1XeWxOZmNnYlJNaktybTFybG1xRndaTEtzb0xYVk5UNktWbE5wV2dmX01ISkJua0dwQjF4dW1EdTFzb0RMLTJBUGx1YmN6QWlZSXB3blg5OUlKd3lQMHRrWldzOU9SdFpFOUNoS09LbFVsSl9GU1VveklqaEN2RnlRMU11RVNCRFV5OWNpYjhRai0tUUgtMldtRkNWaHhr?oc=5"
-    }
-   ],
-   "score": 25.4
+   "score": 27.1
   }
  ],
  "falas_e_videos": [
   {
-   "id": "c9d800fdf1",
-   "titulo": "Ministro do TSE suspende diplomação de Deltan Dallagnol",
-   "url": "https://www.cnnbrasil.com.br/politica/tse-suspende-diplomacao-de-deltan-dallagnol/",
-   "veiculo": "CNN Brasil",
+   "id": "a52acc57cc",
+   "titulo": "Dallagnol se ajoelha e ora durante diplomação como senador",
+   "url": "https://www.youtube.com/watch?v=HBlq563FF5Q",
+   "veiculo": "Poder360",
    "publicado": "2026-12-18T00:05:27+00:00",
    "temas": [
     "mercado",
@@ -1776,8 +1856,8 @@
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Ministro+TSE+suspende+diploma%C3%A7%C3%A3o+Deltan+Dallagnol",
-   "veiculos": 14,
+   "busca_video": "https://www.youtube.com/results?search_query=Dallagnol+ajoelha+ora+durante+diploma%C3%A7%C3%A3o+como+senador",
+   "veiculos": 10,
    "rotina": false,
    "outras": [
     {
@@ -1801,125 +1881,55 @@
      "url": "https://www.youtube.com/watch?v=VebmAO9nTv4"
     }
    ],
-   "score": 53.0,
+   "score": 58.9,
    "video_url": "https://www.youtube.com/watch?v=VebmAO9nTv4",
    "video_canal": "CNN Brasil",
-   "video_por_hora": 58064,
-   "video_acima_mediana": 97.1,
+   "video_por_hora": 51061,
+   "video_acima_mediana": 70.4,
    "videos": [
     {
      "canal": "CNN Brasil",
      "titulo": "AO VIVO: TSE FORMA MAIORIA E SUSPENDE DIPLOMAÇÃO DE DELTAN DALLAGNOL COMO SENADOR | HORA H",
      "url": "https://www.youtube.com/watch?v=VebmAO9nTv4",
-     "por_hora": 58064
+     "por_hora": 51061
     },
     {
-     "canal": "UOL",
-     "titulo": "Ministro do TSE concede liminar e suspende diplomação de Deltan Dallagnol",
-     "url": "https://www.youtube.com/watch?v=Z4BKaFAN6PY",
-     "por_hora": 16000
-    },
-    {
-     "canal": "Record News",
-     "titulo": "TSE suspende diplomação de Deltan Dallagnol como senador",
-     "url": "https://www.youtube.com/watch?v=DmPGwMTwsqw",
-     "por_hora": 10967
+     "canal": "CNN Brasil",
+     "titulo": "TSE forma maioria e suspende diplomação de Deltan Dallagnol como senador | HORA H",
+     "url": "https://www.youtube.com/watch?v=ZPl2XrS1Rzk",
+     "por_hora": 30000
     },
     {
      "canal": "SBT News",
      "titulo": "Ministro do TSE suspende diplomação de Deltan Dallagnol | #PoderExpresso",
      "url": "https://www.youtube.com/watch?v=tAwTDcGBAiQ",
-     "por_hora": 8993
+     "por_hora": 13500
     },
     {
-     "canal": "CNN Brasil",
-     "titulo": "Dino determina que TRE-PR explique diplomação de Deltan Dallagnol | HORA H",
-     "url": "https://www.youtube.com/watch?v=NiVqYhea3IU",
-     "por_hora": 8365
+     "canal": "UOL",
+     "titulo": "Ministro do TSE concede liminar e suspende diplomação de Deltan Dallagnol",
+     "url": "https://www.youtube.com/watch?v=Z4BKaFAN6PY",
+     "por_hora": 11500
+    },
+    {
+     "canal": "Record News",
+     "titulo": "TSE suspende diplomação de Deltan Dallagnol como senador",
+     "url": "https://www.youtube.com/watch?v=DmPGwMTwsqw",
+     "por_hora": 10114
     },
     {
      "canal": "Band Jornalismo",
      "titulo": "TSE forma maioria para barrar posse de Deltan Dallagnol no Senado",
      "url": "https://www.youtube.com/watch?v=Y6KJyILlgUo",
-     "por_hora": 8354
+     "por_hora": 7614
     }
    ]
   },
   {
-   "id": "ceb1cca697",
-   "titulo": "Suzano prev� R$ 10 bilh�es em investimentos para 2027",
-   "url": "https://economia.uol.com.br/noticias/redacao/2026/12/17/suzano-mantem-capex-de-r-113-bilhoes-em-2026-e-preve-r-10-bilhoes-para-2027.ghtm",
-   "veiculo": "UOL Economia",
-   "publicado": "2026-12-17T22:02:16+00:00",
-   "temas": [
-    "economia",
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Suzano+prev+bilh+investimentos+para+2027",
-   "veiculos": 15,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Money Times",
-     "titulo": "Suzano (SUZB3) prevê investimentos de R$ 10 bilhões em 2027, queda de 11,5% em relação a 2026",
-     "url": "https://www.moneytimes.com.br/suzano-suzb3-preve-investimentos-de-r-10-bilhoes-em-2027-queda-de-115-em-relacao-a-2026/"
-    },
-    {
-     "veiculo": "Money Times",
-     "titulo": "Suzano (SUZB3) prevê investimentos de R$ 10 bilhões em 2027, queda de 11,5% em relação a 2026",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWHgyRzNQMlh3ZDN5NU5iOUk3MU1UbEp2VEJFQU9COEV1SkpkYzFhQnlYZXZRbGZrdmsyRjZkNjNFRTZKbkprVjF1dTF1S0NCMXB0MXVwRTFNSGFxVFp3eVJ0Z3YtWVNIcnpTemVnQzRqWk9QM3hPNVpfTDZWTDNRN2JTYVlwNV9rb0ZoMWNmTDQxYkxfMGt0Nzg0MDNQM3FVZ1dXbzVvWlFQak1xUC1xQmhhVG50Y1cxMVE?oc=5"
-    },
-    {
-     "veiculo": "Record News",
-     "titulo": "Orçamento de 2027 prevê R$ 68,7 bilhões em emendas",
-     "url": "https://www.youtube.com/watch?v=rhAbEltYSH0"
-    },
-    {
-     "veiculo": "A Crítica de Campo Grande",
-     "titulo": "Comissão aprova Orçamento de 2027 com recorde de R$ 68,9 bilhões em emendas",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONjF5ZXhQcnE3MUpJd2ZyN3BCTXJfcmFhRzBoYUJCUmNJbWZ2SEJXcjNJUzlCaWxhdVVzMWNneE9HUWFhdWN0enhLQV9NZElGMmhxYm9iaTZ5NnhPTE5oVFM2QnNERGYzdnJWXzhPaFg0c3JUVGtyT2diLUhqVmEzZ0VKQkFsLUp6UWc?oc=5"
-    }
-   ],
-   "score": 48.7,
-   "video_url": "https://www.youtube.com/watch?v=35Hp5-NRMLQ",
-   "video_canal": "TV Senado",
-   "video_por_hora": 1521,
-   "video_acima_mediana": 97.8,
-   "videos": [
-    {
-     "canal": "TV Senado",
-     "titulo": "Comissão Mista do Orçamento vota Projeto de Lei Orçamentária de 2027 - 17/12/26",
-     "url": "https://www.youtube.com/watch?v=35Hp5-NRMLQ",
-     "por_hora": 1521
-    },
-    {
-     "canal": "Record News",
-     "titulo": "Orçamento de 2027 prevê R$ 68,7 bilhões em emendas",
-     "url": "https://www.youtube.com/watch?v=rhAbEltYSH0",
-     "por_hora": 1360
-    },
-    {
-     "canal": "CNN Brasil",
-     "titulo": "AO VIVO: COMISSÃO APROVA ORÇAMENTO COM RECORDE DE EMENDAS PARLAMENTARES | CNN PRIME TIME",
-     "url": "https://www.youtube.com/watch?v=dyCkgaNDDaI",
-     "por_hora": 598
-    },
-    {
-     "canal": "SBT News",
-     "titulo": "Relatório do Orçamento eleva emendas parlamentares para R$ 68 bilhões | #NewsManhã",
-     "url": "https://www.youtube.com/watch?v=pGPhymvpdRA",
-     "por_hora": 278
-    }
-   ]
-  },
-  {
-   "id": "bf075947fe",
-   "titulo": "Orçamento 2027: Congresso usa LDO para flexibilizar gatilhos do pacote de ajuste fiscal",
-   "url": "https://www.estadao.com.br/economia/orcamento-2027-congresso-usa-ldo-para-flexibilizar-gatilhos-do-pacote-de-ajuste-fiscal/",
-   "veiculo": "Estadão",
+   "id": "f979ef1a57",
+   "titulo": "Comissão aprova Orçamento com superávit de R$ 35,3 bi e texto vai ao plenário",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/congresso-amplia-previsao-de-receitas-em-r-31-bi-no-orcamento-de-2027-e-emendas-vao-a-r-69-bi.shtml",
+   "veiculo": "Folha",
    "publicado": "2026-12-17T23:37:13+00:00",
    "temas": [
     "economia",
@@ -1928,7 +1938,7 @@
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Or%C3%A7amento+2027+Congresso+usa+LDO+para+flexibilizar+gatilhos+pacote",
+   "busca_video": "https://www.youtube.com/results?search_query=Comiss%C3%A3o+aprova+Or%C3%A7amento+com+super%C3%A1vit+35%2C3+texto+vai+plen%C3%A1rio",
    "veiculos": 13,
    "rotina": false,
    "outras": [
@@ -1936,6 +1946,11 @@
      "veiculo": "Band Jornalismo",
      "titulo": "Congresso debate orçamento de R$ 7,4 trilhões para 2027",
      "url": "https://www.youtube.com/watch?v=FBQjnoZ8OG8"
+    },
+    {
+     "veiculo": "Estadão",
+     "titulo": "Orçamento 2027: Congresso usa LDO para flexibilizar gatilhos do pacote de ajuste fiscal",
+     "url": "https://www.estadao.com.br/economia/orcamento-2027-congresso-usa-ldo-para-flexibilizar-gatilhos-do-pacote-de-ajuste-fiscal/"
     },
     {
      "veiculo": "Folha de Curitiba",
@@ -1946,24 +1961,25 @@
      "veiculo": "MT Agora",
      "titulo": "Comissão conclui Orçamento de 2027, que será votado hoje pelo Congresso",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2l2SG5xcmktTXVId05QTFE1VEJDcnF4Snc3bFRuRnd1MV9CWDRTbXo2dDhvcWVIWHE1WWhua2ExekpGTVFLVS01anRHdUhzSzZHT1FqVk84am5kMHo4cERUeUNFZWtzUWxsU19rYUtuQmFPdTdhYzd5RmsxbjdBbWpZajRpZlB3cGpxd1ptYWJwTTluZ2pvdVRnSG1JOVZJYUdWUmlfQVdWX3U1?oc=5"
-    },
-    {
-     "veiculo": "mossoró news",
-     "titulo": "Comissão do Congresso aprova Orçamento de 2027 com recorde de R$ 68,7 bilhões em emendas",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTEo4SEJYd1lWVXRtNTlaMTIzWkIyRDE2dDVNNzg5UmZEVWdsbTNtM1ZnZmVuLVVOVXpKalRxUkhFQWY5Q182dGxSZ24tY0hfamlYMDNYSzNYeXpHYzc0YnBPWjB3TF9sWnp1Sms4WEVGMGJHNng1VmkwSERXUW5qUGFYaXFXYlFmTjBrNE9xSERwaW5MdDczT1NzN3JFT1hOUFFLUXQwWFg1S3VTbl9adWoybkI?oc=5"
     }
    ],
-   "score": 47.9,
+   "score": 49.9,
    "video_url": "https://www.youtube.com/watch?v=FBQjnoZ8OG8",
    "video_canal": "Band Jornalismo",
-   "video_por_hora": 2664,
-   "video_acima_mediana": 10.0,
+   "video_por_hora": 2904,
+   "video_acima_mediana": 10.1,
    "videos": [
     {
      "canal": "Band Jornalismo",
      "titulo": "Congresso debate orçamento de R$ 7,4 trilhões para 2027",
      "url": "https://www.youtube.com/watch?v=FBQjnoZ8OG8",
-     "por_hora": 2664
+     "por_hora": 2904
+    },
+    {
+     "canal": "TV Senado",
+     "titulo": "Comissão Mista do Orçamento vota Projeto de Lei Orçamentária de 2027 - 17/12/26",
+     "url": "https://www.youtube.com/watch?v=35Hp5-NRMLQ",
+     "por_hora": 1461
     },
     {
      "canal": "Jovem Pan News",
@@ -1975,7 +1991,7 @@
      "canal": "Câmara dos Deputados",
      "titulo": "Orçamento 2027: Congresso pode votar LDO, LOA e vetos nesta quinta - #DiretodaCâmara - 17/12/26",
      "url": "https://www.youtube.com/watch?v=qv4ifoHgeGE",
-     "por_hora": 262
+     "por_hora": 251
     },
     {
      "canal": "TV Senado",
@@ -2023,17 +2039,17 @@
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR0lEb2Y4djFkR3NtSTRobUM2VkVCRW1WV0dibDd1VEd3Z3p2cnduWURjRGh3bjlkcl9OeWVHcDdlakZiQTVWeXNDcjAxdU05QkhjOS0yamJiZzViNk9nVVhBdVh0bGlKZ0lWdXVIcGJCUE1Wb3VlLUk4Y1U3N3pFVWRWc2lFYW5RUjlsVjBjMlJsemJ6?oc=5"
     }
    ],
-   "score": 44.8,
+   "score": 44.7,
    "video_url": "https://www.youtube.com/watch?v=QdqUhxvqpwI",
    "video_canal": "Band Jornalismo",
-   "video_por_hora": 344,
-   "video_acima_mediana": 1.3,
+   "video_por_hora": 288,
+   "video_acima_mediana": 1.0,
    "videos": [
     {
      "canal": "Band Jornalismo",
      "titulo": "Banco Central reduz previsão de crescimento da economia para 2027",
      "url": "https://www.youtube.com/watch?v=QdqUhxvqpwI",
-     "por_hora": 344
+     "por_hora": 288
     }
    ]
   },
@@ -2073,7 +2089,7 @@
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc21LalI1eDM3VTN4Zy15ZDdFbEhIaFV0NURCeVpnVG56S3d2S0dWUURIT2hCX19rbWhtNkh1MzJTUnMwVHM3b3NxdVh1NHYyOHRzVVhZX1BRSk5wRzk2SXoyaHJUaU1vTldHZVFSZm5ZU0Z5Q3Mzc1g3SWFFdU1fRnFHU2xDWkRhN2J3eEFYcWc?oc=5"
     }
    ],
-   "score": 44.5,
+   "score": 44.4,
    "video_url": "https://www.youtube.com/watch?v=o_jbfzBKacM",
    "video_canal": "InfoMoney",
    "video_por_hora": 48,
@@ -2128,142 +2144,258 @@
    "score": 44.3,
    "video_url": "https://www.youtube.com/watch?v=g7udHMGnll4",
    "video_canal": "SBT News",
-   "video_por_hora": 1667,
-   "video_acima_mediana": 3.9,
+   "video_por_hora": 1900,
+   "video_acima_mediana": 4.3,
    "videos": [
     {
      "canal": "SBT News",
      "titulo": "Comissão mista aprova relatório do Orçamento de 2027 | #PoderExpresso",
      "url": "https://www.youtube.com/watch?v=g7udHMGnll4",
-     "por_hora": 1667
+     "por_hora": 1900
     },
     {
      "canal": "CNN Brasil",
      "titulo": "Comissão aprova Orçamento de 2027 com recorde de emendas | HORA H",
      "url": "https://www.youtube.com/watch?v=g8x2TFep3c8",
-     "por_hora": 963
+     "por_hora": 1373
     }
    ]
   },
   {
-   "id": "4d47d26662",
-   "titulo": "Defesa de Bolsonaro pede redução da pena de 27 para 22 anos no STF | InfoMoney News",
-   "url": "https://www.youtube.com/watch?v=ipAV4eKxroQ",
-   "veiculo": "InfoMoney",
-   "publicado": "2026-12-17T21:39:04+00:00",
+   "id": "ceb1cca697",
+   "titulo": "Suzano prev� R$ 10 bilh�es em investimentos para 2027",
+   "url": "https://economia.uol.com.br/noticias/redacao/2026/12/17/suzano-mantem-capex-de-r-113-bilhoes-em-2026-e-preve-r-10-bilhoes-para-2027.ghtm",
+   "veiculo": "UOL Economia",
+   "publicado": "2026-12-17T22:02:16+00:00",
    "temas": [
-    "comportamento",
+    "economia",
     "mercado",
     "politica"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Defesa+Bolsonaro+pede+redu%C3%A7%C3%A3o+pena+para+anos+STF+InfoMoney",
-   "veiculos": 4,
+   "busca_video": "https://www.youtube.com/results?search_query=Suzano+prev+bilh+investimentos+para+2027",
+   "veiculos": 15,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "SBT News",
-     "titulo": "Após dosimetria, defesa pede redução de pena de Bolsonaro para 22 anos | #PoderExpresso",
-     "url": "https://www.youtube.com/watch?v=CQYm-miWtAE"
+     "veiculo": "Money Times",
+     "titulo": "Suzano (SUZB3) prevê investimentos de R$ 10 bilhões em 2027, queda de 11,5% em relação a 2026",
+     "url": "https://www.moneytimes.com.br/suzano-suzb3-preve-investimentos-de-r-10-bilhoes-em-2027-queda-de-115-em-relacao-a-2026/"
     },
     {
-     "veiculo": "Jovem Pan News",
-     "titulo": "BOLSONARO PEDE REDUÇÃO DE PENA APÓS STF CONFIRMAR DOSIMETROA | 3 EM 1 - 17/12/2026",
-     "url": "https://www.youtube.com/watch?v=EafkoqNGm8Y"
+     "veiculo": "Money Times",
+     "titulo": "Suzano (SUZB3) prevê investimentos de R$ 10 bilhões em 2027, queda de 11,5% em relação a 2026",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWHgyRzNQMlh3ZDN5NU5iOUk3MU1UbEp2VEJFQU9COEV1SkpkYzFhQnlYZXZRbGZrdmsyRjZkNjNFRTZKbkprVjF1dTF1S0NCMXB0MXVwRTFNSGFxVFp3eVJ0Z3YtWVNIcnpTemVnQzRqWk9QM3hPNVpfTDZWTDNRN2JTYVlwNV9rb0ZoMWNmTDQxYkxfMGt0Nzg0MDNQM3FVZ1dXbzVvWlFQak1xUC1xQmhhVG50Y1cxMVE?oc=5"
     },
     {
      "veiculo": "Record News",
-     "titulo": "Defesa de Bolsonaro pede a Moraes revisão da pena no STF",
-     "url": "https://www.youtube.com/watch?v=Pm2Nr9vMEUE"
+     "titulo": "Orçamento de 2027 prevê R$ 68,7 bilhões em emendas",
+     "url": "https://www.youtube.com/watch?v=rhAbEltYSH0"
     },
     {
-     "veiculo": "SBT News",
-     "titulo": "Pena de Bolsonaro pode cair 5 anos, mas redução não é automática; entenda | #RadarNews",
-     "url": "https://www.youtube.com/watch?v=jVFsJ-ExigQ"
+     "veiculo": "cadernomercado.com.br",
+     "titulo": "Comissão aprova Orçamento de 2027 com R$ 68,7 bilhões em emendas e foco social",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaVBsWU5NaFNOa2dBU0xYQURMbjl4WlliY2NmWVY1emhYZl9KQ0tvQmNBZGs2Y3ZaNmpKempyVzd3VGdmWFZjd3pMNWY3NHR4SXhhQlVvU3NMR2JUQ3U4VU5sV2s2MG5ZMHFnNFd1MVVWQ3hrcnhpdHJkUFB2N253dlZMZkRlVmNvcC1GYzBHek9PRVRFdWhTS2xhbVMwaW5sOFA2ZVBvNl9NTnhzZDVMdDNsV3E0YkJjaFRQbnhmajRxbDRzb2pTMGFubHJmR1JfQ2c?oc=5"
     }
    ],
-   "score": 35.8,
-   "video_url": "https://www.youtube.com/watch?v=EafkoqNGm8Y",
-   "video_canal": "Jovem Pan News",
-   "video_por_hora": 6979,
-   "video_acima_mediana": 19.9,
+   "score": 42.6,
+   "video_url": "https://www.youtube.com/watch?v=rhAbEltYSH0",
+   "video_canal": "Record News",
+   "video_por_hora": 1440,
+   "video_acima_mediana": 6.1,
    "videos": [
     {
-     "canal": "Jovem Pan News",
-     "titulo": "BOLSONARO PEDE REDUÇÃO DE PENA APÓS STF CONFIRMAR DOSIMETROA | 3 EM 1 - 17/12/2026",
-     "url": "https://www.youtube.com/watch?v=EafkoqNGm8Y",
-     "por_hora": 6979
-    },
-    {
-     "canal": "InfoMoney",
-     "titulo": "Defesa de Bolsonaro pede redução da pena de 27 para 22 anos no STF | InfoMoney News",
-     "url": "https://www.youtube.com/watch?v=ipAV4eKxroQ",
-     "por_hora": 1680
-    },
-    {
-     "canal": "SBT News",
-     "titulo": "Pena de Bolsonaro pode cair 5 anos, mas redução não é automática; entenda | #RadarNews",
-     "url": "https://www.youtube.com/watch?v=jVFsJ-ExigQ",
-     "por_hora": 1571
-    },
-    {
      "canal": "Record News",
-     "titulo": "Defesa de Bolsonaro pede a Moraes revisão da pena no STF",
-     "url": "https://www.youtube.com/watch?v=Pm2Nr9vMEUE",
-     "por_hora": 1200
+     "titulo": "Orçamento de 2027 prevê R$ 68,7 bilhões em emendas",
+     "url": "https://www.youtube.com/watch?v=rhAbEltYSH0",
+     "por_hora": 1440
+    },
+    {
+     "canal": "CNN Brasil",
+     "titulo": "AO VIVO: COMISSÃO APROVA ORÇAMENTO COM RECORDE DE EMENDAS PARLAMENTARES | CNN PRIME TIME",
+     "url": "https://www.youtube.com/watch?v=dyCkgaNDDaI",
+     "por_hora": 690
     },
     {
      "canal": "SBT News",
-     "titulo": "Após dosimetria, defesa pede redução de pena de Bolsonaro para 22 anos | #PoderExpresso",
-     "url": "https://www.youtube.com/watch?v=CQYm-miWtAE",
-     "por_hora": 677
-    },
-    {
-     "canal": "SBT News",
-     "titulo": "Após dosimetria, defesa pede redução de pena de Bolsonaro para 22 anos | #RadarNews",
-     "url": "https://www.youtube.com/watch?v=BJ64-0HITw8",
-     "por_hora": 212
+     "titulo": "Relatório do Orçamento eleva emendas parlamentares para R$ 68 bilhões | #NewsManhã",
+     "url": "https://www.youtube.com/watch?v=pGPhymvpdRA",
+     "por_hora": 250
     }
    ]
   },
   {
-   "id": "a9b331c6d1",
-   "titulo": "Nikolas deixa de seguir três filhos de Bolsonaro",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOaU5ndXlXOEdNY2ljcGM4cUZTYUFvWGMyQzNJVUVaS3NrTUFIRVZUOExIRVNha1F6TDhRZVUtek91dWR0LVNsTWNBU1NuaUZOcDA2em1sSXdMRWNxbTd4WVVzRThESk0wVEZyQW9sVUs1anhjZXZWN3pUc2ZfYkZEd2VWemU5ejEzM19zb1c3UmlfQkV3ZHpGLWhFUFNleDlPeWRIZEl6bU5vLTZtclhfbVBDS01oN2JwMDFHQVZVNlAyc2JjQjhhaEZjWWNCWDJIc2U3MnNSb1lnMmZaTmt1cGZyUEdkNUpjamstUU02YTJvRmN3R0pyMENhR2rSAfwBQVVfeXFMTmlOZ3V5VzhHTWNpY3BjOHFGU2FBb1hjMkMzSVVFWktza01BSEVWVDhMSEVTYWtRekw4UWVVLXpPdXVkdC1TbE1jQVNTbmlGTnAwNnptbEl3TEVjcW03eFlVc0U4REpNMFRGckFvbFVLNWp4Y2V2Vjd6VHNmX2JGRHdlVnplOXoxMzNfc29XN1JpX0JFd2R6Ri1oRVBTZXg5T3lkSGRJem1Oby02bXJYX21QQ0tNaDdicDAxR0FWVTZQMnNiY0I4YWhGY1ljQlgySHNlNzJzUm9ZZzJmWk5rdXBmclBHZDVKY2prLVFNNmEyb0Zjd0dKcjBDYUdq?oc=5",
-   "veiculo": "GP1",
-   "publicado": "2026-12-17T23:46:19+00:00",
+   "id": "c98550839e",
+   "titulo": "Deltan Dallagnol é diplomado pelo TRE do Paraná",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/17/deltan-dallagnol-diplomado-pelo-tre-do-paran.ghtml",
+   "veiculo": "Valor",
+   "publicado": "2026-12-18T00:15:27+00:00",
    "temas": [
+    "mercado",
     "politica"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Nikolas+deixa+seguir+tr%C3%AAs+filhos+Bolsonaro",
+   "busca_video": "https://www.youtube.com/results?search_query=Deltan+Dallagnol+diplomado+pelo+TRE+Paran%C3%A1",
+   "veiculos": 13,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Jovem Pan News",
+     "titulo": "Fux derruba decisão que impedia diplomação de Deltan Dallagnol",
+     "url": "https://www.youtube.com/watch?v=XymMR_KfM7E"
+    },
+    {
+     "veiculo": "Metrópoles",
+     "titulo": "Fux derruba decisão do TSE e mantém validade da diplomação de Dallagnol",
+     "url": "https://www.metropoles.com/colunas/manoela-alcantara/fux-derruba-decisao-do-tse-que-suspendeu-diplomacao-de-deltan-dallagnol"
+    },
+    {
+     "veiculo": "Poder360",
+     "titulo": "Fux derruba decisão de Floriano e mantém diploma de Deltan",
+     "url": "https://www.poder360.com.br/poder-justica/fux-derruba-decisao-de-floriano-e-mantem-diploma-de-deltan/"
+    },
+    {
+     "veiculo": "CNN Brasil",
+     "titulo": "Ministro do TSE suspende diplomação de Deltan Dallagnol",
+     "url": "https://www.cnnbrasil.com.br/politica/tse-suspende-diplomacao-de-deltan-dallagnol/"
+    }
+   ],
+   "score": 41.6,
+   "video_url": "https://www.youtube.com/watch?v=qxrBh4ot0Xs",
+   "video_canal": "GloboNews",
+   "video_por_hora": 6519,
+   "video_acima_mediana": 20.6,
+   "videos": [
+    {
+     "canal": "GloboNews",
+     "titulo": "Deltan Dallagnol é diplomado senador, mas mandato pode ser cassado pelo TSE",
+     "url": "https://www.youtube.com/watch?v=qxrBh4ot0Xs",
+     "por_hora": 6519
+    },
+    {
+     "canal": "SBT News",
+     "titulo": "Entrevista: Deltan Dallagnol acusa manobra política para barrar diplomação no Senado | #NewsManhã",
+     "url": "https://www.youtube.com/watch?v=9VP52pkY1Sg",
+     "por_hora": 2636
+    },
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Deltan Dallagnol pode perder vaga no Senado? Mehero analisa julgamento no TSE",
+     "url": "https://www.youtube.com/watch?v=80vF9sss2Qc",
+     "por_hora": 2000
+    },
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Fux derruba decisão que impedia diplomação de Deltan Dallagnol",
+     "url": "https://www.youtube.com/watch?v=XymMR_KfM7E",
+     "por_hora": 1922
+    }
+   ]
+  },
+  {
+   "id": "e50af30a7e",
+   "titulo": "Congresso derruba vetos de Lula a reajustes salariais de servidores",
+   "url": "https://www.infomoney.com.br/politica/congresso-derruba-vetos-de-lula-a-reajustes-salariais-de-servidores/",
+   "veiculo": "InfoMoney",
+   "publicado": "2026-12-18T00:19:43.787828+00:00",
+   "temas": [
+    "economia",
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Congresso+derruba+vetos+Lula+reajustes+salariais+servidores",
    "veiculos": 7,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "UOL Notícias",
-     "titulo": "Nikolas diz por que deixou de seguir Bolsonaros: 'Caminho não faz sentido'",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMG5feXBVMW16VnJQR1RGNDlYNnR4c1BHVktELXhwN0M1dklrZnBMeE5RRmgxNE5TeENnMG5ZYVFHbDJOXy16RmkxOVcwaWh6WHJERUpxMGMzaV96YkthTUU3NkMxVzBqemZwakJhMWZSR1ZsSlRza2drVmtYMnJURmVtNDVTeTRjX25QUlRDU0VDMmcxNkZIeGNpMFFEM1FUeThRRTFPZGQtWFdpaWd2UWZOemV4TThTbkZVcE9TVlVNMWZFOC1hVGd5dw?oc=5"
+     "veiculo": "UOL",
+     "titulo": "Congresso derruba vetos de Lula e confirma aumento a servidores do Judiciário, Senado, MP e TCU",
+     "url": "https://www.youtube.com/watch?v=pmeWgMporCk"
     },
     {
-     "veiculo": "Rede 98",
-     "titulo": "'Não faz mais sentido’, diz Nikolas Ferreira sobre irmãos de Flávio",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYThCRmN3LWg3OS1QYnhURnNpOUlybFpoa0FibEI4M0t1bk4zaWxVVlZNZGFHemNZRmREaFo1azhXenI5SjBZeWVOSGQwLS1MdWFBbWxiLW9zb2g5WE13Y0NCWS1QOFhhYl91dm9naDJzWEVKZUJSc09uTDJNS245LVNGZzZNYXBkS0hKOC12ZThmQ2JSdkt2eWVMT2RfWHFSMDVqaDVMSk9OX2FvNnR5WWpMaDJiSVA0aWdhWg?oc=5"
+     "veiculo": "Valor",
+     "titulo": "Congresso derruba vetos de Lula e mantém aumento a servidores do Senado, Judiciário, MP e TCU",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/17/congresso-derruba-vetos-de-lula-e-mantem-aumento-a-servidores-do-senado-judiciario-mp-e-tcu.ghtml"
     },
     {
-     "veiculo": "Estado de Minas",
-     "titulo": "Nikolas explica unfollow nos filhos de Bolsonaro: ‘Caminho não faz sentido’",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZHFPc25Zb3d5Wi1ScDFObnVvclJONFdTOTdLM2VPZDIwd0dKRE1RUTdtS2luZnZySXFrWmpUWWhRS1I2QTRUQkJlME9ZbENyamliUXF1N3QxcHptTWg2b3ZvQkZ2UWFhMzlERWJadGdfdlFVUFdzazFkOUdKUWd4bllCbmxlc2hObmwyckZoRGJ3T28ycE9GZ0h3dG9WVlplN1BQWERjRFRLd2FyMWUwUHhzQ3BKeGNIcXFRMURHWEhMQdIBxwFBVV95cUxPMTFpVGo5Q2NCVkRiM1F3bEZmODZId1lfMm1lY3hsT3UzRjdZS2xOdXlKb2MtbkFhb3daTjU5c2FXRGcwWE5GUG4tMUZjb1Mxb0lkYzhPN0szLW9pMTI3ZVFqdGJjd1JuVjhnNWpkaEtSU1dyZGxZY3F5VTI5SWZGQ1U0WEpSNi0xbXpqZTU2ZWR5SlEyVjNrMWt6M3BxWkFya1FGVUJzbnJnZnY5ekVwdmpIVWF0dDFULUU2TU9MbVZudjJhenlz?oc=5"
+     "veiculo": "Poder360",
+     "titulo": "Congresso derruba vetos e libera reajuste a funcionários do Judiciário",
+     "url": "https://www.poder360.com.br/poder-congresso/congresso-derruba-vetos-e-libera-reajuste-a-funcionarios-do-judiciario/"
     },
     {
-     "veiculo": "Diário do Estado",
-     "titulo": "Flávio Bolsonaro monitora relação com Nikolas Ferreira",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQk9maS1BRy12U01SRlU2ZHJvcWpuWWdDSlhmM0xPMk9iWWhqZF95TWxwd3BOWXlBTG9UX3N3TnBfY2R4SVBqWG53blB1b3l6V2JaRW1Md0hILUhlVkdxXzNBck1JVlFHcVZZY2JfUHFrbG5wZmdKX0toREpGNzBOTHpxR0xPbUhVcXV3Yml4Mno?oc=5"
+     "veiculo": "Exame",
+     "titulo": "Congresso derruba vetos de Lula e concede reajustes a servidores do Judiciário, do TCU e do MPU",
+     "url": "https://exame.com/brasil/congresso-derruba-vetos-de-lula-e-concede-reajustes-a-servidores-do-judiciario-do-tcu-e-do-mpu/"
     }
    ],
-   "score": 33.9
+   "score": 37.0,
+   "video_url": "https://www.youtube.com/watch?v=pmeWgMporCk",
+   "video_canal": "UOL",
+   "video_por_hora": 2,
+   "video_acima_mediana": 0.0,
+   "videos": [
+    {
+     "canal": "UOL",
+     "titulo": "Congresso derruba vetos de Lula e confirma aumento a servidores do Judiciário, Senado, MP e TCU",
+     "url": "https://www.youtube.com/watch?v=pmeWgMporCk",
+     "por_hora": 2
+    }
+   ]
+  },
+  {
+   "id": "ce68b0bd94",
+   "titulo": "Galípolo vê direção certa de pacote fiscal, mas aponta desafios a Trabuco | #CentraldeNotícias",
+   "url": "https://www.youtube.com/watch?v=7y0jbu7dqEU",
+   "veiculo": "SBT News",
+   "publicado": "2026-12-17T20:20:43.787828+00:00",
+   "temas": [
+    "economia",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Gal%C3%ADpolo+dire%C3%A7%C3%A3o+certa+pacote+fiscal%2C+mas+aponta+desafios+Trabuco",
+   "veiculos": 6,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "n3news.com.br",
+     "titulo": "Galípolo elogia Trabuco mas prevê pressões",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcFFkcjRURHBkbnZOR29jaTV5VXdfUk5nVUhGZVFmdDRxRFBqclFUd1U1YmE1WFBXYXJDeXlZVk5WWFVxeHdFVVZUcUl5Y1hsSDBHN2hMajJwcmNsMzY1QUtRMkZRMVJRWFpzOXFvSWo2THZtcWx2VUpUU2g0TFJ0XzRn?oc=5"
+    },
+    {
+     "veiculo": "UOL Economia",
+     "titulo": "Trabuco é gentil, mas vamos continuar a receber críticas e pressões, diz Galípolo",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeUVHZVRXMjFIbWg0OWczWmJ1THE5VEZSNWR5YmlmTF9ybmdhajRGN0RXTE05Q0NGQ1pnaVVwV2RMdDRKN1ZVT1MzSkMzSDZ4TkFPby1KeEx1Rkw2c0VYd3pUNHdRZmZ2U3ZBZHNZWEdRZk5rSFNCRTdEZGJwZGVNR2EtcFVxQm5mcWdHRDlLNnlIN290V2s0ZEN3MDhTeXZoTTRCRHlTcGxybzNHcmZ5SXZrU0RDYnl6aVM1T2F4RHlqNV9DM1l2akIyU2pXdDQ0cEl6RkpiUDBEYzNvR0RsWlVn?oc=5"
+    },
+    {
+     "veiculo": "UOL Economia",
+     "titulo": "Trabuco é gentil, mas vamos continuar a receber críticas e pressões, diz Galípolo",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeUVHZVRXMjFIbWg0OWczWmJ1THE5VEZSNWR5YmlmTF9ybmdhajRGN0RXTE05Q0NGQ1pnaVVwV2RMdDRKN1ZVT1MzSkMzSDZ4TkFPby1KeEx1Rkw2c0VYd3pUNHdRZmZ2U3ZBZHNZWEdRZk5rSFNCRTdEZGJwZGVNR2EtcFVxQm5mcWdHRDlLNnlIN290V2s0ZEN3MDhTeXZoTTRCRHlTcGxybzNHcmZ5SXZrU0RDYnl6aVM1T2F4RHlqNV9DM1l2akIyU2pXdDQ0cEl6RkpiUDBEYzNvR0RsWlVn?oc=5"
+    },
+    {
+     "veiculo": "Money Times",
+     "titulo": "‘Não somos sommeliers de política fiscal’: Galípolo fala sobre pacote do governo e expõe desafios de Trabuco",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUUp3OFRmbjllblVPZl9MV1dEUDlTVUE5RVNCSUlEcmNfVkowc2gwOTVDUkpGejV0V0pxc2RPcS1LZ0VmdWU4NWgyQmc5Y0xMNWFrZDI1U2FZcU1JbktIVHVCOXNudGYxdUxMdUxsdzhITnItWjlDN0lhcDRFX3JMZ05hN2tHbmpJTW9wc2VfZnBBUkQ1RUpCMl81LTh6WUg2RHRzZjhxbkI0WHpQVTktZEtIVmFYcXlaMVcxTUs4LVAzMzVJd0IzbWZyLVA2ZXRzMEhPNDlUUXA?oc=5"
+    }
+   ],
+   "score": 35.4,
+   "video_url": "https://www.youtube.com/watch?v=7y0jbu7dqEU",
+   "video_canal": "SBT News",
+   "video_por_hora": 187,
+   "video_acima_mediana": 0.4,
+   "videos": [
+    {
+     "canal": "SBT News",
+     "titulo": "Galípolo vê direção certa de pacote fiscal, mas aponta desafios a Trabuco | #CentraldeNotícias",
+     "url": "https://www.youtube.com/watch?v=7y0jbu7dqEU",
+     "por_hora": 187
+    }
+   ]
   },
   {
    "id": "6e8cfec9f7",
@@ -2305,14 +2437,14 @@
    "score": 33.4,
    "video_url": "https://www.youtube.com/watch?v=wOlvu-ArAiY",
    "video_canal": "CNN Brasil",
-   "video_por_hora": 262,
-   "video_acima_mediana": 0.4,
+   "video_por_hora": 343,
+   "video_acima_mediana": 0.5,
    "videos": [
     {
      "canal": "CNN Brasil",
      "titulo": "Banco Central prevê desaceleração econômica e alta do IPCA; veja no Fechamento de Mercado | HORA H",
      "url": "https://www.youtube.com/watch?v=wOlvu-ArAiY",
-     "por_hora": 262
+     "por_hora": 343
     }
    ]
   },
@@ -2323,6 +2455,7 @@
    "veiculo": "Poder360",
    "publicado": "2026-12-17T21:10:43+00:00",
    "temas": [
+    "mercado",
     "politica"
    ],
    "video": true,
@@ -2337,9 +2470,9 @@
      "url": "https://www.youtube.com/watch?v=iKnA4vU1Z3M"
     },
     {
-     "veiculo": "Jovem Pan News",
-     "titulo": "Gilmar pede sessão extraordinária no STF após diplomação de Dallagnol",
-     "url": "https://www.youtube.com/watch?v=r56OJMQWu9A"
+     "veiculo": "Valor",
+     "titulo": "Após caso Dallagnol, Gilmar Mendes propõe que ministros sejam proibidos de derrubar liminares de colegas no STF",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/17/apos-caso-dallagnol-gilmar-mendes-propoe-que-ministros-sejam-proibidos-de-derrubar-liminares-de-colegas-no-stf.ghtml"
     },
     {
      "veiculo": "Plantão Brasil",
@@ -2347,87 +2480,86 @@
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbE5NWGtfYnNGVGNGaDd0ZzNvaHQza2ZkRzRPSUdsV21LZUhFNGk4S0h2UFd4X0p4enI3ZG03OExfeFZGRXBHZzc4Zl91eEFsTng1NXhDU1doZGJzZUpkVU16dnBBOHotSU1iZ18wYjNPM1dMeHJ1RTg5eGxHNnN4bXFSX2FRTk1BaGVBV00tbndOdEJZV3JRSFlxSmMxd0hhZkFOQ1ZmNXdUamYwRmFNbHR4LXZBakt5ZTFEMFNVZE5DQQ?oc=5"
     }
    ],
-   "score": 31.6,
-   "video_url": "https://www.youtube.com/watch?v=r56OJMQWu9A",
-   "video_canal": "Jovem Pan News",
-   "video_por_hora": 14500,
-   "video_acima_mediana": 41.4,
+   "score": 32.8,
+   "video_url": "https://www.youtube.com/watch?v=iKnA4vU1Z3M",
+   "video_canal": "GloboNews",
+   "video_por_hora": 10357,
+   "video_acima_mediana": 32.7,
    "videos": [
-    {
-     "canal": "Jovem Pan News",
-     "titulo": "Gilmar pede sessão extraordinária no STF após diplomação de Dallagnol",
-     "url": "https://www.youtube.com/watch?v=r56OJMQWu9A",
-     "por_hora": 14500
-    },
     {
      "canal": "GloboNews",
      "titulo": "Gilmar Mendes pede sessão no STF para discutir guerra de liminares após caso Dallagnol",
      "url": "https://www.youtube.com/watch?v=iKnA4vU1Z3M",
-     "por_hora": 10225
+     "por_hora": 10357
     },
     {
      "canal": "Poder360",
      "titulo": "Nunes Marques nega “guerra de liminares” no STF por causa de Dallagnol",
      "url": "https://www.youtube.com/watch?v=YSlkOo3icMA",
-     "por_hora": 199
+     "por_hora": 200
     }
    ]
   },
   {
-   "id": "c59a97a7bc",
-   "titulo": "PROGRAMA COMPLETO: Lula anuncia mudanças na Defesa e Segurança | JORNAL DA BAND - 17/12/2026",
-   "url": "https://www.youtube.com/watch?v=f_-TuJWJ0rA",
-   "veiculo": "Band Jornalismo",
-   "publicado": "2026-12-17T23:37:45+00:00",
+   "id": "ce7bc051ef",
+   "titulo": "Governo Lula anuncia Márcio Elias Rosa na Defesa | InfoMoney News",
+   "url": "https://www.youtube.com/watch?v=jxId-AT_QQw",
+   "veiculo": "InfoMoney",
+   "publicado": "2026-12-17T23:16:21+00:00",
    "temas": [
+    "economia",
     "politica"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=PROGRAMA+COMPLETO+Lula+anuncia+mudan%C3%A7as+Defesa+Seguran%C3%A7a+JORNAL+BAND",
-   "veiculos": 1,
+   "busca_video": "https://www.youtube.com/results?search_query=Governo+Lula+anuncia+M%C3%A1rcio+Elias+Rosa+Defesa+InfoMoney+News",
+   "veiculos": 4,
    "rotina": false,
-   "outras": [],
-   "score": 29.8,
-   "video_url": "https://www.youtube.com/watch?v=f_-TuJWJ0rA",
+   "outras": [
+    {
+     "veiculo": "Band Jornalismo",
+     "titulo": "Márcio Elias Rosa é nomeado ministro da Defesa",
+     "url": "https://www.youtube.com/watch?v=Y4-P2WHeDO4"
+    },
+    {
+     "veiculo": "Valor",
+     "titulo": "Elias Rosa participa de 1ª agenda como futuro ministro da Defesa e conversa com comandantes das Forças Armadas",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/17/elias-rosa-participa-de-1-agenda-como-futuro-ministro-da-defesa-e-conversa-com-comandantes-das-foras-armadas.ghtml"
+    },
+    {
+     "veiculo": "UOL",
+     "titulo": "Elias Rosa na Defesa mostra força política de Alckmin; Josias, Sakamoto e Marcela Mattos analisam",
+     "url": "https://www.youtube.com/watch?v=bD4k5JynqcU"
+    },
+    {
+     "veiculo": "InfoMoney",
+     "titulo": "Lula confirma Márcio Elias Rosa como novo ministro da Defesa",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT2JCdVJmT0YyMjc5ZVlyNjk3NUNsbE9VckdRamJVTzVJM3JXWnFJejdBUWVYVjljQUV3dDNsdm5MR0xXVURDZ1NIUExBWVBMYThjbkVKU3F4bnpyTEhKV1RlYTZDVFc0OXdvSWtTRnlXbkxhdllCLVhYU2w1VXEyWE1qUncxa1lsdGc2aGktU2pQZ1ozWDRENFdOQy1jd1dt0gGmAUFVX3lxTE1Nc3VGOHBSdHNabmpuaWdEbzl3T0l3V05VT2ZiR3BZNUZNR3pzY19hRUdHRUNnVWhtRXMybzg1UmtOcmpBdGhIRFZYSENUbEZNYUd0UTF4UktISzdJbjVRNUs2b2FFTGdFdGpySGU2MEJKMmM2N2lNYXZRSVRFbS14R0dYVzRRTjNjXzdYa1I5UVF2WVZZQ0RoelVOb3ZaYXVrMkpUUWc?oc=5"
+    }
+   ],
+   "score": 30.1,
+   "video_url": "https://www.youtube.com/watch?v=Y4-P2WHeDO4",
    "video_canal": "Band Jornalismo",
-   "video_por_hora": 129414,
-   "video_acima_mediana": 484.7,
+   "video_por_hora": 1480,
+   "video_acima_mediana": 5.1,
    "videos": [
     {
      "canal": "Band Jornalismo",
-     "titulo": "PROGRAMA COMPLETO: Lula anuncia mudanças na Defesa e Segurança | JORNAL DA BAND - 17/12/2026",
-     "url": "https://www.youtube.com/watch?v=f_-TuJWJ0rA",
-     "por_hora": 129414
-    }
-   ]
-  },
-  {
-   "id": "677605c29e",
-   "titulo": "DELTAN É DIPLOMADO SENADOR / MORAES INICIA REVISÃO DE PENAS | OS PINGOS NOS IS - 17/12/2026",
-   "url": "https://www.youtube.com/watch?v=WIwoYoEOuMU",
-   "veiculo": "Jovem Pan News",
-   "publicado": "2026-12-17T23:21:47+00:00",
-   "temas": [
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=DELTAN+DIPLOMADO+SENADOR+MORAES+INICIA+REVIS%C3%83O+PENAS+PINGOS+NOS",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 29.7,
-   "video_url": "https://www.youtube.com/watch?v=WIwoYoEOuMU",
-   "video_canal": "Jovem Pan News",
-   "video_por_hora": 33845,
-   "video_acima_mediana": 96.7,
-   "videos": [
+     "titulo": "Márcio Elias Rosa é nomeado ministro da Defesa",
+     "url": "https://www.youtube.com/watch?v=Y4-P2WHeDO4",
+     "por_hora": 1480
+    },
     {
-     "canal": "Jovem Pan News",
-     "titulo": "DELTAN É DIPLOMADO SENADOR / MORAES INICIA REVISÃO DE PENAS | OS PINGOS NOS IS - 17/12/2026",
-     "url": "https://www.youtube.com/watch?v=WIwoYoEOuMU",
-     "por_hora": 33845
+     "canal": "UOL",
+     "titulo": "Elias Rosa na Defesa mostra força política de Alckmin; Josias, Sakamoto e Marcela Mattos analisam",
+     "url": "https://www.youtube.com/watch?v=bD4k5JynqcU",
+     "por_hora": 1343
+    },
+    {
+     "canal": "InfoMoney",
+     "titulo": "Governo Lula anuncia Márcio Elias Rosa na Defesa | InfoMoney News",
+     "url": "https://www.youtube.com/watch?v=jxId-AT_QQw",
+     "por_hora": 629
     }
    ]
   }
@@ -2438,9 +2570,9 @@
    "url": "https://www.youtube.com/watch?v=f_-TuJWJ0rA",
    "canal": "Band Jornalismo",
    "publicado": "2026-12-17T23:37:45+00:00",
-   "views": 64707,
-   "por_hora": 129414,
-   "acima_mediana": 484.7,
+   "views": 74739,
+   "por_hora": 104336,
+   "acima_mediana": 362.7,
    "temas": [
     "politica"
    ]
@@ -2450,9 +2582,21 @@
    "url": "https://www.youtube.com/watch?v=VebmAO9nTv4",
    "canal": "CNN Brasil",
    "publicado": "2026-12-17T23:08:42+00:00",
-   "views": 55640,
-   "por_hora": 58064,
-   "acima_mediana": 97.1,
+   "views": 61298,
+   "por_hora": 51061,
+   "acima_mediana": 70.4,
+   "temas": [
+    "politica"
+   ]
+  },
+  {
+   "titulo": "TSE forma maioria e suspende diplomação de Deltan Dallagnol como senador | HORA H",
+   "url": "https://www.youtube.com/watch?v=ZPl2XrS1Rzk",
+   "canal": "CNN Brasil",
+   "publicado": "2026-12-17T22:20:43.787828+00:00",
+   "views": 60000,
+   "por_hora": 30000,
+   "acima_mediana": 41.4,
    "temas": [
     "politica"
    ]
@@ -2462,9 +2606,21 @@
    "url": "https://www.youtube.com/watch?v=WIwoYoEOuMU",
    "canal": "Jovem Pan News",
    "publicado": "2026-12-17T23:21:47+00:00",
-   "views": 25052,
-   "por_hora": 33845,
-   "acima_mediana": 96.7,
+   "views": 27483,
+   "por_hora": 27974,
+   "acima_mediana": 79.9,
+   "temas": [
+    "politica"
+   ]
+  },
+  {
+   "titulo": "Dani Lima: Gilmar Mendes rebate Fux e o acusa de desrespeitar regras do STF: 'Desvarios'; veja nota",
+   "url": "https://www.youtube.com/watch?v=Sem06oql2N8",
+   "canal": "UOL",
+   "publicado": "2026-12-17T20:20:43.787828+00:00",
+   "views": 89000,
+   "por_hora": 22250,
+   "acima_mediana": 26.4,
    "temas": [
     "politica"
    ]
@@ -2474,33 +2630,21 @@
    "url": "https://www.youtube.com/watch?v=_caUX4SVbl0",
    "canal": "SBT News",
    "publicado": "2026-12-17T23:35:28+00:00",
-   "views": 13483,
-   "por_hora": 26327,
-   "acima_mediana": 61.9,
+   "views": 14768,
+   "por_hora": 19576,
+   "acima_mediana": 44.5,
    "temas": [
     "economia"
    ]
   },
   {
-   "titulo": "Dani Lima: Gilmar Mendes rebate Fux e o acusa de desrespeitar regras do STF: 'Desvarios'; veja nota",
-   "url": "https://www.youtube.com/watch?v=Sem06oql2N8",
-   "canal": "UOL",
-   "publicado": "2026-12-17T20:06:11.697663+00:00",
-   "views": 85000,
-   "por_hora": 21250,
-   "acima_mediana": 20.2,
-   "temas": [
-    "politica"
-   ]
-  },
-  {
-   "titulo": "Ministro do TSE concede liminar e suspende diplomação de Deltan Dallagnol",
-   "url": "https://www.youtube.com/watch?v=Z4BKaFAN6PY",
-   "canal": "UOL",
-   "publicado": "2026-12-17T23:06:11.697663+00:00",
-   "views": 16000,
-   "por_hora": 16000,
-   "acima_mediana": 15.2,
+   "titulo": "Veja momento em que Dallagnol é diplomado senador em meio a impasse no TSE e STF | CNN 360°",
+   "url": "https://www.youtube.com/watch?v=DkmHB3YGw7U",
+   "canal": "CNN Brasil",
+   "publicado": "2026-12-17T19:20:43.787828+00:00",
+   "views": 95000,
+   "por_hora": 19000,
+   "acima_mediana": 26.2,
    "temas": [
     "politica"
    ]
@@ -2509,22 +2653,34 @@
    "titulo": "Gilmar pede sessão extraordinária no STF após diplomação de Dallagnol",
    "url": "https://www.youtube.com/watch?v=r56OJMQWu9A",
    "canal": "Jovem Pan News",
-   "publicado": "2026-12-17T20:06:11.697663+00:00",
-   "views": 58000,
-   "por_hora": 14500,
-   "acima_mediana": 41.4,
+   "publicado": "2026-12-17T20:20:43.787828+00:00",
+   "views": 59000,
+   "por_hora": 14750,
+   "acima_mediana": 42.1,
    "temas": [
     "politica"
    ]
   },
   {
-   "titulo": "TSE suspende diplomação de Deltan Dallagnol como senador",
-   "url": "https://www.youtube.com/watch?v=DmPGwMTwsqw",
-   "canal": "Record News",
-   "publicado": "2026-12-17T22:31:05+00:00",
-   "views": 17385,
-   "por_hora": 10967,
-   "acima_mediana": 45.1,
+   "titulo": "Ministro do TSE suspende diplomação de Deltan Dallagnol | #PoderExpresso",
+   "url": "https://www.youtube.com/watch?v=tAwTDcGBAiQ",
+   "canal": "SBT News",
+   "publicado": "2026-12-17T22:20:43.787828+00:00",
+   "views": 27000,
+   "por_hora": 13500,
+   "acima_mediana": 30.7,
+   "temas": [
+    "politica"
+   ]
+  },
+  {
+   "titulo": "Ministro do TSE concede liminar e suspende diplomação de Deltan Dallagnol",
+   "url": "https://www.youtube.com/watch?v=Z4BKaFAN6PY",
+   "canal": "UOL",
+   "publicado": "2026-12-17T22:20:43.787828+00:00",
+   "views": 23000,
+   "por_hora": 11500,
+   "acima_mediana": 13.6,
    "temas": [
     "politica"
    ]
@@ -2534,21 +2690,21 @@
    "url": "https://www.youtube.com/watch?v=iKnA4vU1Z3M",
    "canal": "GloboNews",
    "publicado": "2026-12-17T20:19:36+00:00",
-   "views": 38614,
-   "por_hora": 10225,
+   "views": 41623,
+   "por_hora": 10357,
    "acima_mediana": 32.7,
    "temas": [
     "politica"
    ]
   },
   {
-   "titulo": "Ministro do TSE suspende diplomação de Deltan Dallagnol | #PoderExpresso",
-   "url": "https://www.youtube.com/watch?v=tAwTDcGBAiQ",
-   "canal": "SBT News",
-   "publicado": "2026-12-17T21:36:05+00:00",
-   "views": 22499,
-   "por_hora": 8993,
-   "acima_mediana": 21.2,
+   "titulo": "TSE suspende diplomação de Deltan Dallagnol como senador",
+   "url": "https://www.youtube.com/watch?v=DmPGwMTwsqw",
+   "canal": "Record News",
+   "publicado": "2026-12-17T22:31:05+00:00",
+   "views": 18482,
+   "por_hora": 10114,
+   "acima_mediana": 43.2,
    "temas": [
     "politica"
    ]
@@ -2557,36 +2713,11 @@
    "titulo": "Dani Lima: Deltan está sendo instrumento útil e enviesado para disputa brutal dentro do STF",
    "url": "https://www.youtube.com/watch?v=K1uRBGt1pOs",
    "canal": "UOL",
-   "publicado": "2026-12-17T20:06:11.697663+00:00",
-   "views": 35000,
-   "por_hora": 8750,
-   "acima_mediana": 8.3,
+   "publicado": "2026-12-17T20:20:43.787828+00:00",
+   "views": 36000,
+   "por_hora": 9000,
+   "acima_mediana": 10.7,
    "temas": [
-    "politica"
-   ]
-  },
-  {
-   "titulo": "Cassação Deltan: Relator vota para cassar chapa do senador eleito no TSE; vídeo",
-   "url": "https://www.youtube.com/watch?v=ToaYIrrVmiY",
-   "canal": "UOL",
-   "publicado": "2026-12-17T17:06:11.697663+00:00",
-   "views": 60000,
-   "por_hora": 8571,
-   "acima_mediana": 8.2,
-   "temas": [
-    "politica"
-   ]
-  },
-  {
-   "titulo": "Dino determina que TRE-PR explique diplomação de Deltan Dallagnol | HORA H",
-   "url": "https://www.youtube.com/watch?v=NiVqYhea3IU",
-   "canal": "CNN Brasil",
-   "publicado": "2026-12-17T21:44:37+00:00",
-   "views": 19739,
-   "por_hora": 8365,
-   "acima_mediana": 14.0,
-   "temas": [
-    "mercado",
     "politica"
    ]
   },
@@ -2595,9 +2726,9 @@
    "url": "https://www.youtube.com/watch?v=Y6KJyILlgUo",
    "canal": "Band Jornalismo",
    "publicado": "2026-12-17T23:30:48+00:00",
-   "views": 4928,
-   "por_hora": 8354,
-   "acima_mediana": 31.3,
+   "views": 6336,
+   "por_hora": 7614,
+   "acima_mediana": 26.5,
    "temas": [
     "politica"
    ]
@@ -2607,9 +2738,9 @@
    "url": "https://www.youtube.com/watch?v=ZsoVkInsV9s",
    "canal": "Lula",
    "publicado": "2026-12-17T15:34:30+00:00",
-   "views": 59741,
-   "por_hora": 7005,
-   "acima_mediana": 8.7,
+   "views": 59978,
+   "por_hora": 6839,
+   "acima_mediana": 8.5,
    "temas": [
     "politica"
    ]
@@ -2617,13 +2748,31 @@
  ],
  "faro": [
   {
+   "tipo": "pauta",
+   "titulo": "Dallagnol se ajoelha e ora durante diplomação como senador",
+   "url": "https://www.youtube.com/watch?v=HBlq563FF5Q",
+   "veiculos": [
+    "BBC News Brasil",
+    "Instagram",
+    "Valor"
+   ],
+   "qtd_veiculos": 3,
+   "primeira_vez": "2026-12-17T18:26-03:00",
+   "temas": [
+    "mercado",
+    "politica"
+   ],
+   "forca": 62.9,
+   "porque": "só 3 veículos (BBC News Brasil, Instagram, Valor); apareceu às 18h26"
+  },
+  {
    "tipo": "video",
    "titulo": "PROGRAMA COMPLETO: Lula anuncia mudanças na Defesa e Segurança | JORNAL DA BAND - 17/12/2026",
    "url": "https://www.youtube.com/watch?v=f_-TuJWJ0rA",
    "video_url": "https://www.youtube.com/watch?v=f_-TuJWJ0rA",
    "canal": "Band Jornalismo",
-   "views_h": 129414,
-   "acima_mediana": 484.7,
+   "views_h": 104336,
+   "acima_mediana": 362.7,
    "publicado": "2026-12-17T20:37-03:00",
    "veiculos": [],
    "qtd_veiculos": 0,
@@ -2631,7 +2780,7 @@
     "politica"
    ],
    "forca": 44,
-   "porque": "vídeo do Band Jornalismo com 129.414 views/h (484.7x o normal do canal); nenhum veículo deu ainda"
+   "porque": "vídeo do Band Jornalismo com 104.336 views/h (362.7x o normal do canal); nenhum veículo deu ainda"
   },
   {
    "tipo": "video",
@@ -2639,16 +2788,16 @@
    "url": "https://www.youtube.com/watch?v=WIwoYoEOuMU",
    "video_url": "https://www.youtube.com/watch?v=WIwoYoEOuMU",
    "canal": "Jovem Pan News",
-   "views_h": 33845,
-   "acima_mediana": 96.7,
+   "views_h": 27974,
+   "acima_mediana": 79.9,
    "publicado": "2026-12-17T20:21-03:00",
    "veiculos": [],
    "qtd_veiculos": 0,
    "temas": [
     "politica"
    ],
-   "forca": 40.9,
-   "porque": "vídeo do Jovem Pan News com 33.845 views/h (96.7x o normal do canal); nenhum veículo deu ainda"
+   "forca": 38.0,
+   "porque": "vídeo do Jovem Pan News com 27.974 views/h (79.9x o normal do canal); nenhum veículo deu ainda"
   },
   {
    "tipo": "video",
@@ -2656,32 +2805,16 @@
    "url": "https://www.youtube.com/watch?v=_caUX4SVbl0",
    "video_url": "https://www.youtube.com/watch?v=_caUX4SVbl0",
    "canal": "SBT News",
-   "views_h": 26327,
-   "acima_mediana": 61.9,
+   "views_h": 19576,
+   "acima_mediana": 44.5,
    "publicado": "2026-12-17T20:35-03:00",
    "veiculos": [],
    "qtd_veiculos": 0,
    "temas": [
     "economia"
    ],
-   "forca": 37.2,
-   "porque": "vídeo do SBT News com 26.327 views/h (61.9x o normal do canal); nenhum veículo deu ainda"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "Fux derruba decisão de Floriano e mantém diploma de Deltan",
-   "url": "https://www.poder360.com.br/poder-justica/fux-derruba-decisao-de-floriano-e-mantem-diploma-de-deltan/",
-   "veiculos": [
-    "Metrópoles",
-    "Poder360"
-   ],
-   "qtd_veiculos": 2,
-   "primeira_vez": "2026-12-17T21:02-03:00",
-   "temas": [
-    "politica"
-   ],
-   "forca": 35.3,
-   "porque": "só 2 veículos (Metrópoles, Poder360); apareceu às 21h02"
+   "forca": 33.8,
+   "porque": "vídeo do SBT News com 19.576 views/h (44.5x o normal do canal); nenhum veículo deu ainda"
   },
   {
    "tipo": "video",
@@ -2689,48 +2822,39 @@
    "url": "https://www.youtube.com/watch?v=Sem06oql2N8",
    "video_url": "https://www.youtube.com/watch?v=Sem06oql2N8",
    "canal": "UOL",
-   "views_h": 21250,
-   "acima_mediana": 20.2,
-   "publicado": "2026-12-17T17:06-03:00",
+   "views_h": 22250,
+   "acima_mediana": 26.4,
+   "publicado": "2026-12-17T17:20-03:00",
    "veiculos": [
-    "CNN Brasil"
+    "CNN Brasil",
+    "Valor"
    ],
-   "qtd_veiculos": 1,
+   "qtd_veiculos": 2,
    "temas": [
     "politica"
    ],
-   "forca": 32.6,
-   "porque": "vídeo do UOL com 21.250 views/h (20.2x o normal do canal); só 1 veículo deram"
+   "forca": 31.1,
+   "porque": "vídeo do UOL com 22.250 views/h (26.4x o normal do canal); só 2 veículos deram"
   },
   {
-   "tipo": "pauta",
-   "titulo": "R$ 875 milhões na mesa: Sanepar (SAPR11) e mais 3 empresas anunciam proventos; veja como garantir sua fatia",
-   "url": "https://www.seudinheiro.com/2026/empresas/r-875-milhoes-na-mesa-sanepar-sapr11-e-mais-3-empresas-anunciam-proventos-veja-como-garantir-sua-fatia/",
+   "tipo": "video",
+   "titulo": "Veja momento em que Dallagnol é diplomado senador em meio a impasse no TSE e STF | CNN 360°",
+   "url": "https://www.youtube.com/watch?v=DkmHB3YGw7U",
+   "video_url": "https://www.youtube.com/watch?v=DkmHB3YGw7U",
+   "canal": "CNN Brasil",
+   "views_h": 19000,
+   "acima_mediana": 26.2,
+   "publicado": "2026-12-17T16:20-03:00",
    "veiculos": [
-    "Seu Dinheiro"
+    "Canal MyNews",
+    "Instagram"
    ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-17T20:19-03:00",
+   "qtd_veiculos": 2,
    "temas": [
-    "mercado"
+    "politica"
    ],
-   "forca": 29.7,
-   "porque": "só 1 veículo (Seu Dinheiro); apareceu às 20h19"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "Direcional (DIRR3) pagará R$ 259,4 milhões em dividendos; veja quem recebe",
-   "url": "https://www.moneytimes.com.br/direcional-dirr3-pagara-r-2594-milhoes-em-dividendos-veja-quem-recebe/",
-   "veiculos": [
-    "Money Times"
-   ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-17T20:06-03:00",
-   "temas": [
-    "mercado"
-   ],
-   "forca": 29.6,
-   "porque": "só 1 veículo (Money Times); apareceu às 20h06"
+   "forca": 29.5,
+   "porque": "vídeo do CNN Brasil com 19.000 views/h (26.2x o normal do canal); só 2 veículos deram"
   },
   {
    "tipo": "pauta",
@@ -2745,25 +2869,8 @@
     "comportamento",
     "mercado"
    ],
-   "forca": 28.8,
+   "forca": 28.7,
    "porque": "só 1 veículo (XP Investimentos); apareceu às 20h32"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "Pesquisa Inédita: Fundos de crédito concentram 95% do patrimônio dos premiados pelo Advisor Talks",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcEthN1VfTThrVU5qTmpweUR6a2xzdWNQdmw5aW9NOHRBOWFZY3lvV2ZBRVg0bFZqMEZvTnBjU1hRc3FvUk9aZFBjMzE4U1Z6OFNEWmVIdnlkQ1FVbUZaUW56S09BSUJ6VVlBZ0xUQ0J0cVVEZzN3WmM4WFI2NXJjZnlJcW8zaktvLWhjV3d5UXFIWVNlaWtSNzRFdjcxNzN5QnpqNUppRXZoelQ2SzZDNmdEMUREVV9YaU5Qajlpc0RVUVVGcnBfanlqM0hyUEMxRURNQk1lRU43OEtIbTFPYThBSllPV2p5WEZXOWdQR2VWdw?oc=5",
-   "veiculos": [
-    "Jornal de Brasília"
-   ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-17T20:07-03:00",
-   "temas": [
-    "economia",
-    "mercado",
-    "politica"
-   ],
-   "forca": 28.6,
-   "porque": "só 1 veículo (Jornal de Brasília); apareceu às 20h07"
   },
   {
    "tipo": "video",
@@ -2771,22 +2878,52 @@
    "url": "https://www.youtube.com/watch?v=K1uRBGt1pOs",
    "video_url": "https://www.youtube.com/watch?v=K1uRBGt1pOs",
    "canal": "UOL",
-   "views_h": 8750,
-   "acima_mediana": 8.3,
-   "publicado": "2026-12-17T17:06-03:00",
+   "views_h": 9000,
+   "acima_mediana": 10.7,
+   "publicado": "2026-12-17T17:20-03:00",
    "veiculos": [],
    "qtd_veiculos": 0,
    "temas": [
     "politica"
    ],
-   "forca": 28.4,
-   "porque": "vídeo do UOL com 8.750 views/h (8.3x o normal do canal); nenhum veículo deu ainda"
+   "forca": 28.5,
+   "porque": "vídeo do UOL com 9.000 views/h (10.7x o normal do canal); nenhum veículo deu ainda"
+  },
+  {
+   "tipo": "video",
+   "titulo": "Chuva forte provoca enchentes e prejuízos em São Paulo",
+   "url": "https://www.youtube.com/watch?v=QmGVW6Krs9I",
+   "video_url": "https://www.youtube.com/watch?v=QmGVW6Krs9I",
+   "canal": "Band Jornalismo",
+   "views_h": 5800,
+   "acima_mediana": 20.2,
+   "publicado": "2026-12-17T20:20-03:00",
+   "veiculos": [],
+   "qtd_veiculos": 0,
+   "temas": [
+    "economia"
+   ],
+   "forca": 26.9,
+   "porque": "vídeo do Band Jornalismo com 5.800 views/h (20.2x o normal do canal); nenhum veículo deu ainda"
+  },
+  {
+   "tipo": "pauta",
+   "titulo": "De olho em 2028, Erika Hilton acerta filiação com Lula no PT",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/17/de-olho-em-2028-erika-hilton-acerta-filiao-com-lula-no-pt.ghtml",
+   "veiculos": [
+    "CNN Brasil",
+    "Valor"
+   ],
+   "qtd_veiculos": 2,
+   "primeira_vez": "2026-12-17T19:29-03:00",
+   "temas": [
+    "mercado",
+    "politica"
+   ],
+   "forca": 26.6,
+   "porque": "só 2 veículos (CNN Brasil, Valor); apareceu às 19h29"
   }
  ],
- "fontes_ok": 61,
- "falhas": [
-  "Google Notícias: HTTPError",
-  "Google Notícias: HTTPError",
-  "Google Notícias: HTTPError"
- ]
+ "fontes_ok": 64,
+ "falhas": []
 }
