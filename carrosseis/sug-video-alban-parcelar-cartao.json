@@ -62,9 +62,23 @@
   ],
   "contas_nossas": "194,68% ao ano = 9,42% ao mês; R$ 1.000 em 12 parcelas iguais = R$ 142,6 por mês, total de R$ 1.711",
   "teste_reel": true,
-  "agendado_metricool": {"id": 471885569, "uuid": "3569207491872312253", "para": "2026-12-19T09:40:00-03:00", "tipo": "TRIAL_REEL"},
-  "agendado_tiktok": {"id": 471885695, "uuid": "-2560804213129721150", "para": "2026-12-18T17:00:00-03:00"},
-  "agendado_youtube": {"id": 471885803, "uuid": "-2960916300196853097", "para": "2026-12-18T17:45:00-03:00"},
+  "agendado_metricool": {
+    "id": 471885569,
+    "uuid": "3569207491872312253",
+    "para": "2026-12-19T09:40:00-03:00",
+    "tipo": "TRIAL_REEL"
+  },
+  "agendado_tiktok": {
+    "id": 471885695,
+    "uuid": "-2560804213129721150",
+    "para": "2026-12-18T17:00:00-03:00"
+  },
+  "agendado_youtube": {
+    "id": 471885803,
+    "uuid": "-2960916300196853097",
+    "para": "2026-12-18T17:45:00-03:00"
+  },
   "midia_no_metricool": true,
-  "midia_no_metricool_em": "2026-12-16T18:40:00-03:00"
+  "midia_no_metricool_em": "2026-12-16T18:40:00-03:00",
+  "postado_em": "2026-12-18T17:00-03:00"
 }

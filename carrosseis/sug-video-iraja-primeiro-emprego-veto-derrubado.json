@@ -1,7 +1,7 @@
 {
   "id": "sug-video-iraja-primeiro-emprego-veto-derrubado",
   "titulo": "Irajá sobre a Lei do Primeiro Emprego: “se ele não tem experiência, como é que vai…” (vídeo)",
-  "status": "interno",
+  "status": "publicado",
   "formato": "video",
   "formato_corte": "tweet_claro",
   "criado": "2026-12-18T14:40",
@@ -16,8 +16,16 @@
     "aspa_manchete": "se ele não tem experiência, como é que vai",
     "gancho": "Ora, se ele não tem experiência, como é que vai, evidentemente, galgar no mercado alguma oportunidade?",
     "contexto": [
-      {"desde": "uma vez derrubado o veto", "texto": "17/12: veto caiu por 49 a 17 no Senado e 317 a 145 na Câmara", "cor": "amarelo"},
-      {"desde": "contratar esse jovem", "texto": "Governo vetou em junho dizendo que o contrato tira direitos do jovem", "cor": "vermelho"}
+      {
+        "desde": "uma vez derrubado o veto",
+        "texto": "17/12: veto caiu por 49 a 17 no Senado e 317 a 145 na Câmara",
+        "cor": "amarelo"
+      },
+      {
+        "desde": "contratar esse jovem",
+        "texto": "Governo vetou em junho dizendo que o contrato tira direitos do jovem",
+        "cor": "vermelho"
+      }
     ]
   },
   "slides": [
@@ -37,8 +45,7 @@
           "ajuste": "conter",
           "x": 0,
           "w": 1080,
-          "raio": 0,
-          "credito": "TV Senado"
+          "raio": 0
         }
       ]
     }
@@ -57,5 +64,32 @@
       "titulo": "Agência Gov: governo veta PL que precariza contrato de trabalho para jovens (06/2026)",
       "url": "https://agenciagov.ebc.com.br/noticias/202606/governo-do-brasil-veta-pl-que-precariza-contrato-de-trabalho-para-jovens"
     }
-  ]
+  ],
+  "teste_reel": true,
+  "ab_legenda": "fato",
+  "midia_no_metricool": true,
+  "agendado_metricool": {
+    "id": 476474122,
+    "uuid": "5899181412556688959",
+    "para": "2026-12-20T09:00:00-03:00",
+    "tipo": "TRIAL_REEL",
+    "em": "2026-12-19T21:15:00-03:00"
+  },
+  "agendado_tiktok": {
+    "id": 476474401,
+    "uuid": "-8629819157476128472",
+    "para": "2026-12-20T09:30:00-03:00",
+    "tipo": "tiktok",
+    "em": "2026-12-19T21:15:00-03:00"
+  },
+  "agendado_youtube": {
+    "id": 476474296,
+    "uuid": "-633582967908382997",
+    "para": "2026-12-20T10:00:00-03:00",
+    "tipo": "short",
+    "duracao_s": 74,
+    "briga": "nenhuma",
+    "em": "2026-12-19T21:15:00-03:00"
+  },
+  "nota_lote": "AGENDADO no Metricool: Reel de teste 20/12 9:00, TikTok 9:30, Short 10:00. Não poste à mão."
 }
