@@ -1,0 +1,61 @@
+{
+  "id": "sug-video-iraja-primeiro-emprego-veto-derrubado",
+  "titulo": "Irajá sobre a Lei do Primeiro Emprego: “se ele não tem experiência, como é que vai…” (vídeo)",
+  "status": "interno",
+  "formato": "video",
+  "formato_corte": "tweet_claro",
+  "criado": "2026-12-18T14:40",
+  "atualizado": "2026-12-18T14:40",
+  "video_url": "https://www12.senado.leg.br/multimidia/evento/161289",
+  "trecho_txt": "Vídeo oficial da TV Senado (sessão conjunta do Congresso, 17/12/2026), baixado com crédito. Corte de “Mas o que realmente faltava” até “jovens ainda sem experiência profissional”.",
+  "trecho": {
+    "inicio": "Mas o que realmente faltava, Sr. Presidente, era justamente esse empurrão",
+    "fim": "para que possam contratar jovens ainda sem experiência profissional",
+    "texto": "Mas o que realmente faltava, Sr. Presidente, era justamente esse empurrão que nós estamos dando neste dia de hoje: esse conjunto de incentivos que essa lei contempla e que garante às empresas do Brasil, pequenas, médias e grandes empresas de todo o país, que possam contratar esse jovem ainda sem experiência. Esse, na verdade, era o grande dilema que nós estávamos enfrentando. O mercado não queria oportunizar a vaga, a primeira oportunidade de trabalho ao jovem, porque lhe faltava experiência profissional. Ora, se ele não tem experiência, como é que vai, evidentemente, galgar no mercado alguma oportunidade? Então, diante desses estímulos, desses incentivos que agora serão assegurados, uma vez derrubado o veto no dia de hoje, é que nós criaremos um ambiente de negócios, um ambiente regulado às empresas de todo o país, para o setor privado, para que possam contratar jovens ainda sem experiência profissional.",
+    "manchete": "CONGRESSO DERRUBA VETO E EMPRESA PAGA MENOS INSS NO 1º EMPREGO",
+    "aspa_manchete": "se ele não tem experiência, como é que vai",
+    "gancho": "Ora, se ele não tem experiência, como é que vai, evidentemente, galgar no mercado alguma oportunidade?",
+    "contexto": [
+      {"desde": "uma vez derrubado o veto", "texto": "17/12: veto caiu por 49 a 17 no Senado e 317 a 145 na Câmara", "cor": "amarelo"},
+      {"desde": "contratar esse jovem", "texto": "Governo vetou em junho dizendo que o contrato tira direitos do jovem", "cor": "vermelho"}
+    ]
+  },
+  "slides": [
+    {
+      "papel": "vídeo",
+      "tema": "claro",
+      "altura": 1920,
+      "elementos": [
+        {
+          "tipo": "texto",
+          "tam": 50,
+          "texto": "Congresso derruba veto e cria o contrato de ==primeiro emprego== para jovens de 18 a 29 anos"
+        },
+        {
+          "tipo": "video",
+          "h": "resto",
+          "ajuste": "conter",
+          "x": 0,
+          "w": 1080,
+          "raio": 0,
+          "credito": "TV Senado"
+        }
+      ]
+    }
+  ],
+  "legenda": "Sem experiência ninguém contrata, e sem contrato ninguém ganha experiência. O Congresso acabou de mexer nisso.\n\nNa quinta (17), deputados e senadores derrubaram o veto à Lei do Primeiro Emprego: 49 a 17 no Senado e 317 a 145 na Câmara. O texto vai à promulgação.\n\nVale para jovens de 18 a 29 anos que nunca tiveram carteira assinada. Segundo o autor, o senador Irajá (PSD-TO), a empresa que contratar paga menos INSS patronal e o FGTS sobe aos poucos. Em troca, o jovem tem de estar estudando: ensino médio, faculdade ou curso técnico.\n\nO governo vetou o projeto inteiro em junho, com o argumento de que o contrato reduz garantias de quem está começando.\n\nA dúvida que fica é simples: vai aparecer vaga nova para quem nunca trabalhou, ou a empresa vai trocar quem já está lá por um contrato mais barato? Isso a gente só vai saber olhando a carteira assinada no ano que vem.\n\nVídeo: TV Senado (17/12/2026). Fontes: Congresso Nacional (Veto nº 34/2026) e Agência Gov.\n\n#primeiroemprego #emprego #jovens #economia",
+  "fontes": [
+    {
+      "titulo": "TV Senado: 29ª Sessão Conjunta do Congresso (17/12/2026), fala do senador Irajá",
+      "url": "https://www12.senado.leg.br/multimidia/evento/161289"
+    },
+    {
+      "titulo": "Congresso Nacional: Veto nº 34/2026 (PL 5.228/2019), rejeitado em 17/12/2026",
+      "url": "https://www.congressonacional.leg.br/materias/vetos/-/veto/detalhe/18411"
+    },
+    {
+      "titulo": "Agência Gov: governo veta PL que precariza contrato de trabalho para jovens (06/2026)",
+      "url": "https://agenciagov.ebc.com.br/noticias/202606/governo-do-brasil-veta-pl-que-precariza-contrato-de-trabalho-para-jovens"
+    }
+  ]
+}
