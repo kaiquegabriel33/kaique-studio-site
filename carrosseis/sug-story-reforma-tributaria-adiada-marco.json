@@ -1,0 +1,66 @@
+{
+  "id": "sug-story-reforma-tributaria-adiada-marco",
+  "carrossel_id": "sug-story-reforma-tributaria-adiada-marco",
+  "titulo": "Story: imposto novo da reforma tributária pode ficar de 1º de janeiro para 1º de março",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "educa",
+  "forca": "alta",
+  "criado": "2026-12-21T14:10:00-03:00",
+  "fato_em": "2026-12-19T12:00:00-03:00",
+  "vence_em": "2026-12-22T23:59:00-03:00",
+  "legenda": "",
+  "comentario": "O imposto novo da reforma tributária ia começar a ser cobrado em 1º de janeiro. O governo fechou acordo com as confederações de empresas pra empurrar pra 1º de março. Falta um ministro do STF aprovar, e enquanto isso vale janeiro. O governo calcula que o adiamento custa até R$ 11,3 bilhões.",
+  "repost_url": "https://www.infomoney.com.br/politica/stf-deve-analisar-adiamento-da-reforma-tributaria-apos-acordo-com-confederacoes/",
+  "para_quem": "quem viu o story do imposto novo de 10,5% em 11/12 e ouviu hoje que a data mudou",
+  "diferenciacao": "print real do InfoMoney e continuação do story dele de 11/12 (CBS de 10,5%): quem segue já viu o número e agora recebe a data nova",
+  "opiniao_sugerida": "Nenhuma opinião nossa: o story só diz a data velha, a nova, o que falta e o custo calculado pelo governo",
+  "sugerido_por": "rotina Quente do dia 21/12 13h15 (rodou 13:40)",
+  "confira_na_previa": [
+    "Adiado de 1º/01/2027 para 1º/03/2027: a cobrança da CBS, do IBS e do Imposto Seletivo; até 28/02 seguem PIS, Cofins, IPI e IOF-Seguros (nota conjunta da Fazenda, AGU e Comitê Gestor do IBS, lida no InfoMoney em 21/12).",
+    "O acordo é com CNA, CNC, CNT e CNS, que foram ao STF alegando falta dos 90 dias entre fixar e cobrar o imposto. Só vale se o ministro Dias Toffoli homologar; até lá vale janeiro.",
+    "R$ 11,3 bilhões é o teto da conta da AGU enviada ao STF (de R$ 8,8 bi a R$ 11,3 bi, preliminar, com dados da Receita e do Tesouro).",
+    "Só li o InfoMoney (duas matérias, com Agência O Globo); Poder360 e Valor deram o mesmo nos títulos, mas não abriram para leitura."
+  ],
+  "fontes": [
+    {
+      "titulo": "InfoMoney (21/12/2026): STF deve analisar adiamento da Reforma Tributária após acordo com confederações. Cobrança de CBS, IBS e Imposto Seletivo passa de 1º/01 para 1º/03/2027; nota conjunta da Fazenda, AGU e Comitê Gestor do IBS; até nova decisão do STF vale janeiro",
+      "url": "https://www.infomoney.com.br/politica/stf-deve-analisar-adiamento-da-reforma-tributaria-apos-acordo-com-confederacoes/"
+    },
+    {
+      "titulo": "InfoMoney (21/12/2026): Adiamento da Reforma Tributária pode ter impacto fiscal de até R$ 11,3 bilhões. Conta da AGU enviada ao STF, de R$ 8,8 bi a R$ 11,3 bi; ações de CNA, CNC, CNT e CNS, relator Dias Toffoli; acordo só vale depois de homologado",
+      "url": "https://www.infomoney.com.br/politica/adiamento-da-reforma-tributaria-pode-ter-impacto-fiscal-de-ate-r-113-bilhoes/"
+    },
+    {
+      "titulo": "Foto: reprodução InfoMoney",
+      "url": "https://www.infomoney.com.br/politica/stf-deve-analisar-adiamento-da-reforma-tributaria-apos-acordo-com-confederacoes/"
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "fundo": {
+        "src": "midia/sug-story-reforma-tributaria-adiada-marco/stf-deve-analisar-adiamento-da-reforma-tributari.jpg",
+        "clarear": 0.2
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "O imposto novo da reforma tributária ia começar a ser cobrado em 1º de janeiro. O governo fechou acordo com as confederações de empresas pra empurrar pra [[vermelho:1º de março]]. Falta um ministro do STF aprovar, e enquanto isso vale janeiro. O governo calcula que o adiamento custa até [[vermelho:R$ 11,3 bilhões]]."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-reforma-tributaria-adiada-marco/print-infomoney-stf-deve-analisar-adiamento-da-r.png",
+          "h": 492,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ],
+  "versao": 1
+}
