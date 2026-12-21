@@ -27,7 +27,7 @@
       }
     ]
   },
-  "formato_corte": "tela_cheia_metropoles",
+  "formato_corte": "tela_cheia_escura",
   "slides": [
     {
       "papel": "vídeo",
@@ -60,5 +60,12 @@
       "url": "https://www.youtube.com/watch?v=XyHXa5V4XxM"
     }
   ],
-  "teste_reel": true
+  "teste_reel": true,
+  "midia_no_metricool": true,
+  "agendado_metricool": {
+    "id": 478965274,
+    "uuid": "-3888116411627975732",
+    "para": "2026-12-22T09:00:00-03:00",
+    "tipo": "TRIAL_REEL"
+  }
 }
