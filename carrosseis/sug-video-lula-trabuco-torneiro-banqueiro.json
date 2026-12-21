@@ -27,7 +27,7 @@
  "legenda": "O Lula prometeu gastar só o necessário no ano que vem. Quem vai cuidar dessa conta é um ex-presidente do Bradesco.\n\nNa live de domingo (20/12), ele defendeu a escolha do Luiz Carlos Trabuco pra Fazenda: \"Se o povo brasileiro confiou num torneiro, por que que eu não posso confiar num banqueiro?\" Parte de quem apoia o governo questionou o nome.\n\nEle disse também que o governo tem de \"gastar com o essencial, não jogar dinheiro pelo ralo\", e que quer levar o investimento do país pra algo entre 20% e 21% do PIB.\n\nSó que o Orçamento de 2027 saiu do Congresso com R$ 68,7 bilhões em emendas. Banqueiro ou torneiro, o ministro vai ser cobrado pelo mesmo número: se a conta fecha.\n\nConteúdo educativo.\n\nVídeo: UOL (20/12/2026). Fontes: Estadão Conteúdo no InfoMoney e Terra (20/12/2026).\n\n#lula #trabuco #fazenda #economia #gastopublico",
  "motivo": "Confirmar antes: a aspa exata (torneiro ou banqueiro). Quente de hoje: fala do Lula na live, clipe do UOL com 65 mil views em poucas horas, 4 veículos no radar. Não gravei: o YouTube pediu login neste PC (\"confirme que você não é um bot\") e eu não passo por cima disso. O título do UOL diz \"se o povo confiou em um torneiro\"; o Estadão escreveu \"se o povo brasileiro confia num banqueiro\". Quem gravar ouve e acerta a aspa na legenda e na manchete.",
  "nota_corte": "Gravado em 21/12 14:4x pela rotina Reels de teste (YouTube voltou). Aspa ouvida na legenda automática do vídeo: 'se o povo brasileiro confiou num torneiro, por que que eu não posso confiar num banqueiro?' (o título do UOL estava certo).",
- "nota_lote": "NÃO AGENDADO: falta gravar a tela (YouTube pediu login no PC em 20/12). Era para a 19:40 de 20/12; vai na próxima vaga depois de gravado.",
+ "nota_lote": "AGENDADO (rotina Reels de teste 21/12 15:12): Reel de teste 22/12 9:40, TikTok 10:50, Short 11:00. Não poste à mão.",
  "noticia_grande": true,
  "opiniao_sugerida": "Banqueiro ou torneiro, o ministro vai ser cobrado pelo mesmo número: se a conta fecha.",
  "politico": "Lula (presidente)",
@@ -77,5 +77,25 @@
     }
    ]
   }
- ]
+ ],
+ "agendado_metricool": {
+  "id": 479044999,
+  "uuid": "-3781866387599899306",
+  "para": "2026-12-22T09:40:00-03:00",
+  "tipo": "TRIAL_REEL"
+ },
+ "agendado_tiktok": {
+  "id": 479045276,
+  "uuid": "7359310915787116304",
+  "para": "2026-12-22T10:50:00-03:00"
+ },
+ "agendado_youtube": {
+  "id": 479045343,
+  "uuid": "4034569063618200986",
+  "para": "2026-12-22T11:00:00-03:00",
+  "tipo": "short",
+  "duracao_s": 63,
+  "briga": false
+ },
+ "midia_no_metricool": true
 }

@@ -6,25 +6,9 @@
   "midia_no_metricool": true,
   "midia_no_metricool_em": "2026-12-09T13:57:00-03:00",
   "nota_lote": "AGENDADO no Metricool pela rotina Quente do dia de 09/12: TikTok 09/12 16:10, IG Reel de teste 10/12 9:40 e Short 10/12 12:00; horários e ids no documento da Central; não poste à mão.",
-  "agendado_metricool": {
-    "id": 461157743,
-    "uuid": "3663446249085026312",
-    "para": "2026-12-10T09:40:00-03:00",
-    "tipo": "TRIAL_REEL"
-  },
-  "agendado_tiktok": {
-    "id": 461158127,
-    "uuid": "2379970623693473076",
-    "para": "2026-12-09T16:10:00-03:00"
-  },
-  "agendado_youtube": {
-    "id": 461158287,
-    "uuid": "-8986513128482386867",
-    "para": "2026-12-10T12:00:00-03:00",
-    "duracao_s": 25,
-    "tipo": "corte",
-    "briga": "sem adversário"
-  },
+  "agendado_metricool": {"id": 461157743, "uuid": "3663446249085026312", "para": "2026-12-10T09:40:00-03:00", "tipo": "TRIAL_REEL"},
+  "agendado_tiktok": {"id": 461158127, "uuid": "2379970623693473076", "para": "2026-12-09T16:10:00-03:00"},
+  "agendado_youtube": {"id": 461158287, "uuid": "-8986513128482386867", "para": "2026-12-10T12:00:00-03:00", "duracao_s": 25, "tipo": "corte", "briga": "sem adversário"},
   "formato_corte": "tela_cheia_branca",
   "ab_visual": "topo-escura-x-branca",
   "ab_formato": "puro-x-comentario",
@@ -48,10 +32,7 @@
   "status": "pronto",
   "postado_em": "2026-12-09T16:10:00-03:00",
   "publicado_em": "2026-12-09T13:47:00-03:00",
-  "teste_cta": {
-    "braco": "atual",
-    "texto": "Segue pra ver o próximo corte."
-  },
+  "teste_cta": {"braco": "atual", "texto": "Segue pra ver o próximo corte."},
   "sugerido_por": "rotina Quente do dia 09/12 (13h15)",
   "sem_ok_dele": "Reel de teste, corte puro: montado sem aprovação pela regra de 05/11",
   "filtro_6_fortes": "1) ministro do Lula, com a própria voz; 2) bolso: diz que o ajuste não mexe no reajuste do salário mínimo nem na aposentadoria e no BPC atrelados a ele; 3) manda no grupo quem acha que o mercado exagera e quem acha deboche de ministro com o dólar subindo",
@@ -65,16 +46,8 @@
     "fim": "não vai mexer nas políticas sociais.",
     "gancho": "Acho que esse mercado tá precisando tomar um Rivotril",
     "aspa_manchete": "esse mercado tá precisando tomar um Rivotril",
-    "janela": [
-      2,
-      36
-    ],
-    "crop": [
-      1422,
-      800,
-      230,
-      0
-    ],
+    "janela": [2, 36],
+    "crop": [1422, 800, 230, 0],
     "enquadrar": false,
     "contexto": [
       {
@@ -130,6 +103,5 @@
         }
       ]
     }
-  ],
-  "duracao_s": 24.7
+  ]
 }
