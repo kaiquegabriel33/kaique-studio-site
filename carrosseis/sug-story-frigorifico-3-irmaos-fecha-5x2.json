@@ -1,0 +1,66 @@
+{
+  "id": "sug-story-frigorifico-3-irmaos-fecha-5x2",
+  "carrossel_id": "sug-story-frigorifico-3-irmaos-fecha-5x2",
+  "titulo": "Story: frigorífico de SC fechou citando a 5x2, que tinha 2 dias; produtores falam em R$ 35 milhões de dívida",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "educa",
+  "forca": "alta",
+  "criado": "2026-12-22T12:50:00-03:00",
+  "fato_em": "2026-12-18T12:00:00-03:00",
+  "vence_em": "2026-12-23T23:59:00-03:00",
+  "legenda": "",
+  "comentario": "Esse frigorífico de Santa Catarina fechou e citou a escala 5x2 na nota. A 5x2 começou em 16 de dezembro, e a nota saiu no dia 18. Produtores ouvidos pelo AgFeed falam em pelo menos R$ 35 milhões de dívida.",
+  "repost_url": "https://www.gazetadopovo.com.br/economia/frigorifico-sc-fecha-apos-quase-30-anos-escala-5x2-reforma-tributaria/",
+  "para_quem": "quem recebeu no grupo que 'a 5x2 já fechou um frigorífico' e quer saber se foi isso mesmo",
+  "diferenciacao": "print real da manchete que circulou e, por cima, as duas datas e a dívida que a manchete não traz (lidas no AgFeed): o story põe os fatos lado a lado e a pessoa tira a conclusão",
+  "opiniao_sugerida": "Nenhuma opinião nossa escrita: o story só põe as datas (5x2 em 16/12, nota em 18/12) ao lado da dívida relatada. A leitura 'não foi a 5x2' fica com quem vê",
+  "sugerido_por": "rotina Quente do dia 22/12 13h15 (rodou 12:17, fez também a das 9h15)",
+  "confira_na_previa": [
+    "Nota do Frigorífico 3 Irmãos (Braço do Norte, SC, fundado em 1997) cita 'a implementação da Reforma Tributária, as mudanças relacionadas à redução da jornada de trabalho e à adoção da escala 5×2' como 'obstáculos adicionais à recuperação da empresa', depois de dificuldades financeiras dos últimos anos (Gazeta do Povo, 21/12, e AgFeed, 21/12).",
+    "A 5x2 começou a ser implementada em 16/12/2026, com a jornada de 44 para 42 horas (Gazeta do Povo). A nota saiu na sexta, 18/12 (AgFeed: 'no fim da semana passada'; DeFato Online: 'sexta-feira (18)', só o resumo da busca).",
+    "R$ 35 milhões NÃO é número oficial: o AgFeed diz 'na região, fala-se que o frigorífico teria deixado pelo menos R$ 35 milhões em dívidas' e que cheques dados a fornecedores foram devolvidos na semana passada. Por isso o story diz 'produtores ouvidos pelo AgFeed falam em'.",
+    "O presidente da regional Sul da ACCS, Adir Engel, disse ao AgFeed que os problemas seriam da empresa. O frigorífico não respondeu ao AgFeed. Outras matérias falam em cerca de 100 empregos (Tribuna PR, Linha Verdade); a Gazeta diz que a empresa não informou o número, então ficou de fora."
+  ],
+  "fontes": [
+    {
+      "titulo": "Gazeta do Povo (21/12/2026): Frigorífico de SC fecha após quase 30 anos por escala 5×2 e reforma tributária. Trecho da nota da empresa; 5x2 em vigor desde 16/12/2026, jornada de 44 para 42 horas",
+      "url": "https://www.gazetadopovo.com.br/economia/frigorifico-sc-fecha-apos-quase-30-anos-escala-5x2-reforma-tributaria/"
+    },
+    {
+      "titulo": "AgFeed (21/12/2026): Com dívida milionária e cheques voadores, Frigorífico 3 Irmãos fecha e deixa produtores sem respostas. Dívida estimada em pelo menos R$ 35 milhões segundo relatos; cheques devolvidos; Adir Engel (ACCS) diz que os problemas são da empresa",
+      "url": "https://agfeed.com.br/negocios/com-divida-milionaria-e-cheques-voadores-frigorifico-3-irmaos-fecha-e-deixa-produtores-sem-respostas/"
+    },
+    {
+      "titulo": "Foto: divulgação/Frigorífico 3 Irmãos, reprodução Gazeta do Povo",
+      "url": "https://www.gazetadopovo.com.br/economia/frigorifico-sc-fecha-apos-quase-30-anos-escala-5x2-reforma-tributaria/"
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "fundo": {
+        "src": "midia/sug-story-frigorifico-3-irmaos-fecha-5x2/frigorifico-de-sc-fecha-apos-quase-30-anos-por-e.jpg",
+        "clarear": 0.2
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "Esse frigorífico de Santa Catarina fechou e citou a escala 5x2 na nota. A 5x2 começou em [[vermelho:16 de dezembro]], e a nota saiu no dia 18. Produtores ouvidos pelo AgFeed falam em pelo menos [[vermelho:R$ 35 milhões]] de dívida."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-frigorifico-3-irmaos-fecha-5x2/print-gazeta-do-povo-fico-sc-fecha-apos-quase-30-anos.png",
+          "h": 615,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ],
+  "versao": 1
+}

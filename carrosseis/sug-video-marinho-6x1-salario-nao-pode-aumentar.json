@@ -41,10 +41,18 @@
     "fim": "no final do mês a mesma remuneração.",
     "gancho": "Se você ganha R$ 3.000, por exemplo, você tem que manter, não pode reduzir, mas não pode aumentar também",
     "aspa_manchete": "não pode reduzir, mas não pode aumentar também",
-    "crop": [1200, 570, 585, 140],
+    "crop": [
+      1200,
+      570,
+      585,
+      140
+    ],
     "legenda_y": 1330,
     "placa_y": 720,
-    "janela": [2, 46],
+    "janela": [
+      2,
+      46
+    ],
     "contexto": [
       {
         "cor": "amarelo",
@@ -95,5 +103,6 @@
         }
       ]
     }
-  ]
+  ],
+  "duracao_s": 40.8
 }
