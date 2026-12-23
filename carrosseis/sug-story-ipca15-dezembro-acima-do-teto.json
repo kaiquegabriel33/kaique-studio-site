@@ -1,0 +1,67 @@
+{
+  "id": "sug-story-ipca15-dezembro-acima-do-teto",
+  "carrossel_id": "sug-story-ipca15-dezembro-acima-do-teto",
+  "titulo": "Story: prévia da inflação fecha 2026 em 5,08%, acima do teto; a comida subiu 8,13%",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "conteudo_do_dia",
+  "forca": "alta",
+  "criado": "2026-12-23T14:05:00-03:00",
+  "fato_em": "2026-12-23T09:00:00-03:00",
+  "vence_em": "2026-12-23T23:59:00-03:00",
+  "legenda": "",
+  "comentario": "A prévia da inflação fechou 2026 em 5,08%. O teto da meta é 4,5%. E a comida subiu bem mais que isso: 8,13% no ano. Só em dezembro, o tomate subiu 16,52% e a passagem aérea, 12,47%.",
+  "repost_url": "https://exame.com/brasil/ipca-15-previa-da-inflacao-acelera-para-067-em-dezembro/",
+  "para_quem": "quem fez a compra de Natal e achou tudo mais caro do que a inflação que sai no jornal",
+  "diferenciacao": "print real da manchete do dia (que só traz o 0,67% do mês) e, por cima, o número que ela não traz: a comida subiu 8,13% no ano, lido na Agência Brasil/IBGE, com o tomate e a passagem aérea de exemplo",
+  "opiniao_sugerida": "Nenhuma opinião nossa escrita: o story põe o índice do ano ao lado do teto da meta e da alta da comida",
+  "sugerido_por": "rotina Quente do dia 23/12 13h15 (rodou 13:55, fez também a das 9h15)",
+  "motivo": "Quente do dia: o IPCA-15 de dezembro saiu hoje e é o assunto de economia do dia (57 veículos no radar). Fechou 2026 em 5,08%, acima do teto de 4,5%. Não virou corte porque nenhum ministro nem o BC falou do dado em vídeo. A manchete traz o 0,67% do mês; o story põe por cima a comida, que subiu 8,13% no ano. Sai sem passar por Aprovar (story sai sem o ok desde 17/11).",
+  "confira_na_previa": [
+    "IPCA-15 de dezembro: 0,67% no mês e 5,08% no ano (Agência Brasil, 23/12, dados do IBGE). É a prévia: o IPCA cheio de 2026 sai em 12/01.",
+    "Teto de 4,5%: meta de 3% com 1,5 ponto de tolerância (Agência Brasil). A meta só é dada como descumprida com seis meses seguidos fora da faixa; o story diz só que ficou acima do teto.",
+    "Comida 8,13% no ano = grupo alimentação e bebidas no acumulado de 2026 do IPCA-15 (Agência Brasil).",
+    "Tomate 16,52% e passagem aérea 12,47% são altas de dezembro (Agência Brasil)."
+  ],
+  "fontes": [
+    {
+      "titulo": "Agência Brasil (23/12/2026, dados do IBGE): IPCA-15 de dezembro 0,67%; 5,08% no ano, acima do teto de 4,5%; alimentação e bebidas 1,34% no mês e 8,13% no ano; tomate 16,52%, passagem aérea 12,47%",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro"
+    },
+    {
+      "titulo": "Exame (23/12/2026): IPCA-15: prévia da inflação acelera para 0,67% em dezembro",
+      "url": "https://exame.com/brasil/ipca-15-previa-da-inflacao-acelera-para-067-em-dezembro/"
+    },
+    {
+      "titulo": "Foto: reprodução InfoMoney",
+      "url": "https://www.infomoney.com.br/economia/ipca-15-previa-inflacao-ibge-dezembro-ano-2026/"
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "fundo": {
+        "src": "midia/sug-story-ipca15-dezembro-acima-do-teto/ipca-15-previa-da-inflacao-sobe-0-67-em-dezembro.jpg",
+        "clarear": 0.2
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "A prévia da inflação fechou 2026 em 5,08%. O teto da meta é 4,5%. E a comida subiu bem mais que isso: [[vermelho:8,13%]] no ano. Só em dezembro, o tomate subiu 16,52% e a passagem aérea, 12,47%."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-ipca15-dezembro-acima-do-teto/print-exame-ipca-15-previa-da-inflacao-acele.png",
+          "h": 602,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ],
+  "versao": 1
+}
