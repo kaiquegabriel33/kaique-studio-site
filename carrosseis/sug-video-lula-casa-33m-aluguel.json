@@ -58,5 +58,30 @@
   ],
   "teste_reel": true,
   "forca": "media",
-  "fato_em": "2026-12-19"
+  "fato_em": "2026-12-19",
+  "agendado_metricool": {
+    "id": 482867549,
+    "uuid": "-7907680132097815012",
+    "para": "2026-12-24T09:00:00-03:00",
+    "tipo": "TRIAL_REEL",
+    "em": "2026-12-23T14:55:00-03:00"
+  },
+  "agendado_tiktok": {
+    "id": 482868116,
+    "uuid": "7605906183450086587",
+    "para": "2026-12-24T09:30:00-03:00",
+    "tipo": "tiktok",
+    "em": "2026-12-23T14:56:00-03:00"
+  },
+  "agendado_youtube": {
+    "id": 482867850,
+    "uuid": "-839279079724068916",
+    "para": "2026-12-24T10:00:00-03:00",
+    "tipo": "short",
+    "duracao_s": 71,
+    "briga": false,
+    "em": "2026-12-23T14:55:00-03:00"
+  },
+  "midia_no_metricool": true,
+  "midia_no_metricool_em": "2026-12-23T14:57:00-03:00"
 }
