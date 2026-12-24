@@ -1,0 +1,52 @@
+{
+ "id": "atomo-fatura-dezembro-rotativo",
+ "titulo": "Átomo fatura-dezembro-rotativo",
+ "status": "pronto",
+ "formato": "video",
+ "criado": "2026-12-24T12:29:29",
+ "atualizado": "2026-12-24T12:29:29",
+ "slides": [
+  {
+   "papel": "vídeo",
+   "tema": "escuro",
+   "altura": 1920,
+   "elementos": [
+    {
+     "tipo": "texto",
+     "tam": 52,
+     "texto": "Deixou R$ 1.000 da fatura no rotativo? Um mês depois a dívida passa de R$ 1.150. Parcelar a fatura cobrava 9,4% ao mês."
+    }
+   ]
+  }
+ ],
+ "legenda": "Deixou R$ 1.000 da fatura no rotativo? Um mês depois a dívida passa de R$ 1.150. Parcelar a fatura cobrava 9,4% ao mês.\n\nOs números são do Banco Central, de outubro: o rotativo do cartão cobrou em média 15,19% ao mês (446% ao ano), o juro mais alto entre as linhas do cartão. O parcelamento da fatura ficou em 9,42% ao mês. A conta dos R$ 1.000 é nossa e ainda não tem o IOF.\n\nO saldo só pode ficar no rotativo até o vencimento da fatura seguinte. Quem não vai conseguir pagar tudo de uma vez sai mais barato pedindo o parcelamento antes disso.\n\nE a partir de julho de 2027, quem deixar de pagar a fatura inteira em 3 meses de 6 vai ter o limite reduzido aos poucos, regra nova do Banco Central.\n\nConteúdo educativo.\n\nVídeo: Jornal da Record (26/11/2026).\nFontes: Banco Central (juros do rotativo e do parcelado do cartão, pessoa física, outubro de 2026); SBT News (27/11/2026); Agência Brasil (29/11/2026).\n\n#cartaodecredito #rotativo #juros #fatura #dinheiro",
+ "fontes": [
+  {
+   "titulo": "Banco Central, SGS 25477 (rotativo do cartão, PF) e 25478 (parcelado), outubro de 2026",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.25477/dados/ultimos/1?formato=json"
+  },
+  {
+   "titulo": "SBT News (27/11/2026): Rotativo do cartão tem juros de 446% e inadimplência de 66%",
+   "url": "https://sbtnews.sbt.com.br/noticia/economia/rotativo-do-cartao-tem-juros-de-446-e-inadimplencia-de-66"
+  },
+  {
+   "titulo": "Agência Brasil (29/11/2026): Entenda as mudanças no rotativo do cartão de crédito",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/entenda-mudancas-no-rotativo-do-cartao-de-credito"
+  },
+  {
+   "titulo": "Jornal da Record (26/11/2026): JR Dinheiro, BC aprova regras para rotativo do cartão de crédito",
+   "url": "https://www.youtube.com/watch?v=OnhJJS-gqE8"
+  }
+ ],
+ "teste_reel": true,
+ "atomo": true,
+ "voz_clonada": true,
+ "duracao_s": 28.8,
+ "forca": "media",
+ "fato_em": "2026-11-27",
+ "ab_legenda": "fato",
+ "fim_de_ano": "FIM DE ANO item (2): explicador das contas de janeiro, tema fatura de dezembro (rotina Reels de teste 11h20 de 24/12)",
+ "diferenciacao": "a conta de R$ 1.000 deixados no rotativo por um mês (vira R$ 1.152) contra o parcelamento da fatura, com o trecho real do Jornal da Record, os prints do SBT News e da Agência Brasil e a voz dele",
+ "opiniao_sugerida": "Nenhuma opinião atribuída a ele: a peça é a conta rotativo × parcelamento e termina na ação (pedir o parcelamento antes da próxima fatura fechar)",
+ "contas_nossas": "1.000 × 1,1519 = 1.151,90 (taxa de 15,19% ao mês de outubro, SGS 25477), fora o IOF; 15,19% ao mês = 445,7% ao ano (o SBT News arredonda para 446%)"
+}
