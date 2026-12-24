@@ -48,5 +48,29 @@
  "fim_de_ano": "FIM DE ANO item (2): explicador das contas de janeiro, tema fatura de dezembro (rotina Reels de teste 11h20 de 24/12)",
  "diferenciacao": "a conta de R$ 1.000 deixados no rotativo por um mês (vira R$ 1.152) contra o parcelamento da fatura, com o trecho real do Jornal da Record, os prints do SBT News e da Agência Brasil e a voz dele",
  "opiniao_sugerida": "Nenhuma opinião atribuída a ele: a peça é a conta rotativo × parcelamento e termina na ação (pedir o parcelamento antes da próxima fatura fechar)",
- "contas_nossas": "1.000 × 1,1519 = 1.151,90 (taxa de 15,19% ao mês de outubro, SGS 25477), fora o IOF; 15,19% ao mês = 445,7% ao ano (o SBT News arredonda para 446%)"
+ "contas_nossas": "1.000 × 1,1519 = 1.151,90 (taxa de 15,19% ao mês de outubro, SGS 25477), fora o IOF; 15,19% ao mês = 445,7% ao ano (o SBT News arredonda para 446%)",
+ "status_agenda": "agendado",
+ "agendado_instagram": {
+  "id": 484375372,
+  "uuid": "-4626117766743830943",
+  "quando": "2026-12-25T09:00",
+  "tipo": "TRIAL_REEL",
+  "isAiGenerated": true
+ },
+ "agendado_tiktok": {
+  "id": 484375571,
+  "uuid": "899194899500387880",
+  "quando": "2026-12-25T09:30",
+  "isAigc": true
+ },
+ "agendado_youtube": {
+  "id": 484375623,
+  "uuid": "-4825520709176439393",
+  "quando": "2026-12-25T10:00",
+  "tipo": "short",
+  "isAiGeneratedContent": true,
+  "duracao_s": 28.8
+ },
+ "nota_lote": "AGENDADO pelo Metricool: Reel de teste 25/12 9:00, TikTok 9:30, Short 10:00. Não poste à mão. auditar_cortes sem resumo.json (explicador, não corte puro).",
+ "midia_no_metricool": "https://static.metricool.com/planner/202612/7314013-file-9751659893441840914.mp4"
 }
