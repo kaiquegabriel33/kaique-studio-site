@@ -69,5 +69,30 @@
   ],
   "teste_reel": true,
   "forca": "alta",
-  "fato_em": "2026-12-24"
+  "fato_em": "2026-12-24",
+  "agendado_metricool": {
+    "id": 484362738,
+    "uuid": "7282245648405053773",
+    "para": "2026-12-24T13:00:00-03:00",
+    "tipo": "TRIAL_REEL",
+    "em": "2026-12-24T12:22:00-03:00"
+  },
+  "agendado_tiktok": {
+    "id": 484362964,
+    "uuid": "2139019984904540133",
+    "para": "2026-12-24T13:30:00-03:00",
+    "tipo": "tiktok",
+    "em": "2026-12-24T12:22:00-03:00"
+  },
+  "agendado_youtube": {
+    "id": 484363062,
+    "uuid": "-592183019087117419",
+    "para": "2026-12-24T14:00:00-03:00",
+    "tipo": "corte",
+    "duracao_s": 49,
+    "briga": "sem adversário",
+    "em": "2026-12-24T12:22:00-03:00"
+  },
+  "midia_no_metricool": true,
+  "midia_no_metricool_em": "2026-12-24T12:24:00-03:00"
 }
