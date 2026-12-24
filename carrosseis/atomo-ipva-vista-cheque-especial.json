@@ -37,5 +37,31 @@
  "teste_reel": true,
  "atomo": true,
  "voz_clonada": true,
- "duracao_s": 29.3
+ "duracao_s": 29.3,
+ "status_agenda": "agendado",
+ "formato_corte": "corte_comentario_ricco",
+ "fim_de_ano": "FIM DE ANO item (2): explicador das contas de janeiro, tema IPVA (23/12, pedido da conversa principal)",
+ "ab_legenda": "fato",
+ "diferenciacao": "a conta nossa do desconto de 3% do IPVA (R$ 60 num carro de R$ 50 mil) contra um mês de cheque especial a 8% (R$ 160), com a fala real da economista da Jovem Pan e a voz dele",
+ "opiniao_sugerida": "Nenhuma opinião atribuída a ele: a peça é a conta (desconto × juro) e termina na ação",
+ "conferir_video": "23/12 17:20: loudness integrado -16,2 LUFS (meta -15 a -13); FALANTE e FAIXA nas cenas de fundo preto, esperado no formato; folha de quadros olhada",
+ "agendado_instagram": {
+  "id": 483106684,
+  "quando": "2026-12-24T09:40",
+  "tipo": "TRIAL_REEL",
+  "isAiGenerated": true
+ },
+ "agendado_tiktok": {
+  "id": 483106907,
+  "quando": "2026-12-24T10:50",
+  "isAigc": true
+ },
+ "agendado_youtube": {
+  "id": 483310494,
+  "uuid": "-1432531381764602483",
+  "quando": "2026-12-24T11:00",
+  "tipo": "short",
+  "isAiGeneratedContent": true,
+  "nota_lote": "Short movido de 24/12 10:40 para 11:00 pela Agenda flexível (23/12 19:45): o Short do Lula está às 10:00 e a regra pede 1 h entre Shorts."
+ }
 }
