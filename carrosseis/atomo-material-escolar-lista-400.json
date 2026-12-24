@@ -43,5 +43,30 @@
  "teste_reel": true,
  "atomo": true,
  "voz_clonada": true,
- "duracao_s": 33.9
+ "duracao_s": 33.9,
+ "status_agenda": "agendado",
+ "formato_corte": "corte_comentario_ricco",
+ "fim_de_ano": "FIM DE ANO item (2): explicador das contas de janeiro, tema material escolar (23/12, pedido da conversa principal às 21:35)",
+ "diferenciacao": "a mesma lista de 23 itens em duas lojas (R$ 247 × R$ 631) do Procon-RJ, com o trecho real do SBT MS, os prints da matéria e a voz dele",
+ "opiniao_sugerida": "Nenhuma opinião atribuída a ele: a peça é a comparação da lista e termina na ação (dividir a compra, frete na conta)",
+ "contas_nossas": "631,25 / 247,32 = 2,55 ('duas vezes e meia'); 631,25 - 247,32 = 383,93 (o Procon-RJ dá a mesma diferença); 383,93 / 247,32 = 1,55 ('mais uma lista e meia')",
+ "midia_no_metricool": "https://static.metricool.com/planner/202612/7314013-file-17422702833434986233.mp4",
+ "agendado_instagram": {
+  "id": 483460588,
+  "quando": "2026-12-24T10:40",
+  "tipo": "TRIAL_REEL",
+  "isAiGenerated": true
+ },
+ "agendado_youtube": {
+  "id": 483460776,
+  "uuid": "3940687055471201483",
+  "quando": "2026-12-24T12:00",
+  "tipo": "short",
+  "isAiGeneratedContent": true
+ },
+ "agendado_tiktok": {
+  "id": 483460826,
+  "quando": "2026-12-24T12:10",
+  "isAigc": true
+ }
 }
