@@ -1,0 +1,73 @@
+{
+  "id": "sug-video-ghani-inflacao-27-cinco-anos",
+  "titulo": "Alan Ghani soma a inflação de cinco anos: 27,40%. ==“Será que a sua renda subiu praticamente um terço?”==",
+  "status": "pronto",
+  "formato": "video",
+  "criado": "2026-12-24T12:20:00-03:00",
+  "atualizado": "2026-12-24T12:19",
+  "video_url": "https://www.youtube.com/watch?v=V8PTWFco_BQ&t=71s",
+  "trecho_txt": "Jovem Pan News (YouTube, \"Prévia da inflação tem maior alta desde 2022; Alan Ghani analisa\", 24/12/2026), fala de 1:11 a 1:58.",
+  "trecho": {
+    "inicio": "E aí muita gente pode pensar",
+    "fim": "subiu praticamente um terço",
+    "manchete": "INFLAÇÃO DE 27,4% EM 5 ANOS: A SUA RENDA SUBIU ISSO?",
+    "aspa_manchete": "subiu praticamente um terço",
+    "gancho": "será que a sua renda nesses últimos cinco anos subiu praticamente um terço",
+    "texto": "E aí muita gente pode pensar, ah, 4,70, 5% de inflação não é muita coisa. Cuidado, porque quando a gente fala em inflação, é aumento sobre aumento. Então, se esse ano foi 5,08%, foi um aumento já em cima de um outro aumento do ano passado de 4,41%. Você tem um efeito exponencial, bola de neve, composto. Eu fiz uma conta rápida aqui, eu acumulei essa inflação nos cinco anos. Ela deu 27,40% acumulado. E aí eu pergunto para a audiência, será que a sua renda nesses últimos cinco anos subiu praticamente um terço? 27,40%.",
+    "contexto": [
+      {
+        "desde": "Eu fiz uma conta rápida",
+        "texto": "IPCA-15 de 2022 a 2026: 5,90%, 4,72%, 4,71%, 4,41% e 5,08% (IBGE)",
+        "cor": "amarelo"
+      }
+    ]
+  },
+  "formato_corte": "tela_cheia_branca",
+  "ab_visual": "topo-escura-x-branca",
+  "ab_formato": "puro-x-comentario",
+  "noticia_grande": true,
+  "slides": [
+    {
+      "papel": "vídeo",
+      "tema": "escuro",
+      "altura": 1920,
+      "elementos": [
+        {
+          "tipo": "texto",
+          "tam": 50,
+          "corMarca": "#FFD700",
+          "corTextoMarca": "#111111",
+          "texto": "Inflação de 27,4% em 5 anos: ==a sua renda subiu isso?=="
+        },
+        {
+          "tipo": "video",
+          "h": "resto",
+          "ajuste": "conter",
+          "x": 0,
+          "w": 1080,
+          "raio": 0
+        }
+      ]
+    }
+  ],
+  "legenda": "Inflação de 5% no ano parece pouco. Só que ela cai em cima da do ano anterior.\n\nO economista Alan Ghani somou a prévia da inflação (IPCA-15) dos últimos cinco anos: 5,90% em 2022, 4,72% em 2023, 4,71% em 2024, 4,41% em 2025 e 5,08% agora. Acumulado: 27,40%.\n\nNo bolso: o que custava R$ 100 lá atrás custa R$ 127,40 hoje. Quem ganhava R$ 3.000 precisa ganhar R$ 3.822 só pra empatar.\n\nE isso é média. Quem gasta mais com comida e aluguel pode ter sentido mais que isso.\n\nO seu salário subiu 27% nesses cinco anos?\n\nVídeo: Jovem Pan News (24/12/2026).\nNúmeros: IBGE, IPCA-15 acumulado no ano, de 2022 a 2026. Conta nossa: R$ 3.000 × 1,274 = R$ 3.822.\n\n#inflacao #ipca #salario #custodevida #dinheiro",
+  "hashtags": "#inflacao #ipca #salario #custodevida #dinheiro",
+  "ab_legenda": "fato",
+  "fontes": [
+    {
+      "titulo": "Jovem Pan News: Prévia da inflação tem maior alta desde 2022; Alan Ghani analisa (24/12/2026)",
+      "url": "https://www.youtube.com/watch?v=V8PTWFco_BQ"
+    },
+    {
+      "titulo": "Agência Brasil (IBGE): Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro"
+    },
+    {
+      "titulo": "Conta nossa: 1,0590 × 1,0472 × 1,0471 × 1,0441 × 1,0508 = 1,2740 (27,40%, igual à do economista); R$ 3.000 × 1,274 = R$ 3.822",
+      "url": ""
+    }
+  ],
+  "teste_reel": true,
+  "forca": "alta",
+  "fato_em": "2026-12-24"
+}
