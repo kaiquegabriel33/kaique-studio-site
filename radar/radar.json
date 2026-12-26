@@ -1,34 +1,168 @@
 {
- "atualizado": "2026-12-25T19:06-03:00",
+ "atualizado": "2026-12-25T23:13-03:00",
  "em_alta": [
   {
-   "termo": "mcdonald's",
-   "trafego": "500+",
+   "termo": "portal agora laguna",
+   "trafego": "200+",
    "temas": [
-    "economia"
+    "mercado"
    ],
-   "video": false,
+   "video": true,
    "noticias": [
     {
-     "titulo": "TST condena McDonald’s a indenizar gestante mesmo sem certidão de nascimento da criança",
-     "url": "https://www.migalhas.com.br/quentes/470443/tst-condena-mcdonald-s-a-indenizar-gestante-sem-certidao-da-crianca",
-     "veiculo": "Migalhas"
+     "titulo": "Homem escorrega em pedra e precisa de atendimento na Praia do Cavalinho, em Laguna",
+     "url": "https://hcnoticias.com.br/seguranca/homem-escorrega-em-pedra-e-precisa-de-atendimento-na-praia-do-cavalinho-em-laguna-201994",
+     "veiculo": "HC Notícias"
     },
     {
-     "titulo": "McDonald’s é condenado a indenizar funcionária que pediu demissão grávida sem saber",
-     "url": "https://agenciagbc.com/2026/12/25/mcdonalds-e-condenado-a-indenizar-funcionaria-que-pediu-demissao-gravida-sem-saber/",
-     "veiculo": "Agência GBC"
+     "titulo": "Homem sofre queda em costão na região do Canto do Gi",
+     "url": "https://agoralaguna.com.br/2026/12/homem-sofre-queda-em-costao-na-regiao-do-canto-do-gi/",
+     "veiculo": "Agora Laguna"
     },
     {
-     "titulo": "Litoral do Paraná ganha supermercado com espaço kids e sobremesas famosas",
-     "url": "https://www.tribunapr.com.br/noticias/parana/litoral-do-parana-ganha-supermercado-com-espaco-kids-e-sobremesas-famosas/",
-     "veiculo": "Tribuna do Paraná"
+     "titulo": "Tsunami meteorológico atinge Litoral Sul de SC, arrasta objetos e atola carros na areia de praia; VÍDEO",
+     "url": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/25/tsunami-meteorologico-atinge-litoral-sul-de-sc-video.ghtml",
+     "veiculo": "G1"
     }
    ],
-   "publicado": "2026-12-25T13:40:00-08:00"
+   "publicado": "2026-12-25T17:20:00-08:00"
   }
  ],
  "pautas": [
+  {
+   "id": "8667d03f10",
+   "titulo": "Análise: Lula admite custo de vida alto para as famílias | WW",
+   "url": "https://www.youtube.com/watch?v=eNbzVXtD87U",
+   "veiculo": "CNN Brasil",
+   "publicado": "2026-12-26T01:48:42+00:00",
+   "temas": [
+    "comportamento",
+    "economia",
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=An%C3%A1lise+Lula+admite+custo+vida+alto+para+fam%C3%ADlias",
+   "veiculos": 6,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Jovem Pan News",
+     "titulo": "Em pronunciamento de natal Lula fala sobre alto custo de vida",
+     "url": "https://www.youtube.com/watch?v=uV4irUM7LMo"
+    },
+    {
+     "veiculo": "ContraFatos",
+     "titulo": "Lula admite que o custo de vida está alto; só esqueceu de dizer quem deixou a comida mais cara",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaE9LajJSRDYwcDl2S21PVXZ1eXlCVUQ2OThNbHpmWWRjenlXWVk4N2l1V2FCbFdMZWNZdWRrRU9GOGxCSVdSWXVvNTU3Y2RCWUNFSnRteUwtcjZ5c0g0NU9yNVE3aTdHMHZHWTliOVVndjcySFpSdTJORzYyLVE5ZlB2dGtzUEh1N011N1RlR0RqZHNEYkFHVDhDcTY4emloSXhjelZkTm9rMlM5N1pwb2tmTF9JWkppNzU2TmI4cHVSY0U?oc=5"
+    },
+    {
+     "veiculo": "CNN Brasil",
+     "titulo": "AO VIVO:  LULA ADMITE CUSTO DE VIDA ALTO, MAS PROMETE MELHORAS | HORA H",
+     "url": "https://www.youtube.com/watch?v=DxzJedsles0"
+    },
+    {
+     "veiculo": "CNN Brasil",
+     "titulo": "Resolver o alto custo de vida e a insegurança pública são desafios do Lula 4 | HORA H",
+     "url": "https://www.youtube.com/watch?v=1cV1H1wE-Lc"
+    }
+   ],
+   "score": 44.4,
+   "video_url": "https://www.youtube.com/watch?v=DxzJedsles0",
+   "video_canal": "CNN Brasil",
+   "video_por_hora": 21377,
+   "video_acima_mediana": 32.2,
+   "videos": [
+    {
+     "canal": "CNN Brasil",
+     "titulo": "AO VIVO:  LULA ADMITE CUSTO DE VIDA ALTO, MAS PROMETE MELHORAS | HORA H",
+     "url": "https://www.youtube.com/watch?v=DxzJedsles0",
+     "por_hora": 21377
+    },
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Em pronunciamento de natal Lula fala sobre alto custo de vida",
+     "url": "https://www.youtube.com/watch?v=uV4irUM7LMo",
+     "por_hora": 2300
+    },
+    {
+     "canal": "CNN Brasil",
+     "titulo": "Resolver o alto custo de vida e a insegurança pública são desafios do Lula 4 | HORA H",
+     "url": "https://www.youtube.com/watch?v=1cV1H1wE-Lc",
+     "por_hora": 1400
+    },
+    {
+     "canal": "CNN Brasil",
+     "titulo": "Análise: Lula admite custo de vida alto para as famílias | WW",
+     "url": "https://www.youtube.com/watch?v=eNbzVXtD87U",
+     "por_hora": 664
+    }
+   ]
+  },
+  {
+   "id": "3e52bdd630",
+   "titulo": "Análise: Fachin promete rigor em análise de relatoria do caso Master | WW",
+   "url": "https://www.youtube.com/watch?v=iNUmBsbvr9o",
+   "veiculo": "CNN Brasil",
+   "publicado": "2026-12-26T01:41:29+00:00",
+   "temas": [
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=An%C3%A1lise+Fachin+promete+rigor+an%C3%A1lise+relatoria+caso+Master",
+   "veiculos": 4,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Band Jornalismo",
+     "titulo": "STF: Fachin analisa retirada de André Mendonça da relatoria do Caso Master | JORNAL DA BAND 25/12/26",
+     "url": "https://www.youtube.com/watch?v=slsbp9mlFrQ"
+    },
+    {
+     "veiculo": "CNN Brasil",
+     "titulo": "Pedido da PGR para Fachin reassumir relatoria do caso Master surpreende ala do STF",
+     "url": "https://www.cnnbrasil.com.br/politica/pedido-da-pgr-para-fachin-reassumir-relatoria-do-caso-master-surpreende-ala-do-stf/"
+    },
+    {
+     "veiculo": "InfoMoney",
+     "titulo": "Caso Master: Fachin avalia pedido da PGR para afastar Mendonça da relatoria",
+     "url": "https://www.infomoney.com.br/politica/caso-master-fachin-pgr-afastamento-mendonca-relatoria/"
+    },
+    {
+     "veiculo": "CNN Brasil",
+     "titulo": "Caso Master: pedido da PGR para Fachin assumir relatoria surpreende ala do STF | BASTIDORES CNN",
+     "url": "https://www.youtube.com/watch?v=FKrd_nTXojY"
+    }
+   ],
+   "score": 39.8,
+   "video_url": "https://www.youtube.com/watch?v=slsbp9mlFrQ",
+   "video_canal": "Band Jornalismo",
+   "video_por_hora": 71947,
+   "video_acima_mediana": 57.9,
+   "videos": [
+    {
+     "canal": "Band Jornalismo",
+     "titulo": "STF: Fachin analisa retirada de André Mendonça da relatoria do Caso Master | JORNAL DA BAND 25/12/26",
+     "url": "https://www.youtube.com/watch?v=slsbp9mlFrQ",
+     "por_hora": 71947
+    },
+    {
+     "canal": "CNN Brasil",
+     "titulo": "Caso Master: pedido da PGR para Fachin assumir relatoria surpreende ala do STF | BASTIDORES CNN",
+     "url": "https://www.youtube.com/watch?v=FKrd_nTXojY",
+     "por_hora": 4286
+    },
+    {
+     "canal": "CNN Brasil",
+     "titulo": "Análise: Fachin promete rigor em análise de relatoria do caso Master | WW",
+     "url": "https://www.youtube.com/watch?v=iNUmBsbvr9o",
+     "por_hora": 2007
+    }
+   ]
+  },
   {
    "id": "a5c5fc34eb",
    "titulo": "Governo divulga datas de pagamento do Bolsa Família 2027; confira",
@@ -42,18 +176,13 @@
    "video": true,
    "declaracao": false,
    "busca_video": "https://www.youtube.com/results?search_query=Governo+divulga+datas+pagamento+Bolsa+Fam%C3%ADlia+2027+confira",
-   "veiculos": 8,
+   "veiculos": 7,
    "rotina": false,
    "outras": [
     {
      "veiculo": "Jornal da Cidade Online",
      "titulo": "Governo divulga calendário do Bolsa Família para 2027; veja regra",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnIzYVJOa1NOTjVlaHJNSF9FU3FLYUdFaGRXdlNjNVkxLVh2bDhQeU1VOUg3UHNiOVVxbkRab0pDemNqdWRZWUNrUFgzSlVueGtCSl9UaVZyRmZRWFZmUnhKcm8wRlZVdlg0YWIxVTZDYU1BMGQxNFZRZ1lGVnV5cl9Qb2k5bUpUTjhxV0hFMFE5cldmZF9KM0Jzb3ljREhucjQ4c3M2WHlhUE1kOTFSQXV1ZmR3NUttUU9Z0gHAAUFVX3lxTE1US2JOOHJKY3FZT1JYVEk3OGs2RVNWNnh2RS1KNlF2SUxzdl9jSnE3YXB6SDdXa1BHbmtwOE1tXzhLcmY4SE45SHYyUXdSQjd1U09RUVQ0YlhlbWpaNVpZX0pZbVV5LWNMaGthSFdROXNGa2Q2LV9JeVlLZE5CWm9KN29jV0lJZElDZWdOYklRMkZNVzRlSC1uOVhNWWlkRW9YSW1tZ1h1Y3Z0clBhRnBOZkZVNWZOYWJrbDJrSXJyTQ?oc=5"
-    },
-    {
-     "veiculo": "Band Jornalismo",
-     "titulo": "Bolsa Família terá calendário de pagamento em 4 dias a partir de 2027; veja datas",
-     "url": "https://www.youtube.com/watch?v=q0zr1DccexY"
     },
     {
      "veiculo": "Seu Dinheiro",
@@ -64,204 +193,183 @@
      "veiculo": "CNN Brasil",
      "titulo": "Bolsa Família 2027: Calendário é reduzido para quatro dias a partir de março; veja datas",
      "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/bolsa-familia-2027-calendario-e-reduzido-para-quatro-dias-a-partir-de-marco-veja-datas/"
+    },
+    {
+     "veiculo": "Folha",
+     "titulo": "Governo divulga calendário de pagamento do Bolsa Família em 2027; veja datas",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-divulga-calendario-de-pagamento-do-bolsa-familia-em-2027-veja-datas.shtml"
     }
    ],
-   "score": 40.4,
-   "video_url": "https://www.youtube.com/watch?v=q0zr1DccexY",
-   "video_canal": "Band Jornalismo",
-   "video_por_hora": 2473,
-   "video_acima_mediana": 4.9,
+   "score": 38.0,
+   "video_url": "https://www.youtube.com/watch?v=VlauDtTiRks",
+   "video_canal": "Record News",
+   "video_por_hora": 708,
+   "video_acima_mediana": 3.3,
    "videos": [
-    {
-     "canal": "Band Jornalismo",
-     "titulo": "Bolsa Família terá calendário de pagamento em 4 dias a partir de 2027; veja datas",
-     "url": "https://www.youtube.com/watch?v=q0zr1DccexY",
-     "por_hora": 2473
-    },
     {
      "canal": "Record News",
      "titulo": "Bolsa Família terá novo calendário com quatro dias de pagamento em 2027",
      "url": "https://www.youtube.com/watch?v=VlauDtTiRks",
-     "por_hora": 542
+     "por_hora": 708
     }
    ]
   },
   {
-   "id": "d31d871dba",
-   "titulo": "Caso Master: Fachin avalia pedido da PGR para afastar Mendonça da relatoria",
-   "url": "https://www.infomoney.com.br/politica/caso-master-fachin-pgr-afastamento-mendonca-relatoria/",
-   "veiculo": "InfoMoney",
-   "publicado": "2026-12-25T22:01:10+00:00",
+   "id": "79810f9b97",
+   "titulo": "Goiânia fecha 2026 com a maior inflação do País, aponta IBGE",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQXNFbXhzSHFDR0dVQlRCWUhudDVfekk1eVBMN2p1bDhmRnVEZU9iZ2NmQlJncVVuSzVmUmoybDNRdGNCcGx6ckxoNjVqTUFuNkEwT0JwVll1LXIyZHE2VkJpMFI5T19keGc0Z3JISGt5elBHQ1VCdzdLOWxaZ0V2Z0ZmZkQ0a2dJeGY4VzdyaUNOOEE?oc=5",
+   "veiculo": "O Hoje",
+   "publicado": "2026-12-26T00:07:08+00:00",
    "temas": [
+    "economia",
     "mercado",
     "politica"
    ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Caso+Master+Fachin+avalia+pedido+PGR+para+afastar+Mendon%C3%A7a",
-   "veiculos": 5,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "UOL",
-     "titulo": "PGR sugere que Fachin exclua Mendonça, Moraes, Kassio e Toffoli de novo sorteio do caso Master",
-     "url": "https://www.youtube.com/watch?v=hUPqlHyBfBQ"
-    },
-    {
-     "veiculo": "SBT News",
-     "titulo": "Fachin avalia pedido da PGR para tirar caso Master de Mendonça | #PoderExpresso",
-     "url": "https://www.youtube.com/watch?v=Kl0kaxq_3N8"
-    },
-    {
-     "veiculo": "CNN Brasil",
-     "titulo": "Pedido da PGR para Fachin reassumir relatoria do caso Master surpreende ala do STF",
-     "url": "https://www.cnnbrasil.com.br/politica/pedido-da-pgr-para-fachin-reassumir-relatoria-do-caso-master-surpreende-ala-do-stf/"
-    },
-    {
-     "veiculo": "CNN Brasil",
-     "titulo": "Caso Master: pedido da PGR para Fachin assumir relatoria surpreende ala do STF | BASTIDORES CNN",
-     "url": "https://www.youtube.com/watch?v=FKrd_nTXojY"
-    }
-   ],
-   "score": 36.1,
-   "video_url": "https://www.youtube.com/watch?v=FKrd_nTXojY",
-   "video_canal": "CNN Brasil",
-   "video_por_hora": 2933,
-   "video_acima_mediana": 5.5,
-   "videos": [
-    {
-     "canal": "CNN Brasil",
-     "titulo": "Caso Master: pedido da PGR para Fachin assumir relatoria surpreende ala do STF | BASTIDORES CNN",
-     "url": "https://www.youtube.com/watch?v=FKrd_nTXojY",
-     "por_hora": 2933
-    },
-    {
-     "canal": "SBT News",
-     "titulo": "Fachin avalia pedido da PGR para tirar caso Master de Mendonça | #PoderExpresso",
-     "url": "https://www.youtube.com/watch?v=Kl0kaxq_3N8",
-     "por_hora": 1374
-    },
-    {
-     "canal": "UOL",
-     "titulo": "PGR sugere que Fachin exclua Mendonça, Moraes, Kassio e Toffoli de novo sorteio do caso Master",
-     "url": "https://www.youtube.com/watch?v=hUPqlHyBfBQ",
-     "por_hora": 104
-    }
-   ]
-  },
-  {
-   "id": "c2072eadce",
-   "titulo": "IPCA-15 sobe 0,67% em dezembro e fecha 2026 em 5,08%",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GRmZDRjJNRjhpNWZCdUlvRkg4UnFCeXBhai1UOWRNS29YVURxM2NjU21pb0ZxU0FISlRRQVQzNW1FZnAxRl9NS3JTbGY0SEpuYWt0V3c4cUdIQ01JZzlLQy11bXVDOFF1YnJiLVc2Z2FqUQ?oc=5",
-   "veiculo": "NCNews",
-   "publicado": "2026-12-25T21:17:00+00:00",
-   "temas": [
-    "economia"
-   ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=IPCA+sobe+0%2C67%25+dezembro+fecha+2026+5%2C08%25",
-   "veiculos": 8,
+   "busca_video": "https://www.youtube.com/results?search_query=Goi%C3%A2nia+fecha+2026+com+maior+infla%C3%A7%C3%A3o+Pa%C3%ADs%2C+aponta+IBGE",
+   "veiculos": 11,
    "rotina": false,
    "outras": [
+    {
+     "veiculo": "Jornal O Sul",
+     "titulo": "Prévia da inflação fecha o ano acima do teto e reforça falta de espaço para queda dos juros",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRjUwMVFJUlBac29UQ09HMXVqYUFneFdqUEVxb3ZiVHJtMUFXM3dpLUtES0F6LUszTFRra00xcTQwNmoxbkRIQXB5czVvc3l5TDhjVlVXYzBxWUU2ZHd2R0ZkRjBYT2wwSkdicDE1M1d6aVZQaVVNUVVNck1waHk0czdzX1RQUGpFRkZLeU51aDdsblNlVXFQTHF2QV92OVFjOEVKRHh1T1JIUVhGYVAxdjhvZ2VGSknSAbwBQVVfeXFMTkJMb2ZoS3d1Q0tHbDJjLThEQWctSzJvU1dUdmFKMkc4clhvTFZYeUZPRUlZRkJDMXNxUGNvWU1td252N3ZRVDlsTi1tUlFOMkJOblNVWUNUNnIzeHdSRVptVFR6VE4wNUxTN2pXdHZXZlJCN2R3d2o0OUlKLUd0Ni0xcldJaGdZX1VsOVdBUllVMllkUmo3c3N1QWlTOTRSR3ZHUUQwTUM2b1R3M0g5Q3JqNzBxWWhMbWJQTV8?oc=5"
+    },
+    {
+     "veiculo": "Jornal Diário de Contagem",
+     "titulo": "Prévia da inflação sobe 0,67% em dezembro e fecha 2026 em 5,08%",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYTB5VHJuQTJBQ1FrTHlhMjNaamtFdkd1M3VXa3phaVoyb0F3b000cFZQVjF5N2Q2UWFVZVRmRS1pS1RpS2VCU0R6RTNRV2N4T3dsNm0tSWxiSkVldzZYOEdEN09RZTNCUWlfd2FoYVFZVXFfNHN3UE1kd0ZPWVZEeVVhZ09TdGdmWU91YnRwQnRjNEVvSHpPUHdncjF1bHlYOEEwNG0zVk5aYXotdk1Nd2xR?oc=5"
+    },
+    {
+     "veiculo": "Enquanto isso em Goias",
+     "titulo": "Goiânia fecha 2026 com a maior inflação entre as 11 áreas pesquisadas pelo IBGE",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSHNqME5JRGZGa3lNT0lLRWw5VFZuR3dGYnp2clFLcTZobEhKMllZZlVtczZrRENUT1FXZVJQMXNpMzJZa0hIWmxrX01JUFktZ1VIWDJwRVZqcld0LU9qWjRucFRKSUFDN1dVUm44SktGQnlqV1M5QUotM2ZOdXBad1RaQVoyWjhCbFZ0eGhULWJDUFFYQ2RNb1M5YU1pODhFcGZFZTJVX0pUV1FnWUtncTZzT081eHk1SXRDVlRDeXIwdFcxZDVCZzg5aGhPYlBjQkJDWkZnLUg3VUZnbnUtQlJrcjc1NGo4X3VueXhsOWhjZw?oc=5"
+    },
     {
      "veiculo": "diariodigital.com.br",
      "titulo": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPS0hESE5WRnJKbHdWZXdMQXFlZlVQd29PQk81ZEQ1SlBBX2cwT2Y1dDhXVWlaeEVXSkxuZ0xzaHF5TllFT2liMUg3cVFwZ1lJa3NRLXJOcjRJNGdabDdEMWFVa0VtUUN2QzRqb0thMElDcFYtd20xMm1HZzVBNmtwcno2QWd1dU0zRGlKcGFnTDA3SmQ1UGtNWGU2MEZkN0lRTmtIdtIBpAFBVV95cUxPVGpyUzl3QTlEREs2MW5QZzljaEVYS0huX0lsNDdtcENYbXlhN1pMYS1zLTFwZkF3MjkyWmR2R181TDFqU2V6NXRGUUIwWUh6bFlwTWZRVUpWTkM3VS0xQTgzQTd6UVpBY2loQ3g4MUQteGZrdUFldzk0Q0VIVHo1VXRWUGJvR2dHR1BJbXloQ096WmJKRV85ZGpRbDgyb1pYbE95Zg?oc=5"
-    },
-    {
-     "veiculo": "Portal Rondon",
-     "titulo": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeVN6MWw5VnBNZXZ4THZwQjc1Z2dQUjFJUHRqX3JfUVNySTFRcUN6eURCcDdZN01QYXdwYjJhRFRRQmJ6RXpZM1ltNElqV0ZBVUJSV0NnV0ZHaVhPZGpkV0NSckdaQ0JxV1l6YlpiMmdQT1Jfdi1iallfcHozdzkwOUJR?oc=5"
-    },
-    {
-     "veiculo": "Folha de Goiás",
-     "titulo": "Prévia da inflação acelera para 0,67% em dezembro e fecha 2026 em 5,08%, acima do teto da meta",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUUZmaUo0SXVsdGoyQUpBOW43WUxPaS1UYXZMVDREQ28tNFhGcG1ienlWZ1Nrdzc0cmNSNWtVT1ZhR1MxUWdfdzV0QTlOc2pSNHNpY3AyWEhRSXJxRkUzckV2SUF2YkJLOE0wSDF6Y08wdkUtQzc0YkVRd3hsNXdwXzZtRVU0VWlZMUJaTGF1WTZaY3NaRExZRnZYXzhLN2xKblJoMUdhNGZmLUx2RnlQVEhVYlZCREszV2xtQ3hQaUU2QQ?oc=5"
-    },
-    {
-     "veiculo": "Portal Gurupí",
-     "titulo": "Inflação prévia em Belém fecha 2026 em 5,29%, acima da média nacional",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWWQ3OVhwUzc4OENwbTI2RGd0MDRNVTFhTVQ1UnFJa3gwandrN3p0X3BKR25CUDFGZER0RS1OTG9XT3M0NmlOYThLWU5EOFpOOS13NUpXV3FjOGdsV0pfaXplTkxLT2JxWUtudl9WenBURms0LTRibGQta0hueUhFNjNmVjNKd0E2NkNzNktZSE9zQVlQY0Z5VWlzeFd6SFRHTlAtSC1LSXpYRjDSAasBQVVfeXFMT1lkNzlYcFM3ODhDcG0yNkRndDA0TVUxYU1UNVJxSWt4MGp3azd6dF9wSkduQlAxRmREdEUtTkxvV09zNDZpTmE4S1lORDhaTjktdzVKV1dxYzhnbFdKX2l6ZU5MS09icVlLbnZfVnpwVEZrNC00YmxkLWtIbnlIRTYzZlYzSndBNjZDczZLWUhPc0FZUGNGeVVpc3hXekhUR05QLUgtS0l6WEYw?oc=5"
     }
    ],
-   "score": 33.7
+   "score": 36.1
   },
   {
-   "id": "21bc763b4c",
-   "titulo": "São Paulo registra 36,6°C e tem Natal mais quente desde 1943",
-   "url": "https://valor.globo.com/brasil/noticia/2026/12/25/so-paulo-registra-366c-e-tem-natal-mais-quente-desde-1943.ghtml",
-   "veiculo": "Valor",
-   "publicado": "2026-12-25T22:02:05+00:00",
+   "id": "739301fa6b",
+   "titulo": "NEWS NOITE | 25/12/2026",
+   "url": "https://www.youtube.com/watch?v=0P_m9K1NNbg",
+   "veiculo": "SBT News",
+   "publicado": "2026-12-26T02:09:42+00:00",
    "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=S%C3%A3o+Paulo+registra+36%2C6+tem+Natal+mais+quente+desde",
-   "veiculos": 5,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Poder360",
-     "titulo": "São Paulo registra 36,6°C e bate recorde de calor para o Natal",
-     "url": "https://www.poder360.com.br/poder-brasil/sao-paulo-registra-366c-e-bate-recorde-de-calor-para-o-natal/"
-    },
-    {
-     "veiculo": "InfoMoney",
-     "titulo": "Natal mais quente em 83 anos: por que São Paulo vem batendo recordes de calor?",
-     "url": "https://www.infomoney.com.br/brasil/natal-mais-quente-sao-paulo-recordes-calor/"
-    },
-    {
-     "veiculo": "viva.com.br",
-     "titulo": "Com recorde de calor em São Paulo, Sabesp pede economia de água",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQTQ3UGtvX2w2UE9STW9CcXNLYjByNVFJQjc0NUw2Rll6S2tzejVMSFJ4MTJsSVZNY19RZ2JLUnVCeWhfR0VDbndGZnRabWdpSnVkejVZc1lfb3QzTmNmZ01kc3lCX0RRbjZ4d3V4SGhxWUJyX0Y4ZGN6eU16QURxRFY2MXkxbkhURVNKRkNwd0hFUGVfUjBHdmJHbU4?oc=5"
-    },
-    {
-     "veiculo": "Exame",
-     "titulo": "Após recorde de calor em SP, Sabesp faz apelo por economia de água",
-     "url": "https://exame.com/brasil/apos-recorde-de-calor-em-sp-sabesp-faz-apelo-por-economia-de-agua/"
-    }
-   ],
-   "score": 31.0
-  },
-  {
-   "id": "4d0b53c73f",
-   "titulo": "Master: Fachin promete rigor em pedido da PGR; Lula vê desafios para 2027; onda de calor extremo e+",
-   "url": "https://www.youtube.com/watch?v=3m2eB_WnL4U",
-   "veiculo": "UOL",
-   "publicado": "2026-12-25T20:09:41+00:00",
-   "temas": [
-    "mercado",
-    "politica"
+    "economia"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Master+Fachin+promete+rigor+pedido+PGR+Lula+desafios+para",
+   "busca_video": "https://www.youtube.com/results?search_query=NEWS+NOITE+2026",
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 29.3,
-   "video_url": "https://www.youtube.com/watch?v=3m2eB_WnL4U",
-   "video_canal": "UOL",
-   "video_por_hora": 22878,
-   "video_acima_mediana": 18.3,
+   "score": 28.6,
+   "video_url": "https://www.youtube.com/watch?v=0P_m9K1NNbg",
+   "video_canal": "SBT News",
+   "video_por_hora": 28990,
+   "video_acima_mediana": 92.3,
    "videos": [
     {
-     "canal": "UOL",
-     "titulo": "Master: Fachin promete rigor em pedido da PGR; Lula vê desafios para 2027; onda de calor extremo e+",
-     "url": "https://www.youtube.com/watch?v=3m2eB_WnL4U",
-     "por_hora": 22878
+     "canal": "SBT News",
+     "titulo": "NEWS NOITE | 25/12/2026",
+     "url": "https://www.youtube.com/watch?v=0P_m9K1NNbg",
+     "por_hora": 28990
     }
    ]
   },
   {
-   "id": "3e8eb538f9",
-   "titulo": "Governo formaliza prorrogação por 60 dias do imposto sobre exportação de petróleo",
-   "url": "https://valor.globo.com/brasil/noticia/2026/12/24/governo-formaliza-prorrogao-por-60-dias-do-imposto-sobre-exportao-de-petrleo.ghtml",
-   "veiculo": "Valor",
-   "publicado": "2026-12-25T18:54:47+00:00",
+   "id": "20fa26b209",
+   "titulo": "Datafolha: avaliação negativa do Congresso é de 32%; positiva, 20%",
+   "url": "https://www.cnnbrasil.com.br/politica/datafolha-avaliacao-negativa-do-congresso-e-de-32-positiva-20/",
+   "veiculo": "CNN Brasil",
+   "publicado": "2026-12-26T01:13:56.748391+00:00",
+   "temas": [
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Datafolha+avalia%C3%A7%C3%A3o+negativa+Congresso+32%25+positiva%2C+20%25",
+   "veiculos": 4,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "SBT News",
+     "titulo": "Datafolha aponta crescimento da avaliação negativa do Congresso Nacional | #SBTBrasil",
+     "url": "https://www.youtube.com/watch?v=xrU4lAEy6xs"
+    },
+    {
+     "veiculo": "Exame",
+     "titulo": "Só 20% dos brasileiros aprovam atuação do Congresso, aponta Datafolha",
+     "url": "https://exame.com/brasil/so-20-dos-brasileiros-aprovam-atuacao-do-congresso-aponta-datafolha/"
+    },
+    {
+     "veiculo": "SpaceMoney",
+     "titulo": "Avaliação negativa do Congresso chega a 32%, diz Datafolha",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTkpqOWpGa3ktdE5weFVaNjU1UDlMVXRVMWplVXVmdXhsTW51ek1yek9UNjZsbURRZ3NyM2oxa0dNYlVMb2NIQlBCV1VoZ3ZsdWNuOGRzeHVUWmxqOEVsUFFKU0dzZXE5T1g4TkdQc3Z2NTVWYl9ZYTkyZ0NTRkEzRWNFTmI?oc=5"
+    },
+    {
+     "veiculo": "SpaceMoney",
+     "titulo": "Avaliação negativa do Congresso chega a 32%, diz Datafolha",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTkpqOWpGa3ktdE5weFVaNjU1UDlMVXRVMWplVXVmdXhsTW51ek1yek9UNjZsbURRZ3NyM2oxa0dNYlVMb2NIQlBCV1VoZ3ZsdWNuOGRzeHVUWmxqOEVsUFFKU0dzZXE5T1g4TkdQc3Z2NTVWYl9ZYTkyZ0NTRkEzRWNFTmI?oc=5"
+    }
+   ],
+   "score": 28.6,
+   "video_url": "https://www.youtube.com/watch?v=xrU4lAEy6xs",
+   "video_canal": "SBT News",
+   "video_por_hora": 67,
+   "video_acima_mediana": 0.2,
+   "videos": [
+    {
+     "canal": "SBT News",
+     "titulo": "Datafolha aponta crescimento da avaliação negativa do Congresso Nacional | #SBTBrasil",
+     "url": "https://www.youtube.com/watch?v=xrU4lAEy6xs",
+     "por_hora": 67
+    }
+   ]
+  },
+  {
+   "id": "a87d5909c8",
+   "titulo": "“Foi uma peça publicitária paga pela sociedade”: Vilela critica pronunciamento de Lula #shorts",
+   "url": "https://www.youtube.com/watch?v=OvdXKjH5-eQ",
+   "veiculo": "Jovem Pan News",
+   "publicado": "2026-12-26T01:45:09+00:00",
+   "temas": [
+    "economia",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=Foi+uma+pe%C3%A7a+publicit%C3%A1ria+paga+pela+sociedade+Vilela+critica",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 28.0,
+   "video_url": "https://www.youtube.com/watch?v=OvdXKjH5-eQ",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 480,
+   "video_acima_mediana": 1.8,
+   "videos": [
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "“Foi uma peça publicitária paga pela sociedade”: Vilela critica pronunciamento de Lula #shorts",
+     "url": "https://www.youtube.com/watch?v=OvdXKjH5-eQ",
+     "por_hora": 480
+    }
+   ]
+  },
+  {
+   "id": "b8e913b1c3",
+   "titulo": "China pede que EUA cessem ameaças de ação militar contra Cuba",
+   "url": "https://www.youtube.com/watch?v=3ogkN36WW8U",
+   "veiculo": "InfoMoney",
+   "publicado": "2026-12-26T01:40:47+00:00",
    "temas": [
     "economia",
     "mercado",
@@ -269,87 +377,161 @@
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Governo+formaliza+prorroga%C3%A7%C3%A3o+por+dias+imposto+sobre+exporta%C3%A7%C3%A3o+petr%C3%B3leo",
-   "veiculos": 2,
+   "busca_video": "https://www.youtube.com/results?search_query=China+pede+que+EUA+cessem+amea%C3%A7as+a%C3%A7%C3%A3o+militar+contra",
+   "veiculos": 4,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Jovem Pan News",
-     "titulo": "Governo prorroga imposto de exportação de petróleo | TEMPO REAL",
-     "url": "https://www.youtube.com/watch?v=dmZgLXq114w"
+     "veiculo": "CNN Brasil",
+     "titulo": "Vídeo: Navio de guerra dos EUA é avistado perto de Cuba em meio a temores de possível ação militar contra a ilha",
+     "url": "https://www.cnnbrasil.com.br/internacional/navio-de-guerra-dos-eua-e-avistado-perto-de-cuba-em-meio-a-temores-de-possivel-acao-militar-contra-a-ilha/"
+    },
+    {
+     "veiculo": "Exame",
+     "titulo": "China cobra que EUA cessem ameaças de uso da força contra Cuba após declaração de Trump",
+     "url": "https://exame.com/mundo/china-cobra-que-eua-cessem-ameacas-de-uso-da-forca-contra-cuba-apos-declaracao-de-trump/"
+    },
+    {
+     "veiculo": "O Antagonista",
+     "titulo": "Crusoé: China reage à ameaça de ação militar americana em Cuba",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQamljdWt6TjdZUzZMdk9rZFpzd1gxWWJQem4wOUlSNElkaW96RVZqOFMwZlUwQkFRTG5XVUlhZXA3cG9NbWlTb2NrZjVBM3lTeEtKQjBSTlU4VkZ3c05YX3ZveWVzMEhzRnYtS0VmeEdLcE5seDByT2ZXYTNGWl9kWlFXd2xUcjVJclhkSEkwRGpENHdzYnpxOUNyMkM?oc=5"
     }
    ],
-   "score": 28.8,
-   "video_url": "https://www.youtube.com/watch?v=dmZgLXq114w",
-   "video_canal": "Jovem Pan News",
-   "video_por_hora": 281,
-   "video_acima_mediana": 0.7,
+   "score": 28.0,
+   "video_url": "https://www.youtube.com/watch?v=3ogkN36WW8U",
+   "video_canal": "InfoMoney",
+   "video_por_hora": 475,
+   "video_acima_mediana": 5.9,
    "videos": [
     {
-     "canal": "Jovem Pan News",
-     "titulo": "Governo prorroga imposto de exportação de petróleo | TEMPO REAL",
-     "url": "https://www.youtube.com/watch?v=dmZgLXq114w",
-     "por_hora": 281
+     "canal": "InfoMoney",
+     "titulo": "China pede que EUA cessem ameaças de ação militar contra Cuba",
+     "url": "https://www.youtube.com/watch?v=3ogkN36WW8U",
+     "por_hora": 475
     }
    ]
   },
   {
-   "id": "f9385c3382",
-   "titulo": "Gonet pede que Fachin reassuma investigações do caso Master",
-   "url": "https://valor.globo.com/politica/noticia/2026/12/24/gonet-pede-que-fachin-reassuma-investigacoes-do-caso-master.ghtml",
-   "veiculo": "Valor",
-   "publicado": "2026-12-25T21:04:08+00:00",
+   "id": "a013bec1b5",
+   "titulo": "Lula deve iniciar quarto mandato com 41 ministérios",
+   "url": "https://www.youtube.com/watch?v=K65tLaq982g",
+   "veiculo": "Jovem Pan News",
+   "publicado": "2026-12-26T00:13:56.748391+00:00",
    "temas": [
-    "mercado",
     "politica"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Gonet+pede+que+Fachin+reassuma+investiga%C3%A7%C3%B5es+caso+Master",
+   "busca_video": "https://www.youtube.com/results?search_query=Lula+deve+iniciar+quarto+mandato+com+minist%C3%A9rios",
+   "veiculos": 3,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Plox",
+     "titulo": "Lula chega ao quarto mandato sem sucessor definido para 2030; veja os nomes cotados",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQXVUVEJ0VnNXQ2Nkam5QZG4tdHdFSmIxeHI0NVpPLU95YldRaFRDbEJuSTQ2Tlo2N2UtUVY2dmdCTDFCckVKc2stRTFkWV9udWtjQmEyaTdNcFVQSVFJWlpUU0FrVHdTcGJuenhmU2k2ekc0YnN5OTVMNktJT3E3QjZTTXUzT1k3cUNia3htYlBBTThacEpqV1hrUVpPWVgwS1J1M1A4RGZ6aFc0TjJHSk9qTmVHUU11RDVfR3BR?oc=5"
+    },
+    {
+     "veiculo": "Agora Litoral",
+     "titulo": "Lula enfrenta Congresso à direita no quarto mandato e desafios para 2027",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLXNuRnVYQi1BTDJpWHZOS2trcTlWV19iZ3hzYkpWNFBXOTB1cklHLWpxcDBnZnhYLURlMlJURU4xY1dacTM0RjBEaVRkNzhzT2F4QWd2djIxR2hvS2poc2RMSUZlSnpaV2RRZmN5akdhbTgwdi1Iek5Td3ZJLVRsUjNfMnFXdUhKaEZCT29MN2hOU1VURGZaelZSaUhJN3ZGRzJfa2ZB?oc=5"
+    }
+   ],
+   "score": 27.3,
+   "video_url": "https://www.youtube.com/watch?v=K65tLaq982g",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 224,
+   "video_acima_mediana": 0.8,
+   "videos": [
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Lula deve iniciar quarto mandato com 41 ministérios",
+     "url": "https://www.youtube.com/watch?v=K65tLaq982g",
+     "por_hora": 224
+    }
+   ]
+  },
+  {
+   "id": "dd0d78090d",
+   "titulo": "Trump vai sancionar projeto que restringe acesso da China a chips de IA dos EUA",
+   "url": "https://exame.com/mundo/trump-vai-sancionar-projeto-que-restringe-acesso-da-china-a-chips-de-ia-dos-eua/",
+   "veiculo": "Exame",
+   "publicado": "2026-12-25T22:29:36+00:00",
+   "temas": [
+    "economia",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Trump+vai+sancionar+projeto+que+restringe+acesso+China+chips",
+   "veiculos": 4,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "UOL Economia",
+     "titulo": "China pede di�logo com EUA sobre chips e confirma extens�o da tr�gua comercial at� julho/2027",
+     "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/24/china-pede-dialogo-com-eua-sobre-chips-e-confirma-extensao-da-tregua-comercial-ate-julho2027.htm"
+    },
+    {
+     "veiculo": "GloboNews",
+     "titulo": "China ameaça retalias os EUA por restrição a chips",
+     "url": "https://www.youtube.com/watch?v=Vm_8dw5pO9U"
+    },
+    {
+     "veiculo": "GloboNews",
+     "titulo": "China ameaça retaliar os Estados Unidos por restrição a chips",
+     "url": "https://www.youtube.com/watch?v=swZ8pPxy0eM"
+    },
+    {
+     "veiculo": "SpaceMoney",
+     "titulo": "China amplia gastos em 2027 e ameaça EUA por chips de IA",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSVRQVUhTbkdQSHZyRWJMU1lIMDhNd0tHNmdUWlYyVTZqOV90ZDFmbzlzdmpFSXhMeWFSdnVESnI5dWVzbjBOdVVGaV9YUXQ4aG9uQUV2M0dQOHM0N0M4VU1iNG01djRlOWQ4cGdzazNLTWhjQzNUSUtxZmQ2dE5WWG0wbHhLV0E3YmRObFNGUTVrTlM3Z2NJ?oc=5"
+    }
+   ],
+   "score": 26.5,
+   "video_url": "https://www.youtube.com/watch?v=swZ8pPxy0eM",
+   "video_canal": "GloboNews",
+   "video_por_hora": 2653,
+   "video_acima_mediana": 4.7,
+   "videos": [
+    {
+     "canal": "GloboNews",
+     "titulo": "China ameaça retaliar os Estados Unidos por restrição a chips",
+     "url": "https://www.youtube.com/watch?v=swZ8pPxy0eM",
+     "por_hora": 2653
+    },
+    {
+     "canal": "GloboNews",
+     "titulo": "China ameaça retalias os EUA por restrição a chips",
+     "url": "https://www.youtube.com/watch?v=Vm_8dw5pO9U",
+     "por_hora": 1745
+    }
+   ]
+  },
+  {
+   "id": "ab75d879ea",
+   "titulo": "Japão aprova orçamento recorde.",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01aFkySF9nTFB2NXRMQVlYTjdDSTA4LXlGRG5YWkk0RTY2MEVnYnk5WlUtU3QycTF1WU9YTm9GUmU5WENXLWo2Y3lEYTdjeHhQZnpMMVBYeUxGTWFaN1ZvdVlVODYwQWZUMTRaSXNR?oc=5",
+   "veiculo": "Vietnam.vn",
+   "publicado": "2026-12-26T00:55:18+00:00",
+   "temas": [
+    "economia",
+    "mercado",
+    "politica"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Jap%C3%A3o+aprova+or%C3%A7amento+recorde.",
    "veiculos": 2,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Jovem Pan News",
-     "titulo": "FACHIN DIZ QUE ANALISARÁ PEDIDO DE GONET PARA REASSUMIR CASO MASTER NO STF | 3 EM 1 - 25/12/26",
-     "url": "https://www.youtube.com/watch?v=24Zxy5y6I5U"
-    },
-    {
-     "veiculo": "Jovem Pan News",
-     "titulo": "Fachin reage a ataques ao STF e avalia caso Master | TEMPO REAL",
-     "url": "https://www.youtube.com/watch?v=3GmorDlnxlo"
-    },
-    {
-     "veiculo": "Jovem Pan News",
-     "titulo": "DF sanciona plano para salvar BRB após caso Master | TEMPO REAL",
-     "url": "https://www.youtube.com/watch?v=838Lokd9pVw"
+     "veiculo": "Jornal de Negócios",
+     "titulo": "Governo do Japão dá luz verde a orçamento com gastos recorde em defesa",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcWpuVHBaeDd2eE44WElJTjRHR21valltOWZ6ZUdOVjFLbGZ0cHdzUFFhN19lVTdqTl9iZllORnNlR1RlWXp5eWhaeU04YzU4OUpRV3B6STgxZGhqdUFDdm10TnJEQnJQRHczbjNkN25va1BTdmRCR0hTUVE1eWpsNUZ5cldRdkZuZWVzcG0tQk1lZXE1YWZNcHdkLVNYeldwN1dSUnNHNTZSTHd1ZFAzYTdmSlJRTWlFYi1ma1VNTEY1OHZz0gG_AUFVX3lxTE50cUh3V0F3WjlQTmVzNk5rUExESGg1d3psb1BGTVdPMGxXLUxRNU1yZnE1TXBSaGFSV2VPX1RwcUNhaGEzc29vWW1IWXB4LThkWUhDTHBkUHRtVm5XSzdOYUFOQ0l6czNwUWhjRmlNX2JOa3k2a1VGeEk3dG9nb1ZuS0M4WDExbVBrNHVqTTNfamNJTWE1eTB5T2FyOWFnMmJxc1ZDeHVER3ZVWGtONzdmLWJaWDB0eTd4YU9QT2VV?oc=5"
     }
    ],
-   "score": 28.7,
-   "video_url": "https://www.youtube.com/watch?v=24Zxy5y6I5U",
-   "video_canal": "Jovem Pan News",
-   "video_por_hora": 10251,
-   "video_acima_mediana": 24.1,
-   "videos": [
-    {
-     "canal": "Jovem Pan News",
-     "titulo": "FACHIN DIZ QUE ANALISARÁ PEDIDO DE GONET PARA REASSUMIR CASO MASTER NO STF | 3 EM 1 - 25/12/26",
-     "url": "https://www.youtube.com/watch?v=24Zxy5y6I5U",
-     "por_hora": 10251
-    },
-    {
-     "canal": "Jovem Pan News",
-     "titulo": "Fachin reage a ataques ao STF e avalia caso Master | TEMPO REAL",
-     "url": "https://www.youtube.com/watch?v=3GmorDlnxlo",
-     "por_hora": 2750
-    },
-    {
-     "canal": "Jovem Pan News",
-     "titulo": "DF sanciona plano para salvar BRB após caso Master | TEMPO REAL",
-     "url": "https://www.youtube.com/watch?v=838Lokd9pVw",
-     "por_hora": 233
-    }
-   ]
+   "score": 26.5
   },
   {
    "id": "28a152eab5",
@@ -377,17 +559,55 @@
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNzh3QTRIZTktUTlHV0lQcjd3WEo3UjZ2OFdldXB1NzRSRUlReUhDcTRNY0JqQUNrLWtVTWxRNXlfOFh1VXJOZFhHYmg2YjlHNF9hakhfczlyWWhqcXZiZWNXQ0tRQzNtNk8wZ28zZWtHc0VqU0RmVDFxRUd5WXJTLXVxVk8?oc=5"
     },
     {
-     "veiculo": "www.ativovirtual.com.br",
+     "veiculo": "ativovirtual.com.br",
      "titulo": "Ibovespa paga R$ 130,2 bi em proventos; Petrobras lidera com R$ 50,4 bi",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOXNlckxuVE9fLVdnMEUxeVFCT3dCX09fb3lOQl9waElya0NhUkNUY2pQWUdZX3BuMmQ5cVBZNzJ6UjRpbUdtZ1Zzb1Q1bmFXa2lQckE2aV9kTVFuckNCUFE2eHkwZ1dmeXQzYVRDUkZNOGpnUHI4Nmg5VmZQc1lpYm9QelRlU1p5RXhxVG02Z2t0SldCSHpsY2xZdWQ4RFN2bUJBU0taR3ltYjlPcjY4dEtDOA?oc=5"
     },
     {
-     "veiculo": "www.ativovirtual.com.br",
+     "veiculo": "ativovirtual.com.br",
      "titulo": "Ibovespa paga R$ 130,2 bi em proventos; Petrobras lidera com R$ 50,4 bi",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOXNlckxuVE9fLVdnMEUxeVFCT3dCX09fb3lOQl9waElya0NhUkNUY2pQWUdZX3BuMmQ5cVBZNzJ6UjRpbUdtZ1Zzb1Q1bmFXa2lQckE2aV9kTVFuckNCUFE2eHkwZ1dmeXQzYVRDUkZNOGpnUHI4Nmg5VmZQc1lpYm9QelRlU1p5RXhxVG02Z2t0SldCSHpsY2xZdWQ4RFN2bUJBU0taR3ltYjlPcjY4dEtDOA?oc=5"
     }
    ],
-   "score": 26.5
+   "score": 24.7
+  },
+  {
+   "id": "658a93c2da",
+   "titulo": "Metha recorre de bloqueio pedido pela família Lula",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLVNKUXYyWkRQQ1AwaVhuVHpJSVhYSG5hZlRKbkdDNEpMem9UTVN5RnczSW1NSm4xNHRGR2tFQ19Sd1U3Y2tyeThrMzd5V2ZVQ0lYeE1zNDRLVkcxdGYxcWswTmtJajRMRFo3WkpxbE4ycmlBT0lTSlhmOEFhWDR1RzVxNDRZRW1VSl9PcFRXdUVxTnBBSS1jR1NMQXBYQ01FLUo1czFBbFVuV3lSRkZua2w2V0ZqcEdjdUE?oc=5",
+   "veiculo": "Expresso222",
+   "publicado": "2026-12-25T20:30:00+00:00",
+   "temas": [
+    "politica"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Metha+recorre+bloqueio+pedido+pela+fam%C3%ADlia+Lula",
+   "veiculos": 5,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "MundoBA",
+     "titulo": "OAS recorre de bloqueio de R$1,5 milhão ligado a Lula",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRDNPVDZXWGRNZHJVYkM0cXpqVi1aVlJBZjNuUXI3Zm4wN0s2ZHJuZGowTE9xZG1SYzBjQ2hEcFdBQWRqd252VlJ4N2doUjRqZTA3YkdjTTNmZnJsOG5sYzBhVnhrekJKelpwa2RtUmVPZW82SnZITHNMX2ZpdEZzUWVTTS1XQnp2Nkxrdw?oc=5"
+    },
+    {
+     "veiculo": "Bnews",
+     "titulo": "Antiga OAS recorre para deixar processo de R$ 1,5 milhão movido por família de Lula",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNc3pCUGhXNFZsTVhBVGk1YzRXT1FTZi1pZFVyWno2clJFSlBWVEx1MnlBZlIySnAtY3RkMXVSRWl1TnhlUFhJdTBjRHhyemFkQ0dJc2FhT3c2Rnl4VjhvVC04S2FDRk15S002ZWJqOWRTb1VKNjJlLVJVeUVrWHBZNXo4NGNNbVZ5UDlNcnZXaTBFMG00OWVod042MGdNVmhVMkxGS0VHVE5Nd1A3c1ItZGNuZjd3MFA2VmxJX2V4R2g4aHdlOTdfRC1TMG9kVU9jbk1aLV9lZHozQdIB3wFBVV95cUxPUWxyaXlxcjJ2aHJPNUVWSllMQ09WZEx3eHNYOEZNckZEcHR3R2tzQmZPNHpKTVcxdFpwR1ZuTHlEcUNBWGViQ0d4b2JWaXFyLUROWkkwWUhraWlYTlA2Y2lhNzEwQnZ2OUF2Q0h1Q0ZLcUxPRlZaQldZcmdBakQ0azVFeVh2aHRDX2Jfek5zaUlyaXVhOUc0eU5PTU5QS3pNVWJXRW1qTC03bTBFVDdYTmhYNW9JQTRGZFBuTHY0T2pjYmZkNGt3LXpvWFlkZmlRbDhwN0tieGRXZHNCME00?oc=5"
+    },
+    {
+     "veiculo": "Diário do Estado",
+     "titulo": "OAS recorre contra penhora de R$ 1,5 milhão para família Lula",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWkRCYTJ2Um4tdk1FMmVsTkd4TTlEdDFJazRId1RMcXhNeWN0SnFBbkt2dThRU2t3MlhfZ25zWDRlVWVuaWg1aUtsVFdfX3pRamVoQXMzaHlRM2RJYXVDd3dSdld0WU5oQ0g0LUY1SnFDMmoyMmFWZDZmVDRHVl9lSm1BTEZNTE93QW5wOG1fQXVNSDBES21F?oc=5"
+    },
+    {
+     "veiculo": "Plantão Brasil",
+     "titulo": "Construtora Metha recorre à Justiça para evitar pagamento de R$ 1,5 milhão à família Lula",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZFh6bVJwSWU4X1RfSmlGS1dEMXFFQnY3LTdSQlVJMm1reWVHdUtabjItb2dldjZRNFNkU2xtVEJBNEFjRWtSQ2U5bS16ZUtFNDFVRldBLXZhUzJhcThSZHQxb1k1bFF5aDY1NUlzRUptS3lPckk0T0pvUEFUTV8yNUotenNLTVdGUUZYblE5NW1vaW9FTTZWVkhYSklUS0JuSWZOMEstM2N4a01vV3NJc196Sy1oUGRnYmxaWUFONkl6OUEzT3VBbjZJQ1JMNnM?oc=5"
+    }
+   ],
+   "score": 24.6
   },
   {
    "id": "9e3e3714f9",
@@ -425,126 +645,228 @@
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZzRSLVZjd3UxVmctMHhBbG9Sd2dGY1JsRUM1TXhrSmpQNFVDQ3Z0MmI5bDNxWHZ1cm9fRWN2UDVPeDBBWE5DYXVFbnE3aFFBY2ROeHE5SWtFQ3JDWXVFTXMwNWNjSVdkOS1FVFpFbDE1aXhnaDVvZlRtS2JxUmQxbTN2MGFIdw?oc=5"
     }
    ],
-   "score": 26.3
+   "score": 24.6
   },
   {
-   "id": "1c4d3d0e66",
-   "titulo": "Projeto de lei pode tirar de circulação notas de R$ 50, R$ 100 e R$ 200 | CNN MERCADO",
-   "url": "https://www.youtube.com/watch?v=obPHygrYI9Y",
-   "veiculo": "CNN Brasil",
-   "publicado": "2026-12-25T20:18:21+00:00",
+   "id": "60ad383ade",
+   "titulo": "São Paulo registra o Natal mais quente da história",
+   "url": "https://valor.globo.com/brasil/noticia/2026/12/25/so-paulo-registra-366c-e-tem-natal-mais-quente-desde-1943.ghtml",
+   "veiculo": "Valor",
+   "publicado": "2026-12-25T23:27:24+00:00",
    "temas": [
-    "mercado",
-    "politica"
+    "mercado"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Projeto+lei+pode+tirar+circula%C3%A7%C3%A3o+notas+50%2C+100+200",
-   "veiculos": 2,
+   "busca_video": "https://www.youtube.com/results?search_query=S%C3%A3o+Paulo+registra+Natal+mais+quente+hist%C3%B3ria",
+   "veiculos": 3,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "GloboNews",
-     "titulo": "Entenda projeto propõe acabar com notas de R$ 50, R$ 100 e R$ 200",
-     "url": "https://www.youtube.com/watch?v=FwcNnr1fwkE"
+     "veiculo": "UOL",
+     "titulo": "São Paulo chega a 36,6ºC e tem o Natal mais quente já registrado; Belo Horizonte também bate recorde",
+     "url": "https://www.youtube.com/watch?v=psp_txzLXkI"
     },
     {
-     "veiculo": "GloboNews",
-     "titulo": "Projeto propõe extinguir notas de R$ 50, R$ 100 e R$ 200",
-     "url": "https://www.youtube.com/watch?v=dnNykXBiWbU"
+     "veiculo": "InfoMoney",
+     "titulo": "Natal mais quente em 83 anos: por que São Paulo vem batendo recordes de calor?",
+     "url": "https://www.infomoney.com.br/brasil/natal-mais-quente-sao-paulo-recordes-calor/"
+    },
+    {
+     "veiculo": "Valor",
+     "titulo": "São Paulo pode ter novos recordes de calor nesta sexta de Natal e no sábado",
+     "url": "https://valor.globo.com/brasil/noticia/2026/12/25/so-paulo-pode-ter-novos-recordes-de-calor-nesta-sexta-de-natal-e-no-sbado.ghtml"
     }
    ],
-   "score": 26.2,
-   "video_url": "https://www.youtube.com/watch?v=obPHygrYI9Y",
-   "video_canal": "CNN Brasil",
-   "video_por_hora": 7500,
-   "video_acima_mediana": 14.0,
+   "score": 24.4,
+   "video_url": "https://www.youtube.com/watch?v=psp_txzLXkI",
+   "video_canal": "UOL",
+   "video_por_hora": 1301,
+   "video_acima_mediana": 0.9,
    "videos": [
     {
-     "canal": "CNN Brasil",
-     "titulo": "Projeto de lei pode tirar de circulação notas de R$ 50, R$ 100 e R$ 200 | CNN MERCADO",
-     "url": "https://www.youtube.com/watch?v=obPHygrYI9Y",
-     "por_hora": 7500
-    },
-    {
-     "canal": "GloboNews",
-     "titulo": "Projeto propõe extinguir notas de R$ 50, R$ 100 e R$ 200",
-     "url": "https://www.youtube.com/watch?v=dnNykXBiWbU",
-     "por_hora": 2076
-    },
-    {
-     "canal": "GloboNews",
-     "titulo": "Entenda projeto propõe acabar com notas de R$ 50, R$ 100 e R$ 200",
-     "url": "https://www.youtube.com/watch?v=FwcNnr1fwkE",
-     "por_hora": 311
+     "canal": "UOL",
+     "titulo": "São Paulo chega a 36,6ºC e tem o Natal mais quente já registrado; Belo Horizonte também bate recorde",
+     "url": "https://www.youtube.com/watch?v=psp_txzLXkI",
+     "por_hora": 1301
     }
    ]
   },
   {
-   "id": "a5146eeacd",
-   "titulo": "Mega da Virada: Justiça decide analisar MP que reduz prêmio após o sorteio",
-   "url": "https://www.metropoles.com/colunas/dinheiro-e-negocios/mega-da-virada-justica-decide-analisar-mp-que-reduz-premio-apos-o-sorteio",
-   "veiculo": "Metrópoles",
-   "publicado": "2026-12-25T21:17:11+00:00",
+   "id": "3be37aca13",
+   "titulo": "Em pronunciamento de Natal, Lula promete tarifa zero no transporte público e redução do preço dos alimentos",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/24/em-pronunciamento-de-natal-lula-promete-tarifa-zero-no-transporte-publico-e-reducao-do-preco-dos-alimentos.ghtml",
+   "veiculo": "Valor",
+   "publicado": "2026-12-26T01:13:56.748391+00:00",
    "temas": [
-    "comportamento",
-    "mercado",
+    "economia",
     "politica"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Mega+Virada+Justi%C3%A7a+decide+analisar+que+reduz+pr%C3%AAmio+ap%C3%B3s",
+   "busca_video": "https://www.youtube.com/results?search_query=pronunciamento+Natal%2C+Lula+promete+tarifa+zero+transporte+p%C3%BAblico+redu%C3%A7%C3%A3o",
    "veiculos": 2,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "CNN Brasil",
-     "titulo": "Mega da Virada 2026: sorteio pode pagar prêmio recorde de R$ 1 bilhão | CNN MERCADO",
-     "url": "https://www.youtube.com/watch?v=bIVVWNgHZ6w"
+     "veiculo": "SBT News",
+     "titulo": "Lula promete tarifa zero no transporte público aos fins de semana em 2027 | #SBTBrasil",
+     "url": "https://www.youtube.com/watch?v=l7TixXeAJxc"
     }
    ],
-   "score": 25.0,
-   "video_url": "https://www.youtube.com/watch?v=bIVVWNgHZ6w",
-   "video_canal": "CNN Brasil",
-   "video_por_hora": 800,
-   "video_acima_mediana": 1.5,
+   "score": 24.0,
+   "video_url": "https://www.youtube.com/watch?v=l7TixXeAJxc",
+   "video_canal": "SBT News",
+   "video_por_hora": 1100,
+   "video_acima_mediana": 3.5,
    "videos": [
     {
-     "canal": "CNN Brasil",
-     "titulo": "Mega da Virada 2026: sorteio pode pagar prêmio recorde de R$ 1 bilhão | CNN MERCADO",
-     "url": "https://www.youtube.com/watch?v=bIVVWNgHZ6w",
-     "por_hora": 800
+     "canal": "SBT News",
+     "titulo": "Lula promete tarifa zero no transporte público aos fins de semana em 2027 | #SBTBrasil",
+     "url": "https://www.youtube.com/watch?v=l7TixXeAJxc",
+     "por_hora": 1100
     }
    ]
   },
   {
-   "id": "c7485b2c3c",
-   "titulo": "Trabuco terá orçamento limitado com quase 90% das despesas comprometidas | CNN 360º",
-   "url": "https://www.youtube.com/watch?v=29-R9bEkmKY",
-   "veiculo": "CNN Brasil",
-   "publicado": "2026-12-25T19:25:05+00:00",
+   "id": "44e26c204e",
+   "titulo": "Ouro deve se recuperar em 2027 após liquidação brutal no fim de 2026, dizem bancos de Wall Street",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/ouro-deve-se-recuperar-em-2027-apos-liquidacao-brutal-no-fim-de-2026-dizem-bancos-de-wall-street.shtml",
+   "veiculo": "Folha",
+   "publicado": "2026-12-26T01:35:00+00:00",
    "temas": [
     "economia",
     "mercado",
     "politica"
    ],
-   "video": true,
+   "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Trabuco+ter%C3%A1+or%C3%A7amento+limitado+com+quase+90%25+das+despesas",
-   "veiculos": 1,
+   "busca_video": "https://www.youtube.com/results?search_query=Ouro+deve+recuperar+2027+ap%C3%B3s+liquida%C3%A7%C3%A3o+brutal+fim+2026%2C",
+   "veiculos": 2,
    "rotina": false,
-   "outras": [],
-   "score": 25.0,
-   "video_url": "https://www.youtube.com/watch?v=29-R9bEkmKY",
-   "video_canal": "CNN Brasil",
-   "video_por_hora": 427,
-   "video_acima_mediana": 0.8,
+   "outras": [
+    {
+     "veiculo": "TV Sim Brasil",
+     "titulo": "Preço do ouro deve voltar a US$ 5.000 em 2027, dizem bancos",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSU9Oa2Jva2FlNGk1cDVZNEUwLVg1bmxybmw2cG80S05wU0c3UVhtaElqVl9oZDd3RVl3bWhlZnZ3cVY0eFBxUGtadUIybTgtNF9td1NpR01fZlpRSWpsTmFSbDJIN2pQUnFtbklCdklsZzZHdkpvc0lYYWFsTHRXaHpQVDJmQWxMZkZiUE5EZjM1dXdQR2kwUEFJQ0FyQXpzazVFYmk4WHdMTFE1S0E?oc=5"
+    }
+   ],
+   "score": 23.7
+  },
+  {
+   "id": "e4d351516f",
+   "titulo": "Perdão de dívidas do MEI começa em janeiro; entenda as regras",
+   "url": "https://www.poder360.com.br/poder-governo/perdao-de-dividas-do-mei-comeca-em-janeiro-entenda-as-regras/",
+   "veiculo": "Poder360",
+   "publicado": "2026-12-26T01:23:31+00:00",
+   "temas": [
+    "comportamento",
+    "economia"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Perd%C3%A3o+d%C3%ADvidas+MEI+come%C3%A7a+janeiro+entenda+regras",
+   "veiculos": 2,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Agência Brasil",
+     "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027"
+    }
+   ],
+   "score": 23.6
+  },
+  {
+   "id": "f0f10efe2d",
+   "titulo": "Cleitinho diz que renunciará ao plano de saúde vitalício do Senado",
+   "url": "https://www.youtube.com/watch?v=w7FjkkMMHOA",
+   "veiculo": "Poder360",
+   "publicado": "2026-12-26T00:34:44+00:00",
+   "temas": [
+    "politica"
+   ],
+   "video": true,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=Cleitinho+diz+que+renunciar%C3%A1+plano+sa%C3%BAde+vital%C3%ADcio+Senado",
+   "veiculos": 3,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Jovem Pan News",
+     "titulo": "Cleitinho afirma que vai abrir mão do plano de saúde vitalício",
+     "url": "https://www.youtube.com/watch?v=f4D2YvwARHs"
+    },
+    {
+     "veiculo": "UOL",
+     "titulo": "Cleitinho diz que abrirá mão de plano de saúde do Senado e usará o SUS",
+     "url": "https://www.youtube.com/watch?v=XoCC6aRGcRc"
+    }
+   ],
+   "score": 23.1,
+   "video_url": "https://www.youtube.com/watch?v=XoCC6aRGcRc",
+   "video_canal": "UOL",
+   "video_por_hora": 4500,
+   "video_acima_mediana": 3.2,
    "videos": [
     {
-     "canal": "CNN Brasil",
-     "titulo": "Trabuco terá orçamento limitado com quase 90% das despesas comprometidas | CNN 360º",
-     "url": "https://www.youtube.com/watch?v=29-R9bEkmKY",
-     "por_hora": 427
+     "canal": "UOL",
+     "titulo": "Cleitinho diz que abrirá mão de plano de saúde do Senado e usará o SUS",
+     "url": "https://www.youtube.com/watch?v=XoCC6aRGcRc",
+     "por_hora": 4500
+    },
+    {
+     "canal": "Poder360",
+     "titulo": "Cleitinho diz que renunciará ao plano de saúde vitalício do Senado",
+     "url": "https://www.youtube.com/watch?v=w7FjkkMMHOA",
+     "por_hora": 553
+    },
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Cleitinho afirma que vai abrir mão do plano de saúde vitalício",
+     "url": "https://www.youtube.com/watch?v=f4D2YvwARHs",
+     "por_hora": 96
+    }
+   ]
+  },
+  {
+   "id": "86ff59c633",
+   "titulo": "Após recorde de calor em SP, Sabesp faz apelo por economia de água",
+   "url": "https://exame.com/brasil/apos-recorde-de-calor-em-sp-sabesp-faz-apelo-por-economia-de-agua/",
+   "veiculo": "Exame",
+   "publicado": "2026-12-25T20:13:56.748391+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Ap%C3%B3s+recorde+calor+SP%2C+Sabesp+faz+apelo+por+economia",
+   "veiculos": 3,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "UOL",
+     "titulo": "Sabesp aciona caminhões-pipa e pede economia de água em meio ao calor",
+     "url": "https://www.youtube.com/watch?v=Dj0mMTRr3Qc"
+    },
+    {
+     "veiculo": "viva.com.br",
+     "titulo": "Com recorde de calor em São Paulo, Sabesp pede economia de água",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQTQ3UGtvX2w2UE9STW9CcXNLYjByNVFJQjc0NUw2Rll6S2tzejVMSFJ4MTJsSVZNY19RZ2JLUnVCeWhfR0VDbndGZnRabWdpSnVkejVZc1lfb3QzTmNmZ01kc3lCX0RRbjZ4d3V4SGhxWUJyX0Y4ZGN6eU16QURxRFY2MXkxbkhURVNKRkNwd0hFUGVfUjBHdmJHbU4?oc=5"
+    }
+   ],
+   "score": 23.1,
+   "video_url": "https://www.youtube.com/watch?v=Dj0mMTRr3Qc",
+   "video_canal": "UOL",
+   "video_por_hora": 1400,
+   "video_acima_mediana": 1.0,
+   "videos": [
+    {
+     "canal": "UOL",
+     "titulo": "Sabesp aciona caminhões-pipa e pede economia de água em meio ao calor",
+     "url": "https://www.youtube.com/watch?v=Dj0mMTRr3Qc",
+     "por_hora": 1400
     }
    ]
   },
@@ -580,55 +902,63 @@
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORjBWbkI0aXpVeEdhZWZ4aWlpWjl0LXZpWWpZRGIwTVRXUUVIT2l0VGxHdHRhVGctQ0UtVFNOa1l1Mi0wSVJDOUl4NUlwZTdrWll2bG1yTmtvX1pQaEJmcXdxcEtzWVlmOHRUelBfQTJkdkE2SW01RnA3TkF5WF9IdzU1MGNFZjRoRkNZcDhVbTRlNHN4QkZzVmp0dzRsOEZuSkxN?oc=5"
     }
    ],
-   "score": 24.6,
+   "score": 23.0,
    "video_url": "https://www.youtube.com/watch?v=rDX-aj7xea8",
    "video_canal": "UOL",
-   "video_por_hora": 80,
-   "video_acima_mediana": 0.1,
+   "video_por_hora": 435,
+   "video_acima_mediana": 0.3,
    "videos": [
     {
      "canal": "UOL",
      "titulo": "Crédito deve ficar mais restrito em 2027 e pressionar caixa das empresas | Mônica Scaramuzzo",
      "url": "https://www.youtube.com/watch?v=rDX-aj7xea8",
-     "por_hora": 80
+     "por_hora": 435
     }
    ]
   },
   {
-   "id": "47d311bbe4",
-   "titulo": "Tarcísio destina R$ 1 bi a mais a PPPs do que a obras públicas",
-   "url": "https://www.poder360.com.br/brasil/tarcisio-destina-r-1-bi-a-mais-a-ppps-do-que-a-obras-publicas/",
-   "veiculo": "Poder360",
-   "publicado": "2026-12-25T20:41:29+00:00",
+   "id": "5061282877",
+   "titulo": "Desaceleração do emprego se espalha e põe freio em pedidos de demissão",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/desaceleracao-do-emprego-se-espalha-e-poe-freio-em-pedidos-de-demissao.shtml",
+   "veiculo": "Folha",
+   "publicado": "2026-12-25T23:00:00-03:00",
    "temas": [
+    "economia",
     "mercado",
     "politica"
    ],
-   "video": true,
+   "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Tarc%C3%ADsio+destina+mais+PPPs+que+obras+p%C3%BAblicas",
+   "busca_video": "https://www.youtube.com/results?search_query=Desacelera%C3%A7%C3%A3o+emprego+espalha+p%C3%B5e+freio+pedidos+demiss%C3%A3o",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 22.9
+  },
+  {
+   "id": "0af0ecc12b",
+   "titulo": "Receita Federal estava pronta, e adiamento da reforma tributária foi 'gesto' a setores, diz Ceron",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-estava-pronta-e-adiamento-da-reforma-tributaria-foi-gesto-a-setores-diz-ceron.shtml",
+   "veiculo": "Folha",
+   "publicado": "2026-12-25T23:00:00-03:00",
+   "temas": [
+    "economia",
+    "mercado",
+    "politica"
+   ],
+   "video": false,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=Receita+Federal+estava+pronta%2C+adiamento+reforma+tribut%C3%A1ria+foi+gesto",
    "veiculos": 2,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "UOL",
-     "titulo": "Tarcísio reserva R$ 1 bilhão a mais para PPPs do que a obras do governo em 2027",
-     "url": "https://www.youtube.com/watch?v=8dxFs8Hv3xU"
+     "veiculo": "Seu Dinheiro",
+     "titulo": "Após adiamento da reforma tributária para março, Receita Federal esclarece dúvidas para as empresas",
+     "url": "https://www.seudinheiro.com/2026/seu-negocio/apos-adiamento-da-reforma-tributaria-para-marco-receita-federal-esclarece-duvidas-para-as-empresas-giov/"
     }
    ],
-   "score": 24.5,
-   "video_url": "https://www.youtube.com/watch?v=8dxFs8Hv3xU",
-   "video_canal": "UOL",
-   "video_por_hora": 187,
-   "video_acima_mediana": 0.1,
-   "videos": [
-    {
-     "canal": "UOL",
-     "titulo": "Tarcísio reserva R$ 1 bilhão a mais para PPPs do que a obras do governo em 2027",
-     "url": "https://www.youtube.com/watch?v=8dxFs8Hv3xU",
-     "por_hora": 187
-    }
-   ]
+   "score": 22.9
   },
   {
    "id": "c98b25606f",
@@ -667,92 +997,121 @@
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaW9qbldYQl9nY254RGd0QjAzYmhhZ1AwanlsZkY3VTFkb1BHQUVMSzl3YzBjX1NzSXdvUmNfNjZjVXBvcEcyYWpOcWRyXzdsb1h4dVJNRzlqeU5DbEtjYzhpR0Itam1VcEx6WXdpVWJDYjg3anVUN3poc1VEUEU3UWNKTEtOZDM5MGxVdFNFeENpbFpUS0ZrY1lMcEZ3eWxFV2tGdkRSQ0HSAa4BQVVfeXFMTlJRem5KRVFVV0l4d3NzeVpaa2hWUVp2OHdaaVlBN012emVvc3hEQnYtblBRVmJySldaeW9LWXZsZl9mTzBtNk9rV0xVUFFGdno5TzVRX1haR1J0R3IxWGpyZy1YY3RMaHMydDVGY0FrMnJkQ3RZbHBxMS1udl9zUjF1WkkxYnNIbm1VSHpPZEY3Tk0zeWZKTmw4dnJ3ZzFRX3FDRUpjX2pEbXl2TzlB?oc=5"
     }
    ],
-   "score": 24.5
+   "score": 22.8
   },
   {
-   "id": "658a93c2da",
-   "titulo": "Metha recorre de bloqueio pedido pela família Lula",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLVNKUXYyWkRQQ1AwaVhuVHpJSVhYSG5hZlRKbkdDNEpMem9UTVN5RnczSW1NSm4xNHRGR2tFQ19Sd1U3Y2tyeThrMzd5V2ZVQ0lYeE1zNDRLVkcxdGYxcWswTmtJajRMRFo3WkpxbE4ycmlBT0lTSlhmOEFhWDR1RzVxNDRZRW1VSl9PcFRXdUVxTnBBSS1jR1NMQXBYQ01FLUo1czFBbFVuV3lSRkZua2w2V0ZqcEdjdUE?oc=5",
-   "veiculo": "Expresso222",
-   "publicado": "2026-12-25T15:49:17+00:00",
+   "id": "f64e67e7db",
+   "titulo": "Saiba regras para trocar e devolver compras de Natal em lojas",
+   "url": "https://www.poder360.com.br/poder-brasil/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas/",
+   "veiculo": "Poder360",
+   "publicado": "2026-12-26T02:01:26+00:00",
    "temas": [
-    "politica"
+    "comportamento",
+    "economia"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Metha+recorre+bloqueio+pedido+pela+fam%C3%ADlia+Lula",
-   "veiculos": 5,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Plantão Brasil",
-     "titulo": "Construtora Metha tenta reverter penhora de R$ 1,5 milhão movida pela família Lula",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ0dnOThPNXFGT3VqeVFpaW5LYllkVjRndTF5RVJqYTdtTG9TaVZ6bmw3Y1ZYaGRsdEcxMi0yenJuYnh4cnZGajV4Zi1zQXZqQnFSWnVBOFFrUlVBaGtVbzdmbU1nQzU5RG5FYU8ycURJWWJ5VzdCc3B4bmh6MnpPUWVCVTVWR3RNQmRKcUo3UEhBLTRKRXYxeHlUS2xSTVMyaDZocTVNV25nenlOTFRUa1oyQ2VFVVNYM1NVci1kVDNYaDZfREE?oc=5"
-    },
-    {
-     "veiculo": "Revista Oeste",
-     "titulo": "OAS recorre de bloqueio de R$ 1,5 milhão ligado a Lula",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLUR3YVJQUmpkWldheUpFelJhMGREdFpfUzB4RkRkam82VEtTZDExbzZkM1E4VnJ5c0FOUWNud0o4MGRjQU9OZy1xUlk4N0hvOXJ4Xy1XaVVRUHpxVVlja3U4eWVrc2llMDdsdGI4cDFrenVxdXdlQ2l1dEJ5THRiN0FsMlU5dEg4VVlZNkJjaUY?oc=5"
-    },
-    {
-     "veiculo": "Bnews",
-     "titulo": "Antiga OAS recorre para deixar processo de R$ 1,5 milhão movido por família de Lula",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNc3pCUGhXNFZsTVhBVGk1YzRXT1FTZi1pZFVyWno2clJFSlBWVEx1MnlBZlIySnAtY3RkMXVSRWl1TnhlUFhJdTBjRHhyemFkQ0dJc2FhT3c2Rnl4VjhvVC04S2FDRk15S002ZWJqOWRTb1VKNjJlLVJVeUVrWHBZNXo4NGNNbVZ5UDlNcnZXaTBFMG00OWVod042MGdNVmhVMkxGS0VHVE5Nd1A3c1ItZGNuZjd3MFA2VmxJX2V4R2g4aHdlOTdfRC1TMG9kVU9jbk1aLV9lZHozQdIB3wFBVV95cUxPUWxyaXlxcjJ2aHJPNUVWSllMQ09WZEx3eHNYOEZNckZEcHR3R2tzQmZPNHpKTVcxdFpwR1ZuTHlEcUNBWGViQ0d4b2JWaXFyLUROWkkwWUhraWlYTlA2Y2lhNzEwQnZ2OUF2Q0h1Q0ZLcUxPRlZaQldZcmdBakQ0azVFeVh2aHRDX2Jfek5zaUlyaXVhOUc0eU5PTU5QS3pNVWJXRW1qTC03bTBFVDdYTmhYNW9JQTRGZFBuTHY0T2pjYmZkNGt3LXpvWFlkZmlRbDhwN0tieGRXZHNCME00?oc=5"
-    },
-    {
-     "veiculo": "Diário do Estado",
-     "titulo": "OAS recorre contra penhora de R$ 1,5 milhão para família Lula",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWkRCYTJ2Um4tdk1FMmVsTkd4TTlEdDFJazRId1RMcXhNeWN0SnFBbkt2dThRU2t3MlhfZ25zWDRlVWVuaWg1aUtsVFdfX3pRamVoQXMzaHlRM2RJYXVDd3dSdld0WU5oQ0g0LUY1SnFDMmoyMmFWZDZmVDRHVl9lSm1BTEZNTE93QW5wOG1fQXVNSDBES21F?oc=5"
-    }
-   ],
-   "score": 24.4
-  },
-  {
-   "id": "24cb0bf2b0",
-   "titulo": "DF sanciona lei que cria empresa p�blica para reestrutura��o do BRB",
-   "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/25/celina-leao-sanciona-lei-que-cria-empresa-publica-para-reestruturacao-do-brb.htm",
-   "veiculo": "UOL Economia",
-   "publicado": "2026-12-25T18:34:27+00:00",
-   "temas": [
-    "economia",
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=sanciona+lei+que+cria+empresa+blica+para+reestrutura+BRB",
+   "busca_video": "https://www.youtube.com/results?search_query=Saiba+regras+para+trocar+devolver+compras+Natal+lojas",
    "veiculos": 4,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "CNN Brasil",
-     "titulo": "BRB: Celina Leão sanciona lei que autoriza criação de empresa para socorrer banco | CNN 360º",
-     "url": "https://www.youtube.com/watch?v=6HReq4ya74E"
+     "veiculo": "SCC10",
+     "titulo": "Saiba regras para trocar e devolver compras de Natal em lojas",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTzRVemthR1JPSWkwNkdLa2M5Y2xXdjVvSEpIWWU0anJkV2ZyTzdZVzYzTjI1M0Z4dEN2TE5HekZLWGo2UVZOSzhqZVljelJESG45M1F4QWk2QWt6NEE1b190TUpJV1A5U3RnYURPWVduRDVIZTlreUZlRV9zRVRHOVZ1SDFhSzhGcTFxMFpLYUM4YmMwYXJuUA?oc=5"
     },
     {
-     "veiculo": "Seu Dinheiro",
-     "titulo": "Distrito Federal sanciona lei que cria empresa estatal para socorrer BRB; entenda o que muda",
-     "url": "https://www.seudinheiro.com/2026/empresas/distrito-federal-sanciona-lei-que-cria-empresa-estatal-para-socorrer-o-brb-entenda-o-que-muda-giov/"
+     "veiculo": "SpaceMoney",
+     "titulo": "Golpes nas trocas de Natal: regras de devolução de compras",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOUZQSWtDM1lXSDY5MG1EWktPeUR0cGNERm52elJBLXk1eV96MGNDUktrTlBxOE1xbFFBWlltOGVnNDVJdzV1aDNJck1rOWZoTlJzWnI3QXhwNGRvUjJkcGRWQ0NGUUVIYks3RkYwM3h2VXl3M251bjBKcVQ1OHduVkFaLVhFckZEMXA1UDd4S3dsdG5QeEx3WEtB?oc=5"
     },
     {
-     "veiculo": "Valor",
-     "titulo": "Governadora do DF sanciona lei que cria de estatal para assumir obrigações do BRB",
-     "url": "https://valor.globo.com/financas/noticia/2026/12/24/governadora-do-df-sanciona-lei-que-cria-de-estatal-para-assumir-obrigaes-do-brb.ghtml"
+     "veiculo": "Agência Brasil",
+     "titulo": "Saiba regras para trocar e devolver compras de Natal em lojas",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas"
     }
    ],
-   "score": 23.8,
-   "video_url": "https://www.youtube.com/watch?v=6HReq4ya74E",
-   "video_canal": "CNN Brasil",
-   "video_por_hora": 604,
-   "video_acima_mediana": 1.1,
+   "score": 21.9
+  },
+  {
+   "id": "0b88391cc4",
+   "titulo": "Projeto propõe extinguir notas de R$ 50, R$ 100 e R$ 200",
+   "url": "https://www.youtube.com/watch?v=dnNykXBiWbU",
+   "veiculo": "GloboNews",
+   "publicado": "2026-12-25T20:18:21+00:00",
+   "temas": [
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Projeto+prop%C3%B5e+extinguir+notas+50%2C+100+200",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "GloboNews",
+     "titulo": "Entenda projeto propõe acabar com notas de R$ 50, R$ 100 e R$ 200",
+     "url": "https://www.youtube.com/watch?v=FwcNnr1fwkE"
+    }
+   ],
+   "score": 21.9,
+   "video_url": "https://www.youtube.com/watch?v=dnNykXBiWbU",
+   "video_canal": "GloboNews",
+   "video_por_hora": 8491,
+   "video_acima_mediana": 15.2,
    "videos": [
     {
-     "canal": "CNN Brasil",
-     "titulo": "BRB: Celina Leão sanciona lei que autoriza criação de empresa para socorrer banco | CNN 360º",
-     "url": "https://www.youtube.com/watch?v=6HReq4ya74E",
-     "por_hora": 604
+     "canal": "GloboNews",
+     "titulo": "Projeto propõe extinguir notas de R$ 50, R$ 100 e R$ 200",
+     "url": "https://www.youtube.com/watch?v=dnNykXBiWbU",
+     "por_hora": 8491
+    },
+    {
+     "canal": "GloboNews",
+     "titulo": "Entenda projeto propõe acabar com notas de R$ 50, R$ 100 e R$ 200",
+     "url": "https://www.youtube.com/watch?v=FwcNnr1fwkE",
+     "por_hora": 2701
     }
    ]
+  },
+  {
+   "id": "3bb462d747",
+   "titulo": "Preços dos combustíveis hoje (26 de dezembro): Inalterados",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wcXdiVzNodXVtbWZNNW5UeXpIVmFDOUJfcVlxSVlRcUc4LWYtVEN0OGxDaFIyTElBLTg3SThhazktcWtWZjV2b2dIOTJkS3hVbzRiM3pfTUdEMUpfaFA2NTVFaFh2aFl4VlJNelpR?oc=5",
+   "veiculo": "Vietnam.vn",
+   "publicado": "2026-12-26T01:28:24+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Pre%C3%A7os+dos+combust%C3%ADveis+hoje+dezembro+Inalterados",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Vietnam.vn",
+     "titulo": "Preços da gasolina e do diesel hoje, 26 de dezembro de 2026: O mercado mundial de petróleo está fechado para o fim de semana.",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdjRiYTFEOTJIaDNJOTJ4WkY3SG80MjFQeGdkWHhLTHRuV3hNRnA2SDN3aklnc0xPWTJHRzM2TFVBRGItaWhROGduZjZuQTVnRDVJOHZYeWRzT3NXanlZbVZpQ1N0R0tLTndrbTBsX3dhbk01enJ1V2FjNGxjVkprMmNBODZWT2YxNHNnc01DTU9SQzcwQl9oSVVHdw?oc=5"
+    },
+    {
+     "veiculo": "Vietnam.vn",
+     "titulo": "Preços dos combustíveis hoje, 26 de dezembro: Aguardando o ajuste final de 2026.",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM292SWlVaHRkT19ZRUlicU5CcW9tcWlWaGhFTGVrZUppWjdQdUNBVTJBRVNMWU1pMHhaalhiVk0wNWpuNGtHVTJaZnJjTFo1Y2Z5dXQ1YzZ5VXc1VVpzSXhIOE9WUUxfZlI3NnNVYnB4Z0VLbUhuWV96RVlDVkx4bUZVVzRSNWVaVHRwZkJfaHM0cWNiU1pzSA?oc=5"
+    },
+    {
+     "veiculo": "Vietnam.vn",
+     "titulo": "Preços do ouro hoje (26 de dezembro): SJC mantém seu pico, preços globais perdem força.",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdFlCX3pjXy04OFlPNk93WHEzWmJRbEZ2dzBMcHpsTVMzVERfaGZKMDByR1dZN29BQ1phNW95Rk16T1ZuUjZOOGEzbXZoZmI4ZkZ0cjVjMVJwTm9HQ2I4amYtU3MzOE1zci1SalUzRWRGaHJzNEJtUVZxQzZoY0dSY0ZKdw?oc=5"
+    },
+    {
+     "veiculo": "Vietnam.vn",
+     "titulo": "Preços dos combustíveis hoje, 25 de dezembro de 2026: a gasolina E10 chega a 19.000 VND/litro.",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaDRYX2pWd0ZIUGFubXczNUsyeGVnNmhrTkZtNk9OUGV0SjlhTG5jMU5ULWtYU0s0SS1aek1kRW5RYWI4b0J6R3RYUTBtdngtV2FqM3hRRHZiRHRHZHA2YTM5UUhsNEQzZjA1NTVnOXZ3RjktUmJLUGI0bUlUZDVkaFZxNjRvSXVMTzFxcjVfS3N5bVYtbHc?oc=5"
+    }
+   ],
+   "score": 21.7
   },
   {
    "id": "995d7736a2",
@@ -785,7 +1144,167 @@
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yd2E3TDV0dzFqOC1VNkh1d0I4ejJCbi1SdnJSM3hVdXVZVG1PMFZRT1lLQk43NXowc0dtOE5PU3ZYdE5aTFFmNlJWMDMtTXFQb0JXLUl3VWYzeVJBTENPWUQ2ZHhibEJVUnZGMFVESkdBUVXSAXhBVV95cUxPZnJQLTJmR3FEVEVqd2lfb3Rhc2xVbnZGczlLTWhZenJwNDNOX2Jsc3FjZjFSam5SNV9lSDA3SXEtMmRiSXB2ME02WlNxOHBmWW42UVVfd0EzaTJybGpucmlJbDFNYnA1LXFfbFNIbmxHUFFILVRmdHg?oc=5"
     }
    ],
-   "score": 23.4
+   "score": 21.7
+  },
+  {
+   "id": "6a49ee7d1f",
+   "titulo": "Focus: mercado projeta IPCA de 5,20% em 2026 e Selic de 12,75% em 2027",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM05aYVpoc0NOT1NkMHNYZFJnSnJMSnBvRUlRYmxiRGw1Y2J6a2FEVFZhV0tOclpnNjF1Wkp5VGswTEpfVTNfT0RaVzl3dEJuMFlHZmhkUm5TZ09kblBiX3FQRDBlQ1hKNGVlNlFGLXVwMTVlaFJJQXNOZXFLWWtHUnF0QVpRa1RxVjVFMlZJVWJRMkdZU3F2LQ?oc=5",
+   "veiculo": "Imprensa 24h",
+   "publicado": "2026-12-26T00:54:43+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Focus+mercado+projeta+IPCA+5%2C20%25+2026+Selic+12%2C75%25+2027",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 21.4
+  },
+  {
+   "id": "8110ed387c",
+   "titulo": "Copom fecha 2026 com Selic em 13,75% ao ano",
+   "url": "https://www.youtube.com/watch?v=Sb8kXgICTg8",
+   "veiculo": "Jovem Pan News",
+   "publicado": "2026-12-26T00:46:33+00:00",
+   "temas": [
+    "mercado"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Copom+fecha+2026+com+Selic+13%2C75%25+ano",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 21.4,
+   "video_url": "https://www.youtube.com/watch?v=Sb8kXgICTg8",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 55,
+   "video_acima_mediana": 0.2,
+   "videos": [
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Copom fecha 2026 com Selic em 13,75% ao ano",
+     "url": "https://www.youtube.com/watch?v=Sb8kXgICTg8",
+     "por_hora": 55
+    }
+   ]
+  },
+  {
+   "id": "fbd3aa2658",
+   "titulo": "Cobre enfrenta um déficit de investimento em mineração de US$ 332 bi, mesmo com a queda dos preços",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSE81MldlYlJJcWlSZjVoOFZxejJGTHh3UjA3N2ktSlBaU0RrQWZINzh2VEdGazZqM2lFUTJ6SVZDbVN1NjhGeWhlcm5pd2FNMzVrNGhpMGFoMFZwMWV2WnJubjVITHdMY0lXVWszUTI5VmF2S0JxNzRqZ28yVGpLRzVMa3lpRDd6di05cVdpRzhUVDZ1UWE1Q3ViYl9EMkFVU2RiOUIyX3lsajBYQXZ6S044YkxRUEF3ZTdlcFhZZF9MWU1yM1hsNGFR?oc=5",
+   "veiculo": "Times Brasil | CNBC",
+   "publicado": "2026-12-25T23:55:00+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Cobre+enfrenta+d%C3%A9ficit+investimento+minera%C3%A7%C3%A3o+US%24+332+bi%2C+mesmo",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 21.0
+  },
+  {
+   "id": "a12829cff6",
+   "titulo": "Wellington Dias assume liderança do governo no Senado em 2027",
+   "url": "https://www.youtube.com/watch?v=hy_bqZDyzaE",
+   "veiculo": "Record News",
+   "publicado": "2026-12-25T22:49:49+00:00",
+   "temas": [
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Wellington+Dias+assume+lideran%C3%A7a+governo+Senado+2027",
+   "veiculos": 2,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "GloboNews",
+     "titulo": "GloboNews Mais entrevista: Wellington Dias, futuro líder do governo no Senado",
+     "url": "https://www.youtube.com/watch?v=tgwFSa8fFOE"
+    }
+   ],
+   "score": 21.0,
+   "video_url": "https://www.youtube.com/watch?v=tgwFSa8fFOE",
+   "video_canal": "GloboNews",
+   "video_por_hora": 1128,
+   "video_acima_mediana": 2.0,
+   "videos": [
+    {
+     "canal": "GloboNews",
+     "titulo": "GloboNews Mais entrevista: Wellington Dias, futuro líder do governo no Senado",
+     "url": "https://www.youtube.com/watch?v=tgwFSa8fFOE",
+     "por_hora": 1128
+    },
+    {
+     "canal": "Record News",
+     "titulo": "Wellington Dias assume liderança do governo no Senado em 2027",
+     "url": "https://www.youtube.com/watch?v=hy_bqZDyzaE",
+     "por_hora": 88
+    }
+   ]
+  },
+  {
+   "id": "4cc2cc3457",
+   "titulo": "PGR sugere que Fachin exclua Mendonça, Moraes, Kassio e Toffoli de novo sorteio do caso Master",
+   "url": "https://www.youtube.com/watch?v=hUPqlHyBfBQ",
+   "veiculo": "UOL",
+   "publicado": "2026-12-25T22:01:10+00:00",
+   "temas": [
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=PGR+sugere+que+Fachin+exclua+Mendon%C3%A7a%2C+Moraes%2C+Kassio+Toffoli",
+   "veiculos": 2,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Gazeta Mercantil",
+     "titulo": "PGR pede exclusão de Mendonça, Moraes, Nunes Marques e Toffoli de novo sorteio do caso Master",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORThRRlRHUFd6aUpJVV9mdHRKZFYzMGxaSWpwa0lFekRmR1hqV1pRRWExa2R3QTgtZjBuZ1hNMXNiQ0c1eWIxd29CZzlzXzh4ZzBiZkVrMG93ODdHN1R2WVJaQXhPNlhMdlFmQWJJVHd2b3ZvVmFwclc0Sm1tOXNlSw?oc=5"
+    }
+   ],
+   "score": 21.0,
+   "video_url": "https://www.youtube.com/watch?v=hUPqlHyBfBQ",
+   "video_canal": "UOL",
+   "video_por_hora": 1821,
+   "video_acima_mediana": 1.3,
+   "videos": [
+    {
+     "canal": "UOL",
+     "titulo": "PGR sugere que Fachin exclua Mendonça, Moraes, Kassio e Toffoli de novo sorteio do caso Master",
+     "url": "https://www.youtube.com/watch?v=hUPqlHyBfBQ",
+     "por_hora": 1821
+    }
+   ]
+  },
+  {
+   "id": "73fec6ac3f",
+   "titulo": "Investidores estrangeiros detêm 59% da B3 e influenciam o cenário de 2027",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbndweXNDTDd4Q2U2dzM2ZkpUZFNSVGpfdHBEdkpwaWJpSW1BZUlPdjZQdG93VW5Zd0pmTGpFZndpNFFhdjFXbUY2R3FQRlhZLXlDRFlhY0xCWEVPOS03Q3haQjg1RkZqZ205c3FsVWF6M2Q1SFZ4UjhVeW1EQklaX3lDeU85Q1VDOGlnbmI4MkFvZHNlbVE?oc=5",
+   "veiculo": "Acia Araçatuba",
+   "publicado": "2026-12-25T23:08:35+00:00",
+   "temas": [
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Investidores+estrangeiros+det%C3%AAm+59%25+influenciam+cen%C3%A1rio+2027",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 20.7
   },
   {
    "id": "4eaffed6bb",
@@ -804,143 +1323,120 @@
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 22.4
+   "score": 20.7
   },
   {
-   "id": "de5e2c4f52",
-   "titulo": "Carlos Bolsonaro usa manhã de Natal para atacar Nikolas e expõe racha no PL",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa0ZXNDdNV3BfSndGUG14MVgxOWRvZ1U2RTFwZnNLdDZjbDE4X3dYNG1fRm1HT1daODdCM3V6WEVXWnYyY2tZMndQNUJXV1NURTU4elNXTFE0VHpTMGR5YzJpakk0RzdMdHlJSUd4Z2czM3B0bFZCeFl2WThfUEd2T1BNRkp0ZDlJdG5RbTFRYWhFUUZZMTdpeG1tazVCT3E1SmtBLTlFQXhvaXhLRzJ3WThKZ2p4QlA3RkJF?oc=5",
-   "veiculo": "Mais Região",
-   "publicado": "2026-12-25T21:55:00+00:00",
+   "id": "9407e3a03a",
+   "titulo": "Em briga entre petistas, governador da Bahia critica fala de Haddad sobre o Nordeste",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVEQxX3hOTlU2eXhaRVhXOWUxWFJJRUJTbU1SLW9fTXZLTk8tYVY0Uk9tTXRSUHBUYWNieUxodkNBeDRoY19palU4bl9RV1JHUGVHdEZteG5TblhqUnJJYTgwVW8yNGZFYmp2TXp0S3I4MTVmcnZ0MGJXclNWUTRhQU1DTWdJVjh5RmlwMGpxaVV5Z1pVWHVuTUQ3ZHVZNlU2MmhqYVZYUGdpMGc3eWZxRUdQTWs?oc=5",
+   "veiculo": "Rádio Pampa",
+   "publicado": "2026-12-26T00:31:58+00:00",
    "temas": [
-    "politica"
+    "economia"
    ],
    "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Carlos+Bolsonaro+usa+manh%C3%A3+Natal+para+atacar+Nikolas+exp%C3%B5e",
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=briga+entre+petistas%2C+governador+Bahia+critica+fala+Haddad+sobre",
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 21.9
+   "score": 20.3
   },
   {
-   "id": "19332c2fe8",
-   "titulo": "Japão aumentará em 50% gastos com presença militar dos EUA no país",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSDZwYktacExQV0FiRjVOdUhJY2NQVWFfdkMxWXpsT2wtUFU2eVR1c3ZKYlJ4WkUyX1ZwQ2cxUG9pYTFrWWVuQmxUOHFBdld4cGlmYVlJMWNSaFBpcGN4Uk9wWXlfSWFrNF9Eb0preFdTeGpIcmFUZTJfNWFQakZuY0NpSmw3a093Mm1LUzRhVjNqOEV3R0lvWkw4aVo1X05JeFNwM1VlMHNRZDg?oc=5",
-   "veiculo": "CNN Brasil",
-   "publicado": "2026-12-25T14:15:02+00:00",
+   "id": "617e55fc03",
+   "titulo": "Tarcísio reserva R$ 1 bilhão a mais para PPPs do que a obras do governo em 2027",
+   "url": "https://www.youtube.com/watch?v=8dxFs8Hv3xU",
+   "veiculo": "UOL",
+   "publicado": "2026-12-25T20:41:29+00:00",
    "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Jap%C3%A3o+aumentar%C3%A1+50%25+gastos+com+presen%C3%A7a+militar+dos+EUA",
-   "veiculos": 3,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Rádio Itatiaia",
-     "titulo": "Japão promete aumentar em 50% gastos com presença militar dos EUA no país",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYlJSbklfYWxwSm5fX3ZCeTktbzhjY3JCWWg2RHh6ODVpWjgtUG5XeGRwNktSekJZbWJON2NRemRUNk5Ybk1aYS1NbHVSZEZTUWYxNnB3TGFPd01WUFVXRGF2M29VQ0pTWlgwelltVWx2cERwRWNNMHRNWkpyNjlzb2ZqUTd2b0Z2Zkk4SFBFTnVIeGc0RHNyZGxZYkotRGhlOGppWTctaVF5VU0?oc=5"
-    },
-    {
-     "veiculo": "Vietnam.vn",
-     "titulo": "O Japão paga um preço recorde para manter a presença militar dos EUA.",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN1lmbWxITV9JeXdaa3RkMWxGY1NsZktPcFdmU0JFMUdPbjdpQ2t1STd1X0dNNUFoQmV5OGNDNHhNZzRpc0tva19KVkJ5Yk5YM1dGVDFSRHY1MjBwMUMyeG1PQkR5cHpDM296ZDBzckluSnBULXB2UzdlcmtLV3h2ejVLcDNoSlBBeXVwT3BB?oc=5"
-    }
-   ],
-   "score": 21.7
-  },
-  {
-   "id": "b8e913b1c3",
-   "titulo": "China pede que EUA cessem ameaças de ação militar contra Cuba",
-   "url": "https://www.youtube.com/watch?v=3ogkN36WW8U",
-   "veiculo": "InfoMoney",
-   "publicado": "2026-12-25T13:35:13+00:00",
-   "temas": [
-    "economia",
     "mercado",
     "politica"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=China+pede+que+EUA+cessem+amea%C3%A7as+a%C3%A7%C3%A3o+militar+contra",
-   "veiculos": 3,
+   "busca_video": "https://www.youtube.com/results?search_query=Tarc%C3%ADsio+reserva+bilh%C3%A3o+mais+para+PPPs+que+obras+governo",
+   "veiculos": 1,
    "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Exame",
-     "titulo": "China cobra que EUA cessem ameaças de uso da força contra Cuba após declaração de Trump",
-     "url": "https://exame.com/mundo/china-cobra-que-eua-cessem-ameacas-de-uso-da-forca-contra-cuba-apos-declaracao-de-trump/"
-    },
-    {
-     "veiculo": "O Antagonista",
-     "titulo": "Crusoé: China reage à ameaça de ação militar americana em Cuba",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQamljdWt6TjdZUzZMdk9rZFpzd1gxWWJQem4wOUlSNElkaW96RVZqOFMwZlUwQkFRTG5XVUlhZXA3cG9NbWlTb2NrZjVBM3lTeEtKQjBSTlU4VkZ3c05YX3ZveWVzMEhzRnYtS0VmeEdLcE5seDByT2ZXYTNGWl9kWlFXd2xUcjVJclhkSEkwRGpENHdzYnpxOUNyMkM?oc=5"
-    }
-   ],
-   "score": 21.7,
-   "video_url": "https://www.youtube.com/watch?v=3ogkN36WW8U",
-   "video_canal": "InfoMoney",
-   "video_por_hora": 679,
-   "video_acima_mediana": 6.5,
+   "outras": [],
+   "score": 20.0,
+   "video_url": "https://www.youtube.com/watch?v=8dxFs8Hv3xU",
+   "video_canal": "UOL",
+   "video_por_hora": 883,
+   "video_acima_mediana": 0.6,
    "videos": [
     {
-     "canal": "InfoMoney",
-     "titulo": "China pede que EUA cessem ameaças de ação militar contra Cuba",
-     "url": "https://www.youtube.com/watch?v=3ogkN36WW8U",
-     "por_hora": 679
+     "canal": "UOL",
+     "titulo": "Tarcísio reserva R$ 1 bilhão a mais para PPPs do que a obras do governo em 2027",
+     "url": "https://www.youtube.com/watch?v=8dxFs8Hv3xU",
+     "por_hora": 883
     }
    ]
   },
   {
-   "id": "f4a1601938",
-   "titulo": "Inflação: quanto R$ 1 mil representariam hoje no Tocantins",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTDd5RGxsVjdsSkk1S2RVQ0NCTldlU19zY3RDOUtLNHhGM252NWthVFhrazFvbFo5TGt6d2w3cDFsdDlhOTlfcXhJLUVZNk5XTWtpZzA2dnlnZEtETG5tY1hxcEo1ZGxlM0M1UHJ6N0VJbTJOZE9KQXR5UFp5cWVZSVpCUm5jVFlyTnQxOUxpdnpVVlo0?oc=5",
-   "veiculo": "Surgiu",
-   "publicado": "2026-12-25T16:20:00+00:00",
+   "id": "ebaaf4814f",
+   "titulo": "Em pronunciamento, Lula celebra fim da escala 6×1 e das bets",
+   "url": "https://www.moneytimes.com.br/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-das-bets-lmrs/",
+   "veiculo": "Money Times",
+   "publicado": "2026-12-26T01:13:56.748391+00:00",
    "temas": [
+    "comportamento",
     "economia",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=pronunciamento%2C+Lula+celebra+fim+escala+6%C3%971+das+bets",
+   "veiculos": 2,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "SBT News",
+     "titulo": "Lula defende fim das bets, mas proibição depende do Congresso | #SBTBrasil",
+     "url": "https://www.youtube.com/watch?v=81b7F0Fu9W0"
+    }
+   ],
+   "score": 19.7,
+   "video_url": "https://www.youtube.com/watch?v=81b7F0Fu9W0",
+   "video_canal": "SBT News",
+   "video_por_hora": 314,
+   "video_acima_mediana": 1.0,
+   "videos": [
+    {
+     "canal": "SBT News",
+     "titulo": "Lula defende fim das bets, mas proibição depende do Congresso | #SBTBrasil",
+     "url": "https://www.youtube.com/watch?v=81b7F0Fu9W0",
+     "por_hora": 314
+    }
+   ]
+  },
+  {
+   "id": "e680738ebc",
+   "titulo": "Governo brasileiro fecha compra de armas de Israel após Netanyahu deixar o cargo de premiê",
+   "url": "https://valor.globo.com/brasil/noticia/2026/12/25/governo-brasileiro-fecha-compra-de-armas-de-israel-aps-netanyahu-deixar-o-cargo-de-premi.ghtml",
+   "veiculo": "Valor",
+   "publicado": "2026-12-25T22:32:23+00:00",
+   "temas": [
     "mercado",
     "politica"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Infla%C3%A7%C3%A3o+quanto+mil+representariam+hoje+Tocantins",
-   "veiculos": 2,
+   "busca_video": "https://www.youtube.com/results?search_query=Governo+brasileiro+fecha+compra+armas+Israel+ap%C3%B3s+Netanyahu+deixar",
+   "veiculos": 3,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Portal 6",
-     "titulo": "Quanto é preciso gastar hoje em Goiânia para comprar o que custava R$ 1 mil no ano passado, após a maior alta de preços entre as cidades pesquisadas no Brasil",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYWM3Yi1ETUY5SXFxU2VkSmZzS05YbHVuN0l4SzJTQjhjdjZBaV90QkROUU5saDJqU0FMRl9Yak1LY0hla0NsQk4zUFhqTXpYNkh3T2luY19sTkNNTzRUbjhUcURUNHpJYTRSclhUUlJyckppWUM2RW4wWTdfYUpZSHMybDZWdVo1MzZ1YzRhTjhYUQ?oc=5"
-    }
-   ],
-   "score": 21.6
-  },
-  {
-   "id": "94ea834fa7",
-   "titulo": "Só 20% dos brasileiros aprovam atuação do Congresso, aponta Datafolha",
-   "url": "https://exame.com/brasil/so-20-dos-brasileiros-aprovam-atuacao-do-congresso-aponta-datafolha/",
-   "veiculo": "Exame",
-   "publicado": "2026-12-25T20:04:47+00:00",
-   "temas": [
-    "politica"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=20%25+dos+brasileiros+aprovam+atua%C3%A7%C3%A3o+Congresso%2C+aponta+Datafolha",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
+     "veiculo": "O Antagonista",
+     "titulo": "Governo Lula fecha compra de armas de Israel",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRFUtMHVFVENWYXUwRFoyUTlXMnBwNm81YkNNTEU4SGhwUERNM05zLWhVdG40bWpVNXEzRGZqQXNhZlhKNndLaGhDOWZyeHJjVkdDclBDTFptSHZnZTUzb09na2tRMVdSMjJYSkdncG5wTE9jeFloTFBoOXBuejZtQmIzVHJzM1U?oc=5"
+    },
     {
-     "veiculo": "Valor",
-     "titulo": "Desaprovação ao Congresso recua, mas é maior que no fim de 2022, aponta Datafolha",
-     "url": "https://valor.globo.com/politica/noticia/2026/12/25/desaprovacao-ao-congresso-recua-mas-e-maior-que-no-fim-de-2022-aponta-datafolha.ghtml"
+     "veiculo": "Bem Paraná",
+     "titulo": "Após derrota eleitoral de Netanyahu, governo brasileiro fecha compra de armas de Israel",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWXYzN2YtU1RQcEdkS0Y1ZTZTT29xV3FuTjdYbDg4ZG1pc19zN3F4TEx4VlUzamFDcVhmQmdBUG5sblp1aFlmVmF6NU9JSFhNbWlneGJyZ3hKVXBPUkZFS1dqcV91bkk3STR0WEJ2QkNQWVJDNHZMeEJfbE1HQlJNVG1DcjhFZWdlcDNtb2lBdHA3RGswM3VBN1FkSlJIUE5Bc3ZDVml5bUV2emFsRWFmVXp3S0ZxMld4NXRYZHgyTktDSno3SHh6a2JEUDlLRVnSAdQBQVVfeXFMTVRpM2QyelowNFFsQnJDSnJLdFdBYWlTa1dxX1E3ZkdtYkRDM0tyRmJLb1NuQXpGXy1VTlVISlZXRWI5WDV2U216OWZXak5aMmtpTmxVQmFMVk10Nl9tOTZ3MTBJdmJ0MGVlNG1HWFZZQ3VrczBlZm9EaEJOZzV0N1JXak9WQUcxeF9pWEExNjJsQzR3b1BWeGxTSGdPYk1tM2d3SFZDUmc4N21Lb3dDWWFtMDNKZWZQeFFKdWJtaDN5LUEwVVNVY2tUTERUVUV1b2d1a3Q?oc=5"
     }
    ],
-   "score": 21.2
+   "score": 19.5
   },
   {
    "id": "db134f5382",
@@ -969,440 +1465,144 @@
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM1ZPWERWWngyRmFTMUZpVHlsQktKMU5QblM0Z1VJSEZtZ2FGSy14V25rQzdZcWg0OGRQdHl6NElhNU5YTVoycldjODJhdVRPTWtuZkNBU0x1YmpCV2k1N2dYMnFlWmNpbE1zYXRzSG5aNy1SYndUY3BBZEg3UmtiMVBVZlNGdHNmbWlNZmdGN1VzdGhvWmV5dEx1bnE5Vk1Ub0VlQ1B2bkZINmFpUFE?oc=5"
     }
    ],
-   "score": 21.1
-  },
+   "score": 19.4
+  }
+ ],
+ "falas_e_videos": [
   {
-   "id": "588a8479e5",
-   "titulo": "Petrobras paga R$ 1,19 por ação e lucra R$ 39,8 bi",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR3BzNXpMV1N5cWMwb3prMENtVzQ2NkVhVEF2OTRMaVVPQ21UeTlEVVVtZkc4V1RXSjY0bXcyVHpHcG1CUDEyVDB6LXV1Y2pXcVZRVFhMZmVhZzlCTXVwRjR1ZWxKRFVjYmI3R1F6N2E1WnEzUTM5TFNpVWYxbWxlUnlKdWJDcUNINDEwYw?oc=5",
-   "veiculo": "CPG Click Petróleo e Gás",
-   "publicado": "2026-12-25T19:40:00+00:00",
-   "temas": [
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Petrobras+paga+1%2C19+por+a%C3%A7%C3%A3o+lucra+39%2C8",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 21.0
-  },
-  {
-   "id": "20fa26b209",
-   "titulo": "Datafolha: avaliação negativa do Congresso é de 32%; positiva, 20%",
-   "url": "https://www.cnnbrasil.com.br/politica/datafolha-avaliacao-negativa-do-congresso-e-de-32-positiva-20/",
+   "id": "8667d03f10",
+   "titulo": "Análise: Lula admite custo de vida alto para as famílias | WW",
+   "url": "https://www.youtube.com/watch?v=eNbzVXtD87U",
    "veiculo": "CNN Brasil",
-   "publicado": "2026-12-25T17:25:00+00:00",
+   "publicado": "2026-12-26T01:48:42+00:00",
    "temas": [
-    "mercado",
-    "politica"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Datafolha+avalia%C3%A7%C3%A3o+negativa+Congresso+32%25+positiva%2C+20%25",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "Avaliação negativa do Congresso chega a 32%, diz Datafolha",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTkpqOWpGa3ktdE5weFVaNjU1UDlMVXRVMWplVXVmdXhsTW51ek1yek9UNjZsbURRZ3NyM2oxa0dNYlVMb2NIQlBCV1VoZ3ZsdWNuOGRzeHVUWmxqOEVsUFFKU0dzZXE5T1g4TkdQc3Z2NTVWYl9ZYTkyZ0NTRkEzRWNFTmI?oc=5"
-    },
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "Avaliação negativa do Congresso chega a 32%, diz Datafolha",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTkpqOWpGa3ktdE5weFVaNjU1UDlMVXRVMWplVXVmdXhsTW51ek1yek9UNjZsbURRZ3NyM2oxa0dNYlVMb2NIQlBCV1VoZ3ZsdWNuOGRzeHVUWmxqOEVsUFFKU0dzZXE5T1g4TkdQc3Z2NTVWYl9ZYTkyZ0NTRkEzRWNFTmI?oc=5"
-    }
-   ],
-   "score": 21.0
-  },
-  {
-   "id": "1db821efb6",
-   "titulo": "Treasuries fecham mistos com foco em alta de juros do Fed em 2027",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWmhkck8tQy1wNjZtSnVqcGZwRmVfLWpUNnBrWVltUzBTVFBjTklfYXpkQUp4VzliRUZmN2NmRm11MW9pSFRtTjBiTWEwYlRDTS0zTWo4YS1TTlFyUkdqNlI2Z0FGV3IzUERnNnE2QmlHRUhsa3VWY044ZmNTNldGTmNXZzJISTV2Njc0N1dSMmhJWDdrenRWZ1Vxc3VYSWhVTE1zSmlPMEhObkNHVmVMel9lenFQVVM2eTZhRUhjZEw3UQ?oc=5",
-   "veiculo": "Agora Litoral",
-   "publicado": "2026-12-25T18:30:41+00:00",
-   "temas": [
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Treasuries+fecham+mistos+com+foco+alta+juros+Fed+2027",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Traders Union",
-     "titulo": "O ouro fica estável, com o risco de alta dos juros pelo Fed e a alta dos rendimentos dos EUA em foco",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQ1Zadmc3ODdyTmNxM3BaTWtIYVBuLXlqVXhTOFZIN2wzMzNsSXpoTDF3cUwzbDJzWEVBUXFUUG5XbndONmhFVlhULVZweHJaVTdDbmYtS1ZqQ2ZGZTl5OUJYMkhZbkNkamxWRUVUaEFHbXltVWJERmNBcl9RQVljc0k2VnA3QVU4Qnc?oc=5"
-    },
-    {
-     "veiculo": "Traders Union",
-     "titulo": "A prata avança ligeiramente, com as expectativas de alta dos juros pelo Fed e as tensões entre EUA e Irã em foco",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWE15SHRicUp3Z2dtcmhfWklkZ3ZKNDNsMUtycVBTemhaTGlSX1AyX19DdDBIWktyMlQxWTQ0cWo3dHFRaGFBMXlrZDh3Si1LVFFJLWRtMnVvXzFPaFE5NkNBQ1V6QV9sZW94dTg3TVduWTdUaERRaVNSTFNrTmx3bWNEX3BDYm8xMzhheDdB?oc=5"
-    }
-   ],
-   "score": 20.5
-  },
-  {
-   "id": "cb34b80e92",
-   "titulo": "Resolver o alto custo de vida e a insegurança pública são desafios do Lula 4 | HORA H",
-   "url": "https://www.youtube.com/watch?v=1cV1H1wE-Lc",
-   "veiculo": "CNN Brasil",
-   "publicado": "2026-12-25T21:37:46+00:00",
-   "temas": [
+    "comportamento",
     "economia",
+    "mercado",
     "politica"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Resolver+alto+custo+vida+inseguran%C3%A7a+p%C3%BAblica+s%C3%A3o+desafios+Lula",
-   "veiculos": 2,
+   "busca_video": "https://www.youtube.com/results?search_query=An%C3%A1lise+Lula+admite+custo+vida+alto+para+fam%C3%ADlias",
+   "veiculos": 6,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "UOL",
-     "titulo": "Em pronunciamento, Lula aponta segurança e custo de vida como desafios",
-     "url": "https://www.youtube.com/watch?v=tf2jz26mJzM"
+     "veiculo": "Jovem Pan News",
+     "titulo": "Em pronunciamento de natal Lula fala sobre alto custo de vida",
+     "url": "https://www.youtube.com/watch?v=uV4irUM7LMo"
+    },
+    {
+     "veiculo": "ContraFatos",
+     "titulo": "Lula admite que o custo de vida está alto; só esqueceu de dizer quem deixou a comida mais cara",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaE9LajJSRDYwcDl2S21PVXZ1eXlCVUQ2OThNbHpmWWRjenlXWVk4N2l1V2FCbFdMZWNZdWRrRU9GOGxCSVdSWXVvNTU3Y2RCWUNFSnRteUwtcjZ5c0g0NU9yNVE3aTdHMHZHWTliOVVndjcySFpSdTJORzYyLVE5ZlB2dGtzUEh1N011N1RlR0RqZHNEYkFHVDhDcTY4emloSXhjelZkTm9rMlM5N1pwb2tmTF9JWkppNzU2TmI4cHVSY0U?oc=5"
+    },
+    {
+     "veiculo": "CNN Brasil",
+     "titulo": "AO VIVO:  LULA ADMITE CUSTO DE VIDA ALTO, MAS PROMETE MELHORAS | HORA H",
+     "url": "https://www.youtube.com/watch?v=DxzJedsles0"
+    },
+    {
+     "veiculo": "CNN Brasil",
+     "titulo": "Resolver o alto custo de vida e a insegurança pública são desafios do Lula 4 | HORA H",
+     "url": "https://www.youtube.com/watch?v=1cV1H1wE-Lc"
     }
    ],
-   "score": 20.3,
-   "video_url": "https://www.youtube.com/watch?v=tf2jz26mJzM",
-   "video_canal": "UOL",
-   "video_por_hora": 1227,
-   "video_acima_mediana": 1.0,
+   "score": 44.4,
+   "video_url": "https://www.youtube.com/watch?v=DxzJedsles0",
+   "video_canal": "CNN Brasil",
+   "video_por_hora": 21377,
+   "video_acima_mediana": 32.2,
    "videos": [
     {
-     "canal": "UOL",
-     "titulo": "Em pronunciamento, Lula aponta segurança e custo de vida como desafios",
-     "url": "https://www.youtube.com/watch?v=tf2jz26mJzM",
-     "por_hora": 1227
+     "canal": "CNN Brasil",
+     "titulo": "AO VIVO:  LULA ADMITE CUSTO DE VIDA ALTO, MAS PROMETE MELHORAS | HORA H",
+     "url": "https://www.youtube.com/watch?v=DxzJedsles0",
+     "por_hora": 21377
+    },
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Em pronunciamento de natal Lula fala sobre alto custo de vida",
+     "url": "https://www.youtube.com/watch?v=uV4irUM7LMo",
+     "por_hora": 2300
     },
     {
      "canal": "CNN Brasil",
      "titulo": "Resolver o alto custo de vida e a insegurança pública são desafios do Lula 4 | HORA H",
      "url": "https://www.youtube.com/watch?v=1cV1H1wE-Lc",
-     "por_hora": 420
-    }
-   ]
-  },
-  {
-   "id": "f0f10efe2d",
-   "titulo": "Cleitinho diz que renunciará ao plano de saúde vitalício do Senado",
-   "url": "https://www.youtube.com/watch?v=w7FjkkMMHOA",
-   "veiculo": "Poder360",
-   "publicado": "2026-12-25T19:56:27+00:00",
-   "temas": [
-    "politica"
-   ],
-   "video": true,
-   "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=Cleitinho+diz+que+renunciar%C3%A1+plano+sa%C3%BAde+vital%C3%ADcio+Senado",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "UOL",
-     "titulo": "Cleitinho diz que abrirá mão de plano de saúde do Senado e usará o SUS",
-     "url": "https://www.youtube.com/watch?v=XoCC6aRGcRc"
-    }
-   ],
-   "score": 20.1,
-   "video_url": "https://www.youtube.com/watch?v=XoCC6aRGcRc",
-   "video_canal": "UOL",
-   "video_por_hora": 5000,
-   "video_acima_mediana": 4.0,
-   "videos": [
-    {
-     "canal": "UOL",
-     "titulo": "Cleitinho diz que abrirá mão de plano de saúde do Senado e usará o SUS",
-     "url": "https://www.youtube.com/watch?v=XoCC6aRGcRc",
-     "por_hora": 5000
+     "por_hora": 1400
     },
-    {
-     "canal": "Poder360",
-     "titulo": "Cleitinho diz que renunciará ao plano de saúde vitalício do Senado",
-     "url": "https://www.youtube.com/watch?v=w7FjkkMMHOA",
-     "por_hora": 330
-    }
-   ]
-  },
-  {
-   "id": "27ef1c3418",
-   "titulo": "Inmet reforça alerta para onda de calor em SP | TEMPO REAL",
-   "url": "https://www.youtube.com/watch?v=gaNYaQB8wn4",
-   "veiculo": "Jovem Pan News",
-   "publicado": "2026-12-25T18:32:15+00:00",
-   "temas": [
-    "mercado"
-   ],
-   "video": true,
-   "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=Inmet+refor%C3%A7a+alerta+para+onda+calor+TEMPO+REAL",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Jovem Pan News",
-     "titulo": "Brasília segue com alerta vermelho de calor no Natal | TEMPO REAL",
-     "url": "https://www.youtube.com/watch?v=rvuyVxgjw38"
-    }
-   ],
-   "score": 19.9,
-   "video_url": "https://www.youtube.com/watch?v=gaNYaQB8wn4",
-   "video_canal": "Jovem Pan News",
-   "video_por_hora": 3393,
-   "video_acima_mediana": 8.0,
-   "videos": [
-    {
-     "canal": "Jovem Pan News",
-     "titulo": "Inmet reforça alerta para onda de calor em SP | TEMPO REAL",
-     "url": "https://www.youtube.com/watch?v=gaNYaQB8wn4",
-     "por_hora": 3393
-    },
-    {
-     "canal": "Jovem Pan News",
-     "titulo": "Brasília segue com alerta vermelho de calor no Natal | TEMPO REAL",
-     "url": "https://www.youtube.com/watch?v=rvuyVxgjw38",
-     "por_hora": 738
-    }
-   ]
-  },
-  {
-   "id": "d17ce583d5",
-   "titulo": "Inflação em 2027: preços devem subir 5,2% e afetar famílias",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONTlDdlhrcG54ejVhUDVFWkFSd3JfY1hCZFdIeWFxUUtteTlUSkduVTZObElualNlZWh2ZGo2emw1aU1CejUxcjZVemlMU0dta1phb3pkc2tiRWUxN0NlZWZoSkJXZ0MwejhqdWI2el9wRXByOHZyS3VVbG5udnNESXdRekpQUQ?oc=5",
-   "veiculo": "Seu Crédito Digital",
-   "publicado": "2026-12-25T17:00:00+00:00",
-   "temas": [
-    "economia"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Infla%C3%A7%C3%A3o+2027+pre%C3%A7os+devem+subir+5%2C2%25+afetar+fam%C3%ADlias",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 19.9
-  },
-  {
-   "id": "6ea7d94a05",
-   "titulo": "Estrategista alerta para queda de 15% do S&P 500",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ25iQXZBdEtWNXBWdVA3QkNMX0lSLVJoRTAzRW56akQ4WHFMOXNJV2V2SWF2LUNBTlJwWGY2WEw2TEFDMlhlVVZld1NlUGwyRkhDRFBTQ2ZoQmRyaWxER25LSWNpOS1CSGZWV3NEQVQxNlFDdG01dnd4b3hYblVlRWJpczhTNmdja3c?oc=5",
-   "veiculo": "SpaceMoney",
-   "publicado": "2026-12-25T16:32:57+00:00",
-   "temas": [
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=Estrategista+alerta+para+queda+15%25+500",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "BeInCrypto",
-     "titulo": "S&P 500 pode cair 15% até o seu menor nível de março, alerta estrategista de Wall Street",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aaEcxZVczdXQ3WFdJSUg4aTEzcjFQLTNrVXhEVnhPLWlGOGw4Z1RwenZneXNiNElNUXh3MDl2WHNlSTRua3k0V3ZpTld1T1RpS2JBWE04UWwzQTJyR0U3YlplOTJpMk5YOWVMNUVNMA?oc=5"
-    },
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "Estrategista alerta para queda de 15% do S&P 500",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ25iQXZBdEtWNXBWdVA3QkNMX0lSLVJoRTAzRW56akQ4WHFMOXNJV2V2SWF2LUNBTlJwWGY2WEw2TEFDMlhlVVZld1NlUGwyRkhDRFBTQ2ZoQmRyaWxER25LSWNpOS1CSGZWV3NEQVQxNlFDdG01dnd4b3hYblVlRWJpczhTNmdja3c?oc=5"
-    }
-   ],
-   "score": 19.7
-  },
-  {
-   "id": "eb63d75557",
-   "titulo": "Governo do Japão dá luz verde a orçamento com gastos recorde em defesa",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcWpuVHBaeDd2eE44WElJTjRHR21valltOWZ6ZUdOVjFLbGZ0cHdzUFFhN19lVTdqTl9iZllORnNlR1RlWXp5eWhaeU04YzU4OUpRV3B6STgxZGhqdUFDdm10TnJEQnJQRHczbjNkN25va1BTdmRCR0hTUVE1eWpsNUZ5cldRdkZuZWVzcG0tQk1lZXE1YWZNcHdkLVNYeldwN1dSUnNHNTZSTHd1ZFAzYTdmSlJRTWlFYi1ma1VNTEY1OHZz0gG_AUFVX3lxTE50cUh3V0F3WjlQTmVzNk5rUExESGg1d3psb1BGTVdPMGxXLUxRNU1yZnE1TXBSaGFSV2VPX1RwcUNhaGEzc29vWW1IWXB4LThkWUhDTHBkUHRtVm5XSzdOYUFOQ0l6czNwUWhjRmlNX2JOa3k2a1VGeEk3dG9nb1ZuS0M4WDExbVBrNHVqTTNfamNJTWE1eTB5T2FyOWFnMmJxc1ZDeHVER3ZVWGtONzdmLWJaWDB0eTd4YU9QT2VV?oc=5",
-   "veiculo": "Jornal de Negócios",
-   "publicado": "2026-12-25T11:32:17+00:00",
-   "temas": [
-    "economia",
-    "mercado",
-    "politica"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Governo+Jap%C3%A3o+luz+verde+or%C3%A7amento+com+gastos+recorde+defesa",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 19.6
-  },
-  {
-   "id": "e6a54b9880",
-   "titulo": "Lula regulamenta aumento da licença-paternidade para 2027",
-   "url": "https://www.youtube.com/watch?v=XWOOFY6d3Dw",
-   "veiculo": "Record News",
-   "publicado": "2026-12-25T20:45:56+00:00",
-   "temas": [
-    "comportamento",
-    "economia",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Lula+regulamenta+aumento+licen%C3%A7a+paternidade+para+2027",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "SBT News",
-     "titulo": "INSS, MEI e licença-paternidade: veja o que muda em 2027 | #PoderExpresso",
-     "url": "https://www.youtube.com/watch?v=14_-e_4Z0s4"
-    }
-   ],
-   "score": 19.5,
-   "video_url": "https://www.youtube.com/watch?v=14_-e_4Z0s4",
-   "video_canal": "SBT News",
-   "video_por_hora": 209,
-   "video_acima_mediana": 0.3,
-   "videos": [
-    {
-     "canal": "SBT News",
-     "titulo": "INSS, MEI e licença-paternidade: veja o que muda em 2027 | #PoderExpresso",
-     "url": "https://www.youtube.com/watch?v=14_-e_4Z0s4",
-     "por_hora": 209
-    },
-    {
-     "canal": "Record News",
-     "titulo": "Lula regulamenta aumento da licença-paternidade para 2027",
-     "url": "https://www.youtube.com/watch?v=XWOOFY6d3Dw",
-     "por_hora": 174
-    }
-   ]
-  },
-  {
-   "id": "0b80ab6931",
-   "titulo": "China planeja aumentar gastos em 2027 para impulsionar economia",
-   "url": "https://economia.uol.com.br/noticias/reuters/2026/12/25/china-planeja-aumentar-gastos-em-2027-para-impulsionar-economia.htm",
-   "veiculo": "UOL Economia",
-   "publicado": "2026-12-25T15:48:51+00:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=China+planeja+aumentar+gastos+2027+para+impulsionar+economia",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "CNN Brasil",
-     "titulo": "China planeja aumentar gastos em 2027 para “forte apoio” ao crescimento econômico",
-     "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/china-planeja-aumentar-gastos-em-2027-para-forte-apoio-ao-crescimento-economico/"
-    }
-   ],
-   "score": 19.4
-  },
-  {
-   "id": "bbf85be7a1",
-   "titulo": "Pedido da PGR sobre a relatoria é alvo de análise rigorosa de Fachin | HORA H",
-   "url": "https://www.youtube.com/watch?v=RHtlqMBgfeU",
-   "veiculo": "CNN Brasil",
-   "publicado": "2026-12-25T21:26:50+00:00",
-   "temas": [
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Pedido+PGR+sobre+relatoria+alvo+an%C3%A1lise+rigorosa+Fachin+HORA",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 19.4,
-   "video_url": "https://www.youtube.com/watch?v=RHtlqMBgfeU",
-   "video_canal": "CNN Brasil",
-   "video_por_hora": 1593,
-   "video_acima_mediana": 3.0,
-   "videos": [
     {
      "canal": "CNN Brasil",
-     "titulo": "Pedido da PGR sobre a relatoria é alvo de análise rigorosa de Fachin | HORA H",
-     "url": "https://www.youtube.com/watch?v=RHtlqMBgfeU",
-     "por_hora": 1593
+     "titulo": "Análise: Lula admite custo de vida alto para as famílias | WW",
+     "url": "https://www.youtube.com/watch?v=eNbzVXtD87U",
+     "por_hora": 664
     }
    ]
   },
   {
-   "id": "ac6241fe60",
-   "titulo": "Cleitinho anuncia acordo de R$ 19 bilhões para a dívida de Minas Gerais com a União",
-   "url": "https://www.cnnbrasil.com.br/politica/cleitinho-anuncia-acordo-de-r-19-bilhoes-para-a-divida-de-minas-gerais-com-a-uniao/",
+   "id": "3e52bdd630",
+   "titulo": "Análise: Fachin promete rigor em análise de relatoria do caso Master | WW",
+   "url": "https://www.youtube.com/watch?v=iNUmBsbvr9o",
    "veiculo": "CNN Brasil",
-   "publicado": "2026-12-25T15:12:59+00:00",
+   "publicado": "2026-12-26T01:41:29+00:00",
    "temas": [
-    "economia"
+    "mercado",
+    "politica"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Cleitinho+anuncia+acordo+bilh%C3%B5es+para+d%C3%ADvida+Minas+Gerais+com",
-   "veiculos": 2,
+   "busca_video": "https://www.youtube.com/results?search_query=An%C3%A1lise+Fachin+promete+rigor+an%C3%A1lise+relatoria+caso+Master",
+   "veiculos": 4,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Jovem Pan News",
-     "titulo": "Minas Gerais quer abater R$ 30 bilhões da dívida com a União",
-     "url": "https://www.youtube.com/watch?v=l_OgX5_d2rc"
+     "veiculo": "Band Jornalismo",
+     "titulo": "STF: Fachin analisa retirada de André Mendonça da relatoria do Caso Master | JORNAL DA BAND 25/12/26",
+     "url": "https://www.youtube.com/watch?v=slsbp9mlFrQ"
+    },
+    {
+     "veiculo": "CNN Brasil",
+     "titulo": "Pedido da PGR para Fachin reassumir relatoria do caso Master surpreende ala do STF",
+     "url": "https://www.cnnbrasil.com.br/politica/pedido-da-pgr-para-fachin-reassumir-relatoria-do-caso-master-surpreende-ala-do-stf/"
+    },
+    {
+     "veiculo": "InfoMoney",
+     "titulo": "Caso Master: Fachin avalia pedido da PGR para afastar Mendonça da relatoria",
+     "url": "https://www.infomoney.com.br/politica/caso-master-fachin-pgr-afastamento-mendonca-relatoria/"
+    },
+    {
+     "veiculo": "CNN Brasil",
+     "titulo": "Caso Master: pedido da PGR para Fachin assumir relatoria surpreende ala do STF | BASTIDORES CNN",
+     "url": "https://www.youtube.com/watch?v=FKrd_nTXojY"
     }
    ],
-   "score": 19.4,
-   "video_url": "https://www.youtube.com/watch?v=l_OgX5_d2rc",
-   "video_canal": "Jovem Pan News",
-   "video_por_hora": 600,
-   "video_acima_mediana": 1.4,
+   "score": 39.8,
+   "video_url": "https://www.youtube.com/watch?v=slsbp9mlFrQ",
+   "video_canal": "Band Jornalismo",
+   "video_por_hora": 71947,
+   "video_acima_mediana": 57.9,
    "videos": [
     {
-     "canal": "Jovem Pan News",
-     "titulo": "Minas Gerais quer abater R$ 30 bilhões da dívida com a União",
-     "url": "https://www.youtube.com/watch?v=l_OgX5_d2rc",
-     "por_hora": 600
+     "canal": "Band Jornalismo",
+     "titulo": "STF: Fachin analisa retirada de André Mendonça da relatoria do Caso Master | JORNAL DA BAND 25/12/26",
+     "url": "https://www.youtube.com/watch?v=slsbp9mlFrQ",
+     "por_hora": 71947
+    },
+    {
+     "canal": "CNN Brasil",
+     "titulo": "Caso Master: pedido da PGR para Fachin assumir relatoria surpreende ala do STF | BASTIDORES CNN",
+     "url": "https://www.youtube.com/watch?v=FKrd_nTXojY",
+     "por_hora": 4286
+    },
+    {
+     "canal": "CNN Brasil",
+     "titulo": "Análise: Fachin promete rigor em análise de relatoria do caso Master | WW",
+     "url": "https://www.youtube.com/watch?v=iNUmBsbvr9o",
+     "por_hora": 2007
     }
    ]
   },
-  {
-   "id": "d79f9af8be",
-   "titulo": "Gasolina no RJ: preço médio de R$ 6,60 e pesquisa dia 29",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQndTVVlvNlU4UWNVaTBSaDhYNHltRk1tWFQ5dWppbG1NUXlsLWQzdk9ySWhzTVRpbHNnRVhRdnhuQnJ3NWFWb3VzTVNkNjhpQzBGRTNXWGNRMDZsd0hJZXFINkZYazRuY2dnQlQzcjVjbG9JSXQwdXVSUkdrZWgyY2xyU0FkM0JzSFE?oc=5",
-   "veiculo": "O Fluminense",
-   "publicado": "2026-12-25T18:08:00+00:00",
-   "temas": [
-    "economia",
-    "politica"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Gasolina+pre%C3%A7o+m%C3%A9dio+6%2C60+pesquisa+dia",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 19.3
-  },
-  {
-   "id": "801b7f13fe",
-   "titulo": "Maior seletividade de investidor pode deixar real mais dependente da política fiscal, diz banco suíço",
-   "url": "https://valor.globo.com/financas/noticia/2026/12/25/maior-seletividade-de-investidor-pode-deixar-real-mais-dependente-da-politica-fiscal-diz-banco-suico.ghtml",
-   "veiculo": "Valor",
-   "publicado": "2026-12-25T15:36:13+00:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=Maior+seletividade+investidor+pode+deixar+real+mais+dependente+pol%C3%ADtica",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 19.3
-  }
- ],
- "falas_e_videos": [
   {
    "id": "a5c5fc34eb",
    "titulo": "Governo divulga datas de pagamento do Bolsa Família 2027; confira",
@@ -1416,18 +1616,13 @@
    "video": true,
    "declaracao": false,
    "busca_video": "https://www.youtube.com/results?search_query=Governo+divulga+datas+pagamento+Bolsa+Fam%C3%ADlia+2027+confira",
-   "veiculos": 8,
+   "veiculos": 7,
    "rotina": false,
    "outras": [
     {
      "veiculo": "Jornal da Cidade Online",
      "titulo": "Governo divulga calendário do Bolsa Família para 2027; veja regra",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnIzYVJOa1NOTjVlaHJNSF9FU3FLYUdFaGRXdlNjNVkxLVh2bDhQeU1VOUg3UHNiOVVxbkRab0pDemNqdWRZWUNrUFgzSlVueGtCSl9UaVZyRmZRWFZmUnhKcm8wRlZVdlg0YWIxVTZDYU1BMGQxNFZRZ1lGVnV5cl9Qb2k5bUpUTjhxV0hFMFE5cldmZF9KM0Jzb3ljREhucjQ4c3M2WHlhUE1kOTFSQXV1ZmR3NUttUU9Z0gHAAUFVX3lxTE1US2JOOHJKY3FZT1JYVEk3OGs2RVNWNnh2RS1KNlF2SUxzdl9jSnE3YXB6SDdXa1BHbmtwOE1tXzhLcmY4SE45SHYyUXdSQjd1U09RUVQ0YlhlbWpaNVpZX0pZbVV5LWNMaGthSFdROXNGa2Q2LV9JeVlLZE5CWm9KN29jV0lJZElDZWdOYklRMkZNVzRlSC1uOVhNWWlkRW9YSW1tZ1h1Y3Z0clBhRnBOZkZVNWZOYWJrbDJrSXJyTQ?oc=5"
-    },
-    {
-     "veiculo": "Band Jornalismo",
-     "titulo": "Bolsa Família terá calendário de pagamento em 4 dias a partir de 2027; veja datas",
-     "url": "https://www.youtube.com/watch?v=q0zr1DccexY"
     },
     {
      "veiculo": "Seu Dinheiro",
@@ -1438,463 +1633,134 @@
      "veiculo": "CNN Brasil",
      "titulo": "Bolsa Família 2027: Calendário é reduzido para quatro dias a partir de março; veja datas",
      "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/bolsa-familia-2027-calendario-e-reduzido-para-quatro-dias-a-partir-de-marco-veja-datas/"
+    },
+    {
+     "veiculo": "Folha",
+     "titulo": "Governo divulga calendário de pagamento do Bolsa Família em 2027; veja datas",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-divulga-calendario-de-pagamento-do-bolsa-familia-em-2027-veja-datas.shtml"
     }
    ],
-   "score": 40.4,
-   "video_url": "https://www.youtube.com/watch?v=q0zr1DccexY",
-   "video_canal": "Band Jornalismo",
-   "video_por_hora": 2473,
-   "video_acima_mediana": 4.9,
+   "score": 38.0,
+   "video_url": "https://www.youtube.com/watch?v=VlauDtTiRks",
+   "video_canal": "Record News",
+   "video_por_hora": 708,
+   "video_acima_mediana": 3.3,
    "videos": [
-    {
-     "canal": "Band Jornalismo",
-     "titulo": "Bolsa Família terá calendário de pagamento em 4 dias a partir de 2027; veja datas",
-     "url": "https://www.youtube.com/watch?v=q0zr1DccexY",
-     "por_hora": 2473
-    },
     {
      "canal": "Record News",
      "titulo": "Bolsa Família terá novo calendário com quatro dias de pagamento em 2027",
      "url": "https://www.youtube.com/watch?v=VlauDtTiRks",
-     "por_hora": 542
+     "por_hora": 708
     }
    ]
   },
   {
-   "id": "d31d871dba",
-   "titulo": "Caso Master: Fachin avalia pedido da PGR para afastar Mendonça da relatoria",
-   "url": "https://www.infomoney.com.br/politica/caso-master-fachin-pgr-afastamento-mendonca-relatoria/",
-   "veiculo": "InfoMoney",
-   "publicado": "2026-12-25T22:01:10+00:00",
+   "id": "739301fa6b",
+   "titulo": "NEWS NOITE | 25/12/2026",
+   "url": "https://www.youtube.com/watch?v=0P_m9K1NNbg",
+   "veiculo": "SBT News",
+   "publicado": "2026-12-26T02:09:42+00:00",
    "temas": [
-    "mercado",
-    "politica"
+    "economia"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Caso+Master+Fachin+avalia+pedido+PGR+para+afastar+Mendon%C3%A7a",
-   "veiculos": 5,
+   "busca_video": "https://www.youtube.com/results?search_query=NEWS+NOITE+2026",
+   "veiculos": 1,
    "rotina": false,
-   "outras": [
-    {
-     "veiculo": "UOL",
-     "titulo": "PGR sugere que Fachin exclua Mendonça, Moraes, Kassio e Toffoli de novo sorteio do caso Master",
-     "url": "https://www.youtube.com/watch?v=hUPqlHyBfBQ"
-    },
-    {
-     "veiculo": "SBT News",
-     "titulo": "Fachin avalia pedido da PGR para tirar caso Master de Mendonça | #PoderExpresso",
-     "url": "https://www.youtube.com/watch?v=Kl0kaxq_3N8"
-    },
-    {
-     "veiculo": "CNN Brasil",
-     "titulo": "Pedido da PGR para Fachin reassumir relatoria do caso Master surpreende ala do STF",
-     "url": "https://www.cnnbrasil.com.br/politica/pedido-da-pgr-para-fachin-reassumir-relatoria-do-caso-master-surpreende-ala-do-stf/"
-    },
-    {
-     "veiculo": "CNN Brasil",
-     "titulo": "Caso Master: pedido da PGR para Fachin assumir relatoria surpreende ala do STF | BASTIDORES CNN",
-     "url": "https://www.youtube.com/watch?v=FKrd_nTXojY"
-    }
-   ],
-   "score": 36.1,
-   "video_url": "https://www.youtube.com/watch?v=FKrd_nTXojY",
-   "video_canal": "CNN Brasil",
-   "video_por_hora": 2933,
-   "video_acima_mediana": 5.5,
+   "outras": [],
+   "score": 28.6,
+   "video_url": "https://www.youtube.com/watch?v=0P_m9K1NNbg",
+   "video_canal": "SBT News",
+   "video_por_hora": 28990,
+   "video_acima_mediana": 92.3,
    "videos": [
-    {
-     "canal": "CNN Brasil",
-     "titulo": "Caso Master: pedido da PGR para Fachin assumir relatoria surpreende ala do STF | BASTIDORES CNN",
-     "url": "https://www.youtube.com/watch?v=FKrd_nTXojY",
-     "por_hora": 2933
-    },
     {
      "canal": "SBT News",
-     "titulo": "Fachin avalia pedido da PGR para tirar caso Master de Mendonça | #PoderExpresso",
-     "url": "https://www.youtube.com/watch?v=Kl0kaxq_3N8",
-     "por_hora": 1374
-    },
-    {
-     "canal": "UOL",
-     "titulo": "PGR sugere que Fachin exclua Mendonça, Moraes, Kassio e Toffoli de novo sorteio do caso Master",
-     "url": "https://www.youtube.com/watch?v=hUPqlHyBfBQ",
-     "por_hora": 104
+     "titulo": "NEWS NOITE | 25/12/2026",
+     "url": "https://www.youtube.com/watch?v=0P_m9K1NNbg",
+     "por_hora": 28990
     }
    ]
   },
   {
-   "id": "4d0b53c73f",
-   "titulo": "Master: Fachin promete rigor em pedido da PGR; Lula vê desafios para 2027; onda de calor extremo e+",
-   "url": "https://www.youtube.com/watch?v=3m2eB_WnL4U",
-   "veiculo": "UOL",
-   "publicado": "2026-12-25T20:09:41+00:00",
-   "temas": [
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Master+Fachin+promete+rigor+pedido+PGR+Lula+desafios+para",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 29.3,
-   "video_url": "https://www.youtube.com/watch?v=3m2eB_WnL4U",
-   "video_canal": "UOL",
-   "video_por_hora": 22878,
-   "video_acima_mediana": 18.3,
-   "videos": [
-    {
-     "canal": "UOL",
-     "titulo": "Master: Fachin promete rigor em pedido da PGR; Lula vê desafios para 2027; onda de calor extremo e+",
-     "url": "https://www.youtube.com/watch?v=3m2eB_WnL4U",
-     "por_hora": 22878
-    }
-   ]
-  },
-  {
-   "id": "3e8eb538f9",
-   "titulo": "Governo formaliza prorrogação por 60 dias do imposto sobre exportação de petróleo",
-   "url": "https://valor.globo.com/brasil/noticia/2026/12/24/governo-formaliza-prorrogao-por-60-dias-do-imposto-sobre-exportao-de-petrleo.ghtml",
-   "veiculo": "Valor",
-   "publicado": "2026-12-25T18:54:47+00:00",
-   "temas": [
-    "economia",
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Governo+formaliza+prorroga%C3%A7%C3%A3o+por+dias+imposto+sobre+exporta%C3%A7%C3%A3o+petr%C3%B3leo",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Jovem Pan News",
-     "titulo": "Governo prorroga imposto de exportação de petróleo | TEMPO REAL",
-     "url": "https://www.youtube.com/watch?v=dmZgLXq114w"
-    }
-   ],
-   "score": 28.8,
-   "video_url": "https://www.youtube.com/watch?v=dmZgLXq114w",
-   "video_canal": "Jovem Pan News",
-   "video_por_hora": 281,
-   "video_acima_mediana": 0.7,
-   "videos": [
-    {
-     "canal": "Jovem Pan News",
-     "titulo": "Governo prorroga imposto de exportação de petróleo | TEMPO REAL",
-     "url": "https://www.youtube.com/watch?v=dmZgLXq114w",
-     "por_hora": 281
-    }
-   ]
-  },
-  {
-   "id": "f9385c3382",
-   "titulo": "Gonet pede que Fachin reassuma investigações do caso Master",
-   "url": "https://valor.globo.com/politica/noticia/2026/12/24/gonet-pede-que-fachin-reassuma-investigacoes-do-caso-master.ghtml",
-   "veiculo": "Valor",
-   "publicado": "2026-12-25T21:04:08+00:00",
-   "temas": [
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Gonet+pede+que+Fachin+reassuma+investiga%C3%A7%C3%B5es+caso+Master",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Jovem Pan News",
-     "titulo": "FACHIN DIZ QUE ANALISARÁ PEDIDO DE GONET PARA REASSUMIR CASO MASTER NO STF | 3 EM 1 - 25/12/26",
-     "url": "https://www.youtube.com/watch?v=24Zxy5y6I5U"
-    },
-    {
-     "veiculo": "Jovem Pan News",
-     "titulo": "Fachin reage a ataques ao STF e avalia caso Master | TEMPO REAL",
-     "url": "https://www.youtube.com/watch?v=3GmorDlnxlo"
-    },
-    {
-     "veiculo": "Jovem Pan News",
-     "titulo": "DF sanciona plano para salvar BRB após caso Master | TEMPO REAL",
-     "url": "https://www.youtube.com/watch?v=838Lokd9pVw"
-    }
-   ],
-   "score": 28.7,
-   "video_url": "https://www.youtube.com/watch?v=24Zxy5y6I5U",
-   "video_canal": "Jovem Pan News",
-   "video_por_hora": 10251,
-   "video_acima_mediana": 24.1,
-   "videos": [
-    {
-     "canal": "Jovem Pan News",
-     "titulo": "FACHIN DIZ QUE ANALISARÁ PEDIDO DE GONET PARA REASSUMIR CASO MASTER NO STF | 3 EM 1 - 25/12/26",
-     "url": "https://www.youtube.com/watch?v=24Zxy5y6I5U",
-     "por_hora": 10251
-    },
-    {
-     "canal": "Jovem Pan News",
-     "titulo": "Fachin reage a ataques ao STF e avalia caso Master | TEMPO REAL",
-     "url": "https://www.youtube.com/watch?v=3GmorDlnxlo",
-     "por_hora": 2750
-    },
-    {
-     "canal": "Jovem Pan News",
-     "titulo": "DF sanciona plano para salvar BRB após caso Master | TEMPO REAL",
-     "url": "https://www.youtube.com/watch?v=838Lokd9pVw",
-     "por_hora": 233
-    }
-   ]
-  },
-  {
-   "id": "1c4d3d0e66",
-   "titulo": "Projeto de lei pode tirar de circulação notas de R$ 50, R$ 100 e R$ 200 | CNN MERCADO",
-   "url": "https://www.youtube.com/watch?v=obPHygrYI9Y",
+   "id": "20fa26b209",
+   "titulo": "Datafolha: avaliação negativa do Congresso é de 32%; positiva, 20%",
+   "url": "https://www.cnnbrasil.com.br/politica/datafolha-avaliacao-negativa-do-congresso-e-de-32-positiva-20/",
    "veiculo": "CNN Brasil",
-   "publicado": "2026-12-25T20:18:21+00:00",
+   "publicado": "2026-12-26T01:13:56.748391+00:00",
    "temas": [
     "mercado",
     "politica"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Projeto+lei+pode+tirar+circula%C3%A7%C3%A3o+notas+50%2C+100+200",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "GloboNews",
-     "titulo": "Entenda projeto propõe acabar com notas de R$ 50, R$ 100 e R$ 200",
-     "url": "https://www.youtube.com/watch?v=FwcNnr1fwkE"
-    },
-    {
-     "veiculo": "GloboNews",
-     "titulo": "Projeto propõe extinguir notas de R$ 50, R$ 100 e R$ 200",
-     "url": "https://www.youtube.com/watch?v=dnNykXBiWbU"
-    }
-   ],
-   "score": 26.2,
-   "video_url": "https://www.youtube.com/watch?v=obPHygrYI9Y",
-   "video_canal": "CNN Brasil",
-   "video_por_hora": 7500,
-   "video_acima_mediana": 14.0,
-   "videos": [
-    {
-     "canal": "CNN Brasil",
-     "titulo": "Projeto de lei pode tirar de circulação notas de R$ 50, R$ 100 e R$ 200 | CNN MERCADO",
-     "url": "https://www.youtube.com/watch?v=obPHygrYI9Y",
-     "por_hora": 7500
-    },
-    {
-     "canal": "GloboNews",
-     "titulo": "Projeto propõe extinguir notas de R$ 50, R$ 100 e R$ 200",
-     "url": "https://www.youtube.com/watch?v=dnNykXBiWbU",
-     "por_hora": 2076
-    },
-    {
-     "canal": "GloboNews",
-     "titulo": "Entenda projeto propõe acabar com notas de R$ 50, R$ 100 e R$ 200",
-     "url": "https://www.youtube.com/watch?v=FwcNnr1fwkE",
-     "por_hora": 311
-    }
-   ]
-  },
-  {
-   "id": "a5146eeacd",
-   "titulo": "Mega da Virada: Justiça decide analisar MP que reduz prêmio após o sorteio",
-   "url": "https://www.metropoles.com/colunas/dinheiro-e-negocios/mega-da-virada-justica-decide-analisar-mp-que-reduz-premio-apos-o-sorteio",
-   "veiculo": "Metrópoles",
-   "publicado": "2026-12-25T21:17:11+00:00",
-   "temas": [
-    "comportamento",
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Mega+Virada+Justi%C3%A7a+decide+analisar+que+reduz+pr%C3%AAmio+ap%C3%B3s",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "CNN Brasil",
-     "titulo": "Mega da Virada 2026: sorteio pode pagar prêmio recorde de R$ 1 bilhão | CNN MERCADO",
-     "url": "https://www.youtube.com/watch?v=bIVVWNgHZ6w"
-    }
-   ],
-   "score": 25.0,
-   "video_url": "https://www.youtube.com/watch?v=bIVVWNgHZ6w",
-   "video_canal": "CNN Brasil",
-   "video_por_hora": 800,
-   "video_acima_mediana": 1.5,
-   "videos": [
-    {
-     "canal": "CNN Brasil",
-     "titulo": "Mega da Virada 2026: sorteio pode pagar prêmio recorde de R$ 1 bilhão | CNN MERCADO",
-     "url": "https://www.youtube.com/watch?v=bIVVWNgHZ6w",
-     "por_hora": 800
-    }
-   ]
-  },
-  {
-   "id": "c7485b2c3c",
-   "titulo": "Trabuco terá orçamento limitado com quase 90% das despesas comprometidas | CNN 360º",
-   "url": "https://www.youtube.com/watch?v=29-R9bEkmKY",
-   "veiculo": "CNN Brasil",
-   "publicado": "2026-12-25T19:25:05+00:00",
-   "temas": [
-    "economia",
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Trabuco+ter%C3%A1+or%C3%A7amento+limitado+com+quase+90%25+das+despesas",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 25.0,
-   "video_url": "https://www.youtube.com/watch?v=29-R9bEkmKY",
-   "video_canal": "CNN Brasil",
-   "video_por_hora": 427,
-   "video_acima_mediana": 0.8,
-   "videos": [
-    {
-     "canal": "CNN Brasil",
-     "titulo": "Trabuco terá orçamento limitado com quase 90% das despesas comprometidas | CNN 360º",
-     "url": "https://www.youtube.com/watch?v=29-R9bEkmKY",
-     "por_hora": 427
-    }
-   ]
-  },
-  {
-   "id": "2b3d4a848d",
-   "titulo": "Cr�dito deve ficar mais restrito em 2027 e pressionar caixa das empresas",
-   "url": "https://economia.uol.com.br/colunas/monica-scaramuzzo/2026/12/25/credito-deve-ficar-mais-restrito-em-2027-e-pressionar-caixa-das-empresas.htm",
-   "veiculo": "UOL Economia",
-   "publicado": "2026-12-25T21:06:32+00:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=dito+deve+ficar+mais+restrito+2027+pressionar+caixa+das",
-   "veiculos": 3,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "UOL Economia",
-     "titulo": "Cr�dito deve ficar mais restrito em 2027 e pressionar caixa das empresas | M�nica Scaramuzzo",
-     "url": "https://mais.uol.com.br/v/17435319"
-    },
-    {
-     "veiculo": "UOL",
-     "titulo": "Crédito deve ficar mais restrito em 2027 e pressionar caixa das empresas | Mônica Scaramuzzo",
-     "url": "https://www.youtube.com/watch?v=rDX-aj7xea8"
-    },
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "Empresas enfrentam 2027 com PIB de 0,7% e crédito a 25,1%",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORjBWbkI0aXpVeEdhZWZ4aWlpWjl0LXZpWWpZRGIwTVRXUUVIT2l0VGxHdHRhVGctQ0UtVFNOa1l1Mi0wSVJDOUl4NUlwZTdrWll2bG1yTmtvX1pQaEJmcXdxcEtzWVlmOHRUelBfQTJkdkE2SW01RnA3TkF5WF9IdzU1MGNFZjRoRkNZcDhVbTRlNHN4QkZzVmp0dzRsOEZuSkxN?oc=5"
-    }
-   ],
-   "score": 24.6,
-   "video_url": "https://www.youtube.com/watch?v=rDX-aj7xea8",
-   "video_canal": "UOL",
-   "video_por_hora": 80,
-   "video_acima_mediana": 0.1,
-   "videos": [
-    {
-     "canal": "UOL",
-     "titulo": "Crédito deve ficar mais restrito em 2027 e pressionar caixa das empresas | Mônica Scaramuzzo",
-     "url": "https://www.youtube.com/watch?v=rDX-aj7xea8",
-     "por_hora": 80
-    }
-   ]
-  },
-  {
-   "id": "47d311bbe4",
-   "titulo": "Tarcísio destina R$ 1 bi a mais a PPPs do que a obras públicas",
-   "url": "https://www.poder360.com.br/brasil/tarcisio-destina-r-1-bi-a-mais-a-ppps-do-que-a-obras-publicas/",
-   "veiculo": "Poder360",
-   "publicado": "2026-12-25T20:41:29+00:00",
-   "temas": [
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Tarc%C3%ADsio+destina+mais+PPPs+que+obras+p%C3%BAblicas",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "UOL",
-     "titulo": "Tarcísio reserva R$ 1 bilhão a mais para PPPs do que a obras do governo em 2027",
-     "url": "https://www.youtube.com/watch?v=8dxFs8Hv3xU"
-    }
-   ],
-   "score": 24.5,
-   "video_url": "https://www.youtube.com/watch?v=8dxFs8Hv3xU",
-   "video_canal": "UOL",
-   "video_por_hora": 187,
-   "video_acima_mediana": 0.1,
-   "videos": [
-    {
-     "canal": "UOL",
-     "titulo": "Tarcísio reserva R$ 1 bilhão a mais para PPPs do que a obras do governo em 2027",
-     "url": "https://www.youtube.com/watch?v=8dxFs8Hv3xU",
-     "por_hora": 187
-    }
-   ]
-  },
-  {
-   "id": "24cb0bf2b0",
-   "titulo": "DF sanciona lei que cria empresa p�blica para reestrutura��o do BRB",
-   "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/25/celina-leao-sanciona-lei-que-cria-empresa-publica-para-reestruturacao-do-brb.htm",
-   "veiculo": "UOL Economia",
-   "publicado": "2026-12-25T18:34:27+00:00",
-   "temas": [
-    "economia",
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=sanciona+lei+que+cria+empresa+blica+para+reestrutura+BRB",
+   "busca_video": "https://www.youtube.com/results?search_query=Datafolha+avalia%C3%A7%C3%A3o+negativa+Congresso+32%25+positiva%2C+20%25",
    "veiculos": 4,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "CNN Brasil",
-     "titulo": "BRB: Celina Leão sanciona lei que autoriza criação de empresa para socorrer banco | CNN 360º",
-     "url": "https://www.youtube.com/watch?v=6HReq4ya74E"
+     "veiculo": "SBT News",
+     "titulo": "Datafolha aponta crescimento da avaliação negativa do Congresso Nacional | #SBTBrasil",
+     "url": "https://www.youtube.com/watch?v=xrU4lAEy6xs"
     },
     {
-     "veiculo": "Seu Dinheiro",
-     "titulo": "Distrito Federal sanciona lei que cria empresa estatal para socorrer BRB; entenda o que muda",
-     "url": "https://www.seudinheiro.com/2026/empresas/distrito-federal-sanciona-lei-que-cria-empresa-estatal-para-socorrer-o-brb-entenda-o-que-muda-giov/"
+     "veiculo": "Exame",
+     "titulo": "Só 20% dos brasileiros aprovam atuação do Congresso, aponta Datafolha",
+     "url": "https://exame.com/brasil/so-20-dos-brasileiros-aprovam-atuacao-do-congresso-aponta-datafolha/"
     },
     {
-     "veiculo": "Valor",
-     "titulo": "Governadora do DF sanciona lei que cria de estatal para assumir obrigações do BRB",
-     "url": "https://valor.globo.com/financas/noticia/2026/12/24/governadora-do-df-sanciona-lei-que-cria-de-estatal-para-assumir-obrigaes-do-brb.ghtml"
+     "veiculo": "SpaceMoney",
+     "titulo": "Avaliação negativa do Congresso chega a 32%, diz Datafolha",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTkpqOWpGa3ktdE5weFVaNjU1UDlMVXRVMWplVXVmdXhsTW51ek1yek9UNjZsbURRZ3NyM2oxa0dNYlVMb2NIQlBCV1VoZ3ZsdWNuOGRzeHVUWmxqOEVsUFFKU0dzZXE5T1g4TkdQc3Z2NTVWYl9ZYTkyZ0NTRkEzRWNFTmI?oc=5"
+    },
+    {
+     "veiculo": "SpaceMoney",
+     "titulo": "Avaliação negativa do Congresso chega a 32%, diz Datafolha",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTkpqOWpGa3ktdE5weFVaNjU1UDlMVXRVMWplVXVmdXhsTW51ek1yek9UNjZsbURRZ3NyM2oxa0dNYlVMb2NIQlBCV1VoZ3ZsdWNuOGRzeHVUWmxqOEVsUFFKU0dzZXE5T1g4TkdQc3Z2NTVWYl9ZYTkyZ0NTRkEzRWNFTmI?oc=5"
     }
    ],
-   "score": 23.8,
-   "video_url": "https://www.youtube.com/watch?v=6HReq4ya74E",
-   "video_canal": "CNN Brasil",
-   "video_por_hora": 604,
-   "video_acima_mediana": 1.1,
+   "score": 28.6,
+   "video_url": "https://www.youtube.com/watch?v=xrU4lAEy6xs",
+   "video_canal": "SBT News",
+   "video_por_hora": 67,
+   "video_acima_mediana": 0.2,
    "videos": [
     {
-     "canal": "CNN Brasil",
-     "titulo": "BRB: Celina Leão sanciona lei que autoriza criação de empresa para socorrer banco | CNN 360º",
-     "url": "https://www.youtube.com/watch?v=6HReq4ya74E",
-     "por_hora": 604
+     "canal": "SBT News",
+     "titulo": "Datafolha aponta crescimento da avaliação negativa do Congresso Nacional | #SBTBrasil",
+     "url": "https://www.youtube.com/watch?v=xrU4lAEy6xs",
+     "por_hora": 67
+    }
+   ]
+  },
+  {
+   "id": "a87d5909c8",
+   "titulo": "“Foi uma peça publicitária paga pela sociedade”: Vilela critica pronunciamento de Lula #shorts",
+   "url": "https://www.youtube.com/watch?v=OvdXKjH5-eQ",
+   "veiculo": "Jovem Pan News",
+   "publicado": "2026-12-26T01:45:09+00:00",
+   "temas": [
+    "economia",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=Foi+uma+pe%C3%A7a+publicit%C3%A1ria+paga+pela+sociedade+Vilela+critica",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 28.0,
+   "video_url": "https://www.youtube.com/watch?v=OvdXKjH5-eQ",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 480,
+   "video_acima_mediana": 1.8,
+   "videos": [
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "“Foi uma peça publicitária paga pela sociedade”: Vilela critica pronunciamento de Lula #shorts",
+     "url": "https://www.youtube.com/watch?v=OvdXKjH5-eQ",
+     "por_hora": 480
     }
    ]
   },
@@ -1903,7 +1769,7 @@
    "titulo": "China pede que EUA cessem ameaças de ação militar contra Cuba",
    "url": "https://www.youtube.com/watch?v=3ogkN36WW8U",
    "veiculo": "InfoMoney",
-   "publicado": "2026-12-25T13:35:13+00:00",
+   "publicado": "2026-12-26T01:40:47+00:00",
    "temas": [
     "economia",
     "mercado",
@@ -1912,9 +1778,14 @@
    "video": true,
    "declaracao": false,
    "busca_video": "https://www.youtube.com/results?search_query=China+pede+que+EUA+cessem+amea%C3%A7as+a%C3%A7%C3%A3o+militar+contra",
-   "veiculos": 3,
+   "veiculos": 4,
    "rotina": false,
    "outras": [
+    {
+     "veiculo": "CNN Brasil",
+     "titulo": "Vídeo: Navio de guerra dos EUA é avistado perto de Cuba em meio a temores de possível ação militar contra a ilha",
+     "url": "https://www.cnnbrasil.com.br/internacional/navio-de-guerra-dos-eua-e-avistado-perto-de-cuba-em-meio-a-temores-de-possivel-acao-militar-contra-a-ilha/"
+    },
     {
      "veiculo": "Exame",
      "titulo": "China cobra que EUA cessem ameaças de uso da força contra Cuba após declaração de Trump",
@@ -1926,67 +1797,332 @@
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQamljdWt6TjdZUzZMdk9rZFpzd1gxWWJQem4wOUlSNElkaW96RVZqOFMwZlUwQkFRTG5XVUlhZXA3cG9NbWlTb2NrZjVBM3lTeEtKQjBSTlU4VkZ3c05YX3ZveWVzMEhzRnYtS0VmeEdLcE5seDByT2ZXYTNGWl9kWlFXd2xUcjVJclhkSEkwRGpENHdzYnpxOUNyMkM?oc=5"
     }
    ],
-   "score": 21.7,
+   "score": 28.0,
    "video_url": "https://www.youtube.com/watch?v=3ogkN36WW8U",
    "video_canal": "InfoMoney",
-   "video_por_hora": 679,
-   "video_acima_mediana": 6.5,
+   "video_por_hora": 475,
+   "video_acima_mediana": 5.9,
    "videos": [
     {
      "canal": "InfoMoney",
      "titulo": "China pede que EUA cessem ameaças de ação militar contra Cuba",
      "url": "https://www.youtube.com/watch?v=3ogkN36WW8U",
-     "por_hora": 679
+     "por_hora": 475
+    }
+   ]
+  },
+  {
+   "id": "a013bec1b5",
+   "titulo": "Lula deve iniciar quarto mandato com 41 ministérios",
+   "url": "https://www.youtube.com/watch?v=K65tLaq982g",
+   "veiculo": "Jovem Pan News",
+   "publicado": "2026-12-26T00:13:56.748391+00:00",
+   "temas": [
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Lula+deve+iniciar+quarto+mandato+com+minist%C3%A9rios",
+   "veiculos": 3,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Plox",
+     "titulo": "Lula chega ao quarto mandato sem sucessor definido para 2030; veja os nomes cotados",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQXVUVEJ0VnNXQ2Nkam5QZG4tdHdFSmIxeHI0NVpPLU95YldRaFRDbEJuSTQ2Tlo2N2UtUVY2dmdCTDFCckVKc2stRTFkWV9udWtjQmEyaTdNcFVQSVFJWlpUU0FrVHdTcGJuenhmU2k2ekc0YnN5OTVMNktJT3E3QjZTTXUzT1k3cUNia3htYlBBTThacEpqV1hrUVpPWVgwS1J1M1A4RGZ6aFc0TjJHSk9qTmVHUU11RDVfR3BR?oc=5"
+    },
+    {
+     "veiculo": "Agora Litoral",
+     "titulo": "Lula enfrenta Congresso à direita no quarto mandato e desafios para 2027",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLXNuRnVYQi1BTDJpWHZOS2trcTlWV19iZ3hzYkpWNFBXOTB1cklHLWpxcDBnZnhYLURlMlJURU4xY1dacTM0RjBEaVRkNzhzT2F4QWd2djIxR2hvS2poc2RMSUZlSnpaV2RRZmN5akdhbTgwdi1Iek5Td3ZJLVRsUjNfMnFXdUhKaEZCT29MN2hOU1VURGZaelZSaUhJN3ZGRzJfa2ZB?oc=5"
+    }
+   ],
+   "score": 27.3,
+   "video_url": "https://www.youtube.com/watch?v=K65tLaq982g",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 224,
+   "video_acima_mediana": 0.8,
+   "videos": [
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Lula deve iniciar quarto mandato com 41 ministérios",
+     "url": "https://www.youtube.com/watch?v=K65tLaq982g",
+     "por_hora": 224
+    }
+   ]
+  },
+  {
+   "id": "dd0d78090d",
+   "titulo": "Trump vai sancionar projeto que restringe acesso da China a chips de IA dos EUA",
+   "url": "https://exame.com/mundo/trump-vai-sancionar-projeto-que-restringe-acesso-da-china-a-chips-de-ia-dos-eua/",
+   "veiculo": "Exame",
+   "publicado": "2026-12-25T22:29:36+00:00",
+   "temas": [
+    "economia",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Trump+vai+sancionar+projeto+que+restringe+acesso+China+chips",
+   "veiculos": 4,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "UOL Economia",
+     "titulo": "China pede di�logo com EUA sobre chips e confirma extens�o da tr�gua comercial at� julho/2027",
+     "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/24/china-pede-dialogo-com-eua-sobre-chips-e-confirma-extensao-da-tregua-comercial-ate-julho2027.htm"
+    },
+    {
+     "veiculo": "GloboNews",
+     "titulo": "China ameaça retalias os EUA por restrição a chips",
+     "url": "https://www.youtube.com/watch?v=Vm_8dw5pO9U"
+    },
+    {
+     "veiculo": "GloboNews",
+     "titulo": "China ameaça retaliar os Estados Unidos por restrição a chips",
+     "url": "https://www.youtube.com/watch?v=swZ8pPxy0eM"
+    },
+    {
+     "veiculo": "SpaceMoney",
+     "titulo": "China amplia gastos em 2027 e ameaça EUA por chips de IA",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSVRQVUhTbkdQSHZyRWJMU1lIMDhNd0tHNmdUWlYyVTZqOV90ZDFmbzlzdmpFSXhMeWFSdnVESnI5dWVzbjBOdVVGaV9YUXQ4aG9uQUV2M0dQOHM0N0M4VU1iNG01djRlOWQ4cGdzazNLTWhjQzNUSUtxZmQ2dE5WWG0wbHhLV0E3YmRObFNGUTVrTlM3Z2NJ?oc=5"
+    }
+   ],
+   "score": 26.5,
+   "video_url": "https://www.youtube.com/watch?v=swZ8pPxy0eM",
+   "video_canal": "GloboNews",
+   "video_por_hora": 2653,
+   "video_acima_mediana": 4.7,
+   "videos": [
+    {
+     "canal": "GloboNews",
+     "titulo": "China ameaça retaliar os Estados Unidos por restrição a chips",
+     "url": "https://www.youtube.com/watch?v=swZ8pPxy0eM",
+     "por_hora": 2653
+    },
+    {
+     "canal": "GloboNews",
+     "titulo": "China ameaça retalias os EUA por restrição a chips",
+     "url": "https://www.youtube.com/watch?v=Vm_8dw5pO9U",
+     "por_hora": 1745
+    }
+   ]
+  },
+  {
+   "id": "60ad383ade",
+   "titulo": "São Paulo registra o Natal mais quente da história",
+   "url": "https://valor.globo.com/brasil/noticia/2026/12/25/so-paulo-registra-366c-e-tem-natal-mais-quente-desde-1943.ghtml",
+   "veiculo": "Valor",
+   "publicado": "2026-12-25T23:27:24+00:00",
+   "temas": [
+    "mercado"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=S%C3%A3o+Paulo+registra+Natal+mais+quente+hist%C3%B3ria",
+   "veiculos": 3,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "UOL",
+     "titulo": "São Paulo chega a 36,6ºC e tem o Natal mais quente já registrado; Belo Horizonte também bate recorde",
+     "url": "https://www.youtube.com/watch?v=psp_txzLXkI"
+    },
+    {
+     "veiculo": "InfoMoney",
+     "titulo": "Natal mais quente em 83 anos: por que São Paulo vem batendo recordes de calor?",
+     "url": "https://www.infomoney.com.br/brasil/natal-mais-quente-sao-paulo-recordes-calor/"
+    },
+    {
+     "veiculo": "Valor",
+     "titulo": "São Paulo pode ter novos recordes de calor nesta sexta de Natal e no sábado",
+     "url": "https://valor.globo.com/brasil/noticia/2026/12/25/so-paulo-pode-ter-novos-recordes-de-calor-nesta-sexta-de-natal-e-no-sbado.ghtml"
+    }
+   ],
+   "score": 24.4,
+   "video_url": "https://www.youtube.com/watch?v=psp_txzLXkI",
+   "video_canal": "UOL",
+   "video_por_hora": 1301,
+   "video_acima_mediana": 0.9,
+   "videos": [
+    {
+     "canal": "UOL",
+     "titulo": "São Paulo chega a 36,6ºC e tem o Natal mais quente já registrado; Belo Horizonte também bate recorde",
+     "url": "https://www.youtube.com/watch?v=psp_txzLXkI",
+     "por_hora": 1301
+    }
+   ]
+  },
+  {
+   "id": "3be37aca13",
+   "titulo": "Em pronunciamento de Natal, Lula promete tarifa zero no transporte público e redução do preço dos alimentos",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/24/em-pronunciamento-de-natal-lula-promete-tarifa-zero-no-transporte-publico-e-reducao-do-preco-dos-alimentos.ghtml",
+   "veiculo": "Valor",
+   "publicado": "2026-12-26T01:13:56.748391+00:00",
+   "temas": [
+    "economia",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=pronunciamento+Natal%2C+Lula+promete+tarifa+zero+transporte+p%C3%BAblico+redu%C3%A7%C3%A3o",
+   "veiculos": 2,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "SBT News",
+     "titulo": "Lula promete tarifa zero no transporte público aos fins de semana em 2027 | #SBTBrasil",
+     "url": "https://www.youtube.com/watch?v=l7TixXeAJxc"
+    }
+   ],
+   "score": 24.0,
+   "video_url": "https://www.youtube.com/watch?v=l7TixXeAJxc",
+   "video_canal": "SBT News",
+   "video_por_hora": 1100,
+   "video_acima_mediana": 3.5,
+   "videos": [
+    {
+     "canal": "SBT News",
+     "titulo": "Lula promete tarifa zero no transporte público aos fins de semana em 2027 | #SBTBrasil",
+     "url": "https://www.youtube.com/watch?v=l7TixXeAJxc",
+     "por_hora": 1100
+    }
+   ]
+  },
+  {
+   "id": "f0f10efe2d",
+   "titulo": "Cleitinho diz que renunciará ao plano de saúde vitalício do Senado",
+   "url": "https://www.youtube.com/watch?v=w7FjkkMMHOA",
+   "veiculo": "Poder360",
+   "publicado": "2026-12-26T00:34:44+00:00",
+   "temas": [
+    "politica"
+   ],
+   "video": true,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=Cleitinho+diz+que+renunciar%C3%A1+plano+sa%C3%BAde+vital%C3%ADcio+Senado",
+   "veiculos": 3,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Jovem Pan News",
+     "titulo": "Cleitinho afirma que vai abrir mão do plano de saúde vitalício",
+     "url": "https://www.youtube.com/watch?v=f4D2YvwARHs"
+    },
+    {
+     "veiculo": "UOL",
+     "titulo": "Cleitinho diz que abrirá mão de plano de saúde do Senado e usará o SUS",
+     "url": "https://www.youtube.com/watch?v=XoCC6aRGcRc"
+    }
+   ],
+   "score": 23.1,
+   "video_url": "https://www.youtube.com/watch?v=XoCC6aRGcRc",
+   "video_canal": "UOL",
+   "video_por_hora": 4500,
+   "video_acima_mediana": 3.2,
+   "videos": [
+    {
+     "canal": "UOL",
+     "titulo": "Cleitinho diz que abrirá mão de plano de saúde do Senado e usará o SUS",
+     "url": "https://www.youtube.com/watch?v=XoCC6aRGcRc",
+     "por_hora": 4500
+    },
+    {
+     "canal": "Poder360",
+     "titulo": "Cleitinho diz que renunciará ao plano de saúde vitalício do Senado",
+     "url": "https://www.youtube.com/watch?v=w7FjkkMMHOA",
+     "por_hora": 553
+    },
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Cleitinho afirma que vai abrir mão do plano de saúde vitalício",
+     "url": "https://www.youtube.com/watch?v=f4D2YvwARHs",
+     "por_hora": 96
     }
    ]
   }
  ],
  "youtube": [
   {
-   "titulo": "Master: Fachin promete rigor em pedido da PGR; Lula vê desafios para 2027; onda de calor extremo e+",
-   "url": "https://www.youtube.com/watch?v=3m2eB_WnL4U",
-   "canal": "UOL",
-   "publicado": "2026-12-25T20:09:41+00:00",
-   "views": 44672,
-   "por_hora": 22878,
-   "acima_mediana": 18.3,
-   "temas": [
-    "mercado",
-    "politica"
-   ]
-  },
-  {
-   "titulo": "FACHIN DIZ QUE ANALISARÁ PEDIDO DE GONET PARA REASSUMIR CASO MASTER NO STF | 3 EM 1 - 25/12/26",
-   "url": "https://www.youtube.com/watch?v=24Zxy5y6I5U",
-   "canal": "Jovem Pan News",
-   "publicado": "2026-12-25T21:04:08+00:00",
-   "views": 10713,
-   "por_hora": 10251,
-   "acima_mediana": 24.1,
+   "titulo": "STF: Fachin analisa retirada de André Mendonça da relatoria do Caso Master | JORNAL DA BAND 25/12/26",
+   "url": "https://www.youtube.com/watch?v=slsbp9mlFrQ",
+   "canal": "Band Jornalismo",
+   "publicado": "2026-12-25T23:36:22+00:00",
+   "views": 188955,
+   "por_hora": 71947,
+   "acima_mediana": 57.9,
    "temas": [
     "politica"
    ]
   },
   {
-   "titulo": "Projeto de lei pode tirar de circulação notas de R$ 50, R$ 100 e R$ 200 | CNN MERCADO",
-   "url": "https://www.youtube.com/watch?v=obPHygrYI9Y",
+   "titulo": "NEWS NOITE | 25/12/2026",
+   "url": "https://www.youtube.com/watch?v=0P_m9K1NNbg",
+   "canal": "SBT News",
+   "publicado": "2026-12-26T02:09:42+00:00",
+   "views": 14495,
+   "por_hora": 28990,
+   "acima_mediana": 92.3,
+   "temas": [
+    "economia"
+   ]
+  },
+  {
+   "titulo": "AO VIVO:  LULA ADMITE CUSTO DE VIDA ALTO, MAS PROMETE MELHORAS | HORA H",
+   "url": "https://www.youtube.com/watch?v=DxzJedsles0",
    "canal": "CNN Brasil",
-   "publicado": "2026-12-25T16:06:50.422675+00:00",
-   "views": 45000,
-   "por_hora": 7500,
-   "acima_mediana": 14.0,
+   "publicado": "2026-12-25T23:05:23+00:00",
+   "views": 67181,
+   "por_hora": 21377,
+   "acima_mediana": 32.2,
    "temas": [
-    "mercado"
+    "politica"
+   ]
+  },
+  {
+   "titulo": "Projeto propõe extinguir notas de R$ 50, R$ 100 e R$ 200",
+   "url": "https://www.youtube.com/watch?v=dnNykXBiWbU",
+   "canal": "GloboNews",
+   "publicado": "2026-12-25T19:57:27+00:00",
+   "views": 53281,
+   "por_hora": 8491,
+   "acima_mediana": 15.2,
+   "temas": [
+    "politica"
+   ]
+  },
+  {
+   "titulo": "Caso Master: pedido da PGR contra Mendonça sem inquérito é pitoresco, diz Sakamoto",
+   "url": "https://www.youtube.com/watch?v=LXvKZRrpowY",
+   "canal": "UOL",
+   "publicado": "2026-12-25T20:52:24+00:00",
+   "views": 27708,
+   "por_hora": 5170,
+   "acima_mediana": 3.6,
+   "temas": [
+    "politica"
    ]
   },
   {
    "titulo": "Cleitinho diz que abrirá mão de plano de saúde do Senado e usará o SUS",
    "url": "https://www.youtube.com/watch?v=XoCC6aRGcRc",
    "canal": "UOL",
-   "publicado": "2026-12-25T16:06:50.422675+00:00",
+   "publicado": "2026-12-25T16:13:56.748391+00:00",
+   "views": 45000,
+   "por_hora": 4500,
+   "acima_mediana": 3.2,
+   "temas": [
+    "politica"
+   ]
+  },
+  {
+   "titulo": "Caso Master: pedido da PGR para Fachin assumir relatoria surpreende ala do STF | BASTIDORES CNN",
+   "url": "https://www.youtube.com/watch?v=FKrd_nTXojY",
+   "canal": "CNN Brasil",
+   "publicado": "2026-12-25T19:13:56.748391+00:00",
    "views": 30000,
-   "por_hora": 5000,
-   "acima_mediana": 4.0,
+   "por_hora": 4286,
+   "acima_mediana": 6.5,
    "temas": [
     "politica"
    ]
@@ -1996,299 +2132,231 @@
    "url": "https://www.youtube.com/watch?v=pfY64ax8Cbc",
    "canal": "Estadão",
    "publicado": "2026-12-25T13:44:54+00:00",
-   "views": 39998,
-   "por_hora": 4781,
-   "acima_mediana": 47.1,
+   "views": 46899,
+   "por_hora": 3757,
+   "acima_mediana": 22.9,
    "temas": [
     "politica"
    ]
   },
   {
-   "titulo": "Jesus, a verdadeira razão do Natal | Mensagem de Natal de Flávio Bolsonaro",
-   "url": "https://www.youtube.com/watch?v=hXoBLMe_WD4",
-   "canal": "Flávio Bolsonaro",
-   "publicado": "2026-12-24T23:00:56+00:00",
-   "views": 109280,
-   "por_hora": 4731,
-   "acima_mediana": 9.2,
+   "titulo": "Entenda projeto propõe acabar com notas de R$ 50, R$ 100 e R$ 200",
+   "url": "https://www.youtube.com/watch?v=FwcNnr1fwkE",
+   "canal": "GloboNews",
+   "publicado": "2026-12-25T20:18:21+00:00",
+   "views": 16006,
+   "por_hora": 2701,
+   "acima_mediana": 4.8,
    "temas": [
     "politica"
    ]
   },
   {
-   "titulo": "Trump avalia possível ação militar contra Cuba; Tavares e Mehero comentam",
-   "url": "https://www.youtube.com/watch?v=bTQbIVvlb9M",
-   "canal": "Jovem Pan News",
-   "publicado": "2026-12-25T12:06:50.422675+00:00",
-   "views": 37000,
-   "por_hora": 3700,
-   "acima_mediana": 8.7,
-   "temas": [
-    "mercado"
-   ]
-  },
-  {
-   "titulo": "Caso Master: pedido da PGR contra Mendonça sem inquérito é pitoresco, diz Sakamoto",
-   "url": "https://www.youtube.com/watch?v=LXvKZRrpowY",
-   "canal": "UOL",
-   "publicado": "2026-12-25T20:52:24+00:00",
-   "views": 4358,
-   "por_hora": 3513,
-   "acima_mediana": 2.8,
+   "titulo": "China ameaça retaliar os Estados Unidos por restrição a chips",
+   "url": "https://www.youtube.com/watch?v=swZ8pPxy0eM",
+   "canal": "GloboNews",
+   "publicado": "2026-12-25T22:13:29+00:00",
+   "views": 10631,
+   "por_hora": 2653,
+   "acima_mediana": 4.7,
    "temas": [
     "politica"
-   ]
-  },
-  {
-   "titulo": "Inmet reforça alerta para onda de calor em SP | TEMPO REAL",
-   "url": "https://www.youtube.com/watch?v=gaNYaQB8wn4",
-   "canal": "Jovem Pan News",
-   "publicado": "2026-12-25T18:19:34+00:00",
-   "views": 12851,
-   "por_hora": 3393,
-   "acima_mediana": 8.0,
-   "temas": [
-    "mercado"
-   ]
-  },
-  {
-   "titulo": "Caso Master: pedido da PGR para Fachin assumir relatoria surpreende ala do STF | BASTIDORES CNN",
-   "url": "https://www.youtube.com/watch?v=FKrd_nTXojY",
-   "canal": "CNN Brasil",
-   "publicado": "2026-12-25T18:58:29+00:00",
-   "views": 9206,
-   "por_hora": 2933,
-   "acima_mediana": 5.5,
-   "temas": [
-    "mercado",
-    "politica"
-   ]
-  },
-  {
-   "titulo": "Fachin reage a ataques ao STF e avalia caso Master | TEMPO REAL",
-   "url": "https://www.youtube.com/watch?v=3GmorDlnxlo",
-   "canal": "Jovem Pan News",
-   "publicado": "2026-12-25T18:06:50.422675+00:00",
-   "views": 11000,
-   "por_hora": 2750,
-   "acima_mediana": 6.5,
-   "temas": [
-    "politica"
-   ]
-  },
-  {
-   "titulo": "Bolsa Família terá calendário de pagamento em 4 dias a partir de 2027; veja datas",
-   "url": "https://www.youtube.com/watch?v=q0zr1DccexY",
-   "canal": "Band Jornalismo",
-   "publicado": "2026-12-25T16:16:23+00:00",
-   "views": 14442,
-   "por_hora": 2473,
-   "acima_mediana": 4.9,
-   "temas": [
-    "mercado"
-   ]
-  },
-  {
-   "titulo": "INSS, impostos e direitos trabalhistas terão mudanças em 2027 | #RadarNews",
-   "url": "https://www.youtube.com/watch?v=HJwCSGBkRm8",
-   "canal": "SBT News",
-   "publicado": "2026-12-25T16:06:50.422675+00:00",
-   "views": 14000,
-   "por_hora": 2333,
-   "acima_mediana": 3.0,
-   "temas": [
-    "economia",
-    "comportamento"
    ]
   },
   {
    "titulo": "Governo publica decreto do novo salário mínimo de R$ 1.743,00",
    "url": "https://www.youtube.com/watch?v=5M0qMfgp9ys",
    "canal": "Record News",
-   "publicado": "2026-12-24T22:06:50.422675+00:00",
-   "views": 52000,
-   "por_hora": 2167,
-   "acima_mediana": 12.5,
+   "publicado": "2026-12-25T02:13:56.748391+00:00",
+   "views": 56000,
+   "por_hora": 2333,
+   "acima_mediana": 11.0,
    "temas": [
     "economia",
     "politica"
    ]
   },
   {
-   "titulo": "Projeto propõe extinguir notas de R$ 50, R$ 100 e R$ 200",
-   "url": "https://www.youtube.com/watch?v=dnNykXBiWbU",
-   "canal": "GloboNews",
-   "publicado": "2026-12-25T19:57:27+00:00",
-   "views": 4477,
-   "por_hora": 2076,
-   "acima_mediana": 4.7,
+   "titulo": "Em pronunciamento de natal Lula fala sobre alto custo de vida",
+   "url": "https://www.youtube.com/watch?v=uV4irUM7LMo",
+   "canal": "Jovem Pan News",
+   "publicado": "2026-12-26T00:13:56.748391+00:00",
+   "views": 4600,
+   "por_hora": 2300,
+   "acima_mediana": 8.7,
    "temas": [
     "politica"
+   ]
+  },
+  {
+   "titulo": "Análise: Fachin promete rigor em análise de relatoria do caso Master | WW",
+   "url": "https://www.youtube.com/watch?v=iNUmBsbvr9o",
+   "canal": "CNN Brasil",
+   "publicado": "2026-12-26T01:41:29+00:00",
+   "views": 1086,
+   "por_hora": 2007,
+   "acima_mediana": 3.0,
+   "temas": [
+    "mercado",
+    "politica"
+   ]
+  },
+  {
+   "titulo": "PGR sugere que Fachin exclua Mendonça, Moraes, Kassio e Toffoli de novo sorteio do caso Master",
+   "url": "https://www.youtube.com/watch?v=hUPqlHyBfBQ",
+   "canal": "UOL",
+   "publicado": "2026-12-25T22:01:10+00:00",
+   "views": 7672,
+   "por_hora": 1821,
+   "acima_mediana": 1.3,
+   "temas": [
+    "mercado",
+    "politica"
+   ]
+  },
+  {
+   "titulo": "IA, lucro e dignidade humana: o alerta de Natal do papa Leão XIV",
+   "url": "https://www.youtube.com/watch?v=u1c-9Q5HVuE",
+   "canal": "InfoMoney",
+   "publicado": "2026-12-25T17:56:27+00:00",
+   "views": 15069,
+   "por_hora": 1817,
+   "acima_mediana": 22.6,
+   "temas": [
+    "economia"
    ]
   }
  ],
  "faro": [
   {
-   "tipo": "pauta",
-   "titulo": "Mega da Virada: Justiça decide analisar MP que reduz prêmio após o sorteio",
-   "url": "https://www.metropoles.com/colunas/dinheiro-e-negocios/mega-da-virada-justica-decide-analisar-mp-que-reduz-premio-apos-o-sorteio",
-   "veiculos": [
-    "Metrópoles"
-   ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-25T18:17-03:00",
-   "temas": [
-    "comportamento",
-    "mercado",
-    "politica"
-   ],
-   "forca": 33.0,
-   "porque": "só 1 veículo (Metrópoles); apareceu às 18h17"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "Carlos Bolsonaro usa manhã de Natal para atacar Nikolas e expõe racha no PL",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa0ZXNDdNV3BfSndGUG14MVgxOWRvZ1U2RTFwZnNLdDZjbDE4X3dYNG1fRm1HT1daODdCM3V6WEVXWnYyY2tZMndQNUJXV1NURTU4elNXTFE0VHpTMGR5YzJpakk0RzdMdHlJSUd4Z2czM3B0bFZCeFl2WThfUEd2T1BNRkp0ZDlJdG5RbTFRYWhFUUZZMTdpeG1tazVCT3E1SmtBLTlFQXhvaXhLRzJ3WThKZ2p4QlA3RkJF?oc=5",
-   "veiculos": [
-    "Mais Região"
-   ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-25T18:55-03:00",
-   "temas": [
-    "politica"
-   ],
-   "forca": 29.9,
-   "porque": "só 1 veículo (Mais Região); apareceu às 18h55"
-  },
-  {
    "tipo": "video",
-   "titulo": "Projeto de lei pode tirar de circulação notas de R$ 50, R$ 100 e R$ 200 | CNN MERCADO",
-   "url": "https://www.youtube.com/watch?v=obPHygrYI9Y",
-   "video_url": "https://www.youtube.com/watch?v=obPHygrYI9Y",
-   "canal": "CNN Brasil",
-   "views_h": 7500,
-   "acima_mediana": 14.0,
-   "publicado": "2026-12-25T13:06-03:00",
+   "titulo": "NEWS NOITE | 25/12/2026",
+   "url": "https://www.youtube.com/watch?v=0P_m9K1NNbg",
+   "video_url": "https://www.youtube.com/watch?v=0P_m9K1NNbg",
+   "canal": "SBT News",
+   "views_h": 28990,
+   "acima_mediana": 92.3,
+   "publicado": "2026-12-25T23:09-03:00",
    "veiculos": [],
    "qtd_veiculos": 0,
    "temas": [
-    "mercado"
+    "economia"
    ],
-   "forca": 27.8,
-   "porque": "vídeo do CNN Brasil com 7.500 views/h (14.0x o normal do canal); nenhum veículo deu ainda"
+   "forca": 38.5,
+   "porque": "vídeo do SBT News com 28.990 views/h (92.3x o normal do canal); nenhum veículo deu ainda"
   },
   {
    "tipo": "pauta",
-   "titulo": "Investidores em vinhos comemoram ganhos após três anos no vermelho",
-   "url": "https://c-level.folha.uol.com.br/negocios/2026/12/investidores-em-vinhos-comemoram-ganhos-apos-tres-anos-no-vermelho.shtml",
+   "titulo": "Desaceleração do emprego se espalha e põe freio em pedidos de demissão",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/desaceleracao-do-emprego-se-espalha-e-poe-freio-em-pedidos-de-demissao.shtml",
    "veiculos": [
     "Folha"
    ],
    "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-25T18:35-03:00",
+   "primeira_vez": "2026-12-25T23:00-03:00",
    "temas": [
     "economia",
-    "mercado"
+    "mercado",
+    "politica"
    ],
-   "forca": 26.8,
-   "porque": "só 1 veículo (Folha); apareceu às 18h35"
+   "forca": 30.9,
+   "porque": "só 1 veículo (Folha); apareceu às 23h00"
   },
   {
    "tipo": "pauta",
-   "titulo": "Preço-alvo de US$ 242,50 para ações da SpaceX em 2027",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTmNidi11dkI3RHJxT2JlR3lfcmlFb0pFT3h6TktxeGV2RlhtTXl6cXNId3RtM29xSlJ5MGVsN1JRZWxNbU13UzRSRmZBOGtzVkhnQjM3eVMzUkpKQjluTnZWX0pTLWpZTmFBMjRxOFdUa1RVek5VanBDNjU1SF9Nc1NB?oc=5",
+   "titulo": "Ouro deve se recuperar em 2027 após liquidação brutal no fim de 2026, dizem bancos de Wall Street",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/ouro-deve-se-recuperar-em-2027-apos-liquidacao-brutal-no-fim-de-2026-dizem-bancos-de-wall-street.shtml",
    "veiculos": [
-    "SpaceMoney"
+    "Folha",
+    "TV Sim Brasil"
    ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-25T18:42-03:00",
+   "qtd_veiculos": 2,
+   "primeira_vez": "2026-12-25T21:42-03:00",
    "temas": [
     "economia",
-    "mercado"
+    "mercado",
+    "politica"
    ],
-   "forca": 23.8,
-   "porque": "só 1 veículo (SpaceMoney); apareceu às 18h42"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "Orçamento de R$ 299,6 bilhões para Saúde em 2027 será o maior da história",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNGdaR2hMaXA4T19ZMTFhVWdjYjFoTUswN0puNEt1dkJmalk3UDMxVHYxcWdZQndOOXlYOTctcTV0YlFaVEtwcEIyeUtyT2ZjZVQ5eEdBZlNjekZjcVAxUUNYd0VJelBIbXRQNnBmYXNuRlAwS0cxQ2FMQkl5WndkTDJUS2FkTlFwMGNBdWp3?oc=5",
-   "veiculos": [
-    "Portal do Marcos Santos"
-   ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-25T18:34-03:00",
-   "temas": [
-    "economia"
-   ],
-   "forca": 23.8,
-   "porque": "só 1 veículo (Portal do Marcos Santos); apareceu às 18h34"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "Negociação de dívidas tributárias: por que o desconto não é para todos?",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZS02a3dXLVIwLTREMDBoUENZQXJncURIVVNhX3VSMGFNT0JuWXgwOUZtRzdrYW1CcVJYTVJhaUkxN2JQVnRXaE9rQ1g1UnhaNzExQndick83NmZfZEhrRkM2WGptbG1iWWtNenMySFNmaUp6aDE4bm1jZ1BZbDRWSW4xSXEwdw?oc=5",
-   "veiculos": [
-    "Economic News Brasil"
-   ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-25T18:30-03:00",
-   "temas": [
-    "economia"
-   ],
-   "forca": 23.7,
-   "porque": "só 1 veículo (Economic News Brasil); apareceu às 18h30"
+   "forca": 29.7,
+   "porque": "só 2 veículos (Folha, TV Sim Brasil); apareceu às 21h42"
   },
   {
    "tipo": "video",
-   "titulo": "Inmet reforça alerta para onda de calor em SP | TEMPO REAL",
-   "url": "https://www.youtube.com/watch?v=gaNYaQB8wn4",
-   "video_url": "https://www.youtube.com/watch?v=gaNYaQB8wn4",
-   "canal": "Jovem Pan News",
-   "views_h": 3393,
-   "acima_mediana": 8.0,
-   "publicado": "2026-12-25T15:19-03:00",
+   "titulo": "Projeto propõe extinguir notas de R$ 50, R$ 100 e R$ 200",
+   "url": "https://www.youtube.com/watch?v=dnNykXBiWbU",
+   "video_url": "https://www.youtube.com/watch?v=dnNykXBiWbU",
+   "canal": "GloboNews",
+   "views_h": 8491,
+   "acima_mediana": 15.2,
+   "publicado": "2026-12-25T16:57-03:00",
+   "veiculos": [],
+   "qtd_veiculos": 0,
+   "temas": [
+    "politica"
+   ],
+   "forca": 28.2,
+   "porque": "vídeo do GloboNews com 8.491 views/h (15.2x o normal do canal); nenhum veículo deu ainda"
+  },
+  {
+   "tipo": "pauta",
+   "titulo": "Petrobras paga R$ 15,6 bilhões em dividendos extraordinários",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT0JoM2RVSWE5cWVURDZfT3ZBRFV0aGhyNVhKcC1YMnE4cjB6OHFNeTJuTl9JNUN6WUoyeHJQMzRTOXl0MlBMMDRGVnptc0dFVTdYTnBVVDFVdzB4QXhjR2ItTEh6ZTRTcE51OFNoUFZtSml5YjZqbXVWSDZiWXhCT282Yl9PbWxaVHMzR0x3?oc=5",
    "veiculos": [
-    "CNN Brasil"
+    "Blog Edmar Lyra"
    ],
    "qtd_veiculos": 1,
+   "primeira_vez": "2026-12-25T23:04-03:00",
    "temas": [
     "mercado"
    ],
-   "forca": 23.7,
-   "porque": "vídeo do Jovem Pan News com 3.393 views/h (8.0x o normal do canal); só 1 veículo deram"
+   "forca": 26.9,
+   "porque": "só 1 veículo (Blog Edmar Lyra); apareceu às 23h04"
   },
   {
    "tipo": "pauta",
-   "titulo": "Golpe do falso perdão de dívidas do MEI: como se proteger",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM1BRN0JBSVo3SlZTQnN0dG5ySGU0T2s5VkJBTV9YWTItNHlUSUEyYTNxbGNDdXlqRVdrbEJtUlhPeEkybVVkVnpTVXRkY050MmJkTDh2dlBPMG5zMzl4NG51YVNqS2VGVnhoUVZQNlVUajVENFpQLVpKbDdEbkE0LXdZaUpkQQ?oc=5",
+   "titulo": "Preços do ouro hoje, 26 de dezembro: o ouro da SJC mantém seu preço; quais são as perspectivas para o ouro em 2027?",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQVBnd3FMOU9ZTmdPdzNyZklwcDFnRmxKaldsZFZwSmVVbXNPR2VkVERKOTBtNnZwdEk5Ym5NWTgwU0x5UjRPVkRpR1lJbkdkRko0ajlGNVRHM2ZQTUIzbzFrLUxvWVVqdVUzN2toSGY3VHBmSXB3NGpaeDJBS3dTeU41UWtxUzE0SFpSZkNjeW5laG4ycjJranA4LVI0QQ?oc=5",
    "veiculos": [
-    "SpaceMoney"
+    "Vietnam.vn"
    ],
    "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-25T18:26-03:00",
+   "primeira_vez": "2026-12-25T22:28-03:00",
    "temas": [
-    "comportamento",
-    "economia"
+    "economia",
+    "mercado"
    ],
-   "forca": 22.7,
-   "porque": "só 1 veículo (SpaceMoney); apareceu às 18h26"
+   "forca": 23.7,
+   "porque": "só 1 veículo (Vietnam.vn); apareceu às 22h28"
   },
   {
    "tipo": "pauta",
-   "titulo": "Milei diz que prevê 'fim inevitável' da inflação na Argentina",
-   "url": "https://www1.folha.uol.com.br/mercado/2026/12/milei-diz-que-preve-fim-inevitavel-da-inflacao-na-argentina.shtml",
+   "titulo": "Os melhores livros de economia de 2026, segundo Martin Wolf",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/os-melhores-livros-de-economia-de-2026-segundo-martin-wolf.shtml",
    "veiculos": [
     "Folha"
    ],
    "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-25T18:15-03:00",
+   "primeira_vez": "2026-12-25T23:00-03:00",
    "temas": [
-    "economia",
-    "politica"
+    "economia"
    ],
-   "forca": 22.6,
-   "porque": "só 1 veículo (Folha); apareceu às 18h15"
+   "forca": 20.9,
+   "porque": "só 1 veículo (Folha); apareceu às 23h00"
+  },
+  {
+   "tipo": "pauta",
+   "titulo": "Banco do Brasil passa a vender eSIM dos Correios por aplicativo",
+   "url": "https://www.poder360.com.br/poder-brasil/banco-do-brasil-passa-a-vender-esim-dos-correios-por-aplicativo/",
+   "veiculos": [
+    "Poder360"
+   ],
+   "qtd_veiculos": 1,
+   "primeira_vez": "2026-12-25T22:41-03:00",
+   "temas": [
+    "mercado"
+   ],
+   "forca": 20.8,
+   "porque": "só 1 veículo (Poder360); apareceu às 22h41"
   }
  ],
  "fontes_ok": 64,
