@@ -48,7 +48,7 @@
       ]
     }
   ],
-  "legenda": "\"O ano que vem a inflação continua acima de 5%.\"\n\nQuem diz é o economista Cláudio Frischtak, ex-Banco Mundial, no SBT News na noite de Natal. A conta dele: 2026 fecha perto de 5,2% e 2027 em torno de 5,4%.\n\nA meta do Banco Central é 3%, com tolerância até 4,5%. Pela conta dele, 2026 e 2027 ficam os dois acima do teto.\n\nE quem sente primeiro é quem gasta mais com comida: segundo ele, a inflação dos alimentos é mais aguda que a dos outros preços e segue em 2027 (El Niño e combustível no frete).\n\nNo bolso (conta nossa): quem tiver reajuste de 4% em 2027, com os preços subindo 5,4%, fica mais pobre no fim do ano.\n\nSeu salário tem acompanhado o mercado?\n\nVídeo: SBT News (25/12/2026).\nMeta: Conselho Monetário Nacional (3%, intervalo de 1,5% a 4,5%). Projeções: do economista no vídeo.\n\n#inflacao #ipca #precos #alimentos #dinheiro",
+  "legenda": "\"O ano que vem a inflação continua acima de 5%.\"\n\nQuem diz é o economista Cláudio Frischtak, ex-Banco Mundial, no SBT News na noite de Natal. A conta dele: 2026 fecha perto de 5,2% e 2027 em torno de 5,4%.\n\nA meta do Banco Central é 3%, com tolerância até 4,5%. Pela conta dele, 2026 e 2027 ficam os dois acima do teto.\n\nE quem sente primeiro é quem gasta mais com comida: segundo ele, a inflação dos alimentos é mais aguda que a dos outros preços e segue em 2027 (El Niño e combustível no frete).\n\nNo bolso (conta nossa): quem tiver reajuste de 4% em 2027, com os preços subindo 5,4%, fica mais pobre no fim do ano.\n\nO seu salário acompanhou os preços este ano?\n\nVídeo: SBT News (25/12/2026).\nMeta: Conselho Monetário Nacional (3%, intervalo de 1,5% a 4,5%). Projeções: do economista no vídeo.\n\n#inflacao #ipca #precos #alimentos #dinheiro",
   "hashtags": "#inflacao #ipca #precos #alimentos #dinheiro",
   "ab_legenda": "aspa",
   "fontes": [
@@ -64,5 +64,30 @@
   "teste_reel": true,
   "forca": "media",
   "fato_em": "2026-12-25",
-  "atualizado": "2026-12-26T21:21"
+  "atualizado": "2026-12-26T21:21",
+  "agendado_metricool": {
+    "id": 487519393,
+    "uuid": "3866222959095401874",
+    "para": "2026-12-27T09:40:00-03:00",
+    "tipo": "TRIAL_REEL",
+    "em": "2026-12-26T21:25:00-03:00"
+  },
+  "agendado_tiktok": {
+    "id": 487519472,
+    "uuid": "-786439963327969929",
+    "para": "2026-12-27T10:50:00-03:00",
+    "tipo": "tiktok",
+    "em": "2026-12-26T21:25:00-03:00"
+  },
+  "agendado_youtube": {
+    "id": 487519519,
+    "uuid": "-2058334368871069931",
+    "para": "2026-12-27T11:00:00-03:00",
+    "tipo": "corte",
+    "duracao_s": 65,
+    "briga": "sem adversário",
+    "em": "2026-12-26T21:25:00-03:00"
+  },
+  "midia_no_metricool": true,
+  "midia_no_metricool_em": "2026-12-26T21:26:00-03:00"
 }

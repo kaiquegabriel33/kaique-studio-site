@@ -1,0 +1,58 @@
+{
+  "id": "sug-story-mega-virada-premio-menor",
+  "titulo": "Story: o prêmio da Mega da Virada ficou menor com as apostas já abertas, e a Justiça só olha depois do sorteio",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "conteudo",
+  "forca": "alta",
+  "criado": "2026-12-27T18:40:00-03:00",
+  "atualizado": "2026-12-27T18:40:00-03:00",
+  "vence_em": "2026-12-31T20:00:00-03:00",
+  "legenda": "",
+  "comentario": "Vai jogar na Mega da Virada? O prêmio ficou menor com as apostas já abertas. A cada R$ 1 bilhão apostado, R$ 21,1 milhões saíram do prêmio. E a Justiça só vai olhar isso depois do sorteio.",
+  "repost_url": "https://www.metropoles.com/colunas/dinheiro-e-negocios/mega-da-virada-justica-decide-analisar-mp-que-reduz-premio-apos-o-sorteio",
+  "fontes": [
+    {
+      "titulo": "Metrópoles, Dinheiro e Negócios (25/12/2026, 18h17): Mega da Virada: Justiça decide analisar MP que reduz prêmio após o sorteio. MP 1.407, de 10/12/2026: a fatia da arrecadação das loterias que vai para prêmios (e o IR sobre eles) cai de 43,79% para 41,68%; a cada R$ 1 bilhão arrecadado, R$ 21,1 milhões deixam de ir para prêmios; sem regra de transição para concurso com aposta em andamento; o dinheiro vai para entidades esportivas e a Embratur, para compensar a receita perdida com a proibição das bets; autor da ação popular estima R$ 64,4 milhões a menos",
+      "url": "https://www.metropoles.com/colunas/dinheiro-e-negocios/mega-da-virada-justica-decide-analisar-mp-que-reduz-premio-apos-o-sorteio"
+    },
+    {
+      "titulo": "Metrópoles, Grande Angular (25/12/2026, 10h15): Justiça nega suspender efeito de MP que reduz prêmios sobre Mega da Virada. Presidente do TRF-1, desembargadora Maria do Carmo Cardoso, negou a urgência em 24/12, no plantão; mérito fica com a relatora depois do recesso (6/1)",
+      "url": "https://www.metropoles.com/colunas/grande-angular/justica-nega-suspender-efeito-de-mp-que-reduz-premios-sobre-mega-da-virada"
+    },
+    {
+      "titulo": "Diário do Nordeste (25/12/2026, 12h29): Entenda MP que reduz prêmios da Mega da Virada 2026. Mesmos percentuais (43,79% para 41,68%); a MP ainda depende do Congresso",
+      "url": "https://diariodonordeste.verdesmares.com.br/negocios/entenda-mp-que-reduz-premios-da-mega-da-virada-2026-1.3814241"
+    },
+    {
+      "titulo": "Foto de fundo: biblioteca dele (projetos/fotos-kaique, mesa-cafe-caderno-reuniao.jpg)",
+      "url": ""
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "fundo": {
+        "src": "midia/sug-story-mega-virada-premio-menor/fundo-mesa-cafe-caderno-reuniao.jpg",
+        "clarear": 0.2
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "Vai jogar na Mega da Virada? O prêmio ficou menor com as apostas já abertas. A cada R$ 1 bilhão apostado, [[vermelho:R$ 21,1 milhões saíram do prêmio]]. E a Justiça só vai olhar isso depois do sorteio."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-mega-virada-premio-menor/print-metropoles-mega-da-virada-justica-decide-an.png",
+          "h": 646,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ]
+    }
+  ]
+}
