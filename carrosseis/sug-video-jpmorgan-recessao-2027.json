@@ -78,5 +78,30 @@
  "fato_em": "2026-12-24",
  "hashtags": "#pib #recessao #economia #juros #dinheiro",
  "duracao_s": 55.3,
- "atualizado": "2026-12-27T18:45"
+ "atualizado": "2026-12-27T18:45",
+ "agendado_metricool": {
+  "id": 488856580,
+  "uuid": "-5940768223990362213",
+  "para": "2026-12-28T09:00:00-03:00",
+  "tipo": "TRIAL_REEL",
+  "em": "2026-12-27T18:33:00-03:00"
+ },
+ "agendado_tiktok": {
+  "id": 488856876,
+  "uuid": "3542697417429107258",
+  "para": "2026-12-28T09:30:00-03:00",
+  "tipo": "tiktok",
+  "em": "2026-12-27T18:33:00-03:00"
+ },
+ "agendado_youtube": {
+  "id": 488856695,
+  "uuid": "1101143417046253764",
+  "para": "2026-12-28T10:00:00-03:00",
+  "tipo": "corte",
+  "duracao_s": 55,
+  "briga": "sem adversário",
+  "em": "2026-12-27T18:33:00-03:00"
+ },
+ "midia_no_metricool": true,
+ "midia_no_metricool_em": "2026-12-27T18:35:00-03:00"
 }
