@@ -1,20 +1,233 @@
 {
- "atualizado": "2026-12-27T11:06-03:00",
- "em_alta": [],
+ "atualizado": "2026-12-27T15:05-03:00",
+ "em_alta": [
+  {
+   "termo": "carlos alberto de nóbrega",
+   "trafego": "1000+",
+   "temas": [
+    "economia"
+   ],
+   "video": false,
+   "noticias": [
+    {
+     "titulo": "Outro Canal: Filho de Carlos Alberto lamenta demissão do SBT: 'Não estou preparado financeiramente'",
+     "url": "https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/filho-de-carlos-alberto-lamenta-demissao-do-sbt-nao-estou-preparado-financeiramente.shtml",
+     "veiculo": "UOL"
+    },
+    {
+     "titulo": "Elenco de \"A Praça É Nossa\" prepara despedida no teatro após fim no SBT",
+     "url": "https://jornaldebrasilia.com.br/entretenimento/katia-flavia/elenco-de-a-praca-e-nossa-prepara-despedida-no-teatro-apos-fim-no-sbt/",
+     "veiculo": "Jornal de Brasília"
+    },
+    {
+     "titulo": "Filho de Carlos Alberto fala sobre demissão do SBT e situação financeira",
+     "url": "https://www.metropoles.com/celebridades/filho-de-carlos-alberto-fala-sobre-demissao-do-sbt-e-situacao-financeira",
+     "veiculo": "Metrópoles"
+    }
+   ],
+   "publicado": "2026-12-27T09:10:00-08:00"
+  }
+ ],
  "pautas": [
   {
-   "id": "d57b48f25e",
-   "titulo": "Lula confirma Fátima Bezerra no Ministério das Mulheres",
-   "url": "https://www.youtube.com/watch?v=hTPTQtph9eU",
-   "veiculo": "Poder360",
-   "publicado": "2026-12-27T12:49:35+00:00",
+   "id": "b21e0588d0",
+   "titulo": "QUEDA DE BALÃO CAUSA INCÊNDIO EM TERMINAL NA ZONA LESTE DE SP - 27/12/2026",
+   "url": "https://www.youtube.com/watch?v=TJV2PFhSeHo",
+   "veiculo": "CNN Brasil",
+   "publicado": "2026-12-27T16:16:11+00:00",
+   "temas": [
+    "mercado"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=QUEDA+BAL%C3%83O+CAUSA+INC%C3%8ANDIO+TERMINAL+ZONA+LESTE+2026",
+   "veiculos": 5,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Jovem Pan News",
+     "titulo": "Queda de balão provoca incêndio no Terminal São Mateus #shorts",
+     "url": "https://www.youtube.com/watch?v=1nfznvK6Am0"
+    },
+    {
+     "veiculo": "GloboNews",
+     "titulo": "Queda de balão provoca incêndio em terminal de São Paulo",
+     "url": "https://www.youtube.com/watch?v=J5i5CenP-T0"
+    },
+    {
+     "veiculo": "UOL",
+     "titulo": "Queda de balão causa incêndio no Terminal São Mateus; veja vídeo",
+     "url": "https://www.youtube.com/watch?v=NR4nlr2xh-0"
+    },
+    {
+     "veiculo": "Band Jornalismo",
+     "titulo": "Queda de balão provoca incêndio na Zona Leste de SP",
+     "url": "https://www.youtube.com/watch?v=Ju4oDT8xPQg"
+    }
+   ],
+   "score": 40.2,
+   "video_url": "https://www.youtube.com/watch?v=TJV2PFhSeHo",
+   "video_canal": "CNN Brasil",
+   "video_por_hora": 68473,
+   "video_acima_mediana": 14.3,
+   "videos": [
+    {
+     "canal": "CNN Brasil",
+     "titulo": "QUEDA DE BALÃO CAUSA INCÊNDIO EM TERMINAL NA ZONA LESTE DE SP - 27/12/2026",
+     "url": "https://www.youtube.com/watch?v=TJV2PFhSeHo",
+     "por_hora": 68473
+    },
+    {
+     "canal": "CNN Brasil",
+     "titulo": "Terminal de ônibus pega fogo após queda de balão na zona Leste de São Paulo | CNN AGORA",
+     "url": "https://www.youtube.com/watch?v=uVHsy-wmrOs",
+     "por_hora": 13656
+    },
+    {
+     "canal": "UOL",
+     "titulo": "Queda de balão causa incêndio no Terminal São Mateus; veja vídeo",
+     "url": "https://www.youtube.com/watch?v=NR4nlr2xh-0",
+     "por_hora": 4307
+    },
+    {
+     "canal": "Band Jornalismo",
+     "titulo": "Queda de balão provoca incêndio na Zona Leste de SP",
+     "url": "https://www.youtube.com/watch?v=Ju4oDT8xPQg",
+     "por_hora": 1258
+    },
+    {
+     "canal": "GloboNews",
+     "titulo": "Queda de balão provoca incêndio em terminal de São Paulo",
+     "url": "https://www.youtube.com/watch?v=J5i5CenP-T0",
+     "por_hora": 745
+    },
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Queda de balão provoca incêndio no Terminal São Mateus #shorts",
+     "url": "https://www.youtube.com/watch?v=1nfznvK6Am0",
+     "por_hora": 674
+    }
+   ]
+  },
+  {
+   "id": "0aa3a90ef3",
+   "titulo": "Jair Renan manda recado a Nikolas e projeta embate em 2027",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcVFPd1RUdDZybXIzVUxQcnlYLVZHNTlzbVlUU21HVXhVQndFckVZWE13dlhoNUo3Y1hJRjllSk16UHlXaFh1U3RWSEZKdzF3Rk5VOWZZWlMzUUUyOFJjdnJfZVpMRnVFbjFJb2R1Z3hYVEJWVFB2cXlVcmNZa1NORDBfMWgtQVNpVktNaDhNZXg3TkJhZXV3UFMtLWZoUnBnS0RzVHU3b1RQM3lQTEtOQm0tbUpneTFzSzhCY1RTWkRLMEpQ0gHKAUFVX3lxTE82TXJMZFhqLW10TVR0MVFLQnhNenVfVnBrQXBNbW4yc3NqWnA1eWpId1ZNYU5MVEhsVTZ5OW1vTUY0M0JMa0dTNzRyRlR1OTNMclZsRmlWME5PbTlWdjNxOHlrSjR2cC10Y1FJLThFNDNjQ2FjX1M4TnVnSUFCblBUUzNPZC1KTUtudEcwblB3YnhVNlA5Zk5sMzZTa0xjZHpVRmxVb2ZaUFl1TDlxRXhjOS1JbzhPcmp6aktWVTlpNWgxVDdMZGZBcFE?oc=5",
+   "veiculo": "Correio Braziliense",
+   "publicado": "2026-12-27T18:03:42+00:00",
+   "temas": [
+    "politica"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Jair+Renan+manda+recado+Nikolas+projeta+embate+2027",
+   "veiculos": 38,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "www.radio96fmns.com.br",
+     "titulo": "Nikolas Ferreira rebate Jair Renan com meme após recado sobre a Câmara em 2027",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWnMyQmg0RjVqckcxMGZ1bURiV19sSHVDQ2gyazdEVUM3dWg4ZGl1X1hBZ055SnprNTd5Z3hxM2RRMm9lY3ZtSDVJdDlpcTB1RlRQdXhxdWRsUWU3TjBBLVRwaE1vYkxBYjVqdDkxVWh6OFU5SW5wX2dBT3h5ZXlZUC02b2dTZzZmWXNtd0U4QTFGaURLU2VFRzJqLUhrQUtMUWhUSm5adVN4aWwzeWMtU1BLc0h4TUVYYlVoWXpZZ0gyWTg?oc=5"
+    },
+    {
+     "veiculo": "Howl.link",
+     "titulo": "Jair Renan alfineta Nikolas Ferreira: \"2027 vai ser eu e você\" | Brasil | Pleno.News",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9uWnZlRzBjUS12SWh4ZjRYbVpjUlpfc0VYM1R2dFF1cEpBc3p4VGM0SUFLWVBKYm1mUUxV?oc=5"
+    },
+    {
+     "veiculo": "O Antagonista",
+     "titulo": "Nikolas ironiza Jair Renan com meme",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1CaEtiVW9oWUJvSnAwejB5djctMkZtU2RQY2dIVmxIS3BLSXo4cDRLdWo1SVlWOWdVQU1kOVJOMFJUaEdMbnhsaFlqQk0wX2JEaEEtMlhuM3RkSTUxeEhMX3Z6cFNZZkJSaTRNUUFqd3JfaEJCSmhNMWhtWQ?oc=5"
+    },
+    {
+     "veiculo": "Diário Carioca",
+     "titulo": "Jair Renan desafia Nikolas Ferreira: “Bichão, 2027 vai ser eu e você”",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOVlXbWt2Y2l4bE5uRDJQZGhydnpsblpGYmllZk1hYmx5NEF0SnVXbkZrTVdDamh2cVBVYm5TbzlzV1VVQUV4eThBaTk2SEx2blpuMDVNemF5d2k5ZklNZFlncWM2ODlrZmhNQUR1eF9nWVotS3NDakZTUjJtaGlmZEZNZFRvTDk0VnlsRHNWSHpReGkxelE?oc=5"
+    }
+   ],
+   "score": 40.0
+  },
+  {
+   "id": "09cfa42363",
+   "titulo": "Fazenda de Lula 3 avança em reformas financeiras e deixa fundos de investimento na mira",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/fazenda-de-lula-3-avanca-em-reformas-financeiras-e-deixa-fundos-de-investimento-na-mira.shtml",
+   "veiculo": "Folha",
+   "publicado": "2026-12-27T15:45:24+00:00",
+   "temas": [
+    "economia",
+    "mercado",
+    "politica"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Fazenda+Lula+avan%C3%A7a+reformas+financeiras+deixa+fundos+investimento+mira",
+   "veiculos": 4,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Jornal de Brasília",
+     "titulo": "Fazenda de Lula 3 avança em reformas financeiras e deixa fundos de investimento na mira",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYXdNNVFjMVhmWmUzanZLOVNCRjhia1hrX0l2RGNHVFp6RjgwcTVyVmh2Sm40eEtsX2FRc1dyUEU2M2ctVWh5M3FGc2dXeFFBczFla3N3aUhESlNWZEpHU1dwZE9xdkM1cjVWSktPRUxZTnlmWjYwTGl4WTlRM1RVWkJ0bWpSYWJqLXBYSzI2cmloNks5Z2ZleTNJQzh4dkRuUkFWVGREZWF5ckJUQzJxZVBrZTdheXZVaVhlR3NEdFZXM1dyZk84VndZaDBJQlhiMWxsSg?oc=5"
+    },
+    {
+     "veiculo": "Folha de S.Paulo",
+     "titulo": "Fazenda de Lula 3 avança em reformas financeiras e deixa fundos de investimento na mira",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSjlHRlBkYURaY1Fmc2hTUGUtRHlQSDJmdEYwLWRHUlA1MnowVFhuVTRMN0tVa3RLc192SHZ5THJfdWY4czVxYWVfd1ZoRS1fZ1J2VjZ1ZVU2QXJTUkUxQVh3eWNtOTFucUEwN0w5YjRtSEFQY21RT3QyYm1WLVNTZ1ZyTUVxOVp1elZ2ZzBfUUNkRWZRRl9fWGx2YWN6b2hXdVZfUGZFMDU1NlFtOVJYUDluUTBydmtCVVNOVnRIYUlEbFFQQ2JPSXVzSFduSzBPS3Y1N0N3?oc=5"
+    },
+    {
+     "veiculo": "Repórter PB",
+     "titulo": "Fazenda de Lula 3 avança em reformas financeiras e deixa fundos de investimento na mira",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRUVmMkNyRVFxY0NOQ3MtdkZZME5hX2J3WjhrSGdsLWw0dkYxampUUWRyUmEwWGJleHdVZlJneGJuNzd6T0c1b2owUDRpWjBwWC11SHlnSTBrcExuODdxUW13azNNNm9nZmdRMXBCMFpsUUlhV2N0YU8zRGJOZWhOdFk3WC1QZ1FpdW0zSFVHNXJNdmxhZGNfZl9uVWNLMDgyQTdMSXo0TlMtWk1rSEJmVC1IYVRrazkwLVU5RHZCcHFaMkdBVDdqTW01T2l4NmdBZ19saHRJOTJMMTZmZWxueXBfWXQzMmhPSXc?oc=5"
+    }
+   ],
+   "score": 37.0
+  },
+  {
+   "id": "d0dfb8603f",
+   "titulo": "Malafaia e Carlos Bolsonaro trocam farpas por pedido de visita ao ex-presidente",
+   "url": "https://www.infomoney.com.br/politica/malafaia-e-carlos-bolsonaro-trocam-farpas-por-pedido-de-visita-ao-ex-presidente/",
+   "veiculo": "InfoMoney",
+   "publicado": "2026-12-27T17:20:31+00:00",
+   "temas": [
+    "politica"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Malafaia+Carlos+Bolsonaro+trocam+farpas+por+pedido+visita+presidente",
+   "veiculos": 4,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "MT HOJE",
+     "titulo": "Carlos Bolsonaro e Malafaia brigam nas redes por causa de visita a Jair Bolsonaro",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdUl5Z00ydXpZNUFPNnV0eHc5SDJxQmozSEF6QWltOXRVci1KRnZxYjBpR3d2MjVfWjhVRjJ0bUpDY1FJMEpwOHlvTlU2RUVvc2hZOTM5UzRLcVRVcXd3WXFpRl9zdFFleUpZLXdjRHBwcklZNWR1X1VEYzVWTjVPZjItRUNiX0tqVlNid01sb0hObDVNa2NqWXhvRFd6RmxmZlVFUDFpXzhfbWMyb1lIdzczRFgzdElHVWREYlJuNDVNM21M?oc=5"
+    },
+    {
+     "veiculo": "MundoBA",
+     "titulo": "Carlos Bolsonaro e Malafaia trocam críticas por visita a Jair: ‘querem ter o controle do pai’",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNT2h2dGtodDZUUVVwTFhVb3NvZWZEZ0xIYW82VDZ0Y0lVQW5jX2l2T3FyV2Qzejg0UWFIb05yWjljenFyamxaODAzNUFLQjVJSzZ0ZEUwVnFiTUhQdmlFQUk1WVA0emU2S1czZDBqaVhyQU8tYWlkOFVUYkxncXhrZHpPZ0s3X09tVEg2OUUwNUFyOHFhVlVrY2ZPU2Nmd1N1QmRMbER5Tkl2MzdlbmtCeHZpS1loY0ZiOGsyd1I5TlVMeVpwRGJN?oc=5"
+    },
+    {
+     "veiculo": "Notícias ao Minuto Brasil",
+     "titulo": "Carlos Bolsonaro e Silas Malafaia trocam críticas por visita a Jair depois de racha na direita",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdWpDbXkzNkF1WmlFb2xkTzhhVmItLTgyZ3B4V1ZMZzVMSGhyemUzckFib1J5UXpieXhRenJ0dlR3QTZzanlLNGlLV0RMREJoODIwZEFzdjM4VUN6NFltdVZwenQwcS1mcmdBcUdlNklZSG9UWDdZQnRGbndHVERVSldLSFh5dkpuSkVjTGhURUd6b3o1OXBlLTFDMGYtR1VHVl9EaTJ0UmxGQ0dJUnlEdEhhZ3BrVWdXc3BJWm41ZkUwX0JWSzhpSmh4NFZkZGR4bjhyN3pCekhUT0g4R3c1dg?oc=5"
+    }
+   ],
+   "score": 32.7
+  },
+  {
+   "id": "914c0d4bc5",
+   "titulo": "Lula anuncia Kassab no Ministério das Cidades, mas adia outros nomes | InfoMoney News",
+   "url": "https://www.youtube.com/watch?v=o_AbrzpP9Bk",
+   "veiculo": "InfoMoney",
+   "publicado": "2026-12-27T13:05:21.687684+00:00",
    "temas": [
     "politica"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Lula+confirma+F%C3%A1tima+Bezerra+Minist%C3%A9rio+das+Mulheres",
-   "veiculos": 10,
+   "busca_video": "https://www.youtube.com/results?search_query=Lula+anuncia+Kassab+Minist%C3%A9rio+das+Cidades%2C+mas+adia+outros",
+   "veiculos": 7,
    "rotina": false,
    "outras": [
     {
@@ -38,189 +251,65 @@
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQnMxUlhpMld4UFNtU1R0TGdyMkxOaGtwa2pvZlJ1Rjc2QVJJSmxOT2VoS1RYV20xNWNDUWdMbFhJR2k2d3E5VDFFTjlPb3BxX1lGT2VJSzZZRVpVUHpvUWpRVTNfNS1OaUJ0aDlITzFLUHVWc1F4X3FUUHB6TDlyTlhURFlheGJYLWZYdzhkLWhSOFdZczItcGViWXh1OTZoYzR6eE5XVGpReUxnWHhJ0gG3AUFVX3lxTFBIQzR3dXJONnF5ZEdEUVFLd3hKWjdmSUZPVFo3UDJjZTlnNXM1b1ZqeXQ5TkhCX01xTkdJWE5LUkJBd3pTR0hjS05PVUlQdnMzNllocXFaeG1Qa2hrXzVvZHZ5WTVpT3Z2OThOcGU0akJpY3hodE9JY0VLRjk1cTl4Q1pZVFZmd1lpNHR5a3ZnaDhvYW83S01maWg0Y3loNTVQNXJwZnZPZ3lxZVJRSFlQMW1Ga1IzVQ?oc=5"
     }
    ],
-   "score": 46.5,
-   "video_url": "https://www.youtube.com/watch?v=3sd9OOPtCZw",
-   "video_canal": "GloboNews",
-   "video_por_hora": 2473,
-   "video_acima_mediana": 8.6,
+   "score": 32.5,
+   "video_url": "https://www.youtube.com/watch?v=_aVHuHo2Yp4",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 1340,
+   "video_acima_mediana": 2.4,
    "videos": [
-    {
-     "canal": "GloboNews",
-     "titulo": "Lula anuncia Kassab e Fátima Bezerra como ministros do próximo mandato",
-     "url": "https://www.youtube.com/watch?v=3sd9OOPtCZw",
-     "por_hora": 2473
-    },
     {
      "canal": "Jovem Pan News",
      "titulo": "Lula anuncia Kassab e Fátima Bezerra como ministros; Mehero comenta",
      "url": "https://www.youtube.com/watch?v=_aVHuHo2Yp4",
-     "por_hora": 587
-    },
-    {
-     "canal": "Jovem Pan News",
-     "titulo": "Lula anuncia Fátima Bezerra e confirma Kassab no próximo governo",
-     "url": "https://www.youtube.com/watch?v=y8TTRihToPg",
-     "por_hora": 356
-    },
-    {
-     "canal": "Poder360",
-     "titulo": "Lula confirma Fátima Bezerra no Ministério das Mulheres",
-     "url": "https://www.youtube.com/watch?v=hTPTQtph9eU",
-     "por_hora": 179
+     "por_hora": 1340
     },
     {
      "canal": "InfoMoney",
      "titulo": "Lula anuncia Kassab no Ministério das Cidades, mas adia outros nomes | InfoMoney News",
      "url": "https://www.youtube.com/watch?v=o_AbrzpP9Bk",
-     "por_hora": 121
+     "por_hora": 107
     },
     {
      "canal": "InfoMoney",
      "titulo": "Lula anuncia Kassab no Ministério das Cidades, mas guarda outros nomes | InfoMoney News",
      "url": "https://www.youtube.com/watch?v=kvjhLDwasY0",
-     "por_hora": 45
+     "por_hora": 40
     }
    ]
   },
   {
-   "id": "3b7288420d",
-   "titulo": "Nikolas recebe recado de Jair Renan: \"Bichão, 2027 vai ser eu e você\"",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVGlMNEd3a3Uxbk53UGdwX0hvbkU1NGszdzFWRnd0ajgxekNUc3Q0UG9EZjR4QzB2QnFjbW02ZjFrLVZzd05GYVVHYzBXRWRycjhLVWdLV0hfN29ZNXp6Mm1wRk5pdkk0bTMxSTVnLXFwTGZRYkZNbmMtOUFFTUNCS2FkS3BpLVp0UjlrU25jNncyWjJDSmxMdlBibnR6eHNMZ2ZBOXNMQXg?oc=5",
-   "veiculo": "Metrópoles",
-   "publicado": "2026-12-27T14:03:00+00:00",
+   "id": "20d0f4719b",
+   "titulo": "Lula 4 começa com risco de estagnação, inflação alta e dívida crescente; veja os 5 desafios do governo para 2027",
+   "url": "https://www.seudinheiro.com/2026/economia/lula-4-comeca-com-risco-de-estagnacao-inflacao-alta-e-divida-crescente-veja-os-5-desafios-do-governo-para-2027-rmjk/",
+   "veiculo": "Seu Dinheiro",
+   "publicado": "2026-12-27T16:21:20+00:00",
    "temas": [
+    "economia",
+    "mercado",
     "politica"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Nikolas+recebe+recado+Jair+Renan+Bich%C3%A3o%2C+2027+vai+ser",
-   "veiculos": 10,
+   "busca_video": "https://www.youtube.com/results?search_query=Lula+come%C3%A7a+com+risco+estagna%C3%A7%C3%A3o%2C+infla%C3%A7%C3%A3o+alta+d%C3%ADvida+crescente",
+   "veiculos": 1,
    "rotina": false,
-   "outras": [
-    {
-     "veiculo": "LeiaJá",
-     "titulo": "Jair Renan provoca Nikolas Ferreira após bloqueio e sinaliza embate na Câmara: \"vai ser eu e você\"",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaEVQV2ZRdDlsZUxQZzZNR1NUdmFsemVNTHF6X0w0T1VnNjdlT3IybXMwTUJOZTZLMFozYXhjVWxUQTJCQllGSW96emxiTjcySW9yRVJiVGt0cFNpaERocXVXNWxQM1hoSUlzY0hEMFJkbnNkbW1RZy1OUXZxYlU4TndNbDQzblowM3hucWV6Nkk3bTNfQ09JdWJQQ2JMSXNFbmdWWUhnOUJ4cENJRDdWd3piWUxJRko2aDBwNWhERHdXdFk2OEg1QXZjZkp4X0Q1WWl5MTh3?oc=5"
-    },
-    {
-     "veiculo": "aRede",
-     "titulo": "Jair Renan manda recado a Nikolas Ferreira: “2027 vai ser eu e você” - aRede",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMGZJVDN3MU1sa3A0M1k1aEdseFNXeGV4VjBLdWtjNkFfOWNJYVgyOFEzc1FYdDh6T3ZmSWw5TFRRMHFzbThsVHlzcGttNUh2WjM1ZzltWUFmZ25rZzE2em1OZERBVkFvS1ZHNnJWRDhpRHZNcWVUUWJMc3V2WGZUYnd3ZHAxbGE3cURwQ25HWTJCbjhRa3BXTGx0ekE0MkpLNDZR0gGrAUFVX3lxTFBJODQ5OVNXOHBSRHJCa2VDRFROWmtZMkkzVXB5eS1Mbl84ay12dFYwcWUtREJlRk14LV9rYVZiWVVVWUkzR25fY0Q4U3JpWTZ4bXlmM3Vjb01LakstTmVNNFlXWVVPMl9VRXp1OXdlZGdJbnRzYU80ekxBR3JsRUxIQ0VLV1VRMEFoWEhjdEc2YjdFR0wybUtkMldoZ2JpMzNDcmotbHFvZGR0bw?oc=5"
-    },
-    {
-     "veiculo": "Diário do Centro do Mundo",
-     "titulo": "Jair Renan cobra Nikolas e diz: “2027 vai ser eu e você”",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQUFlRDYxM3NtOW9abjdHWVdqbXVCRlRFbEMyZVNwVTZGQ0VvamFMb1BlNjBhUkliQ1ZRWmg5emY2RDVxZThDNF9ydTlKSzM4MVZudjhlSUNKSmpCa3FydDF1WEtydU9QNlVUMzREODl4RjA1VS15dm1qVXhXWXF5MV91YUUzS09qOVMtTTg4MTBaQzV2d0VfVWNjV0JwS1MzTlN3dXlsUlBlYUQzRm9QQzRjeHVMbHFkMHc?oc=5"
-    },
-    {
-     "veiculo": "Diário do Estado",
-     "titulo": "Jair Renan desafia Nikolas Ferreira para 2027 em evento público",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRDVZYzlDdFJXa2xJWVpVdDMxV1VXTFhwS0lWZ3RpMXdCZ0NBVGIyb3VGem9kc3pITUtmT3NNWVdZT09OX2g4bG5pLUZEUE40djFfZTltSFBhWUVhTXVoXzVrRUhwdy03NnJTSVc0N21FNHVnandaYjlmeXdlNTRic0xpQmpzLWhyXzdUTVlLcUI5RWtqazR1TFFnWVg?oc=5"
-    }
-   ],
-   "score": 40.0
+   "outras": [],
+   "score": 31.3
   },
   {
-   "id": "a3cd40993c",
-   "titulo": "Justiça manda EBC esclarecer transmissão do show de Roger Waters na posse de Lula",
-   "url": "https://www.infomoney.com.br/mercados/justica-manda-ebc-esclarecer-transmissao-do-show-de-roger-waters-na-posse-de-lula/",
-   "veiculo": "InfoMoney",
-   "publicado": "2026-12-27T13:50:00+00:00",
-   "temas": [
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Justi%C3%A7a+manda+EBC+esclarecer+transmiss%C3%A3o+show+Roger+Waters+posse",
-   "veiculos": 3,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "GloboNews",
-     "titulo": "Justiça quer detalhes sobre show de Roger Waters na posse de Lula",
-     "url": "https://www.youtube.com/watch?v=dQOuGRWmQdc"
-    },
-    {
-     "veiculo": "CNN Brasil",
-     "titulo": "Justiça dá 72 horas para EBC explicar transmissão de show de Roger Waters na posse de Lula",
-     "url": "https://www.cnnbrasil.com.br/politica/justica-da-72-horas-para-ebc-explicar-transmissao-de-show-de-roger-waters-na-posse-de-lula/"
-    }
-   ],
-   "score": 33.8,
-   "video_url": "https://www.youtube.com/watch?v=dQOuGRWmQdc",
-   "video_canal": "GloboNews",
-   "video_por_hora": 2233,
-   "video_acima_mediana": 7.8,
-   "videos": [
-    {
-     "canal": "GloboNews",
-     "titulo": "Justiça quer detalhes sobre show de Roger Waters na posse de Lula",
-     "url": "https://www.youtube.com/watch?v=dQOuGRWmQdc",
-     "por_hora": 2233
-    }
-   ]
-  },
-  {
-   "id": "7c7b62c11a",
-   "titulo": "Datafolha: Rejeição ao STF recua, mas 4 em cada 10 brasileiros ainda avaliam ministros negativamente",
-   "url": "https://www.moneytimes.com.br/datafolha-40-consideram-trabalho-dos-ministros-do-stf-ruim-ou-pessimo-lils/",
-   "veiculo": "Money Times",
-   "publicado": "2026-12-27T00:06:35.603360+00:00",
-   "temas": [
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Datafolha+Rejei%C3%A7%C3%A3o+STF+recua%2C+mas+cada+brasileiros+ainda+avaliam",
-   "veiculos": 4,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Jovem Pan News",
-     "titulo": "Datafolha: 40% dos brasileiros avalia STF como ‘ruim’",
-     "url": "https://www.youtube.com/watch?v=-iJQd24TVv4"
-    },
-    {
-     "veiculo": "Blog do Levi Dantas",
-     "titulo": "Datafolha: 40% avaliam como ruim ou péssimo trabalho dos ministros do STF",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaEJXSVFvekpIR3RFWWVQalVXVXdZZlZuWkY2dTlLVVZFckFmOGZ2eksyem03Vjh2SVJlMVF3S1RMM2dTQjFOdHRvUUg0aG5INGp4Um5zQThoQV9uem5ZZzdLSkhjMGxVel9aSGRzZzdXajhWLTE0UzI1cXN2bVEycUNwOTkzM3VRSTNGNkF3?oc=5"
-    },
-    {
-     "veiculo": "Seu Dinheiro",
-     "titulo": "Imagem do STF melhora levemente, mas 40% ainda avaliam trabalho dos ministros como ruim ou péssimo, diz Datafolha",
-     "url": "https://www.seudinheiro.com/2026/economia/datafolha-40-consideram-trabalho-dos-ministros-do-stf-ruim-ou-pessimo/"
-    }
-   ],
-   "score": 32.7,
-   "video_url": "https://www.youtube.com/watch?v=-iJQd24TVv4",
-   "video_canal": "Jovem Pan News",
-   "video_por_hora": 1286,
-   "video_acima_mediana": 3.8,
-   "videos": [
-    {
-     "canal": "Jovem Pan News",
-     "titulo": "Datafolha: 40% dos brasileiros avalia STF como ‘ruim’",
-     "url": "https://www.youtube.com/watch?v=-iJQd24TVv4",
-     "por_hora": 1286
-    }
-   ]
-  },
-  {
-   "id": "981dff834b",
-   "titulo": "Prévia da inflação acelera neste mês e faz ano fechar em 5,08%",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWHdhRkdGQ2gwNW85MTRiYWFBbTk4WmFicG1pbTlZVkhUdkliclVUUTFCNlhydHctaXNNTS1JR2I5cWlTZWtTNkJkd2liQ1dEMHpxblV2V3hoOHlMUDhRVVU4NGVFVXh3VUhoQnBydFhOS1RmMjJTMl9pQTlGTk5TWHQzVm5ZQkx5RHc?oc=5",
-   "veiculo": "Portal do Marcos Santos",
-   "publicado": "2026-12-27T01:26:41+00:00",
+   "id": "af47c3fbe2",
+   "titulo": "IBGE: prévia da inflação sobe 0,67 em dezembro",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ2wtQnhqQnhxV3h0cWZfSkFFQnByY1JqWFNRY1JXd3V3bU9VakJWV0kwdFVIRnEtdS1tektSRG9LRURCZDNwRG1JMDFUMkhHcC1yOWpJLVUxdnEwOU9PTFpxMnZYVkxqRkpmYWp1QWNMT3FWSGh1TDJSbXI1UlJKTg?oc=5",
+   "veiculo": "Rádio Araranguá FM 95.5",
+   "publicado": "2026-12-27T16:06:00+00:00",
    "temas": [
     "economia",
     "mercado"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Pr%C3%A9via+infla%C3%A7%C3%A3o+acelera+neste+m%C3%AAs+faz+ano+fechar+5%2C08%25",
-   "veiculos": 4,
+   "busca_video": "https://www.youtube.com/results?search_query=IBGE+pr%C3%A9via+infla%C3%A7%C3%A3o+sobe+0%2C67+dezembro",
+   "veiculos": 3,
    "rotina": false,
    "outras": [
     {
@@ -232,14 +321,180 @@
      "veiculo": "Portal Terra da Luz",
      "titulo": "Economia: Prévia da inflação fecha 2026 em 5,08% Prévia sobe 0,67% em dezembro, no maior fechamento de ano desde 2022; índice oficial, que vale para a meta, sai em janeiro",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZDJZcDB1OE94UmZIakZGMzlDeXJ1a3RpLUp6cnlGeVlYd083cmRwNVo2RVRlU3VxRi05d0FyWktuQXcwYUxESEhsU0NONTh4SUJ0dDZvZmlkUzVjWDlCa2Q1a2hMNUFoai01TWxDWHFUcWNrWjFpa2xsWFNyaDQ0ZVFxV2x6YnpuYjUzOVB4S0xnSlVvdElZaGtrOVE?oc=5"
-    },
-    {
-     "veiculo": "RomaNews.com.br",
-     "titulo": "Prévia da inflação fecha 2026 em 5,08%, acima do teto da meta, aponta IBGE",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd1hWRzE4WG9YUF94TXlCYWZKUlJQVzlmazR6b1pkUHkzRXMxZHp4ZnpXUnRjSGR6YUtaX2dNUFluY2h5amFPMkV3N1dNdmVvU2hCUGlrU2tHUDExWmV3NEI3UnE0XzgzcUtxNTNKa1cyVFE1S0Fzb1dxRl9KQnNoXzFCVkhZUEYzNFVvSTVVVXVLbk4wYnpFM3ZoM1J6WjVUdzNCWHRfS0hSVDBmRlZF?oc=5"
     }
    ],
-   "score": 25.7
+   "score": 27.2
+  },
+  {
+   "id": "1b86796d51",
+   "titulo": "PF prende advogado que ameaçou matar Lula e apoiadores | CNN AGORA",
+   "url": "https://www.youtube.com/watch?v=cxB7DBZF6Ts",
+   "veiculo": "CNN Brasil",
+   "publicado": "2026-12-27T14:58:38+00:00",
+   "temas": [
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=prende+advogado+que+amea%C3%A7ou+matar+Lula+apoiadores+CNN+AGORA",
+   "veiculos": 2,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Jovem Pan News",
+     "titulo": "PF prende advogado por incitar morte de Lula",
+     "url": "https://www.youtube.com/watch?v=KZQxXFDc5GQ"
+    }
+   ],
+   "score": 27.1,
+   "video_url": "https://www.youtube.com/watch?v=cxB7DBZF6Ts",
+   "video_canal": "CNN Brasil",
+   "video_por_hora": 15918,
+   "video_acima_mediana": 3.3,
+   "videos": [
+    {
+     "canal": "CNN Brasil",
+     "titulo": "PF prende advogado que ameaçou matar Lula e apoiadores | CNN AGORA",
+     "url": "https://www.youtube.com/watch?v=cxB7DBZF6Ts",
+     "por_hora": 15918
+    },
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "PF prende advogado por incitar morte de Lula",
+     "url": "https://www.youtube.com/watch?v=KZQxXFDc5GQ",
+     "por_hora": 4190
+    }
+   ]
+  },
+  {
+   "id": "a3cd40993c",
+   "titulo": "Justiça manda EBC esclarecer transmissão do show de Roger Waters na posse de Lula",
+   "url": "https://www.moneytimes.com.br/justica-manda-ebc-esclarecer-transmissao-do-show-de-roger-waters-na-posse-de-lula/",
+   "veiculo": "Money Times",
+   "publicado": "2026-12-27T15:15:25+00:00",
+   "temas": [
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Justi%C3%A7a+manda+EBC+esclarecer+transmiss%C3%A3o+show+Roger+Waters+posse",
+   "veiculos": 3,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Seu Dinheiro",
+     "titulo": "Show de Roger Waters na posse de Lula: Justiça dá 72 horas para EBC prestar esclarecimentos",
+     "url": "https://www.seudinheiro.com/2026/politica/justica-manda-ebc-esclarecer-transmissao-do-show-de-roger-waters-na-posse-de-lula-rmjk/"
+    },
+    {
+     "veiculo": "GloboNews",
+     "titulo": "Justiça quer detalhes sobre show de Roger Waters na posse de Lula",
+     "url": "https://www.youtube.com/watch?v=dQOuGRWmQdc"
+    }
+   ],
+   "score": 26.7,
+   "video_url": "https://www.youtube.com/watch?v=dQOuGRWmQdc",
+   "video_canal": "GloboNews",
+   "video_por_hora": 2254,
+   "video_acima_mediana": 8.3,
+   "videos": [
+    {
+     "canal": "GloboNews",
+     "titulo": "Justiça quer detalhes sobre show de Roger Waters na posse de Lula",
+     "url": "https://www.youtube.com/watch?v=dQOuGRWmQdc",
+     "por_hora": 2254
+    }
+   ]
+  },
+  {
+   "id": "2d5cfa47eb",
+   "titulo": "Fundos ligados à inteligência artificial lideram ganhos em 2026; criptoativos têm maiores perdas",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/fundos-ligados-a-inteligencia-artificial-lideram-ganhos-em-2026-criptoativos-tem-maiores-perdas.shtml",
+   "veiculo": "Folha",
+   "publicado": "2026-12-27T15:00:00-03:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Fundos+ligados+intelig%C3%AAncia+artificial+lideram+ganhos+2026+criptoativos+t%C3%AAm",
+   "veiculos": 2,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Folha de S.Paulo",
+     "titulo": "Fundos ligados à inteligência artificial lideram ganhos em 2026; criptoativos têm maiores perdas",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUk1PbjNrRXQtWFp2MHVERnBiV1hUNWx5WFpjRmpTWXVUZ2FXQ2ZZTnhXY2dHS1puUmxlMjZaRDdPekJCNFRHeGlfWDVZMEF2elZXRkstZnVGNU5qa3M1RXNkZnRod0ZHTHNucFY4TFBuSzNZMzJPVXhSZ21yczdydFdQeXlrTFlPWG5pZEt6R0t2Y0dyX0EzTW1TcE5iS2JJSFFjQTJxUVhlMWswaEIxemxTa2NLbUc5bjJydmc2YXNIb3h2UWd5dm9oRHJtVmZTQXktT19qbzNHWEk3SnhvTA?oc=5"
+    },
+    {
+     "veiculo": "Folha de S.Paulo",
+     "titulo": "Fundos ligados à inteligência artificial lideram ganhos em 2026; criptoativos têm maiores perdas",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUk1PbjNrRXQtWFp2MHVERnBiV1hUNWx5WFpjRmpTWXVUZ2FXQ2ZZTnhXY2dHS1puUmxlMjZaRDdPekJCNFRHeGlfWDVZMEF2elZXRkstZnVGNU5qa3M1RXNkZnRod0ZHTHNucFY4TFBuSzNZMzJPVXhSZ21yczdydFdQeXlrTFlPWG5pZEt6R0t2Y0dyX0EzTW1TcE5iS2JJSFFjQTJxUVhlMWswaEIxemxTa2NLbUc5bjJydmc2YXNIb3h2UWd5dm9oRHJtVmZTQXktT19qbzNHWEk3SnhvTA?oc=5"
+    },
+    {
+     "veiculo": "Folha de S.Paulo",
+     "titulo": "Fundos ligados à inteligência artificial lideram ganhos em 2026; criptoativos têm maiores perdas",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUk1PbjNrRXQtWFp2MHVERnBiV1hUNWx5WFpjRmpTWXVUZ2FXQ2ZZTnhXY2dHS1puUmxlMjZaRDdPekJCNFRHeGlfWDVZMEF2elZXRkstZnVGNU5qa3M1RXNkZnRod0ZHTHNucFY4TFBuSzNZMzJPVXhSZ21yczdydFdQeXlrTFlPWG5pZEt6R0t2Y0dyX0EzTW1TcE5iS2JJSFFjQTJxUVhlMWswaEIxemxTa2NLbUc5bjJydmc2YXNIb3h2UWd5dm9oRHJtVmZTQXktT19qbzNHWEk3SnhvTA?oc=5"
+    }
+   ],
+   "score": 25.0
+  },
+  {
+   "id": "f14f9478e8",
+   "titulo": "Lula ironiza teoria conspiratória e brinca que tem cinco clones | InfoMoney News",
+   "url": "https://www.youtube.com/watch?v=bMS0oNr9xTw",
+   "veiculo": "InfoMoney",
+   "publicado": "2026-12-27T17:43:46+00:00",
+   "temas": [
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=Lula+ironiza+teoria+conspirat%C3%B3ria+brinca+que+tem+cinco+clones",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 24.9,
+   "video_url": "https://www.youtube.com/watch?v=bMS0oNr9xTw",
+   "video_canal": "InfoMoney",
+   "video_por_hora": 50,
+   "video_acima_mediana": 0.5,
+   "videos": [
+    {
+     "canal": "InfoMoney",
+     "titulo": "Lula ironiza teoria conspiratória e brinca que tem cinco clones | InfoMoney News",
+     "url": "https://www.youtube.com/watch?v=bMS0oNr9xTw",
+     "por_hora": 50
+    }
+   ]
+  },
+  {
+   "id": "b5ee7d1c83",
+   "titulo": "MGLU3: Quanto você teria hoje se tivesse investido R$ 10 mil em Magalu em 2026?",
+   "url": "https://www.infomoney.com.br/mercados/mglu3-quanto-voce-teria-hoje-se-tivesse-investido-r-10-mil-em-magalu-em-2026/",
+   "veiculo": "InfoMoney",
+   "publicado": "2026-12-27T17:19:00+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=MGLU3+Quanto+voc%C3%AA+teria+hoje+tivesse+investido+mil+Magalu",
+   "veiculos": 2,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "SpaceMoney",
+     "titulo": "Magalu: R$ 10 mil em 2026 viraram R$ 10.113,31 até 23/12",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTUo1WkxwZ2Q1QjJJdG55YnJHcDMyYnEzTXBPNF9JMzZWMlZPRUtnNXJTb1lrUWpWSGcyZ2NHZnV6YTZZVG9IMURSRVRaSDZGRmtldEhETGc1WEN1YlJCQm5UZk1rbFh3V29IMU5HaFUzVHpJbUQ1UmM4UzU3NEFRWkJ2S3FNYVYtS1loeFZhdnpvZ3ZscHhiTUU0NjYtRFdZOENhNHpR?oc=5"
+    }
+   ],
+   "score": 24.7
   },
   {
    "id": "afd3e5b24c",
@@ -263,107 +518,255 @@
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPb1kxcFRCeGVQVEJDN1RDM3hnbXQtbS1rYk5KZW82RGJGUU9GTTFMM3dmSXlhOVFodXpraVdsckdZNU5uTVN0dlVDRl9Oc3VsWS1FUmlMZEs3UFVnN08zZDhUaHNNR0lHMHhaVkFEUEJaaFF5R1dHcjdZWkl2TVNaUmpuNHByQ0trUkdMUUdaXzZNZzFVMW1sRXRxa1pGazNHUTB6WWhpb0gyZXZCTnNQN3FLV01pZVV1ZDJ0cdIBywFBVV95cUxOTkFjNEQwc1ZDeTMxVGFReGF2WDVSMmNqRkpyck5lcGY5U2VlRFp6bExNS2dFeUhEQm8tR3hlZEs2YUdBLXRKNVhxYkZtRXpRNkd6NGlDbkZPcC1aSUNmYXdsaGc1Y0pWNXpRRkFFX2JvaDFkclBoRUxhRThEaDRVWjNPQzRTTGFsa18wRWRYVkx4OThzZUNnNndLbjFPYmd6NElTWWNRSnFwT1dxX0taazlnNVhlSkRwTDRJMzdpQjNkVXVNbTZra1VZYw?oc=5"
     }
    ],
-   "score": 24.9
+   "score": 23.3
   },
   {
-   "id": "caf39f1f09",
-   "titulo": "Carlos Bolsonaro faz críticas indiretas após pedido de visita de Malafaia ao ex-presidente",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMUt5aXJkblFiTzB0Tnc5eVBIOWtJT3NWcGRqdnNfRnBrX2VBSFY5YnlSNWpmc0ZOeXZPcTFJMFQ2V2llaVhTbXNrQUtodGJ3TDdaUzd2U2xjcldVSVl0cXpnZHRybzVCMjBBeDNCcjJ4bERVSGVSYy1EZlo0d1lEN25QLXdIWGJDYkxNRVY5Z0Y5N2Z6NmRWTm9CbmFRVkJyWTRSMWF3?oc=5",
-   "veiculo": "Plox",
-   "publicado": "2026-12-27T14:03:27+00:00",
+   "id": "67bd408641",
+   "titulo": "Irã prioriza gastos militares enquanto guerra pressiona finanças",
+   "url": "https://valor.globo.com/mundo/noticia/2026/12/27/ir-prioriza-gastos-militares-enquanto-guerra-pressiona-finanas.ghtml",
+   "veiculo": "Valor",
+   "publicado": "2026-12-27T16:36:56+00:00",
    "temas": [
-    "politica"
+    "economia"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Carlos+Bolsonaro+faz+cr%C3%ADticas+indiretas+ap%C3%B3s+pedido+visita+Malafaia",
+   "busca_video": "https://www.youtube.com/results?search_query=Ir%C3%A3+prioriza+gastos+militares+enquanto+guerra+pressiona+finan%C3%A7as",
    "veiculos": 2,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Jornal de Brasília",
-     "titulo": "Carlos Bolsonaro e Silas Malafaia trocam críticas por visita a Jair depois de racha na direita",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPT3QwcnY4ZTJTSGkwX2p5ZmNHbmRlMnU3VzUxeHI5dXRNY0lFMFFqQjVOenlsQ3pncXUyOEJLQmIzeEx1SzVtWjJVR0E0MHJFa203WFFwRjNBeFhkQzlrVG1qMlNFMkNfcUszOXRzcXJ3cTI5WFZYOElvSW9UcFNtTk41anlsbTltQ0t0YVRWd19IeVpwUWJDVmYyNzdmdUpWUzhxSy1VT0xzckc4UmJHXzJOdFBEa1hsd2pYNkktWGRSVDhNOF9aV2FMMkhwVE1Zb1N4T056cERYUXZ5cFBLa1VRM1ZESnVk?oc=5"
+     "veiculo": "CNN Brasil",
+     "titulo": "Irã prioriza gastos militares enquanto guerra pressiona finanças",
+     "url": "https://www.cnnbrasil.com.br/internacional/ira-prioriza-gastos-militares-enquanto-guerra-pressiona-financas/"
     }
    ],
-   "score": 23.0
+   "score": 21.4
   },
   {
-   "id": "e60f939cfc",
-   "titulo": "IPCA de serviços sobe e Copom mantém Selic em 13,75%",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeUdxODlveHBMYkU1QjhVOFdJQVI1NGVXZ0xuVE1MdENuRVhrNUgxWERFVk9tdmZQZS00REpzNEdCTEtaMHpNRTJXdmlZVWVsSzJRazBncmh5VDNuN0JMaV80YmgtV00zRVI3UTN4cmdpNFRFQ3UwUEFqTnB5WkticQ?oc=5",
-   "veiculo": "BNT - Boca no Trombone",
-   "publicado": "2026-12-27T07:39:00+00:00",
+   "id": "e497f9fd67",
+   "titulo": "Dividendos bilionários da Prio, desafio de R$ 450 bi de Trabuco e hotel de luxo: as mais lidas da semana",
+   "url": "https://www.seudinheiro.com/2026/economia/dividendos-bilionarios-da-prio-desafio-de-r-450-bilhoes-de-trabuco-e-hotel-de-luxo-as-mais-lidas-da-semana-rmjk/",
+   "veiculo": "Seu Dinheiro",
+   "publicado": "2026-12-27T15:39:35+00:00",
+   "temas": [
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Dividendos+bilion%C3%A1rios+Prio%2C+desafio+450+Trabuco+hotel+luxo+mais",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Seu Dinheiro",
+     "titulo": "Dividendos bilionários da Prio, desafio de R$ 450 bi de Trabuco e hotel de luxo: as mais lidas da semana",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMVJxNkJqRGR2OGJVMTlSamVQQW1acEpmazNqdzZvYXlzUWNvb0w5Vi1BeUs3UHZkWVlzN0lYRVVQaHByNVlIR1NyS1I1V2xhOXd5MC1SMHdFTmM3c2J3ZDNGV21icW5IVlZOQzBGX25wUmNyTk9ub0FzUTJOUG52SkRQMGdkUEFnTEZfMnFzUFlKVUtiTW5nOUNTZ2xSQXVwWWtoZjdlZ1ZaSk5ac05JaWlFenVkZDMxd19mTW40VHZkUWViNzdnTTRoTWdlU1FOek1pLThuUHo2RUd6N0VxV2dBT21oMVZNaGc?oc=5"
+    },
+    {
+     "veiculo": "Seu Dinheiro",
+     "titulo": "Dividendos bilionários da Prio, desafio de R$ 450 bi de Trabuco e hotel de luxo: as mais lidas da semana",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMVJxNkJqRGR2OGJVMTlSamVQQW1acEpmazNqdzZvYXlzUWNvb0w5Vi1BeUs3UHZkWVlzN0lYRVVQaHByNVlIR1NyS1I1V2xhOXd5MC1SMHdFTmM3c2J3ZDNGV21icW5IVlZOQzBGX25wUmNyTk9ub0FzUTJOUG52SkRQMGdkUEFnTEZfMnFzUFlKVUtiTW5nOUNTZ2xSQXVwWWtoZjdlZ1ZaSk5ac05JaWlFenVkZDMxd19mTW40VHZkUWViNzdnTTRoTWdlU1FOek1pLThuUHo2RUd6N0VxV2dBT21oMVZNaGc?oc=5"
+    }
+   ],
+   "score": 21.0
+  },
+  {
+   "id": "352ef089da",
+   "titulo": "Imagem do STF melhora levemente, mas 40% ainda avaliam trabalho dos ministros como ruim ou péssimo, diz Datafolha",
+   "url": "https://www.seudinheiro.com/2026/economia/datafolha-40-consideram-trabalho-dos-ministros-do-stf-ruim-ou-pessimo/",
+   "veiculo": "Seu Dinheiro",
+   "publicado": "2026-12-27T00:05:21.687684+00:00",
+   "temas": [
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=Imagem+STF+melhora+levemente%2C+mas+40%25+ainda+avaliam+trabalho",
+   "veiculos": 2,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Jovem Pan News",
+     "titulo": "Datafolha: 40% dos brasileiros avalia STF como ‘ruim’",
+     "url": "https://www.youtube.com/watch?v=-iJQd24TVv4"
+    }
+   ],
+   "score": 21.0,
+   "video_url": "https://www.youtube.com/watch?v=-iJQd24TVv4",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 1222,
+   "video_acima_mediana": 2.2,
+   "videos": [
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Datafolha: 40% dos brasileiros avalia STF como ‘ruim’",
+     "url": "https://www.youtube.com/watch?v=-iJQd24TVv4",
+     "por_hora": 1222
+    }
+   ]
+  },
+  {
+   "id": "710e0459e9",
+   "titulo": "Preços dos combustíveis hoje (27 de dezembro): Inalterados",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11RDk0Wm1YNXlKM1ZxaF9kN0dSWVVyOGNtampJWnRrcFMzTVhlUDNfMEdZMl95QmtEU0NpM2ZlZFREcEIyUFVYN1JwQUNrTkt3eVBHaUNSQWN3a0hHcThsd0tlYVgwVy1fS3JuRWhB?oc=5",
+   "veiculo": "Vietnam.vn",
+   "publicado": "2026-12-27T15:33:58+00:00",
    "temas": [
     "economia",
     "mercado"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=IPCA+servi%C3%A7os+sobe+Copom+mant%C3%A9m+Selic+13%2C75%25",
-   "veiculos": 2,
+   "busca_video": "https://www.youtube.com/results?search_query=Pre%C3%A7os+dos+combust%C3%ADveis+hoje+dezembro+Inalterados",
+   "veiculos": 1,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "BNT - Boca no Trombone",
-     "titulo": "IPCA de serviços sobe e Copom mantém Selic em 13,75%",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeUdxODlveHBMYkU1QjhVOFdJQVI1NGVXZ0xuVE1MdENuRVhrNUgxWERFVk9tdmZQZS00REpzNEdCTEtaMHpNRTJXdmlZVWVsSzJRazBncmh5VDNuN0JMaV80YmgtV00zRVI3UTN4cmdpNFRFQ3UwUEFqTnB5WkticQ?oc=5"
+     "veiculo": "Vietnam.vn",
+     "titulo": "Os preços do ouro continuaram a cair hoje, 28 de dezembro de 2026, com o Fed limitando seu potencial de alta, o que dá motivos para acreditar que o metal precioso irá se valorizar.",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcmRJRDkyekRqUkZscU54bjBlQjFIV2FQTjlVRG9vbkRHVzVQc1hkaU10clYxdkVQMzEtbUhpaU5jRDNmRkhEM0R0alFneFFWeWhZaHVVVWVwWWQxeWdPa2dTXy12OUR2UFVfVDlwVFh3amZuNnd0STNub2RqRmlub0g3TW1MVC01ckp0X09QYzBRS2dDdWdmMDF2ODZrZGhLeXBLYmZHTHE4OUtTb0FtYnBGWjdibUNIM3dnVldZWnhsc3g3SGhDVG1xRy1jU3la?oc=5"
     },
     {
-     "veiculo": "BNT - Boca no Trombone",
-     "titulo": "IPCA de serviços preocupa e Copom mantém Selic em 13,75%",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNk82Szh3dWNUQmxTYkVock1ITkNHaEhmRU40bWVia1JuMi1ocElTMDJEVEhwSlIzeGdla2YwZUhNeHFibjZpWUJXdGo0Qmc5X2c2eUFaQ19EMlRISm9fUW9WWU1mMEJJRERKSzllREJCWnhXaXA0TDZDazFTRzRKVk5sQmtlZw?oc=5"
+     "veiculo": "Vietnam.vn",
+     "titulo": "Preços do ouro hoje, 27 de dezembro de 2026: Aguardando flutuações na última semana do ano.",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQXVwTVRuaUxCQVhkSlY1TUluRktFZ1FXcDVkMnVQVEVqZzNQRXpLeXdKa1lPSWRFeXhIRUNkNWF5X0M1QWpGbnRuUXV4eDI0dmlObHluUnk1TEwtNFRvYVAzem1sWk1hcU9mTm55R1NvS29VMHBjZDBRZVV4NUhBWG9ORG9WeVU1c2E0c0NyMXQ?oc=5"
     },
     {
-     "veiculo": "bntonline.com.br",
-     "titulo": "Service IPCA Raises Concerns and Copom Keeps Selic at 13.75%",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY0E3cmw4aFJ1ZU82ck5Jb2w0MHFPbGU2enVKX2FQRjV6UFROVkJXakVHTVM2QkkwZ3pBVnltaVJodFpIX1JzRVZpYnQzbWo0N2lNSjZDaU45ZXVYbm5vTUpLMzVUR3kzcEw0YWpGa2c1YmtQQ3E1UWd3TlExVUJvaC1ITTFyY3AwaHZjQ1AwbzhEcHhBTzVCZFNYNA?oc=5"
+     "veiculo": "Vietnam.vn",
+     "titulo": "Preços dos combustíveis hoje, 27 de dezembro: Os preços mundiais do petróleo permanecem estáveis, aguardando os ajustes de preços de fim de ano.",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUG5jT2FaaHNIbWxLZ2NlZk03R1Yxbkw0Z3lwblJ1cTNXaU5aOGpxaWlsTm5JUkx3OWYwbHZQRVh0ZmgxS0lUdGc3SFREMGJHTHB5V0hEUjFxdF8zSTRpQU1DTkJUSzNnc2ZtRF9VaEQtTmROZlFrbnZaZGJNYzZKUG1QUy1zZkxLQ09ESFpNOVdabWt6UlhJd3pMakJIb0FOSFE?oc=5"
     },
     {
-     "veiculo": "BNT - Boca no Trombone",
-     "titulo": "IPCA de serviços preocupa e Copom mantém Selic em 13,75%",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNk82Szh3dWNUQmxTYkVock1ITkNHaEhmRU40bWVia1JuMi1ocElTMDJEVEhwSlIzeGdla2YwZUhNeHFibjZpWUJXdGo0Qmc5X2c2eUFaQ19EMlRISm9fUW9WWU1mMEJJRERKSzllREJCWnhXaXA0TDZDazFTRzRKVk5sQmtlZw?oc=5"
+     "veiculo": "Vietnam.vn",
+     "titulo": "Preços do ouro hoje, 27 de dezembro: Encerrando a semana em alta, o ouro na SJC apresenta pouca oscilação.",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUmprLVJtRGwwVzJQcEM3NzRaR25HZWdqdmcxVTNYbDhDX3pwWEl5U3l0TFZjcHFQTWFYNUZmOVZGZkJ1eW1xS3FBVFZHcmE3Mm12LUhVWVFnRWZQTDZyNUw5R2ZrTkFaWUl3OW16OEJRMEloVVpjcE94Z1JhZHBfdjNBSFIxV1NmU1JGdWdn?oc=5"
     }
    ],
-   "score": 22.3
+   "score": 20.9
   },
   {
-   "id": "7f820a3c8a",
-   "titulo": "Petrobras (PETR4) lidera R$ 130,2 bi em proventos do Ibovespa",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPblptVlA3RjlqSlBIVFBjLVN2NkNlX2JNc3ZxLW5Pb001U1hvNjVjb1VBOXM3WFEwdTNIRVhfcV94QXpVVlRpQktlWXpMbXpKdDdsa09HUVljVUxxRUVlZzcwQzJwbWlWZjd2WnR4eG4wNlVWdmhacmZyMDZUeUxrang5NWtjTXN3Y2c?oc=5",
-   "veiculo": "Guia do Investidor",
-   "publicado": "2026-12-26T23:26:55+00:00",
+   "id": "3c7079f780",
+   "titulo": "Com crédito imobiliário mais caro, compra da casa própria vai exigir mais planejamento em 2027",
+   "url": "https://c-level.folha.uol.com.br/financas/2026/12/com-credito-imobiliario-mais-caro-compra-da-casa-propria-vai-exigir-mais-planejamento-em-2027.shtml",
+   "veiculo": "Folha",
+   "publicado": "2026-12-27T17:06:02+00:00",
    "temas": [
+    "comportamento",
+    "economia",
     "mercado"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Petrobras+PETR4+lidera+130%2C2+proventos+Ibovespa",
-   "veiculos": 3,
+   "busca_video": "https://www.youtube.com/results?search_query=Com+cr%C3%A9dito+imobili%C3%A1rio+mais+caro%2C+compra+casa+pr%C3%B3pria+vai",
+   "veiculos": 2,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Guia do Investidor",
-     "titulo": "Petrobras (PETR4) lidera R$ 130,2 bi em proventos do Ibovespa",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPblptVlA3RjlqSlBIVFBjLVN2NkNlX2JNc3ZxLW5Pb001U1hvNjVjb1VBOXM3WFEwdTNIRVhfcV94QXpVVlRpQktlWXpMbXpKdDdsa09HUVljVUxxRUVlZzcwQzJwbWlWZjd2WnR4eG4wNlVWdmhacmZyMDZUeUxrang5NWtjTXN3Y2c?oc=5"
-    },
-    {
-     "veiculo": "Money Report",
-     "titulo": "Empresas do Ibovespa devem distribuir R$ 130 bilhões em proventos em 2026",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNGRaN01RWUg3VXlNRGZpQTZvTjB1SHRjcWVGWWVKeE9EQm1UdFFrVEtScGh2RmdOaWwzZkdfa0VmS3JSa0stbm02SUtGTXZXcWY1a00tVDNwVEVxbkxqWFByTU93OFVjU2hjUWh2cFJaYndVZGgxRlNfOGZIS3B6SVNXcFhwaFNpREZtb3NSd0xpZEdvTTZaczVXVmZvaUtQdzl5bmg2NmtJOFVpc1hVeTh6bmVjQQ?oc=5"
-    },
-    {
-     "veiculo": "Money Report",
-     "titulo": "Empresas do Ibovespa devem distribuir R$ 130 bilhões em proventos em 2026",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNGRaN01RWUg3VXlNRGZpQTZvTjB1SHRjcWVGWWVKeE9EQm1UdFFrVEtScGh2RmdOaWwzZkdfa0VmS3JSa0stbm02SUtGTXZXcWY1a00tVDNwVEVxbkxqWFByTU93OFVjU2hjUWh2cFJaYndVZGgxRlNfOGZIS3B6SVNXcFhwaFNpREZtb3NSd0xpZEdvTTZaczVXVmZvaUtQdzl5bmg2NmtJOFVpc1hVeTh6bmVjQQ?oc=5"
-    },
-    {
-     "veiculo": "O Cafezinho",
-     "titulo": "Empresas da Bolsa pagaram R$ 130 bilhões aos acionistas em 2026, R$ 50 bilhões só da Petrobras",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNzlVMjVPYmZmeU92Zlp6akh6dlpGSjcwUWNKTWg5bEREQmtLakFGcml2OVdRSzBoSnE2cEJPZDNQSFJGVlBLVmRCNWJhNlRFUkw4ckkwVXJKbzJfOHloeTVSSVMxbWw5SWE5dG1kZlJSR3FYQkhYTm1BYW5yUklCbnZuZDVnNzdKaVZqc1h5SWtFallZSHE4OUNBbkoxWTFueUtvd3d30gGrAUFVX3lxTE9ZMkpxNWtnb1lWWllHYVFQQXJMLXFGRmJ0eWNBb3BkajFOVVpOV1BseXFMbmVVSE1PdUhyUDU0b05xSFYtVzJUT2xfWkdCM21MdWdFUk1nMTVPdXE2cDFkYURxSm0xVXhGZmNPMkNHUmo2SERjQjdHaUMweEVCNDBJYjB5eFNpeklwQVN4QmNGYWRGOW9FN1liX1RsTkZqajJzNW11dnVZRktLOA?oc=5"
+     "veiculo": "Revista Oeste",
+     "titulo": "Crédito caro adia planos de compra da casa própria em 2027",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVGtXZVVzQ1NqV2RvbEZkLVRqUU92MG9HZ0gwLTc2NVRqT3Y0MW1zTmRjV2dWNXlYcGJmLVc2MHBMYW1Nd2pta3BjZ1Z6WGktNW5hanZHT2xLSXNTMXBGRVpwNmt3Z2dBb1RwcWRDZ0FhR29JVUdjRUtsYm8xMU5FN2RzV1VXOXhVdDJ2UDJQVk1ZTnhUa2UwbA?oc=5"
     }
    ],
-   "score": 21.9
+   "score": 20.6
+  },
+  {
+   "id": "546242b71e",
+   "titulo": "Última semana de 2026 tem dados de emprego, contas públicas e inflação; confira a agenda",
+   "url": "https://www.moneytimes.com.br/ultima-semana-de-2026-tem-dados-de-emprego-contas-publicas-e-inflacao-confira-a-agenda-jcav/",
+   "veiculo": "Money Times",
+   "publicado": "2026-12-27T14:45:00+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=%C3%9Altima+semana+2026+tem+dados+emprego%2C+contas+p%C3%BAblicas+infla%C3%A7%C3%A3o",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Money Times",
+     "titulo": "Última semana de 2026 tem dados de emprego, contas públicas e inflação; confira a agenda",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSEdoRGtpWjU5dmgzZFI0dUxLMTI1eG9Ed2V2aktobTB4eWZ5RFNIM0xudE5uRGd0RmtjNC1EOG50ZzZEeFpabHlDZEwxY294VDNxSXd4VU1uT2gwWF8yM1pBWGtHSDhwSTBwMDh4RTdlOHVKUmVrVFRZZkN3VkZBTm5OclFEUi1Oc0c1bGJPOWR5N2lEYWxLek15QjE1dENjUDczR3NHYkxJbEhtNjIxcVVCZ1piOVhYNllSWXo3Yw?oc=5"
+    }
+   ],
+   "score": 20.6
+  },
+  {
+   "id": "083380c02a",
+   "titulo": "Arrecadação bate R$ 4 trilhões e gastos preocupam; Mehanna comenta",
+   "url": "https://www.youtube.com/watch?v=BkjKROEY5Lo",
+   "veiculo": "Jovem Pan News",
+   "publicado": "2026-12-27T14:19:42+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Arrecada%C3%A7%C3%A3o+bate+trilh%C3%B5es+gastos+preocupam+Mehanna+comenta",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 20.6,
+   "video_url": "https://www.youtube.com/watch?v=BkjKROEY5Lo",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 495,
+   "video_acima_mediana": 0.9,
+   "videos": [
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Arrecadação bate R$ 4 trilhões e gastos preocupam; Mehanna comenta",
+     "url": "https://www.youtube.com/watch?v=BkjKROEY5Lo",
+     "por_hora": 495
+    }
+   ]
+  },
+  {
+   "id": "f0dc6b0906",
+   "titulo": "O que impede o Brasil de elevar a taxa de investimento a 20% do PIB como deseja o presidente Lula?",
+   "url": "https://www.estadao.com.br/economia/taxa-investimento-pib-presidente-lula/",
+   "veiculo": "Estadão",
+   "publicado": "2026-12-27T17:00:00+00:00",
+   "temas": [
+    "economia",
+    "mercado",
+    "politica"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=que+impede+Brasil+elevar+taxa+investimento+20%25+PIB+como",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 20.5
+  },
+  {
+   "id": "eb115d5de2",
+   "titulo": "Hezbollah confirma morte de comandante em ataque de Israel",
+   "url": "https://www.poder360.com.br/poder-internacional/hezbollah-confirma-morte-de-comandante-em-ataque-de-israel/",
+   "veiculo": "Poder360",
+   "publicado": "2026-12-27T16:11:14+00:00",
+   "temas": [
+    "mercado",
+    "politica"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Hezbollah+confirma+morte+comandante+ataque+Israel",
+   "veiculos": 2,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Money Times",
+     "titulo": "Israel elimina chefe de Estado-Maior do Hezbollah; Líbano condena ataque em seu território",
+     "url": "https://www.moneytimes.com.br/israel-elimina-chefe-de-estado-maior-do-hezbollah-libano-condena-ataque-em-seu-territorio/"
+    }
+   ],
+   "score": 20.2
   },
   {
    "id": "d787a9f97a",
@@ -391,7 +794,45 @@
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa3JTQ0RGU1N5U2RnbjE4WmJ6NnV3RWZzcWZZR2pqM3dZSXRrbmV0ZWg5TERJMXp0Z3FfTUNyRmVScXFibG9RdGRLWUc0Wml2aXg1UlpvWHJTX1k4SThaWDNZek8xcmhLbHNsazJPcF9MREhla2tDMG5xeHJ3azRuVm9ha0J4eE1MeHp3X21UZHFiZHVHRllYTHFFazVCdi1jYTYyY015QVZjbVZocUpDZnBKUEZ5dXE3ZjVjS0Fn?oc=5"
     }
    ],
-   "score": 21.8
+   "score": 20.2
+  },
+  {
+   "id": "49b2835e92",
+   "titulo": "Lula cria assessoria econômica no Planalto",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRmpvWmJaZ0YtRnNNQWc1Vm9EbUtCV09BcHpfYzJ4VXlISWVHQ0wwMzltWGpqcFlpZGtIdHlYYjNSQXBLS2RMT0xmaDhTTE9la0kzenpVMUVrUF9Lc3ZDTUJBZV9wTlJlNVJ6Mi1MNHdxYmpId3VtdFNiRFVrVmVEMkhnOA?oc=5",
+   "veiculo": "Revista Oeste",
+   "publicado": "2026-12-27T09:04:00+00:00",
+   "temas": [
+    "politica"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Lula+cria+assessoria+econ%C3%B4mica+Planalto",
+   "veiculos": 5,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "TopElegance",
+     "titulo": "Lula vai criar assessoria econômica no Planalto e escolhe Guilherme Mello para o comando",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcVl4TGI2NFdDMXFmRVU1Qzg2Rm9DRmx5VWFfRWRjTTZHSXRiYXU0OUhaZjJ4dnpBLWFaNTUzSXVuT2Vpa3J3RmhRQ1BYRU50dG9UTF9Id0JpSW15Skx6Y2ZZVWJJdXdkd2xBV2duRjJTTnFYT3MtSUtlWXltRGNydXlfZ2QyUVVCRWZJRTdpOG9yTGNQb1I0NW5sRHFLLWdNZ1Z0MFctNXRLaC05WTRSa2dRZkNpMF9LeDhYM3VYek5NNmhRVXBz?oc=5"
+    },
+    {
+     "veiculo": "Terra Brasil Notícias",
+     "titulo": "Lula escolhe Guilherme Mello para assessoria econômica no Planalto, diz Estadão",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdmFWV0l6X0xQUGs0NWFEblRTMWlySG1oSzhZLWZaM18tS21JRmVQRUpOWFNWY3lBbklXNTZNazZzRmgwcDdDNzBZTXFpVnZvMXpDaF9ZWWJBeS1ZNVEyZ3Nlb005QUlobTlJeWxVMjRmSGUzM1F1SXBxQi1zbjJMMlo3QjFJUnJVYm5CYXVsMXRQbVNlMERPLTlmbzN0ZDZyVjVsM0t5REE0YTZBV0Nac3hpcWhoRXF6X2dj?oc=5"
+    },
+    {
+     "veiculo": "Jornal Diário do Povo",
+     "titulo": "Lula decide criar assessoria econômica no Planalto sob comando de Guilherme Mello",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd3VhZUhSbm85Ui1fNlRfaVhTamNqQV9waUNhZVVtcW1FQW1MeWtyRkc0OWhzNXhPY3RGT3NnT1lmTkVVM0NLLUJwYW1xWGZoeTF6TmhpVUp4NmdrWHJINTUzWVczdE1qRmhwNXdxSEpJQWdHc3RZWTBIV00wSkhzU3dNZ0xFem9LWmFqYXRYYkFFdlhiVHl6R0RFSGQtTHdZc1hPck4wdm5pZjBHZzJOOXpHTDU?oc=5"
+    },
+    {
+     "veiculo": "Jornal O Sul",
+     "titulo": "Lula vai criar assessoria para assuntos econômicos no Palácio e quer Guilherme Mello no posto",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMG0xRnYybEoxb0xOYTdrSkJhc2pWdFdfT2hITzcycUVfY1FvcU9fYzlPU21EY1VEYmd1TW1YdXRhcXNKMk5Ed1Ytc3JzWmozTDBRay1DdmRlal9Mb1JPbGZjeGNwUmtJR2hIc0ZZNmJJX18yYXVTY05Vd296SkpJV3pqWlRpYkV0OHFYUUk5RTUySWpGSnUwVW1rQlNfQmF3LWVOZllMcFZPNUtRTy1KeFVNTUFhem5GbnfSAb8BQVVfeXFMTzloeHpscHVVTHRlcUZIeWJnajRLLWFhSDBOSzBZZXp6TmpjeEUtcTdZbXl6MEUzSjNjWFZ3TS05VnRXd0hNUXRvLW53M3J2bmlZX3hzc3F4N1BDU0E0WEhrRGlweUFUYmctRlVPTDJCbFc2bmhCaHlXYWo2WmNGMHdVY3pEUDYtTE5KMXMwUFdkTjBla0lnRUVYWVMySkZ6V09STDh1TDlFODJNSVB2c2tHaURSV2IwbUttc1BUMVE?oc=5"
+    }
+   ],
+   "score": 20.2
   },
   {
    "id": "86037fcbb9",
@@ -408,7 +849,7 @@
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 21.8
+   "score": 20.1
   },
   {
    "id": "3c3da3311b",
@@ -441,62 +882,104 @@
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aWXJUVTNmS25nc0t3SHJiRXlLbzlhWUptVlNCY2ROZHR2Ukt5VEVtSFI4Y1ktdWFVdkZneFdlZElSb01NODdReDZjdGktZXhGMmxNOHkxUTdiWGFWbzY5VnFvWjVNdi1CUUFvZ2tlTUZNb1JMd0NzRW9HTWJPbGM?oc=5"
     }
    ],
-   "score": 21.8
+   "score": 20.1
   },
   {
-   "id": "2cab2db123",
-   "titulo": "Jair Renan parte para o ataque contra Nikolas Ferreira e cobra fidelidade a Bolsonaro",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTkRabmpVWUd2Sk1VcUNmYjI4QmlHTWlhVDExMXdob2F0MFRldi1veXg4Zi1vcVR2SHNxOXQtUXoxX0hjX2p5cW9JLU05eURZSVRjRGtxUW9GZF92YURXZUo0LU5IRnJTT2d5cTNtOFRJSHpMOTgwc1JiMTRaN1pyYVlocnNDLWlkajV1YUhCaG5JYW8ybkJlVlFrbkpYWGRtNGZ6RUUtbFRLa1pKcXpaNkZZdENKUThYd09PbQ?oc=5",
-   "veiculo": "G5News",
-   "publicado": "2026-12-27T13:30:45+00:00",
+   "id": "cb110778bb",
+   "titulo": "Preços do ouro na última semana de 2026: Aguardando ansiosamente os sinais do Fed e os dados de emprego.",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaE9KamFxWm83M0hMVVdWTjRJZnJwbzdXQU91NXJmVGVFNmVMcWJuYzA4a2xQeHZENXliUlNpNmtuM1c0M0Q1d3JOa1NFT0taQmoxVmFPWnZfbXlncWg0NXVudFJ5TkFpb3pDNGZTblo4dnQ4VTJwWDY4cHlweS1Ca01VODQ1N2xYaThXV0p2SXBKbzJWeTJPMGk0bjNCZEU?oc=5",
+   "veiculo": "Vietnam.vn",
+   "publicado": "2026-12-27T13:27:31+00:00",
    "temas": [
-    "politica"
+    "economia",
+    "mercado"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Jair+Renan+parte+para+ataque+contra+Nikolas+Ferreira+cobra",
+   "busca_video": "https://www.youtube.com/results?search_query=Pre%C3%A7os+ouro+%C3%BAltima+semana+2026+Aguardando+ansiosamente+sinais+Fed",
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 21.8
+   "score": 20.1
   },
   {
-   "id": "764910ec0c",
-   "titulo": "Lula cria núcleo econômico no Planalto e escala Guilherme Mello para o posto",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOU2ZJUl9GU25EOVdtM3ZWQ2l0bmFPWmVlai1YZ0FzbG10bF9ZX0tRVHQyOWZjSUh0S05reWJpcE52LXlyeFNrNDlzLUtsOGFXcmxDeU0tb1hMYlRzVF9XWG9zcDc5Tk9JZFpNcldYd3dDenV5RlFWRFZVenVWalpQMkQ5cndGZ2s2R1d2a1JNcloyeFlaRjJzZGtJa3l6OW5FLXZ4QW9YcWRkVzZvUXVCQ3NKSTZsTzRSS3hlZHRBbw?oc=5",
-   "veiculo": "Plantão Brasil",
-   "publicado": "2026-12-26T23:26:54+00:00",
+   "id": "5e4bc0639b",
+   "titulo": "Nova jornada 5x2 encarece construção e preocupa setor",
+   "url": "https://www.youtube.com/watch?v=Dw_r9f9HyVw",
+   "veiculo": "Jovem Pan News",
+   "publicado": "2026-12-27T14:30:05+00:00",
    "temas": [
+    "economia",
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Nova+jornada+5x2+encarece+constru%C3%A7%C3%A3o+preocupa+setor",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 19.9,
+   "video_url": "https://www.youtube.com/watch?v=Dw_r9f9HyVw",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 953,
+   "video_acima_mediana": 1.7,
+   "videos": [
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Nova jornada 5x2 encarece construção e preocupa setor",
+     "url": "https://www.youtube.com/watch?v=Dw_r9f9HyVw",
+     "por_hora": 953
+    }
+   ]
+  },
+  {
+   "id": "da147b39cb",
+   "titulo": "Governo deve arrecadar R$ 429 mi com apostas da Mega da Virada",
+   "url": "https://www.poder360.com.br/poder-governo/governo-deve-arrecadar-r-429-mi-com-apostas-da-mega-da-virada/",
+   "veiculo": "Poder360",
+   "publicado": "2026-12-27T17:06:07+00:00",
+   "temas": [
+    "comportamento",
+    "economia",
     "politica"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Lula+cria+n%C3%BAcleo+econ%C3%B4mico+Planalto+escala+Guilherme+Mello+para",
-   "veiculos": 6,
+   "busca_video": "https://www.youtube.com/results?search_query=Governo+deve+arrecadar+429+com+apostas+Mega+Virada",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 19.6
+  },
+  {
+   "id": "34df62e4bb",
+   "titulo": "Pirâmides financeiras: PL prevê pena de quatro a dez anos",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZDUxcm04SjRGUW9RaUYwVDVxeWxWRDYxRGJnbVE1RE5MSHNoSnNDeTZPcm5WWW9MajdiVXJ2dWwtZXMweDlCOFc5SDlCM0MxMkh1ZlNuYTIzQlVtQUUtZFdPQWpLV1otcU1RRktmcnpjVWd6a2hoOV9FUHM3c3dZckJ4ZVhTZ3l1c1VzRkVRdw?oc=5",
+   "veiculo": "SpaceMoney",
+   "publicado": "2026-12-27T16:06:00+00:00",
+   "temas": [
+    "comportamento",
+    "politica"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Pir%C3%A2mides+financeiras+prev%C3%AA+pena+quatro+dez+anos",
+   "veiculos": 3,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Terra Brasil Notícias",
-     "titulo": "Lula escolhe Guilherme Mello para assessoria econômica no Planalto, diz Estadão",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdmFWV0l6X0xQUGs0NWFEblRTMWlySG1oSzhZLWZaM18tS21JRmVQRUpOWFNWY3lBbklXNTZNazZzRmgwcDdDNzBZTXFpVnZvMXpDaF9ZWWJBeS1ZNVEyZ3Nlb005QUlobTlJeWxVMjRmSGUzM1F1SXBxQi1zbjJMMlo3QjFJUnJVYm5CYXVsMXRQbVNlMERPLTlmbzN0ZDZyVjVsM0t5REE0YTZBV0Nac3hpcWhoRXF6X2dj?oc=5"
+     "veiculo": "ativovirtual.com.br",
+     "titulo": "PL 6.372/2026 prevê pena de até 10 anos para pirâmides com criptomoedas",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUUFfV1N3bXBZRVVQdEVRWlVWd2NVR2pvN0xReFl1ajJVUFRFMlIzWERMbDd5MDFlcFhxSDB0TTNNOHQtMDZUX0V1czZvQ1dwRDVyUnhZTWk0S0drSjkza212RFJ1ZVA0cXlHT1Rfa2p4R05OSmduN2RRR3JpY0xFS0RJMllCTDFuc1pJS0ZsQVBmUmE2UFQ5OEdScnUtLTM5WXRaZHNnVE5FVFNtb3JQWko2ZVpsU28?oc=5"
     },
     {
-     "veiculo": "Jornal Diário do Povo",
-     "titulo": "Lula decide criar assessoria econômica no Planalto sob comando de Guilherme Mello",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd3VhZUhSbm85Ui1fNlRfaVhTamNqQV9waUNhZVVtcW1FQW1MeWtyRkc0OWhzNXhPY3RGT3NnT1lmTkVVM0NLLUJwYW1xWGZoeTF6TmhpVUp4NmdrWHJINTUzWVczdE1qRmhwNXdxSEpJQWdHc3RZWTBIV00wSkhzU3dNZ0xFem9LWmFqYXRYYkFFdlhiVHl6R0RFSGQtTHdZc1hPck4wdm5pZjBHZzJOOXpHTDU?oc=5"
-    },
-    {
-     "veiculo": "Jornal O Sul",
-     "titulo": "Lula vai criar assessoria para assuntos econômicos no Palácio e quer Guilherme Mello no posto",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMG0xRnYybEoxb0xOYTdrSkJhc2pWdFdfT2hITzcycUVfY1FvcU9fYzlPU21EY1VEYmd1TW1YdXRhcXNKMk5Ed1Ytc3JzWmozTDBRay1DdmRlal9Mb1JPbGZjeGNwUmtJR2hIc0ZZNmJJX18yYXVTY05Vd296SkpJV3pqWlRpYkV0OHFYUUk5RTUySWpGSnUwVW1rQlNfQmF3LWVOZllMcFZPNUtRTy1KeFVNTUFhem5GbnfSAb8BQVVfeXFMTzloeHpscHVVTHRlcUZIeWJnajRLLWFhSDBOSzBZZXp6TmpjeEUtcTdZbXl6MEUzSjNjWFZ3TS05VnRXd0hNUXRvLW53M3J2bmlZX3hzc3F4N1BDU0E0WEhrRGlweUFUYmctRlVPTDJCbFc2bmhCaHlXYWo2WmNGMHdVY3pEUDYtTE5KMXMwUFdkTjBla0lnRUVYWVMySkZ6V09STDh1TDlFODJNSVB2c2tHaURSV2IwbUttc1BUMVE?oc=5"
-    },
-    {
-     "veiculo": "Revista Fórum",
-     "titulo": "Lula vai criar assessoria econômica no Planalto com Guilherme Mello no comando",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaXE3QkQtamQwQ1NOZkNDdi1DYnBqNW05cHBiTXZtOEZlSFlTdDluOE9PeWRKc0JzWUVHOTlVN24wbzM0STdUQTlOWU9nUl9QUlZCeE9wRVp0QzV6NEthNE1Uams5U1VSeXRHTTkzb0wyRURjTGRaZVBpQ3k1MUNyVHB1ZHhXUQ?oc=5"
+     "veiculo": "Livecoins",
+     "titulo": "Deputado propõe pena de até 10 anos para pirâmides com criptomoedas e multa a corretoras que atrasarem bloqueios",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWEVmUXdxZUxLeTVGLTJGcmswa1lwVTdWbEJUdWJCSTBTRHJob0ZyQzExb1RQeTFQY2g5bF9jOGVwSkFvc0xpNWlvaC0xZzB1a0JEZXBzcGZiWHdfWjVBVk84dlFIUUpTdXNfNThqYXlOX04yQ1hGams2ZG9lZFBrLXhkY0I1YWZFM0x3VVpRaXQtSGVpSk1kRHdlalNDbUhXNWtRel8wc0lHUkRxRGZpRmxDRFNlcUFodTduVWdnT0VzNXQ3bTA2S29YZXVkZHA1QnV5V9IB2gFBVV95cUxONjQzNTk4ZUhJeHZQWXQwM24tOTQwcy1TaHJraGwyME9xVEpCZFFCcUJTVTV1dENZQXpkaXpZcTJ4UGRkZHp4NjJsWTFVZXltRUw2OGFTQ0F5QTBoWXVkdkthMnJuYmJWMmJja2pSVWNmQnZGb09HdERCelYybHV4b0NobldXekVCZGR0UFk2djRoNmE1NnFZOFY4SjlBbnpaNkxSak9CTHhYY2ItVV9fcjFBd2lMQURkei1YRUN0Ym9mRHhhRDc4RENNcXJaOVgwREFBVXZtSkNEUQ?oc=5"
     }
    ],
-   "score": 20.9
+   "score": 19.2
   },
   {
    "id": "608eb133b2",
@@ -519,64 +1002,215 @@
      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYkhjN2UxMmNGRm1SUWQwM0RMSGVpVkhDNjZkYzZLZlpDTUtia0dIa1doQWNfS3dKbnloY2pOVEhTY1lHODh4RmtzeWdhYlpTa0ZKREVhd0N6TkJKaUp5aE9mV2NPdFdlb1NTM0RCQ3ZWeUE0ZFJEU0N1VW9ydEpJejJ2MlhWODhOSmFOSURDWWR4V3FKR205Y1E1Z3IzTkoxQ0IzOGt2UkhvbTNEOXpFZlFGOUkwZXJfbm9WWHR3cmZyNkE4dEwyM1ZsYm9Tamp4V01xR25Fb3DSAecBQVVfeXFMT1k3NEQ5ZDNEZzNGdnRTTHdmbF9XTmJiMEprRk9xcWNyUWNpdlplQklORnpZdHVOWEVRTnA3VTVBYktCMThGVHZBVTJmNjZ0ODVkVngxSWVQZUJxSVZRX2dHYzVmYXRxR1JKUU5MdlhaUExwNUd5LWVpZGpldmRrd2JPaFBsSVYwcEZXYTNhZ1lycWVrbXZKWkh5eW10bFk1OUNJaW1DVF9EbFlMWFc0cVdnc2FlZ3B3TDViZFI2b0daNUhwX193VHdLNTI3SkpFZUJWX1BCSVdvN0tYXzhpbmNOajRCS3FB?oc=5"
     }
    ],
-   "score": 20.7
+   "score": 19.0
   },
   {
-   "id": "f422da56d2",
-   "titulo": "Dino nega suspender extradição de holandês baleado após fuga no Rio",
-   "url": "https://www.metropoles.com/colunas/manoela-alcantara/dino-nega-suspender-extradicao-de-holandes-baleado-apos-fuga-no-rio",
-   "veiculo": "Metrópoles",
-   "publicado": "2026-12-27T13:06:36+00:00",
+   "id": "af69a53cdf",
+   "titulo": "Lojas Americanas encerram as atividades com 70 % de desconto nos produtos restantes na Tijuca, nessa segunda (28)",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbjluMjhmR05POEJrR0t5THpTRF9vMm9LSmJMUFgtdUtJNjJHaG5jWXphVGlTUXJYNEt1UEhXMktsYTI4ZkxXMUVIZVJ5b2l0bTd3T3VxU2ZOTGVjLUJ2MGx6OVB4eG9FanFRQjZZMWFVOGdHYzNXVmgyQWJrTXZZS2daSmpRVVhpcmVfZzVPOFM4akdkTlNUY1k5SXhvODEzYWJFcnpqN3JDdlZnalU5WHp3LVBUcW90cWlOYVVVMDdobC1xMGZKblFzaXVKMVdyU21wMlp6d0w1cW1IZGhBRQ?oc=5",
+   "veiculo": "Portal Grande Tijuca",
+   "publicado": "2026-12-27T17:20:25+00:00",
+   "temas": [
+    "economia"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Lojas+Americanas+encerram+atividades+com+desconto+nos+produtos+restantes",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 18.7
+  },
+  {
+   "id": "25e0106d59",
+   "titulo": "Ações do Magazine Luiza rendem 1,13% com dividendos até 23 de dezembro",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaGExVG5aOEstbFNsT0xpWVNOeWx4b0hiOWV2YlJYRjV2NUhuMlNBZEQtcER4Tkl5N08yZHRvOVhCRUwzV08xbl92QVhCOHA4WnBFSHhJOG9WYjhIbjU0aVpSbXlWMmdTdGJHdzMyY01QTG1oWEY5QlRwRnNZTy15V2ZKS3BQOFBFUk8ycHhyUVhCNUV0U0lIRHdxenBnUQ?oc=5",
+   "veiculo": "Traders Union",
+   "publicado": "2026-12-27T17:09:35+00:00",
    "temas": [
     "mercado"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Dino+nega+suspender+extradi%C3%A7%C3%A3o+holand%C3%AAs+baleado+ap%C3%B3s+fuga+Rio",
+   "busca_video": "https://www.youtube.com/results?search_query=A%C3%A7%C3%B5es+Magazine+Luiza+rendem+1%2C13%25+com+dividendos+at%C3%A9+dezembro",
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 20.6
+   "score": 18.6
   },
   {
-   "id": "36908fba5e",
-   "titulo": "Forças de Defesa de Israel matam chefe do Hezbollah no Líbano",
-   "url": "https://www.cnnbrasil.com.br/internacional/forcas-de-defesa-de-israel-matam-chefe-do-hezbollah-no-libano/",
-   "veiculo": "CNN Brasil",
-   "publicado": "2026-12-27T12:36:58+00:00",
+   "id": "fae5de1555",
+   "titulo": "Após investimento bilionário no surfe, Ronaldo Fenômeno aposta em clube de tênis e padel",
+   "url": "https://exame.com/negocios/apos-investimento-bilionario-no-surfe-ronaldo-fenomeno-aposta-em-clube-de-tenis-e-padel-2/",
+   "veiculo": "Exame",
+   "publicado": "2026-12-27T14:01:57-03:00",
    "temas": [
-    "mercado",
-    "politica"
+    "mercado"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=For%C3%A7as+Defesa+Israel+matam+chefe+Hezbollah+L%C3%ADbano",
+   "busca_video": "https://www.youtube.com/results?search_query=Ap%C3%B3s+investimento+bilion%C3%A1rio+surfe%2C+Ronaldo+Fen%C3%B4meno+aposta+clube+t%C3%AAnis",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 18.6
+  },
+  {
+   "id": "b63ac814f4",
+   "titulo": "Banco do Brasil libera R$ 100 mil e renegocia dívidas para atingidos por chuvas em MS",
+   "url": "https://exame.com/brasil/banco-do-brasil-libera-r-100-mil-e-renegocia-dividas-para-atingidos-por-chuvas-em-ms/",
+   "veiculo": "Exame",
+   "publicado": "2026-12-27T13:49:16-03:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Banco+Brasil+libera+100+mil+renegocia+d%C3%ADvidas+para+atingidos",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 18.5
+  },
+  {
+   "id": "95147b9108",
+   "titulo": "Brasileiro diminui gastos com VA e VR em restaurantes e aumenta em açougues, mostram dados da Caju",
+   "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/brasileiro-diminui-gastos-com-va-e-vr-em-restaurantes-e-aumenta-em-acougues-mostram-dados-da-caju/",
+   "veiculo": "CNN Brasil",
+   "publicado": "2026-12-27T16:20:16+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Brasileiro+diminui+gastos+com+restaurantes+aumenta+a%C3%A7ougues%2C+mostram+dados",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 18.3
+  },
+  {
+   "id": "8bba69c7fc",
+   "titulo": "Mercados de previsão batem recorde e viram alvo de reguladores",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaG8xTWhCWUh6LVh1LWNGa1dQLTAtRnRibXpnX05SVnpkUFRYSkZ0dkhZMlZDZ3JlV0VsTkZyWllZSXo1ZUpuMEdpVUhkcEg0dVhqR0R2dmhBY2QwX3dIVzZna3VmMUk0bm5QNHpNMVY0Z1FKdEJ4NkNlRmVNSnBXVDBob0V5WFFDb01zaTFiVXpPeWtjVWhXWVZWRExINDFCUGIyMnVEWnEwNnM?oc=5",
+   "veiculo": "SpaceMoney",
+   "publicado": "2026-12-27T16:17:00+00:00",
+   "temas": [
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Mercados+previs%C3%A3o+batem+recorde+viram+alvo+reguladores",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "SpaceMoney",
+     "titulo": "Mercados de previsão batem recorde e viram alvo de reguladores",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaG8xTWhCWUh6LVh1LWNGa1dQLTAtRnRibXpnX05SVnpkUFRYSkZ0dkhZMlZDZ3JlV0VsTkZyWllZSXo1ZUpuMEdpVUhkcEg0dVhqR0R2dmhBY2QwX3dIVzZna3VmMUk0bm5QNHpNMVY0Z1FKdEJ4NkNlRmVNSnBXVDBob0V5WFFDb01zaTFiVXpPeWtjVWhXWVZWRExINDFCUGIyMnVEWnEwNnM?oc=5"
+    },
+    {
+     "veiculo": "SpaceMoney",
+     "titulo": "Mercados de previsão batem recorde e viram alvo de reguladores",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaG8xTWhCWUh6LVh1LWNGa1dQLTAtRnRibXpnX05SVnpkUFRYSkZ0dkhZMlZDZ3JlV0VsTkZyWllZSXo1ZUpuMEdpVUhkcEg0dVhqR0R2dmhBY2QwX3dIVzZna3VmMUk0bm5QNHpNMVY0Z1FKdEJ4NkNlRmVNSnBXVDBob0V5WFFDb01zaTFiVXpPeWtjVWhXWVZWRExINDFCUGIyMnVEWnEwNnM?oc=5"
+    }
+   ],
+   "score": 18.2
+  },
+  {
+   "id": "10ab6e4c49",
+   "titulo": "Elon Musk doa ações adicionais da SpaceX para crianças americanas.",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZnVObEZZbXhfd0NSaDl6RmlZUUpocnFsQk9MMHRGYllvdWdYb1E3VDJMM1JFMnZoQTNERlF1ZWJsZ0NnclpnYUtSb1Z5c2tBX19WeGxhX05kSmdwVklEY2FYaFptMWdpU01PSTlsd1JrdHQteFBKNUdzTlVZdC1WZg?oc=5",
+   "veiculo": "Vietnam.vn",
+   "publicado": "2026-12-27T16:14:29+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Elon+Musk+doa+a%C3%A7%C3%B5es+adicionais+SpaceX+para+crian%C3%A7as+americanas.",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Vietnam.vn",
+     "titulo": "Após sua doação de US$ 2,8 bilhões, Elon Musk continua doando ações para crianças americanas.",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSWJOenltY244UkV1QW0xWDZaMTRFX0tHN1pKQXc1dU9kb3F1WTVxQ3A3cFpldjNNSDE3aE4zbjZpaHpaYW5FZTRDeVFsMUNFRGtuUmR3Y2hqYmRrMDRMTXEtZ2dvT1R2aktfQkZjWXFhVVVTSk5iS1F0b2U1Q1N3YnlPRFgwNF9Bb2VuMFZKV3EtakFCMkFCMTNhRQ?oc=5"
+    }
+   ],
+   "score": 18.2
+  },
+  {
+   "id": "ffd59818cd",
+   "titulo": "Dividendos da semana: PPAR3 lidera com R$ 2,8327 por ação; 20 proventos",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbUtmTzV2VEVYMFA3MWMzaFF0emJSM0MzNG5sR3liRWpLdWU1V211UWhoMFRBN3NhaVViazFkNlJGMzdwZHNJWjVpWVp1ay1WYjBYY0ZkRmxvMjNaY0c2OE54RkFqNFh3dV8tUW8zbVJQcW9lU1FteWZlU2d0cm5TS1FBOURTTlZCZ1k3STBZVEZUbFE4NVdDbGFDcTZfZF9mOUF2dzBkQWM?oc=5",
+   "veiculo": "Visno Invest",
+   "publicado": "2026-12-27T16:00:14+00:00",
+   "temas": [
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Dividendos+semana+PPAR3+lidera+com+2%2C8327+por+a%C3%A7%C3%A3o+proventos",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 18.1
+  },
+  {
+   "id": "d73de36825",
+   "titulo": "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS",
+   "url": "https://valor.globo.com/brasil/noticia/2026/12/27/banco-do-brasil-anuncia-pacote-de-apoio-a-vtimas-das-chuvas-em-ms.ghtml",
+   "veiculo": "Valor",
+   "publicado": "2026-12-27T15:54:28+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Banco+Brasil+anuncia+pacote+apoio+v%C3%ADtimas+das+chuvas",
    "veiculos": 2,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Money Times",
-     "titulo": "Israel elimina chefe de Estado-Maior do Hezbollah; Líbano condena ataque em seu território",
-     "url": "https://www.moneytimes.com.br/israel-elimina-chefe-de-estado-maior-do-hezbollah-libano-condena-ataque-em-seu-territorio/"
+     "veiculo": "Agência Brasil",
+     "titulo": "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms"
     }
    ],
-   "score": 20.4
-  },
+   "score": 18.1
+  }
+ ],
+ "falas_e_videos": [
   {
-   "id": "cb28440566",
-   "titulo": "Vídeo: Terminal de ônibus pega fogo após queda de balão na zona Leste de São Paulo",
-   "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/video-terminal-de-onibus-pega-fogo-apos-queda-de-balao-na-zona-leste-de-sao-paulo/",
+   "id": "b21e0588d0",
+   "titulo": "QUEDA DE BALÃO CAUSA INCÊNDIO EM TERMINAL NA ZONA LESTE DE SP - 27/12/2026",
+   "url": "https://www.youtube.com/watch?v=TJV2PFhSeHo",
    "veiculo": "CNN Brasil",
-   "publicado": "2026-12-27T13:33:08+00:00",
+   "publicado": "2026-12-27T16:16:11+00:00",
    "temas": [
     "mercado"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=V%C3%ADdeo+Terminal+%C3%B4nibus+pega+fogo+ap%C3%B3s+queda+bal%C3%A3o+zona",
-   "veiculos": 3,
+   "busca_video": "https://www.youtube.com/results?search_query=QUEDA+BAL%C3%83O+CAUSA+INC%C3%8ANDIO+TERMINAL+ZONA+LESTE+2026",
+   "veiculos": 5,
    "rotina": false,
    "outras": [
+    {
+     "veiculo": "Jovem Pan News",
+     "titulo": "Queda de balão provoca incêndio no Terminal São Mateus #shorts",
+     "url": "https://www.youtube.com/watch?v=1nfznvK6Am0"
+    },
+    {
+     "veiculo": "GloboNews",
+     "titulo": "Queda de balão provoca incêndio em terminal de São Paulo",
+     "url": "https://www.youtube.com/watch?v=J5i5CenP-T0"
+    },
     {
      "veiculo": "UOL",
      "titulo": "Queda de balão causa incêndio no Terminal São Mateus; veja vídeo",
@@ -586,624 +1220,65 @@
      "veiculo": "Band Jornalismo",
      "titulo": "Queda de balão provoca incêndio na Zona Leste de SP",
      "url": "https://www.youtube.com/watch?v=Ju4oDT8xPQg"
-    },
-    {
-     "veiculo": "CNN Brasil",
-     "titulo": "Terminal de ônibus pega fogo após queda de balão na zona Leste de São Paulo | CNN AGORA",
-     "url": "https://www.youtube.com/watch?v=uVHsy-wmrOs"
     }
    ],
-   "score": 20.1,
-   "video_url": "https://www.youtube.com/watch?v=uVHsy-wmrOs",
+   "score": 40.2,
+   "video_url": "https://www.youtube.com/watch?v=TJV2PFhSeHo",
    "video_canal": "CNN Brasil",
-   "video_por_hora": 3364,
-   "video_acima_mediana": 1.1,
+   "video_por_hora": 68473,
+   "video_acima_mediana": 14.3,
    "videos": [
+    {
+     "canal": "CNN Brasil",
+     "titulo": "QUEDA DE BALÃO CAUSA INCÊNDIO EM TERMINAL NA ZONA LESTE DE SP - 27/12/2026",
+     "url": "https://www.youtube.com/watch?v=TJV2PFhSeHo",
+     "por_hora": 68473
+    },
     {
      "canal": "CNN Brasil",
      "titulo": "Terminal de ônibus pega fogo após queda de balão na zona Leste de São Paulo | CNN AGORA",
      "url": "https://www.youtube.com/watch?v=uVHsy-wmrOs",
-     "por_hora": 3364
+     "por_hora": 13656
     },
     {
      "canal": "UOL",
      "titulo": "Queda de balão causa incêndio no Terminal São Mateus; veja vídeo",
      "url": "https://www.youtube.com/watch?v=NR4nlr2xh-0",
-     "por_hora": 2272
+     "por_hora": 4307
     },
     {
      "canal": "Band Jornalismo",
      "titulo": "Queda de balão provoca incêndio na Zona Leste de SP",
      "url": "https://www.youtube.com/watch?v=Ju4oDT8xPQg",
-     "por_hora": 1173
-    }
-   ]
-  },
-  {
-   "id": "34e10e8d11",
-   "titulo": "Presidente Lula e Janones falam com o Exército",
-   "url": "https://www.youtube.com/watch?v=FD9lRANwsgI",
-   "veiculo": "Lula",
-   "publicado": "2026-12-26T16:06:38+00:00",
-   "temas": [
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Presidente+Lula+Janones+falam+com+Ex%C3%A9rcito",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 19.9,
-   "video_url": "https://www.youtube.com/watch?v=FD9lRANwsgI",
-   "video_canal": "Lula",
-   "video_por_hora": 27718,
-   "video_acima_mediana": 84.1,
-   "videos": [
-    {
-     "canal": "Lula",
-     "titulo": "Presidente Lula e Janones falam com o Exército",
-     "url": "https://www.youtube.com/watch?v=FD9lRANwsgI",
-     "por_hora": 27718
-    }
-   ]
-  },
-  {
-   "id": "ed03eb98d0",
-   "titulo": "Retrospectiva 2026: bitcoin frustra apostas e Ibovespa bate 199.354 pontos",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMkhsTlYtUUh1cWN2aWs2b1M3blg0OWVfRGZiWVo4SU1uU0lvaW5wWGNMdnQ5Xy1VRzlWS2JkSkRBVE5XVlkzalVoV3p6UFpDeU5iN2M3UXgwOFNRZkV3SW1EQjNsMDJCT2I3SVFKYnZ2MXhQTWVROHg5M09QY0Q5Z3JYVE1mX3VLdGJDcVZic0w1d3JjaFB4Sjhsb2lUdjVzN3B5M0tyTDFvSlRsMU5oMm9fRUdEbzFzTGJR?oc=5",
-   "veiculo": "ativovirtual.com.br",
-   "publicado": "2026-12-27T11:19:39+00:00",
-   "temas": [
-    "comportamento",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Retrospectiva+2026+bitcoin+frustra+apostas+Ibovespa+bate+199.354+pontos",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "www.ativovirtual.com.br",
-     "titulo": "Retrospectiva 2026: bitcoin frustra apostas e Ibovespa bate 199.354 pontos",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMkhsTlYtUUh1cWN2aWs2b1M3blg0OWVfRGZiWVo4SU1uU0lvaW5wWGNMdnQ5Xy1VRzlWS2JkSkRBVE5XVlkzalVoV3p6UFpDeU5iN2M3UXgwOFNRZkV3SW1EQjNsMDJCT2I3SVFKYnZ2MXhQTWVROHg5M09QY0Q5Z3JYVE1mX3VLdGJDcVZic0w1d3JjaFB4Sjhsb2lUdjVzN3B5M0tyTDFvSlRsMU5oMm9fRUdEbzFzTGJR?oc=5"
-    }
-   ],
-   "score": 19.8
-  },
-  {
-   "id": "4830417784",
-   "titulo": "Clima esquenta no PL: Jair Renan desafia Nikolas Ferreira e mira liderança da direita",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMjBFMUlYOWpFRTlBaEhFVW9JZFdFY2otemNESy1wQ1Z3aWhubElkUkZsRUhxZlFKODNDUVl0VTloeGgzNDI3YTRydUw1QS1vd1UyTVVkUTdBZXVpR2VMTVZzV0xMTHYtUVZwaDZDRDFsRzNKSnpyclhLS1VLRUpNZ3diS3FLOHNDSVVGSDdPalhneV93VDljcmJLQ3h3YnRqMjdRSHhlQWc1RUJlUDNIVGRMZWYxQnMxUm85VVMzMi1Rb1BNU2lKMHVn?oc=5",
-   "veiculo": "www.plantaobrasil.net",
-   "publicado": "2026-12-27T13:14:30+00:00",
-   "temas": [
-    "politica"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Clima+esquenta+Jair+Renan+desafia+Nikolas+Ferreira+mira+lideran%C3%A7a",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 19.6
-  },
-  {
-   "id": "e3abb51437",
-   "titulo": "Decisão do STF abre caminho para agências de publicidade recuperarem créditos tributários",
-   "url": "https://valor.globo.com/empresas/marketing/noticia/2026/12/27/decisao-do-stf-abre-caminho-para-agencias-de-publicidade-recuperarem-creditos-tributarios.ghtml",
-   "veiculo": "Valor",
-   "publicado": "2026-12-27T10:00:00+00:00",
-   "temas": [
-    "economia",
-    "mercado",
-    "politica"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Decis%C3%A3o+STF+abre+caminho+para+ag%C3%AAncias+publicidade+recuperarem+cr%C3%A9ditos",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 19.3
-  },
-  {
-   "id": "a8317f6368",
-   "titulo": "Dividendos da Vale (VALE3) em 2027: o que os acionistas podem esperar?",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWHkwNTdabDNRckRrR1BWSElERU1kT2NKNDhwZWtvdXFsQ1NHOE5qRzBMVWljSW9lcFc5aDd6SGplYU9rVkJpSHQtbTRPNXNvOFBSLXBKQ2hJRHRybGVIQ2k4U1oxYnVkakZZSkZEdU1fcWdiQzNkd0VNQXpwZkczeGYtV0JVbnlrWWhOZzFIeWZBbnJyWUtr?oc=5",
-   "veiculo": "O Petróleo",
-   "publicado": "2026-12-27T13:31:33+00:00",
-   "temas": [
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Dividendos+Vale+VALE3+2027+que+acionistas+podem+esperar",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "O Petróleo",
-     "titulo": "Dividendos da Vale (VALE3) em 2027: o que os acionistas podem esperar?",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWHkwNTdabDNRckRrR1BWSElERU1kT2NKNDhwZWtvdXFsQ1NHOE5qRzBMVWljSW9lcFc5aDd6SGplYU9rVkJpSHQtbTRPNXNvOFBSLXBKQ2hJRHRybGVIQ2k4U1oxYnVkakZZSkZEdU1fcWdiQzNkd0VNQXpwZkczeGYtV0JVbnlrWWhOZzFIeWZBbnJyWUtr?oc=5"
-    }
-   ],
-   "score": 18.8
-  },
-  {
-   "id": "46bf934ab6",
-   "titulo": "PMEs em 2027: juros ainda altos e novas regras pedem planejamento desde já",
-   "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/empreendedorismo-e-trabalho/pmes-em-2027-juros-ainda-altos-e-novas-regras-pedem-planejamento-desde-ja/",
-   "veiculo": "CNN Brasil",
-   "publicado": "2026-12-27T13:30:06+00:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=PMEs+2027+juros+ainda+altos+novas+regras+pedem+planejamento",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "CNN Brasil",
-     "titulo": "PMEs em 2027: juros ainda altos e novas regras pedem planejamento desde já",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQU3l1Wnk1X3J0OVI5UW9UUzNXa2lsYkppdkJFeWRWUnRCSl9LdnVSWFlsM3NIbi1iaWNjT1pqd0dvNHdKQTBnY0RaMnRsbkY2eFZ4TEllVm81THZ6MGdlU2NKRlBIbms3Z1ZlUFJzOW9XUGNnYm1wY1VHQWRQNVQ3bWt3emZtZ18tYS1SZThzWWUxUjNPQ2JRZDB0emdmU0F5a0o0R0Rac2I0R1Fubks4aUY5TjR6RjlJQjlQZmwxODVNWFg3WWFBbWVVVFBMMWYyREFwRDlaZjFuRWxENmRkM2lXbFE?oc=5"
-    }
-   ],
-   "score": 18.7
-  },
-  {
-   "id": "6551a977c0",
-   "titulo": "SNEL11 cai 22% e paga dividendos de 18% ao ano: o que está acontecendo com o fundo?",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRHgzZG1ZMGljWi1UbUE1VTRsMk1xTkVsUWNfVHdBVW9qY0R3RUpPbkhKUjBKT3EyVVFiSjloTE9TRHh0dkczdHVxWVlERW5XeDdLSUhQR09PMDBINExqMzc5UFB4ZEFPUXFiMTJjcHd4ODhHem1XNGlSMm0wUmdhUVJZdEI0eTlFRi15Qmd3c2cydWY4MWlncGtZME44N1BINEVfQnI3RGg?oc=5",
-   "veiculo": "O Petróleo",
-   "publicado": "2026-12-27T13:21:24+00:00",
-   "temas": [
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=SNEL11+cai+22%25+paga+dividendos+18%25+ano+que+est%C3%A1",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "O Petróleo",
-     "titulo": "SNEL11 cai 22% e paga dividendos de 18% ao ano: o que está acontecendo com o fundo?",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRHgzZG1ZMGljWi1UbUE1VTRsMk1xTkVsUWNfVHdBVW9qY0R3RUpPbkhKUjBKT3EyVVFiSjloTE9TRHh0dkczdHVxWVlERW5XeDdLSUhQR09PMDBINExqMzc5UFB4ZEFPUXFiMTJjcHd4ODhHem1XNGlSMm0wUmdhUVJZdEI0eTlFRi15Qmd3c2cydWY4MWlncGtZME44N1BINEVfQnI3RGg?oc=5"
-    }
-   ],
-   "score": 18.7
-  },
-  {
-   "id": "1ceb047a2a",
-   "titulo": "As altcoins têm uma nova rival a caminho de 2027, e ela vem de Wall Street",
-   "url": "https://exame.com/future-of-money/as-altcoins-tem-uma-nova-rival-a-caminho-de-2027-e-ela-vem-de-wall-street/",
-   "veiculo": "Exame",
-   "publicado": "2026-12-27T10:00:23-03:00",
-   "temas": [
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=altcoins+t%C3%AAm+uma+nova+rival+caminho+2027%2C+ela+vem",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 18.5
-  },
-  {
-   "id": "779425cd2e",
-   "titulo": "Calor não dá trégua: São Paulo registra 37,2°C e bate novo recorde em 2026",
-   "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/calor-nao-da-tregua-sao-paulo-registra-372c-e-bate-novo-recorde-em-2026/",
-   "veiculo": "CNN Brasil",
-   "publicado": "2026-12-26T20:53:04+00:00",
-   "temas": [
-    "mercado"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Calor+n%C3%A3o+tr%C3%A9gua+S%C3%A3o+Paulo+registra+37%2C2+bate+novo",
-   "veiculos": 3,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "UOL",
-     "titulo": "São Paulo marca 37,2°C e bate recorde de calor em 2026",
-     "url": "https://www.youtube.com/watch?v=EcYB8I9TsGY"
+     "por_hora": 1258
     },
     {
-     "veiculo": "O Fluminense",
-     "titulo": "Bolsa Atleta bate recorde de beneficiários em 2026",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeG02ODRxVXpNU3JNOFk0SnJJZ2tMblh3UGFQTTVjUUVvaG1kaWg0YWtpbVJGeWRCU0oyY1hXRmk3NXFuM2lzanV2ZEt6ZF9acW9VajBVOFRia1dHQ0VMZUFGSm5TcEpzdVJiRjRWUHVXVVlPZTU4eDgwbHJKYVg5ZTRqVDhDU29H?oc=5"
-    }
-   ],
-   "score": 18.3,
-   "video_url": "https://www.youtube.com/watch?v=EcYB8I9TsGY",
-   "video_canal": "UOL",
-   "video_por_hora": 1198,
-   "video_acima_mediana": 1.0,
-   "videos": [
+     "canal": "GloboNews",
+     "titulo": "Queda de balão provoca incêndio em terminal de São Paulo",
+     "url": "https://www.youtube.com/watch?v=J5i5CenP-T0",
+     "por_hora": 745
+    },
     {
-     "canal": "UOL",
-     "titulo": "São Paulo marca 37,2°C e bate recorde de calor em 2026",
-     "url": "https://www.youtube.com/watch?v=EcYB8I9TsGY",
-     "por_hora": 1198
+     "canal": "Jovem Pan News",
+     "titulo": "Queda de balão provoca incêndio no Terminal São Mateus #shorts",
+     "url": "https://www.youtube.com/watch?v=1nfznvK6Am0",
+     "por_hora": 674
     }
    ]
   },
   {
-   "id": "a8fab3bda0",
-   "titulo": "Como lidar com as quedas dos FIIs sem perder o foco no longo prazo? | Liga de FIIs",
-   "url": "https://www.youtube.com/watch?v=z23hrogPMXw",
+   "id": "914c0d4bc5",
+   "titulo": "Lula anuncia Kassab no Ministério das Cidades, mas adia outros nomes | InfoMoney News",
+   "url": "https://www.youtube.com/watch?v=o_AbrzpP9Bk",
    "veiculo": "InfoMoney",
-   "publicado": "2026-12-27T12:00:38+00:00",
-   "temas": [
-    "mercado"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Como+lidar+com+quedas+dos+FIIs+sem+perder+foco",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 18.2,
-   "video_url": "https://www.youtube.com/watch?v=z23hrogPMXw",
-   "video_canal": "InfoMoney",
-   "video_por_hora": 98,
-   "video_acima_mediana": 1.4,
-   "videos": [
-    {
-     "canal": "InfoMoney",
-     "titulo": "Como lidar com as quedas dos FIIs sem perder o foco no longo prazo? | Liga de FIIs",
-     "url": "https://www.youtube.com/watch?v=z23hrogPMXw",
-     "por_hora": 98
-    }
-   ]
-  },
-  {
-   "id": "599aa9eb0a",
-   "titulo": "Satisfação em viver no Brasil é a pior desde 2018, diz Datafolha",
-   "url": "https://www.poder360.com.br/poder-pesquisas/satisfacao-em-viver-no-brasil-e-a-pior-desde-2018-diz-datafolha/",
-   "veiculo": "Poder360",
-   "publicado": "2026-12-27T14:06:07+00:00",
-   "temas": [
-    "politica"
-   ],
-   "video": false,
-   "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=Satisfa%C3%A7%C3%A3o+viver+Brasil+pior+desde+2018%2C+diz+Datafolha",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Valor",
-     "titulo": "Satisfação em viver no Brasil tem pior marca desde 2018, diz Datafolha",
-     "url": "https://valor.globo.com/brasil/noticia/2026/12/27/satisfao-em-viver-no-brasil-chega-pior-marca-desde-2018-diz-datafolha.ghtml"
-    }
-   ],
-   "score": 18.0
-  },
-  {
-   "id": "5583cf26a0",
-   "titulo": "M2 dos EUA atinge recorde, mas Bitcoin cai 44% no ano",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTVU5Mm1ndE1qMTd4R1dtSnlvbVNZYWVSZUxrNklrWHd6a245ME1Mem5TckVldlc4M3M2ck0yVXJCeTM2WHhSVUJla216TmszQWNSMldtRlo4S0JUb3A4VDh0anhJUDlSZ1ZDZHJzS3NWR192cDhoMzJKcnBYSkVMTS1zV2ZJLVVNNUR5NzZacDhKRVNRWnc?oc=5",
-   "veiculo": "SpaceMoney",
-   "publicado": "2026-12-27T11:37:00+00:00",
-   "temas": [
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=dos+EUA+atinge+recorde%2C+mas+Bitcoin+cai+44%25+ano",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "M2 dos EUA atinge recorde, mas Bitcoin cai 44% no ano",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTVU5Mm1ndE1qMTd4R1dtSnlvbVNZYWVSZUxrNklrWHd6a245ME1Mem5TckVldlc4M3M2ck0yVXJCeTM2WHhSVUJla216TmszQWNSMldtRlo4S0JUb3A4VDh0anhJUDlSZ1ZDZHJzS3NWR192cDhoMzJKcnBYSkVMTS1zV2ZJLVVNNUR5NzZacDhKRVNRWnc?oc=5"
-    },
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "M2 dos EUA atinge recorde, mas Bitcoin cai 44% no ano",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTVU5Mm1ndE1qMTd4R1dtSnlvbVNZYWVSZUxrNklrWHd6a245ME1Mem5TckVldlc4M3M2ck0yVXJCeTM2WHhSVUJla216TmszQWNSMldtRlo4S0JUb3A4VDh0anhJUDlSZ1ZDZHJzS3NWR192cDhoMzJKcnBYSkVMTS1zV2ZJLVVNNUR5NzZacDhKRVNRWnc?oc=5"
-    },
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "M2 dos EUA atinge recorde, mas Bitcoin cai 44% no ano",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTVU5Mm1ndE1qMTd4R1dtSnlvbVNZYWVSZUxrNklrWHd6a245ME1Mem5TckVldlc4M3M2ck0yVXJCeTM2WHhSVUJla216TmszQWNSMldtRlo4S0JUb3A4VDh0anhJUDlSZ1ZDZHJzS3NWR192cDhoMzJKcnBYSkVMTS1zV2ZJLVVNNUR5NzZacDhKRVNRWnc?oc=5"
-    }
-   ],
-   "score": 18.0
-  },
-  {
-   "id": "973f329789",
-   "titulo": "Apoiadores de Netanyahu voltam às ruas contra novo governo; Eisenkot fala em “ameaça”",
-   "url": "https://www.cnnbrasil.com.br/internacional/apoiadores-de-netanyahu-voltam-as-ruas-contra-novo-governo-eisenkot-fala-em-ameaca/",
-   "veiculo": "CNN Brasil",
-   "publicado": "2026-12-27T00:09:42+00:00",
-   "temas": [
-    "politica"
-   ],
-   "video": true,
-   "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=Apoiadores+Netanyahu+voltam+ruas+contra+novo+governo+Eisenkot+fala",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "UOL",
-     "titulo": "Manifestantes voltam a protestar contra o governo israelense",
-     "url": "https://www.youtube.com/watch?v=z8iyakW83k0"
-    }
-   ],
-   "score": 17.8,
-   "video_url": "https://www.youtube.com/watch?v=z8iyakW83k0",
-   "video_canal": "UOL",
-   "video_por_hora": 4137,
-   "video_acima_mediana": 3.5,
-   "videos": [
-    {
-     "canal": "UOL",
-     "titulo": "Manifestantes voltam a protestar contra o governo israelense",
-     "url": "https://www.youtube.com/watch?v=z8iyakW83k0",
-     "por_hora": 4137
-    }
-   ]
-  },
-  {
-   "id": "328c6ec703",
-   "titulo": "Retrospectiva 2026: o ano que começou sem dúvidas e terminou sem certezas",
-   "url": "https://www.moneytimes.com.br/retrospectiva-2026-ano-em-que-certezas-acabaram-primeiro-rsgp/",
-   "veiculo": "Money Times",
-   "publicado": "2026-12-27T11:00:00+00:00",
-   "temas": [
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Retrospectiva+2026+ano+que+come%C3%A7ou+sem+d%C3%BAvidas+terminou+sem",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 17.7
-  },
-  {
-   "id": "24a87a6d06",
-   "titulo": "SP registra 37,2°C em Interlagos e alerta para calor extremo segue",
-   "url": "https://valor.globo.com/brasil/noticia/2026/12/26/sp-registra-372c-em-interlagos-e-alerta-para-calor-extremo-segue.ghtml",
-   "veiculo": "Valor",
-   "publicado": "2026-12-26T21:25:13+00:00",
-   "temas": [
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=registra+37%2C2+Interlagos+alerta+para+calor+extremo+segue",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Lula",
-     "titulo": "Alerta de calor extremo! 🥵",
-     "url": "https://www.youtube.com/watch?v=TukAfwrZ2D0"
-    }
-   ],
-   "score": 17.7,
-   "video_url": "https://www.youtube.com/watch?v=TukAfwrZ2D0",
-   "video_canal": "Lula",
-   "video_por_hora": 4042,
-   "video_acima_mediana": 12.3,
-   "videos": [
-    {
-     "canal": "Lula",
-     "titulo": "Alerta de calor extremo! 🥵",
-     "url": "https://www.youtube.com/watch?v=TukAfwrZ2D0",
-     "por_hora": 4042
-    }
-   ]
-  },
-  {
-   "id": "f36687cfce",
-   "titulo": "‘Encruzilhada fiscal’ afasta Brasil das apostas preferidas do BNP Paribas",
-   "url": "https://valor.globo.com/financas/intraday/post/2026/12/encruzilhada-fiscal-afasta-brasil-das-apostas-preferidas-do-bnp-paribas.ghtml",
-   "veiculo": "Valor",
-   "publicado": "2026-12-27T13:04:00+00:00",
-   "temas": [
-    "comportamento",
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Encruzilhada+fiscal+afasta+Brasil+das+apostas+preferidas+BNP+Paribas",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 17.6
-  },
-  {
-   "id": "710e0459e9",
-   "titulo": "Preços dos combustíveis hoje (27 de dezembro): Inalterados",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11RDk0Wm1YNXlKM1ZxaF9kN0dSWVVyOGNtampJWnRrcFMzTVhlUDNfMEdZMl95QmtEU0NpM2ZlZFREcEIyUFVYN1JwQUNrTkt3eVBHaUNSQWN3a0hHcThsd0tlYVgwVy1fS3JuRWhB?oc=5",
-   "veiculo": "Vietnam.vn",
-   "publicado": "2026-12-27T03:27:13+00:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Pre%C3%A7os+dos+combust%C3%ADveis+hoje+dezembro+Inalterados",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Vietnam.vn",
-     "titulo": "Preços dos combustíveis hoje, 27 de dezembro: Os preços globais permanecem estáveis ​​esta semana, os preços domésticos aumentaram.",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWk9vZXAzdEFwRl91TTRyRUM0RHowdTBxVWJwWV9ybmRXVElzV2laZW5zd1oxcEZQYlpRUk9RSXZhVDVJbjE2U3FWMDgxQjZkQ0lvTG9jZ19FalV2VFdWRjdjX3hPX016UTJfWUxLQjc5UWdJUzU1NGdrVGxDSjhNLUUzR3NqYmxOMVVGYXJmdmdYNzdVejN2S1dB?oc=5"
-    },
-    {
-     "veiculo": "Vietnam.vn",
-     "titulo": "Preços dos combustíveis hoje, 27 de dezembro: Os preços mundiais do petróleo permanecem estáveis, aguardando os ajustes de preços de fim de ano.",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUG5jT2FaaHNIbWxLZ2NlZk03R1Yxbkw0Z3lwblJ1cTNXaU5aOGpxaWlsTm5JUkx3OWYwbHZQRVh0ZmgxS0lUdGc3SFREMGJHTHB5V0hEUjFxdF8zSTRpQU1DTkJUSzNnc2ZtRF9VaEQtTmROZlFrbnZaZGJNYzZKUG1QUy1zZkxLQ09ESFpNOVdabWt6UlhJd3pMakJIb0FOSFE?oc=5"
-    },
-    {
-     "veiculo": "Vietnam.vn",
-     "titulo": "Preços do ouro hoje, 27 de dezembro: Encerrando a semana em alta, o ouro na SJC apresenta pouca oscilação.",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUmprLVJtRGwwVzJQcEM3NzRaR25HZWdqdmcxVTNYbDhDX3pwWEl5U3l0TFZjcHFQTWFYNUZmOVZGZkJ1eW1xS3FBVFZHcmE3Mm12LUhVWVFnRWZQTDZyNUw5R2ZrTkFaWUl3OW16OEJRMEloVVpjcE94Z1JhZHBfdjNBSFIxV1NmU1JGdWdn?oc=5"
-    },
-    {
-     "veiculo": "Vietnam.vn",
-     "titulo": "Preços do ouro hoje (27 de dezembro): Ouro estável às vésperas do Ano Novo.",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX1lMelp0RUNLVWpLYU43djdjWWxKRFFnWkhFTFYwcFFnUGZfWXVQREFfWFZZMlJXR0VzSU1fOFJEaUlnYXJnOW1BRHB0bFNRLWVCTDc0UTdSQmZtUF9EZmd3Z1lZSFVYQnVFLTc0ajBycTQ5bU05eG5qN281emw0WUdkSHFLTDg?oc=5"
-    }
-   ],
-   "score": 17.6
-  },
-  {
-   "id": "3536148151",
-   "titulo": "Inflação preocupa 32% dos brasileiros, alta de 8 pontos em um ano",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNVhVcG40Y2FfRWNpVmVZaFVYVHNTUXF2XzNIcnpGVTgza2NIQ2ZkdW5XZDdUOGloajAxTUtzZFFMdUpzazdKaEROeEZlQkl1VHlzcVlBNTBnVnNQR0hWTkxhRWxScGttUHVhZFFwbURzOW5jcEt5YjBDd1BiUjFQQnZJMTBWdWNKVkdEOXdZV0paelg2SUNpOS1VS2xWRFRLX0wyaFgxd1ZXQ0dwdDVneEQ5S09yLUhmakhoNHNma0E2NnJr?oc=5",
-   "veiculo": "O Palaciano",
-   "publicado": "2026-12-26T20:00:00+00:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Infla%C3%A7%C3%A3o+preocupa+32%25+dos+brasileiros%2C+alta+pontos+ano",
-   "veiculos": 3,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "MundoBA",
-     "titulo": "Inflação dispara como preocupação dos brasileiros e fecha o ano acima do teto da meta",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOREhYUXlLSlNBVDBkcVFYbmR1WUdJNG5FQlNodGJVTUpscjlIY3htOENWanI2dU1FMldRUDZMNVNoa0FUa3U4eHZhMFlRYWpJa2pWWEpZVzhYbUx5c2pKMDFSV3ctN2JYREVlZXpuMTJuNFZMTnY5Ql96V2MyVW9UYjA4UmZnX2dXd1NsNTAwWHBsTGpxLWY0YmhlN21SOFBNR2JENURtQzVUU2laNjNjSHdaNk9UcktVRnc?oc=5"
-    },
-    {
-     "veiculo": "oacreagora.com",
-     "titulo": "Preocupação com inflação sobe 8 pontos em um ano e atinge 32% dos brasileiros",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNX2ZwYlZuZUZSejh5MFVmdFNjOEd1aTdHaGVUc3lFT0NaZVhaaUFObWN2b0JmVGFLMWtGUHhEbUNHWXQ1WWJzLTBxWXFscGNhVmtEUUR5VUQtVFNpbjhON1J3dFZ1WkhFMXRsNVZDZDM0Y3JTWWZiNmtZa2RDRFB1UEwtNWgza3hoV3hPSUpOTnBydHRmZWV5RTI0VkQ5a0x5dFE?oc=5"
-    }
-   ],
-   "score": 17.5
-  },
-  {
-   "id": "3e19d7fef8",
-   "titulo": "IPO recorde da Anthropic e \"assaltos\" na banca europeia. Estes foram os negócios internacionais do ano",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVXVyVUY3djRRemlYbnJmZlBxOGZqeS14dFBEMHg3NVIzcFZiRndnZE15UlVRVjdTNTlKVV92c25tOXV4WkxrNlE0WFJWMHYxQmd5SlUtSzJHWEF5Rkg5b3labldoSkcyMVNMbGVIUi1DRXlobjFzaUd4S3lRczR1bXN6b200a194TjFrQ1ZJQlRwLTdra1FkN3VtVTd4SktlTE5KM2Qyem4tUGpub2xPTUVDU3JiajViODZSV0E1Si1pZFI0QnNwR1FsUXNKMGY5a1UwcHJGWlhDRzdxYlJxTFNn?oc=5",
-   "veiculo": "Jornal de Negócios",
-   "publicado": "2026-12-27T10:00:37+00:00",
-   "temas": [
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=IPO+recorde+Anthropic+assaltos+banca+europeia.+Estes+foram+neg%C3%B3cios",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 17.3
-  },
-  {
-   "id": "7b58446b95",
-   "titulo": "Ap�s caso Master, novas regras apertam bancos, fundos e previd�ncia",
-   "url": "https://mais.uol.com.br/v/17435393",
-   "veiculo": "UOL Economia",
-   "publicado": "2026-12-26T21:03:55+00:00",
-   "temas": [
-    "comportamento",
-    "economia",
-    "mercado"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=caso+Master%2C+novas+regras+apertam+bancos%2C+fundos+previd+ncia",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "UOL Economia",
-     "titulo": "Ap�s caso Master, novas regras apertam bancos, fundos e previd�ncia",
-     "url": "https://economia.uol.com.br/colunas/mariana-barbosa/2026/12/26/apos-caso-master-novas-regras-apertam-bancos-fundos-e-previdencia.htm"
-    },
-    {
-     "veiculo": "UOL",
-     "titulo": "Após caso Master, novas regras apertam bancos, fundos e previdência",
-     "url": "https://www.youtube.com/watch?v=AsA1Qy7K7Oo"
-    }
-   ],
-   "score": 17.1,
-   "video_url": "https://www.youtube.com/watch?v=AsA1Qy7K7Oo",
-   "video_canal": "UOL",
-   "video_por_hora": 462,
-   "video_acima_mediana": 0.4,
-   "videos": [
-    {
-     "canal": "UOL",
-     "titulo": "Após caso Master, novas regras apertam bancos, fundos e previdência",
-     "url": "https://www.youtube.com/watch?v=AsA1Qy7K7Oo",
-     "por_hora": 462
-    }
-   ]
-  },
-  {
-   "id": "42eaa014a2",
-   "titulo": "Com Selic a 13,75%, pagar IPVA SP 2027 à vista com 3% vence parcelamento em 5x no CDI, prova estudo em 32.613 veículos",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50YXpuRjBsQjRxMUJjVzQ5WTN4a2RPZjU0cXB1VDgtdVZFdERqLVpocWJCZnFsdFBZZERxV2VOcUd4ZnQ3cjZpNXJuaC1uaTVGWkhLVVdtSGs2UmhtbzJkVUY0YVBOdlU5NDU4N3lpcw?oc=5",
-   "veiculo": "PIRANOT",
-   "publicado": "2026-12-27T09:40:00+00:00",
-   "temas": [
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Com+Selic+13%2C75%25%2C+pagar+IPVA+2027+vista+com+vence",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 17.1
-  },
-  {
-   "id": "d1a5dba6bf",
-   "titulo": "Casas Bahia fecha 299 lojas e vê vendas despencarem; XP aponta oportunidade para rivais e ações caem",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbTNSd3VGQ3FBYjBFSi1iQWd4TlRtUFFHcHg0R1NzQkJYOFV5Y2ZsZE9IN2UtLV9ESGNBaHMzUXZ2R1U1anVBcFV5ZDJEZktmN1d6S2oxQnlnOXVFUTBJTEhURkZsQzFyYS1hUHpqSnkwS1ZJVXZkT3JCVjFFMDJMYU5xWEFTOHk5N0s3eF9ucjBvV3lTWC1fczlhN3BMX0VZcWtsREVMWWwwN2I1RFlHbGZQbGtaekhvd1BTeElHaUNYeV9WQ1RIa0xYbnBWZXh1X0p4MWtxUDVRS0JkYllIU0FPdUxEclMz?oc=5",
-   "veiculo": "Estadão",
-   "publicado": "2026-12-27T02:24:01+00:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Casas+Bahia+fecha+299+lojas+vendas+despencarem+aponta+oportunidade",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 17.1
-  }
- ],
- "falas_e_videos": [
-  {
-   "id": "d57b48f25e",
-   "titulo": "Lula confirma Fátima Bezerra no Ministério das Mulheres",
-   "url": "https://www.youtube.com/watch?v=hTPTQtph9eU",
-   "veiculo": "Poder360",
-   "publicado": "2026-12-27T12:49:35+00:00",
+   "publicado": "2026-12-27T13:05:21.687684+00:00",
    "temas": [
     "politica"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Lula+confirma+F%C3%A1tima+Bezerra+Minist%C3%A9rio+das+Mulheres",
-   "veiculos": 10,
+   "busca_video": "https://www.youtube.com/results?search_query=Lula+anuncia+Kassab+Minist%C3%A9rio+das+Cidades%2C+mas+adia+outros",
+   "veiculos": 7,
    "rotina": false,
    "outras": [
     {
@@ -1227,56 +1302,80 @@
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQnMxUlhpMld4UFNtU1R0TGdyMkxOaGtwa2pvZlJ1Rjc2QVJJSmxOT2VoS1RYV20xNWNDUWdMbFhJR2k2d3E5VDFFTjlPb3BxX1lGT2VJSzZZRVpVUHpvUWpRVTNfNS1OaUJ0aDlITzFLUHVWc1F4X3FUUHB6TDlyTlhURFlheGJYLWZYdzhkLWhSOFdZczItcGViWXh1OTZoYzR6eE5XVGpReUxnWHhJ0gG3AUFVX3lxTFBIQzR3dXJONnF5ZEdEUVFLd3hKWjdmSUZPVFo3UDJjZTlnNXM1b1ZqeXQ5TkhCX01xTkdJWE5LUkJBd3pTR0hjS05PVUlQdnMzNllocXFaeG1Qa2hrXzVvZHZ5WTVpT3Z2OThOcGU0akJpY3hodE9JY0VLRjk1cTl4Q1pZVFZmd1lpNHR5a3ZnaDhvYW83S01maWg0Y3loNTVQNXJwZnZPZ3lxZVJRSFlQMW1Ga1IzVQ?oc=5"
     }
    ],
-   "score": 46.5,
-   "video_url": "https://www.youtube.com/watch?v=3sd9OOPtCZw",
-   "video_canal": "GloboNews",
-   "video_por_hora": 2473,
-   "video_acima_mediana": 8.6,
+   "score": 32.5,
+   "video_url": "https://www.youtube.com/watch?v=_aVHuHo2Yp4",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 1340,
+   "video_acima_mediana": 2.4,
    "videos": [
-    {
-     "canal": "GloboNews",
-     "titulo": "Lula anuncia Kassab e Fátima Bezerra como ministros do próximo mandato",
-     "url": "https://www.youtube.com/watch?v=3sd9OOPtCZw",
-     "por_hora": 2473
-    },
     {
      "canal": "Jovem Pan News",
      "titulo": "Lula anuncia Kassab e Fátima Bezerra como ministros; Mehero comenta",
      "url": "https://www.youtube.com/watch?v=_aVHuHo2Yp4",
-     "por_hora": 587
-    },
-    {
-     "canal": "Jovem Pan News",
-     "titulo": "Lula anuncia Fátima Bezerra e confirma Kassab no próximo governo",
-     "url": "https://www.youtube.com/watch?v=y8TTRihToPg",
-     "por_hora": 356
-    },
-    {
-     "canal": "Poder360",
-     "titulo": "Lula confirma Fátima Bezerra no Ministério das Mulheres",
-     "url": "https://www.youtube.com/watch?v=hTPTQtph9eU",
-     "por_hora": 179
+     "por_hora": 1340
     },
     {
      "canal": "InfoMoney",
      "titulo": "Lula anuncia Kassab no Ministério das Cidades, mas adia outros nomes | InfoMoney News",
      "url": "https://www.youtube.com/watch?v=o_AbrzpP9Bk",
-     "por_hora": 121
+     "por_hora": 107
     },
     {
      "canal": "InfoMoney",
      "titulo": "Lula anuncia Kassab no Ministério das Cidades, mas guarda outros nomes | InfoMoney News",
      "url": "https://www.youtube.com/watch?v=kvjhLDwasY0",
-     "por_hora": 45
+     "por_hora": 40
+    }
+   ]
+  },
+  {
+   "id": "1b86796d51",
+   "titulo": "PF prende advogado que ameaçou matar Lula e apoiadores | CNN AGORA",
+   "url": "https://www.youtube.com/watch?v=cxB7DBZF6Ts",
+   "veiculo": "CNN Brasil",
+   "publicado": "2026-12-27T14:58:38+00:00",
+   "temas": [
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=prende+advogado+que+amea%C3%A7ou+matar+Lula+apoiadores+CNN+AGORA",
+   "veiculos": 2,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Jovem Pan News",
+     "titulo": "PF prende advogado por incitar morte de Lula",
+     "url": "https://www.youtube.com/watch?v=KZQxXFDc5GQ"
+    }
+   ],
+   "score": 27.1,
+   "video_url": "https://www.youtube.com/watch?v=cxB7DBZF6Ts",
+   "video_canal": "CNN Brasil",
+   "video_por_hora": 15918,
+   "video_acima_mediana": 3.3,
+   "videos": [
+    {
+     "canal": "CNN Brasil",
+     "titulo": "PF prende advogado que ameaçou matar Lula e apoiadores | CNN AGORA",
+     "url": "https://www.youtube.com/watch?v=cxB7DBZF6Ts",
+     "por_hora": 15918
+    },
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "PF prende advogado por incitar morte de Lula",
+     "url": "https://www.youtube.com/watch?v=KZQxXFDc5GQ",
+     "por_hora": 4190
     }
    ]
   },
   {
    "id": "a3cd40993c",
    "titulo": "Justiça manda EBC esclarecer transmissão do show de Roger Waters na posse de Lula",
-   "url": "https://www.infomoney.com.br/mercados/justica-manda-ebc-esclarecer-transmissao-do-show-de-roger-waters-na-posse-de-lula/",
-   "veiculo": "InfoMoney",
-   "publicado": "2026-12-27T13:50:00+00:00",
+   "url": "https://www.moneytimes.com.br/justica-manda-ebc-esclarecer-transmissao-do-show-de-roger-waters-na-posse-de-lula/",
+   "veiculo": "Money Times",
+   "publicado": "2026-12-27T15:15:25+00:00",
    "temas": [
     "mercado",
     "politica"
@@ -1288,456 +1387,301 @@
    "rotina": false,
    "outras": [
     {
+     "veiculo": "Seu Dinheiro",
+     "titulo": "Show de Roger Waters na posse de Lula: Justiça dá 72 horas para EBC prestar esclarecimentos",
+     "url": "https://www.seudinheiro.com/2026/politica/justica-manda-ebc-esclarecer-transmissao-do-show-de-roger-waters-na-posse-de-lula-rmjk/"
+    },
+    {
      "veiculo": "GloboNews",
      "titulo": "Justiça quer detalhes sobre show de Roger Waters na posse de Lula",
      "url": "https://www.youtube.com/watch?v=dQOuGRWmQdc"
-    },
-    {
-     "veiculo": "CNN Brasil",
-     "titulo": "Justiça dá 72 horas para EBC explicar transmissão de show de Roger Waters na posse de Lula",
-     "url": "https://www.cnnbrasil.com.br/politica/justica-da-72-horas-para-ebc-explicar-transmissao-de-show-de-roger-waters-na-posse-de-lula/"
     }
    ],
-   "score": 33.8,
+   "score": 26.7,
    "video_url": "https://www.youtube.com/watch?v=dQOuGRWmQdc",
    "video_canal": "GloboNews",
-   "video_por_hora": 2233,
-   "video_acima_mediana": 7.8,
+   "video_por_hora": 2254,
+   "video_acima_mediana": 8.3,
    "videos": [
     {
      "canal": "GloboNews",
      "titulo": "Justiça quer detalhes sobre show de Roger Waters na posse de Lula",
      "url": "https://www.youtube.com/watch?v=dQOuGRWmQdc",
-     "por_hora": 2233
+     "por_hora": 2254
     }
    ]
   },
   {
-   "id": "7c7b62c11a",
-   "titulo": "Datafolha: Rejeição ao STF recua, mas 4 em cada 10 brasileiros ainda avaliam ministros negativamente",
-   "url": "https://www.moneytimes.com.br/datafolha-40-consideram-trabalho-dos-ministros-do-stf-ruim-ou-pessimo-lils/",
-   "veiculo": "Money Times",
-   "publicado": "2026-12-27T00:06:35.603360+00:00",
+   "id": "f14f9478e8",
+   "titulo": "Lula ironiza teoria conspiratória e brinca que tem cinco clones | InfoMoney News",
+   "url": "https://www.youtube.com/watch?v=bMS0oNr9xTw",
+   "veiculo": "InfoMoney",
+   "publicado": "2026-12-27T17:43:46+00:00",
    "temas": [
     "mercado",
     "politica"
    ],
    "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Datafolha+Rejei%C3%A7%C3%A3o+STF+recua%2C+mas+cada+brasileiros+ainda+avaliam",
-   "veiculos": 4,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=Lula+ironiza+teoria+conspirat%C3%B3ria+brinca+que+tem+cinco+clones",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 24.9,
+   "video_url": "https://www.youtube.com/watch?v=bMS0oNr9xTw",
+   "video_canal": "InfoMoney",
+   "video_por_hora": 50,
+   "video_acima_mediana": 0.5,
+   "videos": [
+    {
+     "canal": "InfoMoney",
+     "titulo": "Lula ironiza teoria conspiratória e brinca que tem cinco clones | InfoMoney News",
+     "url": "https://www.youtube.com/watch?v=bMS0oNr9xTw",
+     "por_hora": 50
+    }
+   ]
+  },
+  {
+   "id": "352ef089da",
+   "titulo": "Imagem do STF melhora levemente, mas 40% ainda avaliam trabalho dos ministros como ruim ou péssimo, diz Datafolha",
+   "url": "https://www.seudinheiro.com/2026/economia/datafolha-40-consideram-trabalho-dos-ministros-do-stf-ruim-ou-pessimo/",
+   "veiculo": "Seu Dinheiro",
+   "publicado": "2026-12-27T00:05:21.687684+00:00",
+   "temas": [
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=Imagem+STF+melhora+levemente%2C+mas+40%25+ainda+avaliam+trabalho",
+   "veiculos": 2,
    "rotina": false,
    "outras": [
     {
      "veiculo": "Jovem Pan News",
      "titulo": "Datafolha: 40% dos brasileiros avalia STF como ‘ruim’",
      "url": "https://www.youtube.com/watch?v=-iJQd24TVv4"
-    },
-    {
-     "veiculo": "Blog do Levi Dantas",
-     "titulo": "Datafolha: 40% avaliam como ruim ou péssimo trabalho dos ministros do STF",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaEJXSVFvekpIR3RFWWVQalVXVXdZZlZuWkY2dTlLVVZFckFmOGZ2eksyem03Vjh2SVJlMVF3S1RMM2dTQjFOdHRvUUg0aG5INGp4Um5zQThoQV9uem5ZZzdLSkhjMGxVel9aSGRzZzdXajhWLTE0UzI1cXN2bVEycUNwOTkzM3VRSTNGNkF3?oc=5"
-    },
-    {
-     "veiculo": "Seu Dinheiro",
-     "titulo": "Imagem do STF melhora levemente, mas 40% ainda avaliam trabalho dos ministros como ruim ou péssimo, diz Datafolha",
-     "url": "https://www.seudinheiro.com/2026/economia/datafolha-40-consideram-trabalho-dos-ministros-do-stf-ruim-ou-pessimo/"
     }
    ],
-   "score": 32.7,
+   "score": 21.0,
    "video_url": "https://www.youtube.com/watch?v=-iJQd24TVv4",
    "video_canal": "Jovem Pan News",
-   "video_por_hora": 1286,
-   "video_acima_mediana": 3.8,
+   "video_por_hora": 1222,
+   "video_acima_mediana": 2.2,
    "videos": [
     {
      "canal": "Jovem Pan News",
      "titulo": "Datafolha: 40% dos brasileiros avalia STF como ‘ruim’",
      "url": "https://www.youtube.com/watch?v=-iJQd24TVv4",
-     "por_hora": 1286
+     "por_hora": 1222
     }
    ]
   },
   {
-   "id": "cb28440566",
-   "titulo": "Vídeo: Terminal de ônibus pega fogo após queda de balão na zona Leste de São Paulo",
-   "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/video-terminal-de-onibus-pega-fogo-apos-queda-de-balao-na-zona-leste-de-sao-paulo/",
-   "veiculo": "CNN Brasil",
-   "publicado": "2026-12-27T13:33:08+00:00",
+   "id": "083380c02a",
+   "titulo": "Arrecadação bate R$ 4 trilhões e gastos preocupam; Mehanna comenta",
+   "url": "https://www.youtube.com/watch?v=BkjKROEY5Lo",
+   "veiculo": "Jovem Pan News",
+   "publicado": "2026-12-27T14:19:42+00:00",
    "temas": [
-    "mercado"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=V%C3%ADdeo+Terminal+%C3%B4nibus+pega+fogo+ap%C3%B3s+queda+bal%C3%A3o+zona",
-   "veiculos": 3,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "UOL",
-     "titulo": "Queda de balão causa incêndio no Terminal São Mateus; veja vídeo",
-     "url": "https://www.youtube.com/watch?v=NR4nlr2xh-0"
-    },
-    {
-     "veiculo": "Band Jornalismo",
-     "titulo": "Queda de balão provoca incêndio na Zona Leste de SP",
-     "url": "https://www.youtube.com/watch?v=Ju4oDT8xPQg"
-    },
-    {
-     "veiculo": "CNN Brasil",
-     "titulo": "Terminal de ônibus pega fogo após queda de balão na zona Leste de São Paulo | CNN AGORA",
-     "url": "https://www.youtube.com/watch?v=uVHsy-wmrOs"
-    }
-   ],
-   "score": 20.1,
-   "video_url": "https://www.youtube.com/watch?v=uVHsy-wmrOs",
-   "video_canal": "CNN Brasil",
-   "video_por_hora": 3364,
-   "video_acima_mediana": 1.1,
-   "videos": [
-    {
-     "canal": "CNN Brasil",
-     "titulo": "Terminal de ônibus pega fogo após queda de balão na zona Leste de São Paulo | CNN AGORA",
-     "url": "https://www.youtube.com/watch?v=uVHsy-wmrOs",
-     "por_hora": 3364
-    },
-    {
-     "canal": "UOL",
-     "titulo": "Queda de balão causa incêndio no Terminal São Mateus; veja vídeo",
-     "url": "https://www.youtube.com/watch?v=NR4nlr2xh-0",
-     "por_hora": 2272
-    },
-    {
-     "canal": "Band Jornalismo",
-     "titulo": "Queda de balão provoca incêndio na Zona Leste de SP",
-     "url": "https://www.youtube.com/watch?v=Ju4oDT8xPQg",
-     "por_hora": 1173
-    }
-   ]
-  },
-  {
-   "id": "34e10e8d11",
-   "titulo": "Presidente Lula e Janones falam com o Exército",
-   "url": "https://www.youtube.com/watch?v=FD9lRANwsgI",
-   "veiculo": "Lula",
-   "publicado": "2026-12-26T16:06:38+00:00",
-   "temas": [
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Presidente+Lula+Janones+falam+com+Ex%C3%A9rcito",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 19.9,
-   "video_url": "https://www.youtube.com/watch?v=FD9lRANwsgI",
-   "video_canal": "Lula",
-   "video_por_hora": 27718,
-   "video_acima_mediana": 84.1,
-   "videos": [
-    {
-     "canal": "Lula",
-     "titulo": "Presidente Lula e Janones falam com o Exército",
-     "url": "https://www.youtube.com/watch?v=FD9lRANwsgI",
-     "por_hora": 27718
-    }
-   ]
-  },
-  {
-   "id": "779425cd2e",
-   "titulo": "Calor não dá trégua: São Paulo registra 37,2°C e bate novo recorde em 2026",
-   "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/calor-nao-da-tregua-sao-paulo-registra-372c-e-bate-novo-recorde-em-2026/",
-   "veiculo": "CNN Brasil",
-   "publicado": "2026-12-26T20:53:04+00:00",
-   "temas": [
-    "mercado"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Calor+n%C3%A3o+tr%C3%A9gua+S%C3%A3o+Paulo+registra+37%2C2+bate+novo",
-   "veiculos": 3,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "UOL",
-     "titulo": "São Paulo marca 37,2°C e bate recorde de calor em 2026",
-     "url": "https://www.youtube.com/watch?v=EcYB8I9TsGY"
-    },
-    {
-     "veiculo": "O Fluminense",
-     "titulo": "Bolsa Atleta bate recorde de beneficiários em 2026",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeG02ODRxVXpNU3JNOFk0SnJJZ2tMblh3UGFQTTVjUUVvaG1kaWg0YWtpbVJGeWRCU0oyY1hXRmk3NXFuM2lzanV2ZEt6ZF9acW9VajBVOFRia1dHQ0VMZUFGSm5TcEpzdVJiRjRWUHVXVVlPZTU4eDgwbHJKYVg5ZTRqVDhDU29H?oc=5"
-    }
-   ],
-   "score": 18.3,
-   "video_url": "https://www.youtube.com/watch?v=EcYB8I9TsGY",
-   "video_canal": "UOL",
-   "video_por_hora": 1198,
-   "video_acima_mediana": 1.0,
-   "videos": [
-    {
-     "canal": "UOL",
-     "titulo": "São Paulo marca 37,2°C e bate recorde de calor em 2026",
-     "url": "https://www.youtube.com/watch?v=EcYB8I9TsGY",
-     "por_hora": 1198
-    }
-   ]
-  },
-  {
-   "id": "a8fab3bda0",
-   "titulo": "Como lidar com as quedas dos FIIs sem perder o foco no longo prazo? | Liga de FIIs",
-   "url": "https://www.youtube.com/watch?v=z23hrogPMXw",
-   "veiculo": "InfoMoney",
-   "publicado": "2026-12-27T12:00:38+00:00",
-   "temas": [
-    "mercado"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Como+lidar+com+quedas+dos+FIIs+sem+perder+foco",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 18.2,
-   "video_url": "https://www.youtube.com/watch?v=z23hrogPMXw",
-   "video_canal": "InfoMoney",
-   "video_por_hora": 98,
-   "video_acima_mediana": 1.4,
-   "videos": [
-    {
-     "canal": "InfoMoney",
-     "titulo": "Como lidar com as quedas dos FIIs sem perder o foco no longo prazo? | Liga de FIIs",
-     "url": "https://www.youtube.com/watch?v=z23hrogPMXw",
-     "por_hora": 98
-    }
-   ]
-  },
-  {
-   "id": "973f329789",
-   "titulo": "Apoiadores de Netanyahu voltam às ruas contra novo governo; Eisenkot fala em “ameaça”",
-   "url": "https://www.cnnbrasil.com.br/internacional/apoiadores-de-netanyahu-voltam-as-ruas-contra-novo-governo-eisenkot-fala-em-ameaca/",
-   "veiculo": "CNN Brasil",
-   "publicado": "2026-12-27T00:09:42+00:00",
-   "temas": [
-    "politica"
-   ],
-   "video": true,
-   "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=Apoiadores+Netanyahu+voltam+ruas+contra+novo+governo+Eisenkot+fala",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "UOL",
-     "titulo": "Manifestantes voltam a protestar contra o governo israelense",
-     "url": "https://www.youtube.com/watch?v=z8iyakW83k0"
-    }
-   ],
-   "score": 17.8,
-   "video_url": "https://www.youtube.com/watch?v=z8iyakW83k0",
-   "video_canal": "UOL",
-   "video_por_hora": 4137,
-   "video_acima_mediana": 3.5,
-   "videos": [
-    {
-     "canal": "UOL",
-     "titulo": "Manifestantes voltam a protestar contra o governo israelense",
-     "url": "https://www.youtube.com/watch?v=z8iyakW83k0",
-     "por_hora": 4137
-    }
-   ]
-  },
-  {
-   "id": "24a87a6d06",
-   "titulo": "SP registra 37,2°C em Interlagos e alerta para calor extremo segue",
-   "url": "https://valor.globo.com/brasil/noticia/2026/12/26/sp-registra-372c-em-interlagos-e-alerta-para-calor-extremo-segue.ghtml",
-   "veiculo": "Valor",
-   "publicado": "2026-12-26T21:25:13+00:00",
-   "temas": [
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=registra+37%2C2+Interlagos+alerta+para+calor+extremo+segue",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Lula",
-     "titulo": "Alerta de calor extremo! 🥵",
-     "url": "https://www.youtube.com/watch?v=TukAfwrZ2D0"
-    }
-   ],
-   "score": 17.7,
-   "video_url": "https://www.youtube.com/watch?v=TukAfwrZ2D0",
-   "video_canal": "Lula",
-   "video_por_hora": 4042,
-   "video_acima_mediana": 12.3,
-   "videos": [
-    {
-     "canal": "Lula",
-     "titulo": "Alerta de calor extremo! 🥵",
-     "url": "https://www.youtube.com/watch?v=TukAfwrZ2D0",
-     "por_hora": 4042
-    }
-   ]
-  },
-  {
-   "id": "7b58446b95",
-   "titulo": "Ap�s caso Master, novas regras apertam bancos, fundos e previd�ncia",
-   "url": "https://mais.uol.com.br/v/17435393",
-   "veiculo": "UOL Economia",
-   "publicado": "2026-12-26T21:03:55+00:00",
-   "temas": [
-    "comportamento",
     "economia",
     "mercado"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=caso+Master%2C+novas+regras+apertam+bancos%2C+fundos+previd+ncia",
-   "veiculos": 2,
+   "busca_video": "https://www.youtube.com/results?search_query=Arrecada%C3%A7%C3%A3o+bate+trilh%C3%B5es+gastos+preocupam+Mehanna+comenta",
+   "veiculos": 1,
    "rotina": false,
-   "outras": [
-    {
-     "veiculo": "UOL Economia",
-     "titulo": "Ap�s caso Master, novas regras apertam bancos, fundos e previd�ncia",
-     "url": "https://economia.uol.com.br/colunas/mariana-barbosa/2026/12/26/apos-caso-master-novas-regras-apertam-bancos-fundos-e-previdencia.htm"
-    },
-    {
-     "veiculo": "UOL",
-     "titulo": "Após caso Master, novas regras apertam bancos, fundos e previdência",
-     "url": "https://www.youtube.com/watch?v=AsA1Qy7K7Oo"
-    }
-   ],
-   "score": 17.1,
-   "video_url": "https://www.youtube.com/watch?v=AsA1Qy7K7Oo",
-   "video_canal": "UOL",
-   "video_por_hora": 462,
-   "video_acima_mediana": 0.4,
+   "outras": [],
+   "score": 20.6,
+   "video_url": "https://www.youtube.com/watch?v=BkjKROEY5Lo",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 495,
+   "video_acima_mediana": 0.9,
    "videos": [
     {
-     "canal": "UOL",
-     "titulo": "Após caso Master, novas regras apertam bancos, fundos e previdência",
-     "url": "https://www.youtube.com/watch?v=AsA1Qy7K7Oo",
-     "por_hora": 462
+     "canal": "Jovem Pan News",
+     "titulo": "Arrecadação bate R$ 4 trilhões e gastos preocupam; Mehanna comenta",
+     "url": "https://www.youtube.com/watch?v=BkjKROEY5Lo",
+     "por_hora": 495
     }
    ]
   },
   {
-   "id": "485fa8e7b6",
-   "titulo": "PF prende advogado que ameaçou matar Lula e apoiadores",
-   "url": "https://www.cnnbrasil.com.br/politica/pf-prende-advogado-que-ameacou-matar-lula-e-apoiadores/",
-   "veiculo": "CNN Brasil",
-   "publicado": "2026-12-27T12:36:45+00:00",
+   "id": "5e4bc0639b",
+   "titulo": "Nova jornada 5x2 encarece construção e preocupa setor",
+   "url": "https://www.youtube.com/watch?v=Dw_r9f9HyVw",
+   "veiculo": "Jovem Pan News",
+   "publicado": "2026-12-27T14:30:05+00:00",
    "temas": [
+    "economia",
     "mercado",
     "politica"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=prende+advogado+que+amea%C3%A7ou+matar+Lula+apoiadores",
+   "busca_video": "https://www.youtube.com/results?search_query=Nova+jornada+5x2+encarece+constru%C3%A7%C3%A3o+preocupa+setor",
    "veiculos": 1,
    "rotina": false,
-   "outras": [
-    {
-     "veiculo": "CNN Brasil",
-     "titulo": "PF prende advogado que ameaçou matar Lula e apoiadores | CNN AGORA",
-     "url": "https://www.youtube.com/watch?v=cxB7DBZF6Ts"
-    }
-   ],
-   "score": 16.7,
-   "video_url": "https://www.youtube.com/watch?v=cxB7DBZF6Ts",
-   "video_canal": "CNN Brasil",
-   "video_por_hora": 5705,
-   "video_acima_mediana": 1.9,
+   "outras": [],
+   "score": 19.9,
+   "video_url": "https://www.youtube.com/watch?v=Dw_r9f9HyVw",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 953,
+   "video_acima_mediana": 1.7,
    "videos": [
     {
-     "canal": "CNN Brasil",
-     "titulo": "PF prende advogado que ameaçou matar Lula e apoiadores | CNN AGORA",
-     "url": "https://www.youtube.com/watch?v=cxB7DBZF6Ts",
-     "por_hora": 5705
+     "canal": "Jovem Pan News",
+     "titulo": "Nova jornada 5x2 encarece construção e preocupa setor",
+     "url": "https://www.youtube.com/watch?v=Dw_r9f9HyVw",
+     "por_hora": 953
     }
    ]
   },
   {
-   "id": "aedc1179b4",
-   "titulo": "Alerta de Rogério Marinho, futuro presidente do Senado Federal, sobre a segurança pública no Brasil",
-   "url": "https://www.youtube.com/watch?v=-INJHglRuVY",
-   "veiculo": "PL",
-   "publicado": "2026-12-26T22:01:11+00:00",
+   "id": "830dd37ddd",
+   "titulo": "Novo ministro de Lula, Kassab atuou nas gestões Dilma, Temer e Tarcísio",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/26/kassab-atuou-nas-gestoes-dilma-temer-e-tarcisio.ghtml",
+   "veiculo": "Valor",
+   "publicado": "2026-12-27T14:23:10+00:00",
    "temas": [
-    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Novo+ministro+Lula%2C+Kassab+atuou+nas+gest%C3%B5es+Dilma%2C+Temer",
+   "veiculos": 2,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Jovem Pan News",
+     "titulo": "\"Kassab é um ganho para Lula e perda para Tarcísio\", diz Mehanna",
+     "url": "https://www.youtube.com/watch?v=wJg6CIoZLDg"
+    }
+   ],
+   "score": 17.7,
+   "video_url": "https://www.youtube.com/watch?v=wJg6CIoZLDg",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 561,
+   "video_acima_mediana": 1.0,
+   "videos": [
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "\"Kassab é um ganho para Lula e perda para Tarcísio\", diz Mehanna",
+     "url": "https://www.youtube.com/watch?v=wJg6CIoZLDg",
+     "por_hora": 561
+    }
+   ]
+  },
+  {
+   "id": "8779f9281e",
+   "titulo": "Petróleo impulsiona exportações brasileiras | HORA H DO AGRO",
+   "url": "https://www.youtube.com/watch?v=KVpW5Lv01Dc",
+   "veiculo": "Jovem Pan News",
+   "publicado": "2026-12-27T13:59:39+00:00",
+   "temas": [
+    "mercado"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Petr%C3%B3leo+impulsiona+exporta%C3%A7%C3%B5es+brasileiras+HORA+AGRO",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 17.4,
+   "video_url": "https://www.youtube.com/watch?v=KVpW5Lv01Dc",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 377,
+   "video_acima_mediana": 0.7,
+   "videos": [
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Petróleo impulsiona exportações brasileiras | HORA H DO AGRO",
+     "url": "https://www.youtube.com/watch?v=KVpW5Lv01Dc",
+     "por_hora": 377
+    }
+   ]
+  },
+  {
+   "id": "fb0d85309d",
+   "titulo": "Lula e Padilha orientam sobre calor extremo no país",
+   "url": "https://www.youtube.com/watch?v=8je1ttg2ba4",
+   "veiculo": "Poder360",
+   "publicado": "2026-12-27T14:30:10+00:00",
+   "temas": [
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Lula+Padilha+orientam+sobre+calor+extremo+pa%C3%ADs",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Poder360",
+     "titulo": "Em vídeo, Lula e Padilha orientam sobre calor extremo no país",
+     "url": "https://www.poder360.com.br/poder-saude/em-video-lula-e-padilha-orientam-sobre-calor-extremo-no-pais/"
+    }
+   ],
+   "score": 17.2,
+   "video_url": "https://www.youtube.com/watch?v=8je1ttg2ba4",
+   "video_canal": "Poder360",
+   "video_por_hora": 1634,
+   "video_acima_mediana": 10.2,
+   "videos": [
+    {
+     "canal": "Poder360",
+     "titulo": "Lula e Padilha orientam sobre calor extremo no país",
+     "url": "https://www.youtube.com/watch?v=8je1ttg2ba4",
+     "por_hora": 1634
+    }
+   ]
+  },
+  {
+   "id": "dba6287f89",
+   "titulo": "Satisfação em viver no Brasil tem pior marca desde 2018, diz Datafolha",
+   "url": "https://valor.globo.com/brasil/noticia/2026/12/27/satisfao-em-viver-no-brasil-chega-pior-marca-desde-2018-diz-datafolha.ghtml",
+   "veiculo": "Valor",
+   "publicado": "2026-12-27T15:14:53+00:00",
+   "temas": [
     "politica"
    ],
    "video": true,
    "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=Alerta+Rog%C3%A9rio+Marinho%2C+futuro+presidente+Senado+Federal%2C+sobre+seguran%C3%A7a",
-   "veiculos": 1,
+   "busca_video": "https://www.youtube.com/results?search_query=Satisfa%C3%A7%C3%A3o+viver+Brasil+tem+pior+marca+desde+2018%2C+diz",
+   "veiculos": 2,
    "rotina": false,
-   "outras": [],
-   "score": 16.3,
-   "video_url": "https://www.youtube.com/watch?v=-INJHglRuVY",
-   "video_canal": "PL",
-   "video_por_hora": 85,
-   "video_acima_mediana": 12.6,
+   "outras": [
+    {
+     "veiculo": "CNN Brasil",
+     "titulo": "Datafolha: 52% dizem estar satisfeitos em viver no Brasil, menor índice desde 2018 | CNN AGORA",
+     "url": "https://www.youtube.com/watch?v=INLXtFkT3Ag"
+    }
+   ],
+   "score": 17.1,
+   "video_url": "https://www.youtube.com/watch?v=INLXtFkT3Ag",
+   "video_canal": "CNN Brasil",
+   "video_por_hora": 591,
+   "video_acima_mediana": 0.1,
    "videos": [
     {
-     "canal": "PL",
-     "titulo": "Alerta de Rogério Marinho, futuro presidente do Senado Federal, sobre a segurança pública no Brasil",
-     "url": "https://www.youtube.com/watch?v=-INJHglRuVY",
-     "por_hora": 85
+     "canal": "CNN Brasil",
+     "titulo": "Datafolha: 52% dizem estar satisfeitos em viver no Brasil, menor índice desde 2018 | CNN AGORA",
+     "url": "https://www.youtube.com/watch?v=INLXtFkT3Ag",
+     "por_hora": 591
     }
    ]
   }
  ],
  "youtube": [
   {
-   "titulo": "Presidente Lula e Janones falam com o Exército",
-   "url": "https://www.youtube.com/watch?v=FD9lRANwsgI",
-   "canal": "Lula",
-   "publicado": "2026-12-26T16:06:38+00:00",
-   "views": 609784,
-   "por_hora": 27718,
-   "acima_mediana": 84.1,
-   "temas": [
-    "politica"
-   ]
-  },
-  {
-   "titulo": "Cuba alerta EUA: ilha será \"inferno na terra\" em caso de invasão | DESTAQUES DA SEMANA",
-   "url": "https://www.youtube.com/watch?v=yi8fDs86ROw",
+   "titulo": "QUEDA DE BALÃO CAUSA INCÊNDIO EM TERMINAL NA ZONA LESTE DE SP - 27/12/2026",
+   "url": "https://www.youtube.com/watch?v=TJV2PFhSeHo",
    "canal": "CNN Brasil",
-   "publicado": "2026-12-26T22:00:10+00:00",
-   "views": 228536,
-   "por_hora": 14189,
-   "acima_mediana": 4.7,
-   "temas": [
-    "politica"
-   ]
-  },
-  {
-   "titulo": "EUA x Cuba: Trump ameaça regime e Díaz-Canel promete \"inferno na terra\" | DESTAQUES DA SEMANA",
-   "url": "https://www.youtube.com/watch?v=7xANzm3uKE0",
-   "canal": "CNN Brasil",
-   "publicado": "2026-12-27T01:00:11+00:00",
-   "views": 150421,
-   "por_hora": 11477,
-   "acima_mediana": 3.8,
-   "temas": [
-    "politica"
-   ]
-  },
-  {
-   "titulo": "GCM de Carapicuíba derruba dois homens em moto e comemora: “Vai morrer, gordão”",
-   "url": "https://www.youtube.com/watch?v=js_6Pt034hU",
-   "canal": "UOL",
-   "publicado": "2026-12-26T22:01:05+00:00",
-   "views": 106430,
-   "por_hora": 6614,
-   "acima_mediana": 5.5,
+   "publicado": "2026-12-27T16:16:11+00:00",
+   "views": 124595,
+   "por_hora": 68473,
+   "acima_mediana": 14.3,
    "temas": [
     "mercado"
    ]
@@ -1747,23 +1691,84 @@
    "url": "https://www.youtube.com/watch?v=cxB7DBZF6Ts",
    "canal": "CNN Brasil",
    "publicado": "2026-12-27T12:36:45+00:00",
-   "views": 8543,
-   "por_hora": 5705,
-   "acima_mediana": 1.9,
+   "views": 87180,
+   "por_hora": 15918,
+   "acima_mediana": 3.3,
    "temas": [
     "mercado",
     "politica"
    ]
   },
   {
-   "titulo": "STF aguarda manifestação de Mendonça sobre relatoria do caso Master | Jornal da Band",
-   "url": "https://www.youtube.com/watch?v=sp77WfU1WxY",
-   "canal": "Band Jornalismo",
-   "publicado": "2026-12-26T23:27:51+00:00",
-   "views": 78418,
-   "por_hora": 5354,
-   "acima_mediana": 4.6,
+   "titulo": "Terminal de ônibus pega fogo após queda de balão na zona Leste de São Paulo | CNN AGORA",
+   "url": "https://www.youtube.com/watch?v=uVHsy-wmrOs",
+   "canal": "CNN Brasil",
+   "publicado": "2026-12-27T12:40:20+00:00",
+   "views": 73978,
+   "por_hora": 13656,
+   "acima_mediana": 2.8,
    "temas": [
+    "mercado"
+   ]
+  },
+  {
+   "titulo": "EUA x Cuba: Trump ameaça regime e Díaz-Canel promete \"inferno na terra\" | DESTAQUES DA SEMANA",
+   "url": "https://www.youtube.com/watch?v=7xANzm3uKE0",
+   "canal": "CNN Brasil",
+   "publicado": "2026-12-27T01:00:11+00:00",
+   "views": 195457,
+   "por_hora": 11439,
+   "acima_mediana": 2.4,
+   "temas": [
+    "politica"
+   ]
+  },
+  {
+   "titulo": "GCM de Carapicuíba derruba dois homens em moto e comemora: “Vai morrer, gordão”",
+   "url": "https://www.youtube.com/watch?v=js_6Pt034hU",
+   "canal": "UOL",
+   "publicado": "2026-12-26T22:01:05+00:00",
+   "views": 134090,
+   "por_hora": 6681,
+   "acima_mediana": 1.7,
+   "temas": [
+    "mercado"
+   ]
+  },
+  {
+   "titulo": "XPeng, UBTech e Neura Robotics: os bastidores da nova corrida dos humanoides | O Impensável",
+   "url": "https://www.youtube.com/watch?v=iVHtfAUK_rc",
+   "canal": "UOL",
+   "publicado": "2026-12-27T14:00:38+00:00",
+   "views": 21617,
+   "por_hora": 5300,
+   "acima_mediana": 1.4,
+   "temas": [
+    "mercado"
+   ]
+  },
+  {
+   "titulo": "Queda de balão causa incêndio no Terminal São Mateus; veja vídeo",
+   "url": "https://www.youtube.com/watch?v=NR4nlr2xh-0",
+   "canal": "UOL",
+   "publicado": "2026-12-27T13:33:08+00:00",
+   "views": 19542,
+   "por_hora": 4307,
+   "acima_mediana": 1.1,
+   "temas": [
+    "mercado"
+   ]
+  },
+  {
+   "titulo": "PF prende advogado por incitar morte de Lula",
+   "url": "https://www.youtube.com/watch?v=KZQxXFDc5GQ",
+   "canal": "Jovem Pan News",
+   "publicado": "2026-12-27T14:58:38+00:00",
+   "views": 13041,
+   "por_hora": 4190,
+   "acima_mediana": 7.5,
+   "temas": [
+    "mercado",
     "politica"
    ]
   },
@@ -1772,9 +1777,9 @@
    "url": "https://www.youtube.com/watch?v=z8iyakW83k0",
    "canal": "UOL",
    "publicado": "2026-12-27T00:09:42+00:00",
-   "views": 57702,
-   "por_hora": 4137,
-   "acima_mediana": 3.5,
+   "views": 70038,
+   "por_hora": 3907,
+   "acima_mediana": 1.0,
    "temas": [
     "politica"
    ]
@@ -1784,24 +1789,24 @@
    "url": "https://www.youtube.com/watch?v=TukAfwrZ2D0",
    "canal": "Lula",
    "publicado": "2026-12-26T21:25:13+00:00",
-   "views": 67466,
-   "por_hora": 4042,
-   "acima_mediana": 12.3,
+   "views": 79386,
+   "por_hora": 3841,
+   "acima_mediana": 5.3,
    "temas": [
     "mercado",
     "politica"
    ]
   },
   {
-   "titulo": "JORNAL DO SBT NEWS | 26/12/2026",
-   "url": "https://www.youtube.com/watch?v=GVjff3ZjfTc",
-   "canal": "SBT News",
-   "publicado": "2026-12-27T00:08:52+00:00",
-   "views": 50622,
-   "por_hora": 3626,
-   "acima_mediana": 10.7,
+   "titulo": "EUA fazem exercícios militares perto de Guantánamo em meio à tensão com Cuba | Aconteceu na Semana",
+   "url": "https://www.youtube.com/watch?v=1Soei-Y2PyU",
+   "canal": "Band Jornalismo",
+   "publicado": "2026-12-27T16:00:07+00:00",
+   "views": 7922,
+   "por_hora": 3795,
+   "acima_mediana": 3.0,
    "temas": [
-    "economia"
+    "politica"
    ]
   },
   {
@@ -1809,60 +1814,23 @@
    "url": "https://www.youtube.com/watch?v=WIDyOihFOfw",
    "canal": "SBT News",
    "publicado": "2026-12-27T00:33:10+00:00",
-   "views": 48032,
-   "por_hora": 3543,
-   "acima_mediana": 10.5,
+   "views": 54472,
+   "por_hora": 3106,
+   "acima_mediana": 7.0,
    "temas": [
     "economia"
    ]
   },
   {
-   "titulo": "Terminal de ônibus pega fogo após queda de balão na zona Leste de São Paulo | CNN AGORA",
-   "url": "https://www.youtube.com/watch?v=uVHsy-wmrOs",
-   "canal": "CNN Brasil",
-   "publicado": "2026-12-27T12:40:20+00:00",
-   "views": 4836,
-   "por_hora": 3364,
-   "acima_mediana": 1.1,
+   "titulo": "JORNAL DO SBT NEWS | 26/12/2026",
+   "url": "https://www.youtube.com/watch?v=GVjff3ZjfTc",
+   "canal": "SBT News",
+   "publicado": "2026-12-27T00:08:52+00:00",
+   "views": 54876,
+   "por_hora": 3059,
+   "acima_mediana": 6.9,
    "temas": [
-    "mercado"
-   ]
-  },
-  {
-   "titulo": "Fachin dá 5 dias para Mendonça se defender de pedido que o tira do caso Master",
-   "url": "https://www.youtube.com/watch?v=8kEJFMIZJrQ",
-   "canal": "UOL",
-   "publicado": "2026-12-26T21:40:31+00:00",
-   "views": 54792,
-   "por_hora": 3334,
-   "acima_mediana": 2.8,
-   "temas": [
-    "mercado",
-    "politica"
-   ]
-  },
-  {
-   "titulo": "Ao vivo: Lula faz live com Janones neste sábado",
-   "url": "https://www.youtube.com/watch?v=7Wtru2OzPw4",
-   "canal": "Poder360",
-   "publicado": "2026-12-26T16:06:42+00:00",
-   "views": 61030,
-   "por_hora": 2774,
-   "acima_mediana": 15.5,
-   "temas": [
-    "politica"
-   ]
-  },
-  {
-   "titulo": "Lula anuncia Kassab e Fátima Bezerra como ministros do próximo mandato",
-   "url": "https://www.youtube.com/watch?v=3sd9OOPtCZw",
-   "canal": "GloboNews",
-   "publicado": "2026-12-26T17:26:13+00:00",
-   "views": 51120,
-   "por_hora": 2473,
-   "acima_mediana": 8.6,
-   "temas": [
-    "politica"
+    "economia"
    ]
   },
   {
@@ -1870,168 +1838,191 @@
    "url": "https://www.youtube.com/watch?v=h7p2vfc9qjI",
    "canal": "SBT News",
    "publicado": "2026-12-26T23:57:01+00:00",
-   "views": 34854,
-   "por_hora": 2462,
-   "acima_mediana": 7.3,
+   "views": 42688,
+   "por_hora": 2353,
+   "acima_mediana": 5.3,
    "temas": [
     "comportamento"
+   ]
+  },
+  {
+   "titulo": "Justiça quer detalhes sobre show de Roger Waters na posse de Lula",
+   "url": "https://www.youtube.com/watch?v=dQOuGRWmQdc",
+   "canal": "GloboNews",
+   "publicado": "2026-12-27T02:26:16+00:00",
+   "views": 35279,
+   "por_hora": 2254,
+   "acima_mediana": 8.3,
+   "temas": [
+    "mercado",
+    "politica"
    ]
   }
  ],
  "faro": [
   {
-   "tipo": "pauta",
-   "titulo": "Petrobras (PETR4) surpreende com R$ 15,6 bilhões em dividendos e acende alerta para 2027",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM0FQNFd1QzJLenJaRW1qeHVldFVqaHlBSGxDVmJkcC0xU2dBbmdEX1JjYTY3YmNwcDVSNmF2WmlHRm5YUzMzWEtoV1BBZjNjc011UFlIMFBYc0pMLTZYV3RNa0Jfcy1ManA4UWJSUGQ4UFFkTlkya1JDWG92VHhPZFpic1A0U1paU2gtdDhvLWhqVjJNb2x4em0tQVUzYmJ3SUg2b2Z3a3VvTW5jbzBB?oc=5",
-   "veiculos": [
-    "O Petróleo"
-   ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-27T10:38-03:00",
-   "temas": [
-    "mercado"
-   ],
-   "forca": 29.8,
-   "porque": "só 1 veículo (O Petróleo); apareceu às 10h38"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "Jair Renan parte para o ataque contra Nikolas Ferreira e cobra fidelidade a Bolsonaro",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTkRabmpVWUd2Sk1VcUNmYjI4QmlHTWlhVDExMXdob2F0MFRldi1veXg4Zi1vcVR2SHNxOXQtUXoxX0hjX2p5cW9JLU05eURZSVRjRGtxUW9GZF92YURXZUo0LU5IRnJTT2d5cTNtOFRJSHpMOTgwc1JiMTRaN1pyYVlocnNDLWlkajV1YUhCaG5JYW8ybkJlVlFrbkpYWGRtNGZ6RUUtbFRLa1pKcXpaNkZZdENKUThYd09PbQ?oc=5",
-   "veiculos": [
-    "G5News"
-   ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-27T10:30-03:00",
-   "temas": [
-    "politica"
-   ],
-   "forca": 29.8,
-   "porque": "só 1 veículo (G5News); apareceu às 10h30"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "Dino nega suspender extradição de holandês baleado após fuga no Rio",
-   "url": "https://www.metropoles.com/colunas/manoela-alcantara/dino-nega-suspender-extradicao-de-holandes-baleado-apos-fuga-no-rio",
-   "veiculos": [
-    "Metrópoles"
-   ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-27T10:06-03:00",
-   "temas": [
-    "mercado"
-   ],
-   "forca": 28.6,
-   "porque": "só 1 veículo (Metrópoles); apareceu às 10h06"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "Bancos: quem deve pagar mais dividendos em 2027?",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ySEFBcTlDZ3lkSTBqZkhxRDFQaXRaU2tGaXVlUTYyamkxbTdlWDg5ZzZzY0d4ZTB2TkY1WjhrYzZabGw3czBsUG1jOTVHQ3RvM09rY2hyTG1mZ2YxcU02ano2ZmVHaFdFTnFOUDJTcUhrTkdxc2hKVGtn0gF_QVVfeXFMTzl2WkVBSk14NVdPcTlPTTR2dmlQLV95QXg0Wm53bnVSTnBaQUVzRC0wS0lOdkJnZm51bkhPRjQ4SnRoU3VYaGNQbVF1Z0VKWUw3bmN0UXJKaWFXYjNPM0RqVXQ3UWxmWldzM1I5R2x5X3VkcTNCWHRrdUF1NVAyNA?oc=5",
-   "veiculos": [
-    "O Petróleo",
-    "Suno - Investimentos Inteligentes"
-   ],
-   "qtd_veiculos": 2,
-   "primeira_vez": "2026-12-27T10:00-03:00",
-   "temas": [
-    "mercado"
-   ],
-   "forca": 27.8,
-   "porque": "só 2 veículos (O Petróleo, Suno - Investimentos Inteligentes); apareceu às 10h00"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "ITUB4 e CURY3: XP e BB-BI elegem 18 e 11 ações para 2027",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb1dBRjNPRzNQYUNscUdNVUdHd3B0dDNHQ1hNbkpUNXdLNjE1TWV0b2JxUFRSbWVXWFVKLVEzWU43WXB6N2dDVk15RElBLURwZUt0cDNHWHpzYk5mMmF2Yl9wM2F4ME9KWEpyODJkS0tGdFJWdGpuS1QzdmZlSmZTbHdUcTNaTUUyb1pnd19BZ1FjTnZMUjVlS3U5N1hGc01xOHJoTw?oc=5",
-   "veiculos": [
-    "SpaceMoney",
-    "ativovirtual.com.br"
-   ],
-   "qtd_veiculos": 2,
-   "primeira_vez": "2026-12-27T10:08-03:00",
-   "temas": [
-    "mercado"
-   ],
-   "forca": 27.8,
-   "porque": "só 2 veículos (SpaceMoney, ativovirtual.com.br); apareceu às 10h08"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "Clima esquenta no PL: Jair Renan desafia Nikolas Ferreira e mira liderança da direita",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMjBFMUlYOWpFRTlBaEhFVW9JZFdFY2otemNESy1wQ1Z3aWhubElkUkZsRUhxZlFKODNDUVl0VTloeGgzNDI3YTRydUw1QS1vd1UyTVVkUTdBZXVpR2VMTVZzV0xMTHYtUVZwaDZDRDFsRzNKSnpyclhLS1VLRUpNZ3diS3FLOHNDSVVGSDdPalhneV93VDljcmJLQ3h3YnRqMjdRSHhlQWc1RUJlUDNIVGRMZWYxQnMxUm85VVMzMi1Rb1BNU2lKMHVn?oc=5",
-   "veiculos": [
-    "www.plantaobrasil.net"
-   ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-27T10:14-03:00",
-   "temas": [
-    "politica"
-   ],
-   "forca": 27.6,
-   "porque": "só 1 veículo (www.plantaobrasil.net); apareceu às 10h14"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "Dividendos da Vale (VALE3) em 2027: o que os acionistas podem esperar?",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWHkwNTdabDNRckRrR1BWSElERU1kT2NKNDhwZWtvdXFsQ1NHOE5qRzBMVWljSW9lcFc5aDd6SGplYU9rVkJpSHQtbTRPNXNvOFBSLXBKQ2hJRHRybGVIQ2k4U1oxYnVkakZZSkZEdU1fcWdiQzNkd0VNQXpwZkczeGYtV0JVbnlrWWhOZzFIeWZBbnJyWUtr?oc=5",
-   "veiculos": [
-    "O Petróleo"
-   ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-27T10:31-03:00",
-   "temas": [
-    "mercado"
-   ],
-   "forca": 26.8,
-   "porque": "só 1 veículo (O Petróleo); apareceu às 10h31"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "PMEs em 2027: juros ainda altos e novas regras pedem planejamento desde já",
-   "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/empreendedorismo-e-trabalho/pmes-em-2027-juros-ainda-altos-e-novas-regras-pedem-planejamento-desde-ja/",
+   "tipo": "video",
+   "titulo": "QUEDA DE BALÃO CAUSA INCÊNDIO EM TERMINAL NA ZONA LESTE DE SP - 27/12/2026",
+   "url": "https://www.youtube.com/watch?v=TJV2PFhSeHo",
+   "video_url": "https://www.youtube.com/watch?v=TJV2PFhSeHo",
+   "canal": "CNN Brasil",
+   "views_h": 68473,
+   "acima_mediana": 14.3,
+   "publicado": "2026-12-27T13:16-03:00",
    "veiculos": [
     "CNN Brasil"
    ],
    "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-27T10:30-03:00",
+   "temas": [
+    "mercado"
+   ],
+   "forca": 42,
+   "porque": "vídeo do CNN Brasil com 68.473 views/h (14.3x o normal do canal); só 1 veículo deram"
+  },
+  {
+   "tipo": "pauta",
+   "titulo": "Fundos ligados à inteligência artificial lideram ganhos em 2026; criptoativos têm maiores perdas",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/fundos-ligados-a-inteligencia-artificial-lideram-ganhos-em-2026-criptoativos-tem-maiores-perdas.shtml",
+   "veiculos": [
+    "Folha",
+    "Folha de S.Paulo"
+   ],
+   "qtd_veiculos": 2,
+   "primeira_vez": "2026-12-27T15:00-03:00",
    "temas": [
     "economia",
     "mercado"
    ],
-   "forca": 26.7,
-   "porque": "só 1 veículo (CNN Brasil); apareceu às 10h30"
+   "forca": 31.0,
+   "porque": "só 2 veículos (Folha, Folha de S.Paulo); apareceu às 15h00"
   },
   {
    "tipo": "pauta",
-   "titulo": "SNEL11 cai 22% e paga dividendos de 18% ao ano: o que está acontecendo com o fundo?",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRHgzZG1ZMGljWi1UbUE1VTRsMk1xTkVsUWNfVHdBVW9qY0R3RUpPbkhKUjBKT3EyVVFiSjloTE9TRHh0dkczdHVxWVlERW5XeDdLSUhQR09PMDBINExqMzc5UFB4ZEFPUXFiMTJjcHd4ODhHem1XNGlSMm0wUmdhUVJZdEI0eTlFRi15Qmd3c2cydWY4MWlncGtZME44N1BINEVfQnI3RGg?oc=5",
+   "titulo": "MGLU3: Quanto você teria hoje se tivesse investido R$ 10 mil em Magalu em 2026?",
+   "url": "https://www.infomoney.com.br/mercados/mglu3-quanto-voce-teria-hoje-se-tivesse-investido-r-10-mil-em-magalu-em-2026/",
    "veiculos": [
-    "O Petróleo"
+    "InfoMoney",
+    "SpaceMoney"
+   ],
+   "qtd_veiculos": 2,
+   "primeira_vez": "2026-12-27T14:00-03:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "forca": 30.7,
+   "porque": "só 2 veículos (InfoMoney, SpaceMoney); apareceu às 14h00"
+  },
+  {
+   "tipo": "pauta",
+   "titulo": "Governo deve arrecadar R$ 429 mi com apostas da Mega da Virada",
+   "url": "https://www.poder360.com.br/poder-governo/governo-deve-arrecadar-r-429-mi-com-apostas-da-mega-da-virada/",
+   "veiculos": [
+    "Poder360"
    ],
    "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-27T10:21-03:00",
+   "primeira_vez": "2026-12-27T14:06-03:00",
+   "temas": [
+    "comportamento",
+    "economia",
+    "politica"
+   ],
+   "forca": 27.6,
+   "porque": "só 1 veículo (Poder360); apareceu às 14h06"
+  },
+  {
+   "tipo": "pauta",
+   "titulo": "Lojas Americanas encerram as atividades com 70 % de desconto nos produtos restantes na Tijuca, nessa segunda (28)",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbjluMjhmR05POEJrR0t5THpTRF9vMm9LSmJMUFgtdUtJNjJHaG5jWXphVGlTUXJYNEt1UEhXMktsYTI4ZkxXMUVIZVJ5b2l0bTd3T3VxU2ZOTGVjLUJ2MGx6OVB4eG9FanFRQjZZMWFVOGdHYzNXVmgyQWJrTXZZS2daSmpRVVhpcmVfZzVPOFM4akdkTlNUY1k5SXhvODEzYWJFcnpqN3JDdlZnalU5WHp3LVBUcW90cWlOYVVVMDdobC1xMGZKblFzaXVKMVdyU21wMlp6d0w1cW1IZGhBRQ?oc=5",
+   "veiculos": [
+    "Portal Grande Tijuca"
+   ],
+   "qtd_veiculos": 1,
+   "primeira_vez": "2026-12-27T14:20-03:00",
+   "temas": [
+    "economia"
+   ],
+   "forca": 26.7,
+   "porque": "só 1 veículo (Portal Grande Tijuca); apareceu às 14h20"
+  },
+  {
+   "tipo": "pauta",
+   "titulo": "Ações do Magazine Luiza rendem 1,13% com dividendos até 23 de dezembro",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaGExVG5aOEstbFNsT0xpWVNOeWx4b0hiOWV2YlJYRjV2NUhuMlNBZEQtcER4Tkl5N08yZHRvOVhCRUwzV08xbl92QVhCOHA4WnBFSHhJOG9WYjhIbjU0aVpSbXlWMmdTdGJHdzMyY01QTG1oWEY5QlRwRnNZTy15V2ZKS3BQOFBFUk8ycHhyUVhCNUV0U0lIRHdxenBnUQ?oc=5",
+   "veiculos": [
+    "Traders Union"
+   ],
+   "qtd_veiculos": 1,
+   "primeira_vez": "2026-12-27T14:09-03:00",
    "temas": [
     "mercado"
    ],
-   "forca": 26.7,
-   "porque": "só 1 veículo (O Petróleo); apareceu às 10h21"
+   "forca": 26.6,
+   "porque": "só 1 veículo (Traders Union); apareceu às 14h09"
+  },
+  {
+   "tipo": "video",
+   "titulo": "PF prende advogado por incitar morte de Lula",
+   "url": "https://www.youtube.com/watch?v=KZQxXFDc5GQ",
+   "video_url": "https://www.youtube.com/watch?v=KZQxXFDc5GQ",
+   "canal": "Jovem Pan News",
+   "views_h": 4190,
+   "acima_mediana": 7.5,
+   "publicado": "2026-12-27T11:58-03:00",
+   "veiculos": [],
+   "qtd_veiculos": 0,
+   "temas": [
+    "mercado",
+    "politica"
+   ],
+   "forca": 25.1,
+   "porque": "vídeo do Jovem Pan News com 4.190 views/h (7.5x o normal do canal); nenhum veículo deu ainda"
   },
   {
    "tipo": "pauta",
-   "titulo": "Satisfação em viver no Brasil é a pior desde 2018, diz Datafolha",
-   "url": "https://www.poder360.com.br/poder-pesquisas/satisfacao-em-viver-no-brasil-e-a-pior-desde-2018-diz-datafolha/",
+   "titulo": "ECO da Semana: Inflação em Portugal, atas da Fed e Lituânia na presidência do Conselho da UE",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWXNlM1pkcnpTMjlLbXJXUHdVOXVmZlc5WkpKRW0wbE9pWDhuTC04UlFzcDFWYWFDWk9ER2VUX2lhNGc5VTZyYURPclo1SlZSa0szS25kTWZpckxKSlo5dWlpM3BFUHlGQWMwaWVRSEYyRUtxR2J5TFZiVHo4RlpPQzZqdWw4NWRoNnZNckRoRnN1SlRmTHZ4NzUwZERSRnR1V2E0dDZiRlctMmIxZl81ZXdkX21hSUEyclA2X3ZVbw?oc=5",
    "veiculos": [
-    "Poder360",
-    "Valor"
+    "ECO"
    ],
-   "qtd_veiculos": 2,
-   "primeira_vez": "2026-12-27T10:11-03:00",
+   "qtd_veiculos": 1,
+   "primeira_vez": "2026-12-27T14:47-03:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "forca": 23.9,
+   "porque": "só 1 veículo (ECO); apareceu às 14h47"
+  },
+  {
+   "tipo": "pauta",
+   "titulo": "Dono do Cruzeiro, com 'problema' de R$ 30 milhões para 2027, ganha recado de Nikolas Ferreira após golaço",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaVNUYTZpMU5WT3FTUXRTVnVxbVdqWmk3akF3QTEyX0VKWGFOcW5sZHZyaW9ERWpvdHBjdkNwandMRU9WWkJ1RHVQR0J6UUdEbEE5NWRjSU8yYUhaNVVuSGVXZzNVdTRDS3JaY3VHeFVLYlF3ZkNkRjgtUW0yMG1xakUyN0lUWVJxQk9CVHJ2TFdaQ25xWjBvUVpfeDNaOWx1OGkyN2ln?oc=5",
+   "veiculos": [
+    "ND Mais"
+   ],
+   "qtd_veiculos": 1,
+   "primeira_vez": "2026-12-27T14:30-03:00",
    "temas": [
     "politica"
    ],
-   "forca": 24.0,
-   "porque": "só 2 veículos (Poder360, Valor); apareceu às 10h11"
+   "forca": 22.8,
+   "porque": "só 1 veículo (ND Mais); apareceu às 14h30"
+  },
+  {
+   "tipo": "pauta",
+   "titulo": "Lotofácil hoje: três apostas acertam as dezenas do concurso 3864; veja prêmios",
+   "url": "https://www.infomoney.com.br/consumo/lotofacil-hoje-tres-apostas-acertam-as-dezenas-do-concurso-3864-veja-premios/",
+   "veiculos": [
+    "InfoMoney"
+   ],
+   "qtd_veiculos": 1,
+   "primeira_vez": "2026-12-27T14:22-03:00",
+   "temas": [
+    "comportamento"
+   ],
+   "forca": 22.7,
+   "porque": "só 1 veículo (InfoMoney); apareceu às 14h22"
   }
  ],
  "fontes_ok": 64,
