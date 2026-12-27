@@ -1,0 +1,68 @@
+{
+  "id": "sug-video-frischtak-inflacao-acima-5-2027",
+  "titulo": "Economista Cláudio Frischtak: ==“o ano que vem a inflação continua acima de 5%”==",
+  "status": "pronto",
+  "formato": "video",
+  "criado": "2026-12-26T20:35:00-03:00",
+  "video_url": "https://www.youtube.com/watch?v=_aaHl1hHBqQ&t=82s",
+  "trecho_txt": "SBT News (YouTube, \"Inflação deve continuar acima de 5% em 2027, alerta economista\", Jornal do SBT News, 25/12/2026), fala de 1:22 a 2:25.",
+  "trecho": {
+    "inicio": "A inflação nesse ano, para o país como um todo",
+    "fim": "infelizmente, o ano que vem",
+    "manchete": "INFLAÇÃO ACIMA DE 5% DE NOVO EM 2027, E A META É 3%",
+    "aspa_manchete": "o ano que vem a inflação continua acima de 5%",
+    "gancho": "o ano que vem a inflação continua acima de 5%",
+    "texto": "A inflação nesse ano, para o país como um todo, deve fechar um pouco acima do que a média lá de São Paulo, ou seja, algo em torno de 5,2%, mas talvez ainda igualmente preocupante é que o ano que vem a inflação continua acima de 5%. Ou seja, as projeções nossas e de muitos outros analistas são de que a inflação deva fechar em torno de 5,4%. Eu acho que é bom lembrar que o objetivo do Banco Central na contenção da inflação é centrar na meta. A nossa meta é de 3%, é muito distante do que nós estamos observando. Então nós temos um problema muito grande pela frente. As famílias já enfrentam, principalmente as famílias mais pobres, a inflação de alimentos, que é uma inflação mais aguda do que os demais preços, mas essa inflação vai continuar, infelizmente, o ano que vem.",
+    "contexto": [
+      {
+        "desde": "A nossa meta é de 3%",
+        "texto": "Meta de inflação do Banco Central: 3% ao ano (tolerância até 4,5%)",
+        "cor": "amarelo"
+      }
+    ]
+  },
+  "formato_corte": "tela_cheia_branca",
+  "ab_visual": "topo-escura-x-branca",
+  "ab_formato": "puro-x-comentario",
+  "slides": [
+    {
+      "papel": "vídeo",
+      "tema": "escuro",
+      "altura": 1920,
+      "elementos": [
+        {
+          "tipo": "texto",
+          "tam": 50,
+          "corMarca": "#FFD700",
+          "corTextoMarca": "#111111",
+          "texto": "Inflação acima de 5% de novo em 2027: ==a meta é 3%=="
+        },
+        {
+          "tipo": "video",
+          "h": "resto",
+          "ajuste": "conter",
+          "x": 0,
+          "w": 1080,
+          "raio": 0
+        }
+      ]
+    }
+  ],
+  "legenda": "\"O ano que vem a inflação continua acima de 5%.\"\n\nQuem diz é o economista Cláudio Frischtak, ex-Banco Mundial, no SBT News na noite de Natal. A conta dele: 2026 fecha perto de 5,2% e 2027 em torno de 5,4%.\n\nA meta do Banco Central é 3%, com tolerância até 4,5%. Pela conta dele, 2026 e 2027 ficam os dois acima do teto.\n\nE quem sente primeiro é quem gasta mais com comida: segundo ele, a inflação dos alimentos é mais aguda que a dos outros preços e segue em 2027 (El Niño e combustível no frete).\n\nNo bolso (conta nossa): quem tiver reajuste de 4% em 2027, com os preços subindo 5,4%, fica mais pobre no fim do ano.\n\nSeu salário tem acompanhado o mercado?\n\nVídeo: SBT News (25/12/2026).\nMeta: Conselho Monetário Nacional (3%, intervalo de 1,5% a 4,5%). Projeções: do economista no vídeo.\n\n#inflacao #ipca #precos #alimentos #dinheiro",
+  "hashtags": "#inflacao #ipca #precos #alimentos #dinheiro",
+  "ab_legenda": "aspa",
+  "fontes": [
+    {
+      "titulo": "SBT News: Inflação deve continuar acima de 5% em 2027, alerta economista (25/12/2026)",
+      "url": "https://www.youtube.com/watch?v=_aaHl1hHBqQ"
+    },
+    {
+      "titulo": "Banco Central: meta de inflação de 3% com intervalo de tolerância de 1,5 ponto percentual",
+      "url": "https://www.bcb.gov.br/controleinflacao/metainflacao"
+    }
+  ],
+  "teste_reel": true,
+  "forca": "media",
+  "fato_em": "2026-12-25",
+  "atualizado": "2026-12-26T21:21"
+}

@@ -65,5 +65,30 @@
   "forca": "alta",
   "fato_em": "2026-12-24",
   "noticia_grande": true,
-  "atualizado": "2026-12-26T21:01"
+  "atualizado": "2026-12-26T21:01",
+  "agendado_metricool": {
+    "id": 487512429,
+    "uuid": "3011471273019526140",
+    "para": "2026-12-27T09:00:00-03:00",
+    "tipo": "TRIAL_REEL",
+    "em": "2026-12-26T21:17:00-03:00"
+  },
+  "agendado_tiktok": {
+    "id": 487512482,
+    "uuid": "8118191442987667238",
+    "para": "2026-12-27T09:30:00-03:00",
+    "tipo": "tiktok",
+    "em": "2026-12-26T21:17:00-03:00"
+  },
+  "agendado_youtube": {
+    "id": 487512559,
+    "uuid": "8032977122534246357",
+    "para": "2026-12-27T10:00:00-03:00",
+    "tipo": "corte",
+    "duracao_s": 21,
+    "briga": "sem adversário",
+    "em": "2026-12-26T21:17:00-03:00"
+  },
+  "midia_no_metricool": true,
+  "midia_no_metricool_em": "2026-12-26T21:18:00-03:00"
 }
