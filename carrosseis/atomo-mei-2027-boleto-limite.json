@@ -45,5 +45,21 @@
  "teste_reel": true,
  "atomo": true,
  "voz_clonada": true,
- "duracao_s": 21.6
+ "duracao_s": 21.6,
+ "agendado_metricool": {
+  "id": 488918399,
+  "uuid": "610445234800642181",
+  "para": "2027-01-02T09:00:00-03:00",
+  "tipo": "TRIAL_REEL",
+  "em": "2026-12-27T19:20:00-03:00"
+ },
+ "agendado_tiktok": {
+  "id": 488918605,
+  "uuid": "-251609346257959247",
+  "para": "2027-01-02T09:30:00-03:00",
+  "tipo": "tiktok",
+  "em": "2026-12-27T19:20:00-03:00"
+ },
+ "midia_no_metricool": true,
+ "midia_no_metricool_em": "2026-12-27T19:20:00-03:00"
 }
