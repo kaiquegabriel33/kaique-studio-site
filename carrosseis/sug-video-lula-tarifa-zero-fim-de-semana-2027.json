@@ -1,0 +1,69 @@
+{
+  "id": "sug-video-lula-tarifa-zero-fim-de-semana-2027",
+  "titulo": "Lula no pronunciamento de Natal: ==“tarifa zero nos finais de semana em todo o transporte público do país”==",
+  "status": "pronto",
+  "formato": "video",
+  "criado": "2026-12-26T20:30:00-03:00",
+  "video_url": "https://www.youtube.com/watch?v=8wXBvQ21_A4&t=209s",
+  "trecho_txt": "Canal do Lula (YouTube, \"Pronunciamento: Feliz Natal ao povo brasileiro\", 24/12/2026), fala de 3:29 a 3:43.",
+  "trecho": {
+    "inicio": "Vamos continuar investindo na mobilidade urbana",
+    "fim": "incluindo o metrô",
+    "manchete": "ÔNIBUS E METRÔ DE GRAÇA NO FIM DE SEMANA EM 2027?",
+    "aspa_manchete": "tarifa zero nos finais de semana",
+    "gancho": "vamos implantar no próximo ano a tarifa zero nos finais de semana em todo o transporte público do país",
+    "texto": "Vamos continuar investindo na mobilidade urbana. E para garantir o direito ao lazer e ao convívio familiar, vamos implantar no próximo ano a tarifa zero nos finais de semana em todo o transporte público do país, incluindo o metrô.",
+    "contexto": [
+      {
+        "desde": "vamos implantar no próximo ano",
+        "texto": "Custo estimado pelo Ipea: R$ 13,5 bi a R$ 15,4 bi por ano",
+        "cor": "amarelo"
+      }
+    ]
+  },
+  "formato_corte": "tela_cheia_escura",
+  "ab_visual": "topo-escura-x-branca",
+  "ab_formato": "puro-x-comentario",
+  "slides": [
+    {
+      "papel": "vídeo",
+      "tema": "escuro",
+      "altura": 1920,
+      "elementos": [
+        {
+          "tipo": "texto",
+          "tam": 50,
+          "corMarca": "#FFD700",
+          "corTextoMarca": "#111111",
+          "texto": "Lula promete ônibus e metrô ==de graça no fim de semana=="
+        },
+        {
+          "tipo": "video",
+          "h": "resto",
+          "ajuste": "conter",
+          "x": 0,
+          "w": 1080,
+          "raio": 0
+        }
+      ]
+    }
+  ],
+  "legenda": "Ônibus e metrô de graça no fim de semana, no país inteiro, em 2027.\n\nFoi a promessa do Lula no pronunciamento de Natal:\n\n\"Tarifa zero nos finais de semana em todo o transporte público do país, incluindo o metrô.\"\n\nA conta: uma nota técnica do Ipea com o Ministério das Cidades estima entre R$ 13,5 bilhões e R$ 15,4 bilhões por ano só para fim de semana e feriado. E o estudo não diz quanto cabe à União, aos estados e às prefeituras.\n\nNo pronunciamento, o Lula não disse de onde sai o dinheiro. A ideia que o governo já tinha levado ao Congresso era usar parte das emendas dos parlamentares, por PEC. E o Congresso só volta em fevereiro.\n\nOnde você mora, o fim de semana de ônibus pesa quanto no mês?\n\nVídeo: pronunciamento do presidente Lula (24/12/2026).\nFonte: CNN Brasil (24/12/2026), com a nota técnica do Ipea.\n\n#tarifazero #transporte #onibus #metro #lula",
+  "hashtags": "#tarifazero #transporte #onibus #metro #lula",
+  "ab_legenda": "fato",
+  "fontes": [
+    {
+      "titulo": "Pronunciamento: Feliz Natal ao povo brasileiro (canal do Lula, 24/12/2026)",
+      "url": "https://www.youtube.com/watch?v=8wXBvQ21_A4"
+    },
+    {
+      "titulo": "CNN Brasil: Lula promete tarifa zero no transporte público aos fins de semana em 2027 (24/12/2026)",
+      "url": "https://www.cnnbrasil.com.br/politica/lula-promete-tarifa-zero-no-transporte-publico-aos-fins-de-semana-em-2027/"
+    }
+  ],
+  "teste_reel": true,
+  "forca": "alta",
+  "fato_em": "2026-12-24",
+  "noticia_grande": true,
+  "atualizado": "2026-12-26T21:01"
+}
