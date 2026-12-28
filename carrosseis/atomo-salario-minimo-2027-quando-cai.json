@@ -1,69 +1,60 @@
 {
- "id": "atomo-salario-minimo-2027-quando-cai",
- "titulo": "Átomo salario-minimo-2027-quando-cai",
- "status": "pronto",
- "formato": "video",
- "criado": "2026-12-27T19:20:39",
- "atualizado": "2026-12-27T19:20:39",
- "slides": [
-  {
-   "papel": "vídeo",
-   "tema": "escuro",
-   "altura": 1920,
-   "elementos": [
+  "id": "atomo-salario-minimo-2027-quando-cai",
+  "titulo": "Átomo salario-minimo-2027-quando-cai",
+  "status": "pronto",
+  "formato": "video",
+  "criado": "2026-12-27T19:20:39",
+  "atualizado": "2026-12-27T19:20:39",
+  "slides": [
     {
-     "tipo": "texto",
-     "tam": 52,
-     "texto": "O salário mínimo de 2027 é de R$ 1.743, R$ 122 acima dos R$ 1.621 de 2026. O valor vale desde 1º de janeiro, mas o pagam"
+      "papel": "vídeo",
+      "tema": "escuro",
+      "altura": 1920,
+      "elementos": [
+        {
+          "tipo": "texto",
+          "tam": 52,
+          "texto": "O salário mínimo de 2027 é de R$ 1.743, R$ 122 acima dos R$ 1.621 de 2026. O valor vale desde 1º de janeiro, mas o pagam"
+        }
+      ]
     }
-   ]
-  }
- ],
- "legenda": "O salário mínimo de 2027 é de R$ 1.743, R$ 122 acima dos R$ 1.621 de 2026. O valor vale desde 1º de janeiro, mas o pagamento vem depois.\n\nCom carteira assinada, a empresa tem até o quinto dia útil do mês seguinte para pagar (CLT, artigo 459). O salário de janeiro, o primeiro com o valor novo, pode cair só em fevereiro.\n\nA conta do líquido é nossa: R$ 1.743 menos 7,5% de INSS (R$ 130,73) dá perto de R$ 1.612, sem contar vale-transporte e outros descontos. Em 2026, a mesma conta dava R$ 1.499. O aumento limpo fica em uns R$ 113.\n\nAposentadoria, pensão e BPC no piso sobem junto para R$ 1.743. O INSS paga o benefício de janeiro de 25 de janeiro a 5 de fevereiro, pelo número final do cartão. O seguro-desemprego também não pode ficar abaixo do mínimo.\n\nO decreto ainda fixa o dia de trabalho em R$ 58,10 e a hora em R$ 8,30.\n\nConteúdo educativo.\n\nVídeo: SBT Brasil, SBT News (24/12/2026).\nFontes: Decreto 13.219, de 23/12/2026 (Planalto); INSS (calendário de pagamentos de 2027); CLT, artigo 459; Emenda Constitucional 103/2019 (alíquota de 7,5%); Lei 7.998/1990 (seguro-desemprego). Print: CNN Brasil.\n\n#salariominimo #salariominimo2027 #inss #aposentadoria #dinheiro",
- "fontes": [
-  {
-   "titulo": "Decreto 13.219"
+  ],
+  "legenda": "O salário mínimo de 2027 é de R$ 1.743, R$ 122 acima dos R$ 1.621 de 2026. O valor vale desde 1º de janeiro, mas o pagamento vem depois.\n\nCom carteira assinada, a empresa tem até o quinto dia útil do mês seguinte para pagar (CLT, artigo 459). O salário de janeiro, o primeiro com o valor novo, pode cair só em fevereiro.\n\nA conta do líquido é nossa: R$ 1.743 menos 7,5% de INSS (R$ 130,73) dá perto de R$ 1.612, sem contar vale-transporte e outros descontos. Em 2026, a mesma conta dava R$ 1.499. O aumento limpo fica em uns R$ 113.\n\nAposentadoria, pensão e BPC no piso sobem junto para R$ 1.743. O INSS paga o benefício de janeiro de 25 de janeiro a 5 de fevereiro, pelo número final do cartão. O seguro-desemprego também não pode ficar abaixo do mínimo.\n\nO decreto ainda fixa o dia de trabalho em R$ 58,10 e a hora em R$ 8,30.\n\nConteúdo educativo.\n\nVídeo: SBT Brasil, SBT News (24/12/2026).\nFontes: Decreto 13.219, de 23/12/2026 (Planalto); INSS (calendário de pagamentos de 2027); CLT, artigo 459; Emenda Constitucional 103/2019 (alíquota de 7,5%); Lei 7.998/1990 (seguro-desemprego). Print: CNN Brasil.\n\n#salariominimo #salariominimo2027 #inss #aposentadoria #dinheiro",
+  "fontes": [
+    {
+      "titulo": "Decreto 13.219, de 23/12/2026 (Planalto)"
+    },
+    {
+      "titulo": "INSS (calendário de pagamentos de 2027)"
+    },
+    {
+      "titulo": "CLT, artigo 459"
+    },
+    {
+      "titulo": "Emenda Constitucional 103/2019 (alíquota de 7,5%)"
+    },
+    {
+      "titulo": "Lei 7.998/1990 (seguro-desemprego). Print: CNN Brasil"
+    }
+  ],
+  "teste_reel": true,
+  "atomo": true,
+  "voz_clonada": true,
+  "duracao_s": 27.0,
+  "agendado_metricool": {
+    "id": 488923576,
+    "uuid": "5765548263955251497",
+    "para": "2027-01-01T09:00:00-03:00",
+    "tipo": "TRIAL_REEL",
+    "em": "2026-12-27T19:22:00-03:00"
   },
-  {
-   "titulo": "de 23/12/2026 (Planalto)"
+  "agendado_tiktok": {
+    "id": 488923740,
+    "uuid": "8163581074609489473",
+    "para": "2027-01-01T09:30:00-03:00",
+    "tipo": "tiktok",
+    "em": "2026-12-27T19:22:00-03:00"
   },
-  {
-   "titulo": "INSS (calendário de pagamentos de 2027)"
-  },
-  {
-   "titulo": "CLT"
-  },
-  {
-   "titulo": "artigo 459"
-  },
-  {
-   "titulo": "Emenda Constitucional 103/2019 (alíquota de 7"
-  },
-  {
-   "titulo": "5%)"
-  },
-  {
-   "titulo": "Lei 7.998/1990 (seguro-desemprego). Print: CNN Brasil."
-  }
- ],
- "teste_reel": true,
- "atomo": true,
- "voz_clonada": true,
- "duracao_s": 27.0,
- "agendado_metricool": {
-  "id": 488923576,
-  "uuid": "5765548263955251497",
-  "para": "2027-01-01T09:00:00-03:00",
-  "tipo": "TRIAL_REEL",
-  "em": "2026-12-27T19:22:00-03:00"
- },
- "agendado_tiktok": {
-  "id": 488923740,
-  "uuid": "8163581074609489473",
-  "para": "2027-01-01T09:30:00-03:00",
-  "tipo": "tiktok",
-  "em": "2026-12-27T19:22:00-03:00"
- },
- "midia_no_metricool": true,
- "midia_no_metricool_em": "2026-12-27T19:24:00-03:00"
+  "midia_no_metricool": true,
+  "midia_no_metricool_em": "2026-12-27T19:24:00-03:00"
 }
