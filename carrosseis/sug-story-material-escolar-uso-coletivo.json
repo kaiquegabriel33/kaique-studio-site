@@ -1,0 +1,56 @@
+{
+  "id": "sug-story-material-escolar-uso-coletivo",
+  "carrossel_id": "sug-story-material-escolar-uso-coletivo",
+  "titulo": "Story: material de uso coletivo na lista da escola particular é custo da escola",
+  "status": "pronto",
+  "formato": "story",
+  "criado": "2026-12-17T09:55:00-03:00",
+  "comentario": "A lista da escola particular pede material que a turma inteira vai usar? Essa parte não é sua. Pela lei, o uso coletivo já entra no cálculo da mensalidade. Pergunta na secretaria o que é só do seu filho.",
+  "legenda": "",
+  "sugerido_por": "rotina Sugestões da manhã 17/12 (rodou 9:30)",
+  "versao": 1,
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "semCabecalho": true,
+      "tema": "escuro",
+      "papel": "post",
+      "fundo": {
+        "src": "midia/sug-story-material-escolar-uso-coletivo/fundo-material-escolar.jpg",
+        "clarear": 0.2
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "A lista da escola particular pede material que a turma inteira vai usar? [[verde:Essa parte não é sua]]. Pela lei, o uso coletivo já entra no cálculo da mensalidade. Pergunta na secretaria o que é só do seu filho."
+        }
+      ]
+    }
+  ],
+  "papel_story": "educa",
+  "forca": "alta",
+  "reserva": true,
+  "sempre_verde": true,
+  "vence_em": "2027-01-16T23:59:00-03:00",
+  "repost_url": "https://www.planalto.gov.br/ccivil_03/leis/l9870.htm",
+  "para_quem": "pai e mãe com filho em escola particular, com a lista de 2027 na mão",
+  "diferenciacao": "a regra lida na lei, virada em uma pergunta que a pessoa faz na secretaria",
+  "confira_na_previa": [
+    "A lei fala em material de uso coletivo e não dá lista de itens. O story não cita item nenhum por isso.",
+    "Vale pra escola particular: a lei trata de mensalidade e anuidade.",
+    "A foto é de banco livre (Wikimedia Commons, CC0), não é sua."
+  ],
+  "motivo": "Prateleira story, sempre-verde com data boa (lista de material sai agora e em janeiro). Ideia: parte da lista já tá paga na mensalidade. Por que mandariam: no grupo de pais da escola. Diferenciação: a regra lida na lei, com a pergunta pronta.",
+  "fontes": [
+    {
+      "titulo": "Lei 9.870/1999, art. 1º, § 7º, incluído pela Lei 12.886/2013 (lida no Planalto em 17/12/2026): é nula a cláusula que obrigue a pagar ou fornecer material escolar de uso coletivo; o custo deve ser considerado no cálculo da anuidade",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9870.htm"
+    },
+    {
+      "titulo": "Foto de fundo: School Supplies, TheUltimateGrass, CC0, Wikimedia Commons (recortada)",
+      "url": "https://commons.wikimedia.org/wiki/File:School_Supplies.jpg"
+    }
+  ],
+  "atualizado": "2026-12-27T21:50:00-03:00"
+}

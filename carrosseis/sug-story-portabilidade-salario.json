@@ -1,0 +1,60 @@
+{
+  "id": "sug-story-portabilidade-salario",
+  "carrossel_id": "sug-story-portabilidade-salario",
+  "status": "pronto",
+  "formato": "story",
+  "titulo": "Story: o salário não precisa ficar no banco que a empresa escolheu",
+  "criado": "2026-11-17T19:35:00-03:00",
+  "atualizado": "2026-12-27T21:50:00-03:00",
+  "vence_em": "2027-01-15T23:59:00-03:00",
+  "reserva": true,
+  "sempre_verde": true,
+  "forca": "media",
+  "papel_story": "educa",
+  "para_quem": "CLT que recebe numa conta-salário do banco escolhido pela empresa",
+  "comentario": "O salário cai no banco que a empresa escolheu, mas não precisa ficar lá. Com a portabilidade salarial ele vai todo mês pro banco que você quiser, sem tarifa. Dá pra pedir no banco onde você quer receber, e o outro tem até 10 dias úteis pra fazer a troca.",
+  "repost_url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5058",
+  "legenda": "",
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "semCabecalho": true,
+      "tema": "escuro",
+      "papel": "post",
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "O salário cai no banco que a empresa escolheu, mas não precisa ficar lá. Com a portabilidade salarial ele vai todo mês pro banco que você quiser, [[verde:sem tarifa]]. Dá pra pedir no banco onde você quer receber, e o outro tem até 10 dias úteis pra fazer a troca."
+        }
+      ],
+      "fundo": {
+        "src": "midia/sug-story-portabilidade-salario/fundo-notebook.jpg",
+        "clarear": 0.2
+      }
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Resolução CMN 5.058/2022 (consulta no BC em 17/11/2026): art. 7º, a portabilidade salarial é a transferência, a pedido do beneficiário, do valor creditado na conta-salário; § 3º, processada em até dez dias úteis; art. 10, II e III, vedada cobrança pela solicitação de portabilidade e pela transferência para outras instituições; art. 13, não vale para benefícios do INSS",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5058"
+    },
+    {
+      "titulo": "Fundo liso desde 16/12: a foto anterior mostrava o rosto de outras pessoas",
+      "url": ""
+    },
+    {
+      "titulo": "Foto de fundo: Hand-laptop-notebook-typing, Pixel.la, CC0 (Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:Hand-laptop-notebook-typing_(23698140194).jpg"
+    }
+  ],
+  "motivo": "Prateleira story (4 de 12, abaixo da metade), reserva sempre-verde de banco/tarifa. Ideia: o salário é seu, o banco é escolha sua. Por que alguém manda: pro colega que paga cesta de tarifa só porque o salário cai lá. Diferenciação: a regra do Banco Central traduzida em uma ação, do jeito que se explica pra cliente. Lição do resumo vivo: uma ação só, que a pessoa faz no mesmo dia.",
+  "confira_na_previa": [
+    "O pedido leva até 10 dias úteis para começar a valer (art. 7º, § 3º); não é na hora.",
+    "Não vale para aposentadoria e benefício do INSS (art. 13).",
+    "Parcela de empréstimo descontada na conta-salário pode ser abatida antes de transferir (art. 8º).",
+    "A página do BC indica que a Resolução CMN 5.299/2026 revoga esta norma a partir de 1º/7/2027; até lá vale como está."
+  ],
+  "revisar_antes_da_voz": [],
+  "versao": 2
+}

@@ -1,0 +1,48 @@
+{
+  "id": "sug-story-assinatura-na-fatura",
+  "titulo": "Story: a cobrança pequena que se repete na fatura do cartão, R$ 30 por mês dão R$ 360 no ano",
+  "formato": "story",
+  "papel_story": "educa",
+  "forca": "media",
+  "criado": "2026-12-27T21:50:00-03:00",
+  "vence_em": "2027-01-31T23:59:00-03:00",
+  "sempre_verde": true,
+  "legenda": "",
+  "fontes": [
+    {
+      "titulo": "Conta nossa: R$ 30 x 12 = R$ 360 (R$ 30 é exemplo, não preço de serviço)",
+      "url": ""
+    },
+    {
+      "titulo": "Texto montado com a fala dele em grav-assinatura-esquecida (regras/voz_dele.md, parte 2)",
+      "url": ""
+    },
+    {
+      "titulo": "Foto de fundo: banco de imagens da biblioteca (projetos/fotos-kaique/banco, mesa-noite-papeis.jpg)",
+      "url": ""
+    }
+  ],
+  "motivo": "Estoque das férias 28/12 a 03/01. Diferenciação: as palavras são da gravação dele sobre assinatura esquecida.",
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "Abre a fatura do cartão e procura aquela cobrança pequena que se repete todo mês. Um app que você baixou pra testar, um streaming que você não abre faz tempo. Uma de R$ 30 por mês dá [[vermelho:R$ 360 no ano]]."
+        }
+      ],
+      "fundo": {
+        "src": "midia/sug-story-assinatura-na-fatura/fundo-mesa-noite-papeis.jpg",
+        "clarear": 0.2
+      }
+    }
+  ],
+  "comentario": "Abre a fatura do cartão e procura aquela cobrança pequena que se repete todo mês. Um app que você baixou pra testar, um streaming que você não abre faz tempo. Uma de R$ 30 por mês dá R$ 360 no ano.",
+  "status": "pronto",
+  "atualizado": "2026-12-27T21:50:00-03:00"
+}

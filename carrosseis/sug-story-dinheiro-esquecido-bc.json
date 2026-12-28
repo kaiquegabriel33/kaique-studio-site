@@ -1,0 +1,71 @@
+{
+  "id": "sug-story-dinheiro-esquecido-bc",
+  "status": "pronto",
+  "formato": "story",
+  "papel_story": "educa",
+  "criado": "2026-12-17T14:20:00-03:00",
+  "legenda": "",
+  "versao": 1,
+  "sugerido_por": "rotina Produção 17/12 14h",
+  "carrossel_id": "sug-story-dinheiro-esquecido-bc",
+  "forca": "alta",
+  "reserva": true,
+  "sempre_verde": true,
+  "titulo": "Story: tem R$ 6,3 bilhões esquecidos em banco, e a maioria das pessoas tem até R$ 10 lá",
+  "vence_em": "2027-01-07T23:59:00-03:00",
+  "comentario": "Tinha R$ 6,3 bilhões esquecidos em banco em outubro, e dois em cada três donos têm até R$ 10. Consultar o seu é de graça: valoresareceber.bcb.gov.br. Se alguém cobrar taxa pra liberar, é golpe.",
+  "repost_url": "https://www.letsmoney.com.br/banco-central/valores-a-receber-bc-6-30-bilhoes-outubro/",
+  "para_quem": "quem já trocou de banco, teve consórcio ou tem pai e mãe com conta antiga",
+  "diferenciacao": "o número que esfria a manchete (dois em cada três têm até R$ 10) e o aviso do golpe da taxa",
+  "motivo": "Prateleira story (4 de 12), reserva com número de outubro. Ideia: vale olhar, mas sem sonhar, e ninguém cobra pra liberar. Por que mandariam: pros pais, que são alvo do golpe da taxa.",
+  "contas_nossas": [
+    "66,94% = cerca de dois em cada três."
+  ],
+  "confira_na_previa": [
+    "Os números são de outubro de 2026, do Banco Central, lidos no Let's Money, que cita o Valor. O site do Banco Central não abriu o texto.",
+    "Para receber, precisa de conta gov.br prata ou ouro. Não coube no story.",
+    "Fundo liso com a nota de R$ 100 do Banco Central: as suas fotos livres não combinavam. Uma foto sua ficaria melhor."
+  ],
+  "fontes": [
+    {
+      "titulo": "Let's Money (09/12/2026), com dados do Banco Central citados pelo Valor: R$ 6,30 bilhões em outubro de 2026; 66,94% dos beneficiários têm até R$ 10",
+      "url": "https://www.letsmoney.com.br/banco-central/valores-a-receber-bc-6-30-bilhoes-outubro/"
+    },
+    {
+      "titulo": "Banco Central / gov.br (lido em 27/12/2026): valoresareceber.bcb.gov.br é o único site; serviço gratuito; não fazer nenhum pagamento",
+      "url": "https://www.gov.br/pt-br/servicos/consultar-e-solicitar-a-devolucao-de-valores-a-receber"
+    },
+    {
+      "titulo": "Imagem: cédula de R$ 100, Banco Central (domínio público)",
+      "url": ""
+    }
+  ],
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": true,
+      "papel": "post",
+      "semCabecalho": true,
+      "tema": "escuro",
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "texto": "Tinha R$ 6,3 bilhões esquecidos em banco em outubro, e dois em cada três donos têm até R$ 10. Consultar o seu é de graça: [[verde:valoresareceber.bcb.gov.br]]. Se alguém cobrar taxa pra liberar, [[vermelho:é golpe]]."
+        },
+        {
+          "tipo": "imagem",
+          "src": "midia/sug-story-dinheiro-esquecido-bc/nota-100.jpg",
+          "h": 410,
+          "ajuste": "conter",
+          "raio": 18
+        }
+      ],
+      "fundo": {
+        "src": "midia/sug-story-dinheiro-esquecido-bc/nota-100.jpg",
+        "desfoque": 16,
+        "clarear": 0.2
+      }
+    }
+  ],
+  "atualizado": "2026-12-27T21:50:00-03:00"
+}

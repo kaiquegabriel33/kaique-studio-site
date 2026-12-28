@@ -1,0 +1,64 @@
+{
+  "id": "sug-story-regra-do-72",
+  "carrossel_id": "sug-story-regra-do-72",
+  "titulo": "Story: a conta de cabeça pra saber quando o dinheiro (ou a dívida) dobra",
+  "status": "pronto",
+  "formato": "story",
+  "criado": "2026-12-17T09:55:00-03:00",
+  "comentario": "Dá pra saber de cabeça quando um dinheiro dobra: divide 72 pelo juro. A 13,75% ao ano, uns 5 anos. No ritmo do rotativo do cartão, que em outubro era de 15% ao mês, a dívida dobra em uns 5 meses.",
+  "legenda": "",
+  "sugerido_por": "rotina Sugestões da manhã 17/12 (rodou 9:30)",
+  "versao": 1,
+  "slides": [
+    {
+      "altura": 1920,
+      "centralizar": false,
+      "semCabecalho": true,
+      "tema": "escuro",
+      "papel": "post",
+      "fundo": {
+        "src": "midia/sug-story-regra-do-72/fundo-praia-amanhecer.jpg",
+        "clarear": 0.2
+      },
+      "elementos": [
+        {
+          "tipo": "caixa_story",
+          "y": 380,
+          "texto": "Dá pra saber de cabeça quando um dinheiro dobra: divide 72 pelo juro. A 13,75% ao ano, [[verde:uns 5 anos]]. No ritmo do rotativo do cartão, que em outubro era de 15% ao mês, a dívida dobra em [[vermelho:uns 5 meses]]."
+        }
+      ]
+    }
+  ],
+  "papel_story": "educa",
+  "forca": "media",
+  "reserva": true,
+  "sempre_verde": true,
+  "vence_em": "2027-01-16T23:59:00-03:00",
+  "para_quem": "quem nunca fez conta de juros compostos e acha difícil",
+  "diferenciacao": "foto real dele na praia e a mesma conta de cabeça usada dos dois lados, investimento e dívida",
+  "contas_nossas": [
+    "72 ÷ 13,75 = 5,2 anos (conta exata: 5,4 anos), sem descontar imposto.",
+    "72 ÷ 15,19 = 4,7 meses (conta exata: 4,9 meses)."
+  ],
+  "confira_na_previa": [
+    "É conta aproximada e sem imposto de renda.",
+    "No cartão, a fatura só fica no rotativo até a seguinte, e a lei limita os juros a 100% da dívida. Os 5 meses mostram a velocidade do juro, não um caso real.",
+    "A foto é sua na praia com a prancha, de longe."
+  ],
+  "motivo": "Prateleira story, sempre-verde (quinta é dia de conteúdo atemporal). Ideia: uma divisão mostra o peso do juro dos dois lados. Por que mandariam: é um truque que a pessoa usa na hora. Diferenciação: foto sua e a mesma conta no investimento e no cartão.",
+  "fontes": [
+    {
+      "titulo": "Banco Central, SGS série 432: meta da Selic em 13,75% ao ano (consulta em 17/12/2026)",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/2?formato=json"
+    },
+    {
+      "titulo": "Banco Central, SGS série 25477: rotativo do cartão, pessoa física, 15,19% ao mês em outubro de 2026",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.25477/dados/ultimos/3?formato=json"
+    },
+    {
+      "titulo": "Foto de fundo: biblioteca dele (projetos/fotos-kaique, praia-surf-amanhecer-1.jpg)",
+      "url": ""
+    }
+  ],
+  "atualizado": "2026-12-27T21:50:00-03:00"
+}
