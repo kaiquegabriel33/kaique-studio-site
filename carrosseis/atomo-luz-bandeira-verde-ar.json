@@ -1,61 +1,65 @@
 {
-  "id": "atomo-luz-bandeira-verde-ar",
-  "titulo": "Átomo luz-bandeira-verde-ar",
-  "status": "pronto",
-  "formato": "video",
-  "criado": "2026-12-27T18:46:48",
-  "atualizado": "2026-12-27T18:46:48",
-  "slides": [
+ "id": "atomo-luz-bandeira-verde-ar",
+ "titulo": "Átomo luz-bandeira-verde-ar",
+ "status": "pronto",
+ "formato": "video",
+ "criado": "2026-12-27T18:46:48",
+ "atualizado": "2026-12-28T01:44:04",
+ "slides": [
+  {
+   "papel": "vídeo",
+   "tema": "escuro",
+   "altura": 1920,
+   "elementos": [
     {
-      "papel": "vídeo",
-      "tema": "escuro",
-      "altura": 1920,
-      "elementos": [
-        {
-          "tipo": "texto",
-          "tam": 52,
-          "texto": "Ar de 1.000 W ligado 8 horas por noite: até 240 kWh no mês. A R$ 1 o kWh, R$ 240."
-        }
-      ]
+     "tipo": "texto",
+     "tam": 52,
+     "texto": "Ar de 1.000 W ligado 8 horas por noite: até 240 kWh no mês. A R$ 1 o kWh, R$ 240."
     }
-  ],
-  "legenda": "Ar de 1.000 W ligado 8 horas por noite: até 240 kWh no mês. A R$ 1 o kWh, R$ 240.\n\nA Aneel anunciou em 23/12 que janeiro segue com bandeira verde, sem cobrança extra na conta de luz. É o quarto mês seguido assim (verde desde outubro). Só que a bandeira é a parte pequena: na vermelha patamar 2, a mais cara, o acréscimo é de R$ 7,877 a cada 100 kWh. Em 240 kWh daria R$ 18,90.\n\nAs contas são nossas e servem de exemplo: 1 kW x 8 h x 30 noites = 240 kWh. É o teto para esse aparelho, porque o compressor desliga quando o quarto chega na temperatura e o modelo inverter trabalha abaixo da potência máxima. O R$ 1 por kWh também é exemplo redondo: o preço muda por distribuidora e por estado. Para achar o seu, divida o valor da conta pelos kWh consumidos. A potência do aparelho está na etiqueta do Inmetro e no manual.\n\nConteúdo educativo.\n\nVídeo: Bora Brasil, Band (24/12/2026).\nFontes: Aneel (bandeira de janeiro, 23/12/2026, e valores das bandeiras tarifárias); CNN Brasil.\n\n#contadeluz #arcondicionado #bandeiraverde #energia #dinheiro",
-  "fontes": [
-    {
-      "titulo": "Aneel (bandeira de janeiro, 23/12/2026, e valores das bandeiras tarifárias)"
-    },
-    {
-      "titulo": "CNN Brasil"
-    }
-  ],
-  "teste_reel": true,
-  "atomo": true,
-  "voz_clonada": true,
-  "duracao_s": 24.9,
-  "agendado_metricool": {
-    "id": 488876472,
-    "uuid": "-1457193654919804755",
-    "para": "2026-12-30T09:00:00-03:00",
-    "tipo": "TRIAL_REEL",
-    "em": "2026-12-27T18:49:00-03:00"
-  },
-  "agendado_tiktok": {
-    "id": 488876959,
-    "uuid": "-2512645398464412778",
-    "para": "2026-12-30T09:30:00-03:00",
-    "tipo": "tiktok",
-    "em": "2026-12-27T18:50:00-03:00"
-  },
-  "postado_em": "2026-12-30T09:00:00-03:00",
-  "midia_no_metricool": true,
-  "midia_no_metricool_em": "2026-12-27T18:51:00-03:00",
-  "agendado_youtube": {
-    "id": 489050842,
-    "uuid": "-3940654738845776825",
-    "para": "2026-12-30T10:00:00-03:00",
-    "em": "2026-12-27T21:16:00-03:00",
-    "duracao_s": 25,
-    "tipo": "explicador",
-    "briga": "sem adversário"
+   ]
   }
+ ],
+ "legenda": "Ar de 1.000 W ligado 8 horas por noite: até 240 kWh no mês. A R$ 1 o kWh, R$ 240.\n\nA Aneel anunciou em 23/12 que janeiro segue com bandeira verde, sem cobrança extra na conta de luz. É o quarto mês seguido assim (verde desde outubro). Só que a bandeira é a parte pequena: na vermelha patamar 2, a mais cara, o acréscimo é de R$ 7,877 a cada 100 kWh. Em 240 kWh daria R$ 18,90.\n\nAs contas são nossas e servem de exemplo: 1 kW x 8 h x 30 noites = 240 kWh. É o teto para esse aparelho, porque o compressor desliga quando o quarto chega na temperatura e o modelo inverter trabalha abaixo da potência máxima. O R$ 1 por kWh também é exemplo redondo: o preço muda por distribuidora e por estado. Para achar o seu, divida o valor da conta pelos kWh consumidos. A potência do aparelho está na etiqueta do Inmetro e no manual.\n\nConteúdo educativo.\n\nVídeo: Bora Brasil, Band (24/12/2026).\nFontes: Aneel (bandeira de janeiro, 23/12/2026, e valores das bandeiras tarifárias); CNN Brasil.\n\n#contadeluz #arcondicionado #bandeiraverde #energia #dinheiro",
+ "fontes": [
+  {
+   "titulo": "Aneel (bandeira de janeiro"
+  },
+  {
+   "titulo": "23/12/2026"
+  },
+  {
+   "titulo": "e valores das bandeiras tarifárias)"
+  },
+  {
+   "titulo": "CNN Brasil."
+  }
+ ],
+ "teste_reel": true,
+ "atomo": true,
+ "voz_clonada": true,
+ "duracao_s": 24.9,
+ "agendado_metricool": {
+  "id": 488876472,
+  "uuid": "-1457193654919804755",
+  "para": "2026-12-30T09:00:00-03:00",
+  "tipo": "TRIAL_REEL",
+  "em": "2026-12-27T18:49:00-03:00"
+ },
+ "agendado_tiktok": {
+  "id": 488876959,
+  "uuid": "-2512645398464412778",
+  "para": "2026-12-30T09:30:00-03:00",
+  "tipo": "tiktok",
+  "em": "2026-12-27T18:50:00-03:00"
+ },
+ "postado_em": "2026-12-30T09:00:00-03:00",
+ "agendado_youtube": {
+  "id": 489050842,
+  "uuid": "-3940654738845776825",
+  "para": "2026-12-30T10:00:00-03:00",
+  "em": "2026-12-27T21:16:00-03:00",
+  "duracao_s": 25,
+  "tipo": "explicador",
+  "briga": "sem adversário"
+ }
 }
