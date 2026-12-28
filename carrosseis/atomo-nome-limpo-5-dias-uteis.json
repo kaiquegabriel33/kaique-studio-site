@@ -1,52 +1,63 @@
 {
- "id": "atomo-nome-limpo-5-dias-uteis",
- "titulo": "Átomo nome-limpo-5-dias-uteis",
- "status": "pronto",
- "formato": "video",
- "criado": "2026-12-27T19:25:00",
- "atualizado": "2026-12-27T19:25:00",
- "slides": [
-  {
-   "papel": "vídeo",
-   "tema": "escuro",
-   "altura": 1920,
-   "elementos": [
+  "id": "atomo-nome-limpo-5-dias-uteis",
+  "titulo": "Átomo nome-limpo-5-dias-uteis",
+  "status": "pronto",
+  "formato": "video",
+  "criado": "2026-12-27T19:25:00",
+  "atualizado": "2026-12-27T19:25:00",
+  "slides": [
     {
-     "tipo": "texto",
-     "tam": 52,
-     "texto": "Pagou a dívida: 5 dias úteis para o nome sair do cadastro de inadimplentes. Quem tem que pedir a baixa é a empresa, não "
+      "papel": "vídeo",
+      "tema": "escuro",
+      "altura": 1920,
+      "elementos": [
+        {
+          "tipo": "texto",
+          "tam": 52,
+          "texto": "Pagou a dívida: 5 dias úteis para o nome sair do cadastro de inadimplentes. Quem tem que pedir a baixa é a empresa, não "
+        }
+      ]
     }
-   ]
-  }
- ],
- "legenda": "Pagou a dívida: 5 dias úteis para o nome sair do cadastro de inadimplentes. Quem tem que pedir a baixa é a empresa, não você.\n\nO prazo está na Súmula 548 do STJ e conta do pagamento integral. No parcelamento feito pela Serasa Limpa Nome, a própria Serasa informa que a baixa vem depois da primeira parcela; em negociação direta com banco ou loja, confira o que ficou escrito. O nome só fica limpo de vez se não houver outra dívida negativada. Segunda a segunda é conta nossa, sem feriado no meio.\n\nA Serasa contou 85,3 milhões de negativados em novembro de 2026, 22º mês seguido de alta (a reportagem da Band é do dado de outubro, 84,6 milhões). O feirão acabou em 18 de dezembro com mais de R$ 24 bilhões em descontos em 7,9 milhões de dívidas: uns R$ 3 mil por dívida, conta nossa. A plataforma continua com ofertas o ano inteiro.\n\nSe o nome não sair no prazo: protocolo na empresa, depois Procon ou consumidor.gov.br.\n\nConteúdo educativo.\n\nVídeo: Jornal da Band (26/11/2026).\nFontes: STJ (Súmula 548); Serasa (Mapa da Inadimplência de novembro de 2026; \"Quantos dias para tirar o nome da Serasa após pagar a dívida?\"; balanço do Feirão Limpa Nome, dezembro de 2026); Agência Gov.\n\n#nomelimpo #dividas #serasa #dinheiro #direitodoconsumidor",
- "fontes": [
-  {
-   "titulo": "STJ (Súmula 548)"
+  ],
+  "legenda": "Pagou a dívida: 5 dias úteis para o nome sair do cadastro de inadimplentes. Quem tem que pedir a baixa é a empresa, não você.\n\nO prazo está na Súmula 548 do STJ e conta do pagamento integral. No parcelamento feito pela Serasa Limpa Nome, a própria Serasa informa que a baixa vem depois da primeira parcela; em negociação direta com banco ou loja, confira o que ficou escrito. O nome só fica limpo de vez se não houver outra dívida negativada. Segunda a segunda é conta nossa, sem feriado no meio.\n\nA Serasa contou 85,3 milhões de negativados em novembro de 2026, 22º mês seguido de alta (a reportagem da Band é do dado de outubro, 84,6 milhões). O feirão acabou em 18 de dezembro com mais de R$ 24 bilhões em descontos em 7,9 milhões de dívidas: uns R$ 3 mil por dívida, conta nossa. A plataforma continua com ofertas o ano inteiro.\n\nSe o nome não sair no prazo: protocolo na empresa, depois Procon ou consumidor.gov.br.\n\nConteúdo educativo.\n\nVídeo: Jornal da Band (26/11/2026).\nFontes: STJ (Súmula 548); Serasa (Mapa da Inadimplência de novembro de 2026; \"Quantos dias para tirar o nome da Serasa após pagar a dívida?\"; balanço do Feirão Limpa Nome, dezembro de 2026); Agência Gov.\n\n#nomelimpo #dividas #serasa #dinheiro #direitodoconsumidor",
+  "fontes": [
+    {
+      "titulo": "STJ (Súmula 548)"
+    },
+    {
+      "titulo": "Serasa (Mapa da Inadimplência de novembro de 2026; \"Quantos dias para tirar o nome da Serasa após pagar a dívida?\"; balanço do Feirão Limpa Nome, dezembro de 2026)"
+    },
+    {
+      "titulo": "Agência Gov"
+    }
+  ],
+  "teste_reel": true,
+  "atomo": true,
+  "voz_clonada": true,
+  "duracao_s": 25.8,
+  "agendado_metricool": {
+    "id": 489056969,
+    "uuid": "-3811989313069038179",
+    "para": "2027-01-04T09:00:00-03:00",
+    "tipo": "TRIAL_REEL",
+    "em": "2026-12-27T21:22:00-03:00"
   },
-  {
-   "titulo": "Serasa (Mapa da Inadimplência de novembro de 2026; \"Quantos dias para tirar o nome da Serasa após pagar a dívida?\"; balanço do Feirão Limpa Nome, dezembro de 2026)"
+  "agendado_tiktok": {
+    "id": 489057139,
+    "uuid": "-928254552672943721",
+    "para": "2027-01-04T09:30:00-03:00",
+    "tipo": "tiktok",
+    "em": "2026-12-27T21:22:00-03:00"
   },
-  {
-   "titulo": "Agência Gov"
+  "midia_no_metricool": true,
+  "midia_no_metricool_em": "2026-12-27T21:23:00-03:00",
+  "agendado_youtube": {
+    "id": 489057212,
+    "uuid": "1192536936552091045",
+    "para": "2027-01-04T10:00:00-03:00",
+    "em": "2026-12-27T21:22:00-03:00",
+    "duracao_s": 26,
+    "tipo": "explicador",
+    "briga": "sem adversário"
   }
- ],
- "teste_reel": true,
- "atomo": true,
- "voz_clonada": true,
- "duracao_s": 25.8,
- "agendado_metricool": {
-  "id": 488930859,
-  "uuid": "-3811989313069038179",
-  "para": "2027-01-04T09:00:00-03:00",
-  "tipo": "TRIAL_REEL",
-  "em": "2026-12-27T19:28:00-03:00"
- },
- "agendado_tiktok": {
-  "id": 488931060,
-  "uuid": "-928254552672943721",
-  "para": "2027-01-04T09:30:00-03:00",
-  "tipo": "tiktok",
-  "em": "2026-12-27T19:28:00-03:00"
- }
 }
