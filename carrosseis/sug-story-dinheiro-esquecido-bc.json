@@ -1,6 +1,6 @@
 {
   "id": "sug-story-dinheiro-esquecido-bc",
-  "status": "pronto",
+  "status": "publicado",
   "formato": "story",
   "papel_story": "educa",
   "criado": "2026-12-17T14:20:00-03:00",
@@ -23,8 +23,7 @@
   ],
   "confira_na_previa": [
     "Os números são de outubro de 2026, do Banco Central, lidos no Let's Money, que cita o Valor. O site do Banco Central não abriu o texto.",
-    "Para receber, precisa de conta gov.br prata ou ouro. Não coube no story.",
-    "Fundo liso com a nota de R$ 100 do Banco Central: as suas fotos livres não combinavam. Uma foto sua ficaria melhor."
+    "Para receber, precisa de conta gov.br prata ou ouro. Não coube no story."
   ],
   "fontes": [
     {
@@ -67,5 +66,13 @@
       }
     }
   ],
-  "atualizado": "2026-12-27T21:50:00-03:00"
+  "atualizado": "2026-12-27T21:20:00-03:00",
+  "agendado_metricool": {
+    "id": 489054864,
+    "uuid": "-1842911088897208880",
+    "para": "2027-01-03T15:00:00-03:00",
+    "tipo": "STORY",
+    "em": "2026-12-27T21:20:00-03:00"
+  },
+  "nota_lote": "AGENDADO no Metricool para 03/01 às 15:00 (story, sai sozinho). Não poste à mão."
 }

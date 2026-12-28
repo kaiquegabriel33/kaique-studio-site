@@ -2,7 +2,7 @@
   "id": "sug-story-regra-do-72",
   "carrossel_id": "sug-story-regra-do-72",
   "titulo": "Story: a conta de cabeça pra saber quando o dinheiro (ou a dívida) dobra",
-  "status": "pronto",
+  "status": "publicado",
   "formato": "story",
   "criado": "2026-12-17T09:55:00-03:00",
   "comentario": "Dá pra saber de cabeça quando um dinheiro dobra: divide 72 pelo juro. A 13,75% ao ano, uns 5 anos. No ritmo do rotativo do cartão, que em outubro era de 15% ao mês, a dívida dobra em uns 5 meses.",
@@ -60,5 +60,13 @@
       "url": ""
     }
   ],
-  "atualizado": "2026-12-27T21:50:00-03:00"
+  "atualizado": "2026-12-27T21:20:00-03:00",
+  "agendado_metricool": {
+    "id": 489054781,
+    "uuid": "-4542671629536375195",
+    "para": "2027-01-01T15:00:00-03:00",
+    "tipo": "STORY",
+    "em": "2026-12-27T21:20:00-03:00"
+  },
+  "nota_lote": "AGENDADO no Metricool para 01/01 às 15:00 (story, sai sozinho). Não poste à mão."
 }

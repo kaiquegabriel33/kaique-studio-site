@@ -4,7 +4,7 @@
   "formato": "story",
   "papel_story": "educa",
   "forca": "media",
-  "criado": "2026-12-27T21:50:00-03:00",
+  "criado": "2026-12-27T21:15:00-03:00",
   "vence_em": "2027-01-31T23:59:00-03:00",
   "sempre_verde": true,
   "legenda": "",
@@ -43,6 +43,14 @@
     }
   ],
   "comentario": "Abre a fatura do cartão e procura aquela cobrança pequena que se repete todo mês. Um app que você baixou pra testar, um streaming que você não abre faz tempo. Uma de R$ 30 por mês dá R$ 360 no ano.",
-  "status": "pronto",
-  "atualizado": "2026-12-27T21:50:00-03:00"
+  "status": "publicado",
+  "atualizado": "2026-12-27T21:20:00-03:00",
+  "agendado_metricool": {
+    "id": 489054736,
+    "uuid": "-2844275759814982120",
+    "para": "2026-12-31T15:00:00-03:00",
+    "tipo": "STORY",
+    "em": "2026-12-27T21:20:00-03:00"
+  },
+  "nota_lote": "AGENDADO no Metricool para 31/12 às 15:00 (story, sai sozinho). Não poste à mão."
 }

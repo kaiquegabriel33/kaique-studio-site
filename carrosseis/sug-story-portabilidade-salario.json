@@ -1,11 +1,11 @@
 {
   "id": "sug-story-portabilidade-salario",
   "carrossel_id": "sug-story-portabilidade-salario",
-  "status": "pronto",
+  "status": "publicado",
   "formato": "story",
   "titulo": "Story: o salário não precisa ficar no banco que a empresa escolheu",
   "criado": "2026-11-17T19:35:00-03:00",
-  "atualizado": "2026-12-27T21:50:00-03:00",
+  "atualizado": "2026-12-27T21:20:00-03:00",
   "vence_em": "2027-01-15T23:59:00-03:00",
   "reserva": true,
   "sempre_verde": true,
@@ -40,10 +40,6 @@
       "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5058"
     },
     {
-      "titulo": "Fundo liso desde 16/12: a foto anterior mostrava o rosto de outras pessoas",
-      "url": ""
-    },
-    {
       "titulo": "Foto de fundo: Hand-laptop-notebook-typing, Pixel.la, CC0 (Wikimedia Commons)",
       "url": "https://commons.wikimedia.org/wiki/File:Hand-laptop-notebook-typing_(23698140194).jpg"
     }
@@ -56,5 +52,13 @@
     "A página do BC indica que a Resolução CMN 5.299/2026 revoga esta norma a partir de 1º/7/2027; até lá vale como está."
   ],
   "revisar_antes_da_voz": [],
-  "versao": 2
+  "versao": 2,
+  "agendado_metricool": {
+    "id": 489054699,
+    "uuid": "-5358869589869510001",
+    "para": "2026-12-30T15:00:00-03:00",
+    "tipo": "STORY",
+    "em": "2026-12-27T21:20:00-03:00"
+  },
+  "nota_lote": "AGENDADO no Metricool para 30/12 às 15:00 (story, sai sozinho). Não poste à mão."
 }
