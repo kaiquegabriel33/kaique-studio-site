@@ -1,7 +1,114 @@
 {
- "atualizado": "2026-12-29T20:20-03:00",
- "em_alta": [],
+ "atualizado": "2026-12-29T21:06-03:00",
+ "em_alta": [
+  {
+   "termo": "advogado",
+   "trafego": "10000+",
+   "temas": [
+    "comportamento"
+   ],
+   "video": false,
+   "noticias": [
+    {
+     "titulo": "Advogado abaixa as calças para falso juiz durante tentativa de golpe em SP: 'Você pode perder a bunda, não a dignidade'",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/29/advogado-abaixa-as-calcas-para-falso-juiz-durante-tentativa-de-golpe-em-sp-voce-pode-perder-a-bunda-nao-a-dignidade.ghtml",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Advogado descobre golpe e mostra bumbum a 'juiz' em falsa audiência em SP",
+     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/28/advogado-golpe-audiencia.ghtm",
+     "veiculo": "UOL Notícias"
+    },
+    {
+     "titulo": "Golpe da falsa audiência: advogado mostra bunda a suspeitos em chamada",
+     "url": "https://www.metropoles.com/sao-paulo/golpe-da-falsa-audiencia-advogado-mostra-bunda-a-suspeitos-em-chamada",
+     "veiculo": "Metrópoles"
+    }
+   ],
+   "publicado": "2026-12-29T15:10:00-08:00"
+  }
+ ],
  "pautas": [
+  {
+   "id": "462fc96809",
+   "titulo": "Lula prepara carta à ONU contra ataque dos EUA a Cuba | InfoMoney News",
+   "url": "https://www.youtube.com/watch?v=t5vl_DW0PNc",
+   "veiculo": "InfoMoney",
+   "publicado": "2026-12-30T00:01:33.108803+00:00",
+   "temas": [
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Lula+prepara+carta+ONU+contra+ataque+dos+EUA+Cuba",
+   "veiculos": 9,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Jovem Pan News",
+     "titulo": "Lula telefona para presidente de Cuba e critica omissão da ONU após ataque dos EUA",
+     "url": "https://www.youtube.com/watch?v=iIyE2Ll0IJk"
+    },
+    {
+     "veiculo": "Exame",
+     "titulo": "Lula liga para presidente de Cuba após ataque dos EUA e critica omissão da ONU",
+     "url": "https://exame.com/brasil/lula-liga-para-presidente-de-cuba-apos-ataque-dos-eua-e-critica-omissao-da-onu/"
+    },
+    {
+     "veiculo": "Metrópoles",
+     "titulo": "Lula fala com presidente de Cuba e presta solidariedade após ataque dos EUA",
+     "url": "https://www.metropoles.com/brasil/lula-fala-com-presidente-de-cuba-e-presta-solidariedade-apos-ataque-dos-eua"
+    },
+    {
+     "veiculo": "Jovem Pan News",
+     "titulo": "DECLARAÇÃO DO BRASIL APÓS ATAQUE DOS EUA EM CUBA / MINISTROS DE LULA | OS PINGOS NOS IS - 29/12/2026",
+     "url": "https://www.youtube.com/watch?v=fNlpKOcaXx8"
+    }
+   ],
+   "score": 56.0,
+   "video_url": "https://www.youtube.com/watch?v=fNlpKOcaXx8",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 30794,
+   "video_acima_mediana": 82.1,
+   "videos": [
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "DECLARAÇÃO DO BRASIL APÓS ATAQUE DOS EUA EM CUBA / MINISTROS DE LULA | OS PINGOS NOS IS - 29/12/2026",
+     "url": "https://www.youtube.com/watch?v=fNlpKOcaXx8",
+     "por_hora": 30794
+    },
+    {
+     "canal": "InfoMoney",
+     "titulo": "Lula condena ataque dos EUA a Cuba e cobra reação da ONU  | InfoMoney News",
+     "url": "https://www.youtube.com/watch?v=TiaqzqZCjes",
+     "por_hora": 15200
+    },
+    {
+     "canal": "Record News",
+     "titulo": "Lula cobra reação da ONU a ataque dos EUA contra Cuba e critica ‘unilateralismo’",
+     "url": "https://www.youtube.com/watch?v=aEN8pKnfRiE",
+     "por_hora": 3455
+    },
+    {
+     "canal": "InfoMoney",
+     "titulo": "Lula prepara carta à ONU contra ataque dos EUA a Cuba | InfoMoney News",
+     "url": "https://www.youtube.com/watch?v=t5vl_DW0PNc",
+     "por_hora": 1750
+    },
+    {
+     "canal": "SBT News",
+     "titulo": "Lula deve ligar para Díaz-Canel após ataque dos EUA a Cuba | #JornaldoSBTNews",
+     "url": "https://www.youtube.com/watch?v=QnPewmQKVbk",
+     "por_hora": 1412
+    },
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Lula telefona para presidente de Cuba e critica omissão da ONU após ataque dos EUA",
+     "url": "https://www.youtube.com/watch?v=iIyE2Ll0IJk",
+     "por_hora": 54
+    }
+   ]
+  },
   {
    "id": "432b50e275",
    "titulo": "IGP-M desacelera para 0,43% em dezembro e fecha o ano em 6,73%",
@@ -39,71 +146,7 @@
      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPNU5qWXBWLVJXeXVjbm5BOTdEZmp3ejd2VXZyWWYxQWg1ZThBUkRLUEptNFhZSU5DY25vUHM3UGg5VEFUX0lMcDNYQVBCVlphUDVzOGpiMlVqeWFnVjFiQXZGXzA4RWdTWlR6ZGdHREZ6RHMyOV9zbmNUa2UydVctQWRmSmIxbmt1ZUp6R3VCSlh0WXBCbFI4eGhyd0RMMG8tdTlDdlZuY0lZWnZmdDhxTHNRLVF4X3Z3Y21SMWE2RUpBaTk2eUZ0MVlNc0luWHE5TmhZeE1HZFI4NWJtam9pUVVsU3VkVFctcHZkYlRXclNwVTZaUGxwYzlFbE9UUG9sNlpnZ1VDNTlFTnVIQVUxdUo0Y3BiZw?oc=5"
     }
    ],
-   "score": 44.6
-  },
-  {
-   "id": "f5beaa670e",
-   "titulo": "Quem é Rossano Maranhão, que voltará ao comando do BB",
-   "url": "https://valor.globo.com/financas/noticia/2026/12/29/quem-rossano-maranho-que-deve-voltar-ao-comando-do-bb.ghtml",
-   "veiculo": "Valor",
-   "publicado": "2026-12-29T20:20:08.004510+00:00",
-   "temas": [
-    "economia",
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Quem+Rossano+Maranh%C3%A3o%2C+que+voltar%C3%A1+comando",
-   "veiculos": 13,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "UOL Economia",
-     "titulo": "Trabuco deu aval � indica��o de Rossano Maranh�o para o comando do BB",
-     "url": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/29/trabuco-deu-aval-a-indicacao-de-rossano-maranhao-para-o-comando-do-bb.htm"
-    },
-    {
-     "veiculo": "UOL",
-     "titulo": "Trabuco deu aval à indicação de Rossano Maranhão para o comando do Banco do Brasil",
-     "url": "https://www.youtube.com/watch?v=d1MyO7rD1DE"
-    },
-    {
-     "veiculo": "SBT News",
-     "titulo": "Banco do Brasil confirma indicação de Rossano Maranhão para presidência | #PoderExpresso",
-     "url": "https://www.youtube.com/watch?v=A0Id5CJzwfo"
-    },
-    {
-     "veiculo": "GloboNews",
-     "titulo": "Valdo Cruz: Lula convida Rossano Maranhão para presidência do Banco do Brasil",
-     "url": "https://www.youtube.com/watch?v=yj0XC6lwAxc"
-    }
-   ],
-   "score": 42.6,
-   "video_url": "https://www.youtube.com/watch?v=yj0XC6lwAxc",
-   "video_canal": "GloboNews",
-   "video_por_hora": 2054,
-   "video_acima_mediana": 4.5,
-   "videos": [
-    {
-     "canal": "GloboNews",
-     "titulo": "Valdo Cruz: Lula convida Rossano Maranhão para presidência do Banco do Brasil",
-     "url": "https://www.youtube.com/watch?v=yj0XC6lwAxc",
-     "por_hora": 2054
-    },
-    {
-     "canal": "UOL",
-     "titulo": "Trabuco deu aval à indicação de Rossano Maranhão para o comando do Banco do Brasil",
-     "url": "https://www.youtube.com/watch?v=d1MyO7rD1DE",
-     "por_hora": 1033
-    },
-    {
-     "canal": "SBT News",
-     "titulo": "Banco do Brasil confirma indicação de Rossano Maranhão para presidência | #PoderExpresso",
-     "url": "https://www.youtube.com/watch?v=A0Id5CJzwfo",
-     "por_hora": 533
-    }
-   ]
+   "score": 44.3
   },
   {
    "id": "1e6184eb0e",
@@ -118,7 +161,7 @@
    "video": true,
    "declaracao": false,
    "busca_video": "https://www.youtube.com/results?search_query=Quem+Rossano+Maranh%C3%A3o%2C+executivo+que+volta+comando+Banco+Brasil",
-   "veiculos": 9,
+   "veiculos": 8,
    "rotina": false,
    "outras": [
     {
@@ -128,7 +171,7 @@
     },
     {
      "veiculo": "Band Jornalismo",
-     "titulo": "Lula define Rossano Maranhão no Banco do Brasil e troca no GSI",
+     "titulo": "Lula define Rossano Maranhão no Banco do Brasil e troca no GSI  | Jornal da Band",
      "url": "https://www.youtube.com/watch?v=VJFjFu_Fl6I"
     },
     {
@@ -142,111 +185,143 @@
      "url": "https://www.youtube.com/watch?v=hvvsN3UrqMg"
     }
    ],
-   "score": 40.4,
-   "video_url": "https://www.youtube.com/watch?v=dvSCqnNpLdk",
-   "video_canal": "CNN Brasil",
-   "video_por_hora": 1133,
-   "video_acima_mediana": 1.6,
+   "score": 43.4,
+   "video_url": "https://www.youtube.com/watch?v=yj0XC6lwAxc",
+   "video_canal": "GloboNews",
+   "video_por_hora": 2087,
+   "video_acima_mediana": 3.1,
    "videos": [
     {
-     "canal": "CNN Brasil",
-     "titulo": "Lula indica Rossano Maranhão para assumir comando do Banco do Brasil | CNN 360°",
-     "url": "https://www.youtube.com/watch?v=dvSCqnNpLdk",
-     "por_hora": 1133
-    },
-    {
-     "canal": "Band Jornalismo",
-     "titulo": "Lula define Rossano Maranhão no Banco do Brasil e troca no GSI",
-     "url": "https://www.youtube.com/watch?v=VJFjFu_Fl6I",
-     "por_hora": 200
+     "canal": "GloboNews",
+     "titulo": "Valdo Cruz: Lula convida Rossano Maranhão para presidência do Banco do Brasil",
+     "url": "https://www.youtube.com/watch?v=yj0XC6lwAxc",
+     "por_hora": 2087
     },
     {
      "canal": "GloboNews",
      "titulo": "Lula troca comando do Banco do Brasil e define novos nomes para ministérios",
      "url": "https://www.youtube.com/watch?v=yuAhCUX8V98",
-     "por_hora": 152
+     "por_hora": 442
     },
     {
      "canal": "InfoMoney",
      "titulo": "Lula confirma Rossano Maranhão na presidência do Banco do Brasil | InfoMoney News",
      "url": "https://www.youtube.com/watch?v=hvvsN3UrqMg",
-     "por_hora": 148
+     "por_hora": 349
+    },
+    {
+     "canal": "Band Jornalismo",
+     "titulo": "Lula define Rossano Maranhão no Banco do Brasil e troca no GSI  | Jornal da Band",
+     "url": "https://www.youtube.com/watch?v=VJFjFu_Fl6I",
+     "por_hora": 192
     }
    ]
   },
   {
-   "id": "d2a3a7d167",
-   "titulo": "Desemprego cai para 5%, menor taxa desde 2012",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desemprego-cai-para-5-menor-taxa-desde-2012",
-   "veiculo": "Agência Brasil",
-   "publicado": "2026-12-29T23:09:25+00:00",
+   "id": "ed63513d46",
+   "titulo": "Inadimplência volta a crescer e deve se manter elevada em 2027, dizem analistas",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/inadimplencia-volta-a-crescer-e-deve-se-manter-elevada-em-2027-dizem-analistas.shtml",
+   "veiculo": "Folha",
+   "publicado": "2026-12-29T23:53:43+00:00",
    "temas": [
     "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Inadimpl%C3%AAncia+volta+crescer+deve+manter+elevada+2027%2C+dizem+analistas",
+   "veiculos": 6,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "boca.com.br",
+     "titulo": "Crise de liquidez impacta crédito rural e gera aumento na inadimplência",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DQ3FUdk1UaVN4cFJ5Z2JldXVUdFV2WFRQdVRqbHU2NFg1UVNBNk9UN1dHN2MyMzNiUkN3SnlHX292bDZ3YmI0VHJCdE8zM3BWdnpPRGo4SENKQWM1V2g0bmYzZGFJUUdMc3hsaVJHdTVoS0VwMWhrczNyWQ?oc=5"
+    },
+    {
+     "veiculo": "Acre Agora",
+     "titulo": "Inadimplência no crédito rural chega a 10% e bate recorde",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB1WTB6QVFULThyUWpiQlhkZVZ1R1ByRWlLRGVhOVhRd3FNZTFYYzZueWpWYTRZOVdDMlk4OWZaLU8wNjBtQXVoVDlIbHFOWm1YbmRCbExQQWVNUUdQd2hXVm5sYUZNb2stSDlMUWx4dUF5Vnoxdm1pUNIBgAFBVV95cUxPQk16M0FYckVyVklPeHlUTnppZXYwdkRpOGZoalc3NVJjNWdKQjFQUTNYYjY3Rl9kR0hOX2h6TUVFbFNhZ3ZqQ3JfSVF4TXkyZ1dBZTFHYkZPd0E2alZXdk8xN2lNZTRhZUtPaVFtWFo5Q1dXZ1hMTDlDd09XZlM0Vw?oc=5"
+    },
+    {
+     "veiculo": "Jornal Diário do Povo",
+     "titulo": "Inadimplência recorde muda o foco do crédito às famílias",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVWFBZTmlRX1B0aUlsVDhNRVVXcHdsN2haVXBZYXNSbXhxazJJWkdwN1M1dUc1WFhwTEpJTVYycUF1b3lDem5MSmlaR0tYRkV3YkRLZVhHNlNEaGpXRWNTZnhjSk9HYmoyMlc0V0ozTWZOTHQ0LTZ3TFMySW9ELTg?oc=5"
+    },
+    {
+     "veiculo": "Jornal da Fronteira",
+     "titulo": "Inadimplência bate recorde e deve continuar elevada em 2027",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BeEtxTWluM0hhRWs5WjFmaEtFSkJJYmlQUmVXd2s3QWxHNElRUG1helRIWlBHYUY5ZXJ2WjNRZm1Xb3MtOFdCRm9wazFpUXRsWnU2YXBMWXJFbjFCNHJ5NlE2TXp0SmZSRDJsZQ?oc=5"
+    }
+   ],
+   "score": 42.9
+  },
+  {
+   "id": "28a018b611",
+   "titulo": "Marco Aurélio terá na Justiça a missão mais espinhosa de Lula 4",
+   "url": "https://www.metropoles.com/colunas/matheus-leitao/marco-aurelio-tera-na-justica-a-missao-mais-espinhosa-de-lula-4",
+   "veiculo": "Metrópoles",
+   "publicado": "2026-12-29T23:47:50+00:00",
+   "temas": [
     "mercado",
     "politica"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Desemprego+cai+para+5%25%2C+menor+taxa+desde+2012",
-   "veiculos": 13,
+   "busca_video": "https://www.youtube.com/results?search_query=Marco+Aur%C3%A9lio+ter%C3%A1+Justi%C3%A7a+miss%C3%A3o+mais+espinhosa+Lula",
+   "veiculos": 4,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "UOL Economia",
-     "titulo": "Taxa de desemprego cai para 5% at� novembro, a menor da hist�ria",
-     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/29/desemprego.htm"
+     "veiculo": "UOL",
+     "titulo": "Lula e Marco Aurélio serem próximos é positivo e negativo para o comando da Justiça | Charleaux",
+     "url": "https://www.youtube.com/watch?v=h7TmAJ_WkvU"
     },
     {
-     "veiculo": "Band Jornalismo",
-     "titulo": "Desemprego em novembro atinge menor nível histórico, aponta IBGE",
-     "url": "https://www.youtube.com/watch?v=m7YOyN_Dj6A"
+     "veiculo": "UOL",
+     "titulo": "Marco Aurélio terá prova de fogo na Justiça: vencer alas mais articuladas do STF | Dani Lima",
+     "url": "https://www.youtube.com/watch?v=ZnbO1xzKQRY"
     },
     {
-     "veiculo": "SBT News",
-     "titulo": "Desemprego cai para 5% no trimestre até novembro, menor taxa da história | #PoderExpresso",
-     "url": "https://www.youtube.com/watch?v=KTHGX9tOdqs"
+     "veiculo": "UOL",
+     "titulo": "Lula escolhe Marco Aurélio de Carvalho para o Ministério da Justiça e comunica atual ministro",
+     "url": "https://www.youtube.com/watch?v=AamUtjqmpJ4"
     },
     {
-     "veiculo": "TopElegance",
-     "titulo": "Desemprego cai para 5% e atinge a menor taxa da história no Brasil, aponta IBGE",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWWdIM3oySXR1RGRPU1JtYkE3b1plRzMzY25QVUFmZnd6anRULWVOWG8yMmc1SHJfRnFnd2dTcjRhXzFHeEJKOUVfZmtiS3VveWVDZGJMa0JibmgwRnhRejQ0cWU2RjNmQjQya25wVEtSNnpKQ01HZGF4RVNBVEdLODB6R3FYdmpMQUxKVE9DLWFBQUFlbzhRdnNHZ2VDYm9NZ21aRXlLT2VoVTN1Slp0aDJ6bFRvQ0NO?oc=5"
+     "veiculo": "CNN Brasil",
+     "titulo": "Lula convida Marco Aurélio para pasta da Justiça; advogado deve recriar Judiciário | CNN 360°",
+     "url": "https://www.youtube.com/watch?v=KyoZJ8fTqmE"
     }
    ],
-   "score": 40.1,
-   "video_url": "https://www.youtube.com/watch?v=y3KQzHWB6Oo",
-   "video_canal": "GloboNews",
-   "video_por_hora": 515,
-   "video_acima_mediana": 1.1,
+   "score": 41.0,
+   "video_url": "https://www.youtube.com/watch?v=AamUtjqmpJ4",
+   "video_canal": "UOL",
+   "video_por_hora": 7750,
+   "video_acima_mediana": 6.0,
    "videos": [
     {
-     "canal": "GloboNews",
-     "titulo": "Desemprego no Brasil atinge 5%, menor patamar da série histórica do IBGE",
-     "url": "https://www.youtube.com/watch?v=y3KQzHWB6Oo",
-     "por_hora": 515
+     "canal": "UOL",
+     "titulo": "Lula escolhe Marco Aurélio de Carvalho para o Ministério da Justiça e comunica atual ministro",
+     "url": "https://www.youtube.com/watch?v=AamUtjqmpJ4",
+     "por_hora": 7750
     },
     {
      "canal": "UOL",
-     "titulo": "Taxa de desemprego cai para 5% até novembro, a menor da série histórica, aponta o IBGE",
-     "url": "https://www.youtube.com/watch?v=ZHfePo-eB-Q",
-     "por_hora": 400
+     "titulo": "Marco Aurélio terá prova de fogo na Justiça: vencer alas mais articuladas do STF | Dani Lima",
+     "url": "https://www.youtube.com/watch?v=ZnbO1xzKQRY",
+     "por_hora": 1552
     },
     {
-     "canal": "Band Jornalismo",
-     "titulo": "PNAD: Taxa de desemprego cai para 5% no Brasil | BandNews TV",
-     "url": "https://www.youtube.com/watch?v=7fvkwCaHw7w",
-     "por_hora": 250
+     "canal": "UOL",
+     "titulo": "Lula e Marco Aurélio serem próximos é positivo e negativo para o comando da Justiça | Charleaux",
+     "url": "https://www.youtube.com/watch?v=h7TmAJ_WkvU",
+     "por_hora": 1291
     },
     {
-     "canal": "SBT News",
-     "titulo": "Desemprego cai para 5% no trimestre até novembro, menor taxa da história | #PoderExpresso",
-     "url": "https://www.youtube.com/watch?v=KTHGX9tOdqs",
-     "por_hora": 131
-    },
-    {
-     "canal": "Band Jornalismo",
-     "titulo": "Desemprego em novembro atinge menor nível histórico, aponta IBGE",
-     "url": "https://www.youtube.com/watch?v=m7YOyN_Dj6A",
-     "por_hora": 64
+     "canal": "CNN Brasil",
+     "titulo": "Lula convida Marco Aurélio para pasta da Justiça; advogado deve recriar Judiciário | CNN 360°",
+     "url": "https://www.youtube.com/watch?v=KyoZJ8fTqmE",
+     "por_hora": 950
     }
    ]
   },
@@ -263,7 +338,7 @@
    "video": false,
    "declaracao": false,
    "busca_video": "https://www.youtube.com/results?search_query=Casas+Bahia+acumula+preju%C3%ADzo+16%2C2+bilh%C3%B5es+at%C3%A9+outubro",
-   "veiculos": 14,
+   "veiculos": 12,
    "rotina": false,
    "outras": [
     {
@@ -287,7 +362,70 @@
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM0Z5cHE2UGJsd2pyN0MzYVlBN0xEckszTkNQX3F5V2tpcE1yVlJ1bEVQSHotXzhfUE1lU2xBTlNjU2c4SjBnM1lkVF9ZWllCeW5Dam5kODNTQkNzTUl4aWFZOVgxQ0tDMy1qTk80cmp1WmJsYzNRU0hib3B1akMtc2MzZ3ZqbjRxdEMzWFFxcjE1eEdER0VNWk1mc0NRaGdYMTRZS3phNmdXT2djaVZyY3RmUVo3d1hDM2RBTmRlN3ZVNEtIM3dJ?oc=5"
     }
    ],
-   "score": 39.7
+   "score": 39.3
+  },
+  {
+   "id": "d40dad7362",
+   "titulo": "Alcolumbre aumenta auxílio-moradia e cota de senadores | InfoMoney News",
+   "url": "https://www.youtube.com/watch?v=-mcaZ7vNleY",
+   "veiculo": "InfoMoney",
+   "publicado": "2026-12-29T23:36:40+00:00",
+   "temas": [
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Alcolumbre+aumenta+aux%C3%ADlio+moradia+cota+senadores+InfoMoney+News",
+   "veiculos": 7,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "SBT News",
+     "titulo": "Davi Alcolumbre autoriza aumento de 90% no auxílio-moradia de senadores | #SBTBrasil",
+     "url": "https://www.youtube.com/watch?v=zMo8biA_W-s"
+    },
+    {
+     "veiculo": "Valor",
+     "titulo": "Alcolumbre autoriza aumento do auxílio-moradia e da cota parlamentar dos senadores",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/29/alcolumbre-autoriza-aumento-do-auxilio-moradia-e-da-cota-parlamentar-dos-senadores.ghtml"
+    },
+    {
+     "veiculo": "Portal Terra da Luz",
+     "titulo": "Senado reajusta auxílio-moradia e cota parlamentar para 2027",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZm9fWnhYemZQYk54dF93UFpfbkw3S3NObDFwSExiOGpNTkhPbmNHdEwtaFVkTkR3N09qemg5WExRRXNRMnRLcWdmMTI2YWk3LXpSbFg2cEpaeTN5elE5a2VNRUV2a1JTVzFBX0Q2a2k0Mk9nam55VjY2NEJkOEtSUU8xMUd3MGFoeFRDVmdqeVJkUUVEUTJBazRYdlBwM3B0RjZwUlVVQ2kweHVDSmwwNU5B?oc=5"
+    },
+    {
+     "veiculo": "GloboNews",
+     "titulo": "Alcolumbre autoriza aumento de 90% no auxílio-moradia dos senadores",
+     "url": "https://www.youtube.com/watch?v=RTsxZQ5FNhY"
+    }
+   ],
+   "score": 39.2,
+   "video_url": "https://www.youtube.com/watch?v=RTsxZQ5FNhY",
+   "video_canal": "GloboNews",
+   "video_por_hora": 1016,
+   "video_acima_mediana": 1.5,
+   "videos": [
+    {
+     "canal": "GloboNews",
+     "titulo": "Alcolumbre autoriza aumento de 90% no auxílio-moradia dos senadores",
+     "url": "https://www.youtube.com/watch?v=RTsxZQ5FNhY",
+     "por_hora": 1016
+    },
+    {
+     "canal": "SBT News",
+     "titulo": "Davi Alcolumbre autoriza aumento de 90% no auxílio-moradia de senadores | #SBTBrasil",
+     "url": "https://www.youtube.com/watch?v=zMo8biA_W-s",
+     "por_hora": 588
+    },
+    {
+     "canal": "InfoMoney",
+     "titulo": "Alcolumbre aumenta auxílio-moradia e cota de senadores | InfoMoney News",
+     "url": "https://www.youtube.com/watch?v=-mcaZ7vNleY",
+     "por_hora": 461
+    }
+   ]
   },
   {
    "id": "227a4a0bc5",
@@ -302,7 +440,7 @@
    "video": false,
    "declaracao": false,
    "busca_video": "https://www.youtube.com/results?search_query=Mercado+eleva+previs%C3%A3o+infla%C3%A7%C3%A3o+reduz+crescimento+econ%C3%B4mico",
-   "veiculos": 16,
+   "veiculos": 14,
    "rotina": false,
    "outras": [
     {
@@ -326,7 +464,147 @@
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMmRPdUxXdGNtQzYyM1pkdUY2b1dMUUlMcVV1VlBSUUJXYzBfbktnSFhtZUh0dndfQ1pMZEFtZEo3S0plZEo1OVlyREhKNFBXNkVzMDNjU3otVGJUblRYcE9vSkZqMm9RaTRKYWx3VW92X0NJQTdZTkdzSExXb0h1QlhSMm95UnpKMHY4NnAzLVplRW4tUW1QaTlPdzR4SUduQUNCZVBKM3U3MUd6WjhZczVDUXRqOEJneHEw?oc=5"
     }
    ],
-   "score": 39.4
+   "score": 39.1
+  },
+  {
+   "id": "d2a3a7d167",
+   "titulo": "Desemprego cai para 5%, menor taxa desde 2012",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desemprego-cai-para-5-menor-taxa-desde-2012",
+   "veiculo": "Agência Brasil",
+   "publicado": "2026-12-29T23:09:25+00:00",
+   "temas": [
+    "economia",
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Desemprego+cai+para+5%25%2C+menor+taxa+desde+2012",
+   "veiculos": 11,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "UOL Economia",
+     "titulo": "Taxa de desemprego cai para 5% at� novembro, a menor da hist�ria",
+     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/29/desemprego.htm"
+    },
+    {
+     "veiculo": "Band Jornalismo",
+     "titulo": "Desemprego em novembro atinge menor nível histórico, aponta IBGE | Jornal da Band",
+     "url": "https://www.youtube.com/watch?v=m7YOyN_Dj6A"
+    },
+    {
+     "veiculo": "SBT News",
+     "titulo": "Desemprego cai para 5% no trimestre até novembro, menor taxa da história | #PoderExpresso",
+     "url": "https://www.youtube.com/watch?v=KTHGX9tOdqs"
+    },
+    {
+     "veiculo": "TopElegance",
+     "titulo": "Desemprego cai para 5% e atinge a menor taxa da história no Brasil, aponta IBGE",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWWdIM3oySXR1RGRPU1JtYkE3b1plRzMzY25QVUFmZnd6anRULWVOWG8yMmc1SHJfRnFnd2dTcjRhXzFHeEJKOUVfZmtiS3VveWVDZGJMa0JibmgwRnhRejQ0cWU2RjNmQjQya25wVEtSNnpKQ01HZGF4RVNBVEdLODB6R3FYdmpMQUxKVE9DLWFBQUFlbzhRdnNHZ2VDYm9NZ21aRXlLT2VoVTN1Slp0aDJ6bFRvQ0NO?oc=5"
+    }
+   ],
+   "score": 38.8,
+   "video_url": "https://www.youtube.com/watch?v=KTHGX9tOdqs",
+   "video_canal": "SBT News",
+   "video_por_hora": 600,
+   "video_acima_mediana": 1.0,
+   "videos": [
+    {
+     "canal": "SBT News",
+     "titulo": "Desemprego cai para 5% no trimestre até novembro, menor taxa da história | #PoderExpresso",
+     "url": "https://www.youtube.com/watch?v=KTHGX9tOdqs",
+     "por_hora": 600
+    },
+    {
+     "canal": "GloboNews",
+     "titulo": "Desemprego no Brasil atinge 5%, menor patamar da série histórica do IBGE",
+     "url": "https://www.youtube.com/watch?v=y3KQzHWB6Oo",
+     "por_hora": 463
+    },
+    {
+     "canal": "UOL",
+     "titulo": "Taxa de desemprego cai para 5% até novembro, a menor da série histórica, aponta o IBGE",
+     "url": "https://www.youtube.com/watch?v=ZHfePo-eB-Q",
+     "por_hora": 429
+    },
+    {
+     "canal": "Band Jornalismo",
+     "titulo": "PNAD: Taxa de desemprego cai para 5% no Brasil | BandNews TV",
+     "url": "https://www.youtube.com/watch?v=7fvkwCaHw7w",
+     "por_hora": 300
+    },
+    {
+     "canal": "Band Jornalismo",
+     "titulo": "Desemprego em novembro atinge menor nível histórico, aponta IBGE | Jornal da Band",
+     "url": "https://www.youtube.com/watch?v=m7YOyN_Dj6A",
+     "por_hora": 124
+    }
+   ]
+  },
+  {
+   "id": "f5beaa670e",
+   "titulo": "Quem é Rossano Maranhão, que voltará ao comando do BB",
+   "url": "https://valor.globo.com/financas/noticia/2026/12/29/quem-rossano-maranho-que-deve-voltar-ao-comando-do-bb.ghtml",
+   "veiculo": "Valor",
+   "publicado": "2026-12-29T20:06:33.108803+00:00",
+   "temas": [
+    "economia",
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Quem+Rossano+Maranh%C3%A3o%2C+que+voltar%C3%A1+comando",
+   "veiculos": 12,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "UOL Economia",
+     "titulo": "Trabuco deu aval � indica��o de Rossano Maranh�o para o comando do BB",
+     "url": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/29/trabuco-deu-aval-a-indicacao-de-rossano-maranhao-para-o-comando-do-bb.htm"
+    },
+    {
+     "veiculo": "UOL",
+     "titulo": "Trabuco deu aval à indicação de Rossano Maranhão para o comando do Banco do Brasil",
+     "url": "https://www.youtube.com/watch?v=d1MyO7rD1DE"
+    },
+    {
+     "veiculo": "CNN Brasil",
+     "titulo": "Lula indica Rossano Maranhão para assumir comando do Banco do Brasil | CNN 360°",
+     "url": "https://www.youtube.com/watch?v=dvSCqnNpLdk"
+    },
+    {
+     "veiculo": "SBT News",
+     "titulo": "Banco do Brasil confirma indicação de Rossano Maranhão para presidência | #PoderExpresso",
+     "url": "https://www.youtube.com/watch?v=A0Id5CJzwfo"
+    }
+   ],
+   "score": 37.8,
+   "video_url": "https://www.youtube.com/watch?v=d1MyO7rD1DE",
+   "video_canal": "UOL",
+   "video_por_hora": 1125,
+   "video_acima_mediana": 0.9,
+   "videos": [
+    {
+     "canal": "UOL",
+     "titulo": "Trabuco deu aval à indicação de Rossano Maranhão para o comando do Banco do Brasil",
+     "url": "https://www.youtube.com/watch?v=d1MyO7rD1DE",
+     "por_hora": 1125
+    },
+    {
+     "canal": "CNN Brasil",
+     "titulo": "Lula indica Rossano Maranhão para assumir comando do Banco do Brasil | CNN 360°",
+     "url": "https://www.youtube.com/watch?v=dvSCqnNpLdk",
+     "por_hora": 1000
+    },
+    {
+     "canal": "SBT News",
+     "titulo": "Banco do Brasil confirma indicação de Rossano Maranhão para presidência | #PoderExpresso",
+     "url": "https://www.youtube.com/watch?v=A0Id5CJzwfo",
+     "por_hora": 425
+    }
+   ]
   },
   {
    "id": "922d7685f0",
@@ -366,23 +644,23 @@
      "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-planeja-retirar-gradualmente-subsidio-a-gasolina-a-partir-de-janeiro.shtml"
     }
    ],
-   "score": 37.6,
+   "score": 37.3,
    "video_url": "https://www.youtube.com/watch?v=uMWiTbdW1NA",
    "video_canal": "InfoMoney",
-   "video_por_hora": 88,
-   "video_acima_mediana": 1.0,
+   "video_por_hora": 83,
+   "video_acima_mediana": 0.9,
    "videos": [
     {
      "canal": "InfoMoney",
      "titulo": "Governo reduz desoneração da gasolina e combustível pode ficar mais caro em janeiro | InfoMoney News",
      "url": "https://www.youtube.com/watch?v=uMWiTbdW1NA",
-     "por_hora": 88
+     "por_hora": 83
     },
     {
      "canal": "InfoMoney",
      "titulo": "Moraes reduz pena de mais 47 condenados pelo 8 de janeiro | InfoMoney News",
      "url": "https://www.youtube.com/watch?v=MtDlejyYWaA",
-     "por_hora": 41
+     "por_hora": 42
     }
    ]
   },
@@ -399,7 +677,7 @@
    "video": true,
    "declaracao": false,
    "busca_video": "https://www.youtube.com/results?search_query=Bolsa+sobe+com+apoio+Petrobras+d%C3%B3lar+opera+est%C3%A1vel+CNN",
-   "veiculos": 19,
+   "veiculos": 24,
    "rotina": true,
    "outras": [
     {
@@ -423,126 +701,55 @@
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zejNJTTRydGJSSUY0aWs4SjRSVUlNSkRDUnJndVdNRV96SUdxWWdMSURoemNNNXhPOXNqNnNISE9VSXFHRm1malQzNkFLc2cwSkVBckc1alRtX2FHUnpZUlRHWVJ1ODFqQTFtdHo5aXl2MjdpdFJ2Ym1NbjRBaUk?oc=5"
     }
    ],
-   "score": 36.6,
+   "score": 36.3,
    "video_url": "https://www.youtube.com/watch?v=QcnaGSuXp1c",
    "video_canal": "CNN Brasil",
-   "video_por_hora": 400,
-   "video_acima_mediana": 0.6,
+   "video_por_hora": 350,
+   "video_acima_mediana": 0.3,
    "videos": [
     {
      "canal": "CNN Brasil",
      "titulo": "Bolsa sobe com apoio de Petrobras; dólar opera estável | CNN MERCADO",
      "url": "https://www.youtube.com/watch?v=QcnaGSuXp1c",
-     "por_hora": 400
-    },
-    {
-     "canal": "CNN Brasil",
-     "titulo": "Dólar fecha estável; bolsa sobe com mudanças no Banco do Brasil | CNN MERCADO",
-     "url": "https://www.youtube.com/watch?v=A5DjncJ1PjQ",
-     "por_hora": 261
+     "por_hora": 350
     }
    ]
   },
   {
-   "id": "59df2118a8",
-   "titulo": "Ibovespa (IBOV) e dólar sobem com EUA e Cuba no radar",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdzdRRlFydm1CNTBkMERYbHFhWVZGaGdOZ0cxUXRmM2RwM0d5eFhvaWp3QUZsOTNuWkdpZEpha21xSnFDMzM2WERiaFBUSHVUN1NSQ3p4VXBSU3pfNjJKdy1oaVJ3WUZ3dXBCRnd3R2VIQjQ2d2FWZ1M0NkhYMTNCU0FrcWFkMl8xVGRyUkFGdTJOV0dUa1g1UFBLSmzSAaIBQVVfeXFMTXdra0V1SGgxb0EzRXFqV08yNHhXb2kxQWxOUEQtdkktN2hNODhDNG14cmRFN1J2RDVHTWEwVzRlTWpqQTRzeklBYnJNMnRtaXRoRVJDT1BCMmlWZ1lvcl9haGQ2ZjlLd3o2V08yTFl4cnctOU9BNkM1TDYyUGlnYXdqMHQ2V19PSXhhSnBNcU9jM3l1WWg1d3U2QkVrSjZueUx3?oc=5",
-   "veiculo": "Investidor10",
-   "publicado": "2026-12-29T21:46:30+00:00",
+   "id": "3915116133",
+   "titulo": "Déficit do Governo Central cai 55% em novembro",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/deficit-do-governo-central-cai-55-em-novembro",
+   "veiculo": "Agência Brasil",
+   "publicado": "2026-12-29T19:07:32+00:00",
    "temas": [
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Ibovespa+IBOV+d%C3%B3lar+sobem+com+EUA+Cuba+radar",
-   "veiculos": 9,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "SBT News",
-     "titulo": "Ibovespa e dólar resistem à tensão nos EUA e Cuba e fecham estáveis",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVm5PcEFuR1NvWUFnaklyQkM3d3k0aTNTdThVbExIX2FxMC1iNUZLN2RhX1llRnBkZkNyQUFHcDBHNXpCTzNnamxVeXk3UXVIVExNd0JKZXVpZVNSejFhZGhfRy01ZkRQZEYzWFJTODZiZGVuTW5VWi1RdGtpanBHUU9MUFp5NF9ZZFAtMmVmVm9UcWhMZzBlakxzQ2I1RXhYM00zWHNlWG91aEc1VjRXVg?oc=5"
-    },
-    {
-     "veiculo": "VEJA",
-     "titulo": "Dólar oscila e Ibovespa sobe em dia de ressaca do ataque dos EUA a Cuba",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWlpIRVRqUFN3ZDc4a0lYUU1fVXRILWpOSGtBWlNqeXRUQVJ0dURYQzRZSjRmOXJyNDc4cW5LZmJsYkUxRE44aXByZ2U2T1JIeFEySm1OVmh6VXlBeE5EZ2Y1WHoyY2o3R2hiV0NrZERyTm1Dc2JyZjlROXVHd2l0N0RyQ1BfYTkxYjJpSmZyQ1UyRzZlSlVmWmdNSTRBTmZ6TkRmZExmd3JzUjQ?oc=5"
-    },
-    {
-     "veiculo": "Times Brasil | CNBC",
-     "titulo": "Dólar ganha força com Treasuries em alta e tensão entre EUA e Cuba",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa1MzQVJoa0JFTFBwcUxJQUd1Z2t4N2dxUTNNU2FaX3dUYzRCb3ZNREVVTlRUaUZTbGJwLVZXWGpEUUtzX19Ba0R1YjdwVEtTNUpwVlJIb3dwejZubUJveFZlY0p2TzdmR01KZ1pYOXhEbE1INzJTbXRvM3d0YnA4c2loUU81aFFyUU9wVVVrYzEtM0R3YXVxczVYUk9NbWcyMG41VE5nVDVBdw?oc=5"
-    },
-    {
-     "veiculo": "BPMoney",
-     "titulo": "Dólar abre estável nesta terça com mercado ainda atento à tensão entre EUA e Cuba",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYWxUSmIwRUd0RXVMNzZpdmNzTjdpS0x2LXBoN1FMQWpoVmpkcHVpMVZSNGxyaUZ5N21NUXZ1OXJZY2VsdkFiWlE1R1JRRU9td1ZGM0MweWRxWHdDZFA2RWN1eUZsVm5FOFJFemVWVFlZWUpoREUzUXhOMFRHOTNLVVROYmo?oc=5"
-    }
-   ],
-   "score": 36.3
-  },
-  {
-   "id": "d40dad7362",
-   "titulo": "Alcolumbre aumenta auxílio-moradia e cota de senadores | InfoMoney News",
-   "url": "https://www.youtube.com/watch?v=-mcaZ7vNleY",
-   "veiculo": "InfoMoney",
-   "publicado": "2026-12-29T23:06:42+00:00",
-   "temas": [
+    "comportamento",
+    "economia",
     "mercado",
     "politica"
    ],
-   "video": true,
+   "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Alcolumbre+aumenta+aux%C3%ADlio+moradia+cota+senadores+InfoMoney+News",
-   "veiculos": 7,
+   "busca_video": "https://www.youtube.com/results?search_query=D%C3%A9ficit+Governo+Central+cai+55%25+novembro",
+   "veiculos": 3,
    "rotina": false,
    "outras": [
     {
      "veiculo": "Valor",
-     "titulo": "Alcolumbre autoriza aumento do auxílio-moradia e da cota parlamentar dos senadores",
-     "url": "https://valor.globo.com/politica/noticia/2026/12/29/alcolumbre-autoriza-aumento-do-auxilio-moradia-e-da-cota-parlamentar-dos-senadores.ghtml"
+     "titulo": "Déficit primário do governo central será em torno de 0,5% do PIB em 2026, diz secretário do Tesouro",
+     "url": "https://valor.globo.com/brasil/noticia/2026/12/29/deficit-primario-sera-em-torno-de-04percent-e-05percent-do-pib-em-2026-diz-secretario-do-tesouro.ghtml"
     },
     {
-     "veiculo": "Band Jornalismo",
-     "titulo": "Senado aprova reajuste de 90% no auxílio-moradia para senadores",
-     "url": "https://www.youtube.com/watch?v=rXq8Bw-o2dI"
+     "veiculo": "Valor",
+     "titulo": "Governo central tem déficit primário de R$ 9 bilhões em novembro",
+     "url": "https://valor.globo.com/brasil/noticia/2026/12/29/governo-central-tem-deficit-primario-de-r-9-bilhoes-em-novembro.ghtml"
     },
     {
-     "veiculo": "Portal Terra da Luz",
-     "titulo": "Senado reajusta auxílio-moradia e cota parlamentar para 2027",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZm9fWnhYemZQYk54dF93UFpfbkw3S3NObDFwSExiOGpNTkhPbmNHdEwtaFVkTkR3N09qemg5WExRRXNRMnRLcWdmMTI2YWk3LXpSbFg2cEpaeTN5elE5a2VNRUV2a1JTVzFBX0Q2a2k0Mk9nam55VjY2NEJkOEtSUU8xMUd3MGFoeFRDVmdqeVJkUUVEUTJBazRYdlBwM3B0RjZwUlVVQ2kweHVDSmwwNU5B?oc=5"
-    },
-    {
-     "veiculo": "GloboNews",
-     "titulo": "Alcolumbre autoriza aumento de 90% no auxílio-moradia dos senadores",
-     "url": "https://www.youtube.com/watch?v=RTsxZQ5FNhY"
+     "veiculo": "Folha",
+     "titulo": "Contas públicas têm déficit de R$ 47 bilhões no ano até novembro, melhor resultado de Lula 3",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/contas-publicas-tem-deficit-de-r-47-bilhoes-no-ano-ate-novembro-melhor-resultado-de-lula-3.shtml"
     }
    ],
-   "score": 35.3,
-   "video_url": "https://www.youtube.com/watch?v=RTsxZQ5FNhY",
-   "video_canal": "GloboNews",
-   "video_por_hora": 1038,
-   "video_acima_mediana": 2.3,
-   "videos": [
-    {
-     "canal": "GloboNews",
-     "titulo": "Alcolumbre autoriza aumento de 90% no auxílio-moradia dos senadores",
-     "url": "https://www.youtube.com/watch?v=RTsxZQ5FNhY",
-     "por_hora": 1038
-    },
-    {
-     "canal": "Band Jornalismo",
-     "titulo": "Senado aprova reajuste de 90% no auxílio-moradia para senadores",
-     "url": "https://www.youtube.com/watch?v=rXq8Bw-o2dI",
-     "por_hora": 956
-    },
-    {
-     "canal": "InfoMoney",
-     "titulo": "Alcolumbre aumenta auxílio-moradia e cota de senadores | InfoMoney News",
-     "url": "https://www.youtube.com/watch?v=-mcaZ7vNleY",
-     "por_hora": 407
-    }
-   ]
+   "score": 32.9
   },
   {
    "id": "6eefeb9552",
@@ -581,43 +788,7 @@
      "url": "https://www.seudinheiro.com/2026/empresas/o-balde-de-agua-fria-da-magalu-mglu3-varejista-nega-acordo-com-chinesa-jd-e-acoes-despencam-laml/"
     }
    ],
-   "score": 33.2
-  },
-  {
-   "id": "3915116133",
-   "titulo": "Déficit do Governo Central cai 55% em novembro",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/deficit-do-governo-central-cai-55-em-novembro",
-   "veiculo": "Agência Brasil",
-   "publicado": "2026-12-29T19:07:32+00:00",
-   "temas": [
-    "comportamento",
-    "economia",
-    "mercado",
-    "politica"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=D%C3%A9ficit+Governo+Central+cai+55%25+novembro",
-   "veiculos": 3,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Valor",
-     "titulo": "Déficit primário do governo central será em torno de 0,5% do PIB em 2026, diz secretário do Tesouro",
-     "url": "https://valor.globo.com/brasil/noticia/2026/12/29/deficit-primario-sera-em-torno-de-04percent-e-05percent-do-pib-em-2026-diz-secretario-do-tesouro.ghtml"
-    },
-    {
-     "veiculo": "Valor",
-     "titulo": "Governo central tem déficit primário de R$ 9 bilhões em novembro",
-     "url": "https://valor.globo.com/brasil/noticia/2026/12/29/governo-central-tem-deficit-primario-de-r-9-bilhoes-em-novembro.ghtml"
-    },
-    {
-     "veiculo": "Folha",
-     "titulo": "Contas públicas têm déficit de R$ 47 bilhões no ano até novembro, melhor resultado de Lula 3",
-     "url": "https://www1.folha.uol.com.br/mercado/2026/12/contas-publicas-tem-deficit-de-r-47-bilhoes-no-ano-ate-novembro-melhor-resultado-de-lula-3.shtml"
-    }
-   ],
-   "score": 33.2
+   "score": 32.8
   },
   {
    "id": "49b9c205c8",
@@ -655,7 +826,7 @@
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaUt0dXB4N1g2MEVDTkN6ZXhta1h6YXVNMmZ6UUxPWGJ5b1BZSnpHZFlRLUxMa1UwaVlNVHlKS3ZjZG5jUDRoY2RGUEptSndSTHBrNTVPWkFjbE16eXJpczJmLWZKNm9uMUpacEZ5RlR1LUFPMnNZaXVTaWlCUnZsdl9nRWxJbEI3SXd3WmdXNXVFQ0QwdGdTQlNCRUdieGZmZGxGYnhibVQ4bTl5NTF6b1dteVNnYzh1VndCVmJVOA?oc=5"
     }
    ],
-   "score": 32.8
+   "score": 32.5
   },
   {
    "id": "ad416c3d04",
@@ -689,7 +860,58 @@
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fUFZ4NWZyMHMzSkthTkQ2RnZseFB1bWNtcENPYmV6bGJMMDN4VDBFcjlWNktGaDhTYThyRVdLXzNoVU4zU0h3MGRSekRkYXMtVzlwbEVqbW9RU3Y0dVAwdmVTSVFjTlExVDA2ekRHUHdlTmNweDA0Ym4yYXRuMDDSAYQBQVVfeXFMUDJxeXF4QUZqdHU4OVllY2gwdmFEQTJHTUQ0RnJBZTJVSnZkOWRacHFhNVJDZkFaUkFzR0RVU2JBdHdqYmduVl9fUTZrUnVtc3htMy1xbkRRNWJ6NVQ3OFJfMmRhVWxjY0g3ZDM1VUNKMFY2TEVvNnZ0anlSd3BIcF9QUmVY?oc=5"
     }
    ],
-   "score": 32.2
+   "score": 31.9
+  },
+  {
+   "id": "a2b1bf8270",
+   "titulo": "Dólar fecha estável; bolsa sobe com mudanças no Banco do Brasil | CNN MERCADO",
+   "url": "https://www.youtube.com/watch?v=A5DjncJ1PjQ",
+   "veiculo": "CNN Brasil",
+   "publicado": "2026-12-29T23:55:44+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=D%C3%B3lar+fecha+est%C3%A1vel+bolsa+sobe+com+mudan%C3%A7as+Banco+Brasil",
+   "veiculos": 31,
+   "rotina": true,
+   "outras": [
+    {
+     "veiculo": "SpaceMoney",
+     "titulo": "SpaceNow ao vivo (29/12): Ibovespa, dólar, bolsas e cripto hoje",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wcE1RNjV5RkFNemhhbmplTlh0QVZCUGs2RUdfckxIVGMtNndKWHNuOTdSbEhXVGNkQktfanVrZE1EVGxZSkdqQkI0TUFxajFvSGVLNWJ1b1FZVm9hX3N5X1NtT3dhUFhIQTJxcjNLRkJmVndneVE?oc=5"
+    },
+    {
+     "veiculo": "NCNews",
+     "titulo": "Dólar hoje sobe a R$ 5,68 com tensão e pressiona Ibovespa",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeVVaUUUya2Vpd3ZxSkdNQVhSdzZscGZuejJJOG1YLTA4S0wyTXJScVJvREIzY0szS1M3cHhpeGwxZFlPczYwTkVTYXhPRkNKWFVHdzNSYkdtaFpZYWhlLVNrSElrQXlZVk5uaTk3U1FqdzhaelVHREp6aXNEbFJHMWgwVTQ0MlZqR0E?oc=5"
+    },
+    {
+     "veiculo": "Exame",
+     "titulo": "Ibovespa sobe e retoma os 168 mil pontos no penúltimo pregão do ano; dólar fica de lado",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GSVhXcjVLdlFvclNFRXAxRDF2Y01XSE9EQzUwY1RHZTZoa0JyeUJUbUdiYmhXU0FDejNLQXpFRXNWVGtTUlltZVk3RDk4b1JIWElDR3g4R0NNQVFqaGZhczBXbGJwNHp6V0E0?oc=5"
+    },
+    {
+     "veiculo": "Exame",
+     "titulo": "Ibovespa sobe e retoma os 168 mil pontos no penúltimo pregão do ano; dólar fica de lado",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GSVhXcjVLdlFvclNFRXAxRDF2Y01XSE9EQzUwY1RHZTZoa0JyeUJUbUdiYmhXU0FDejNLQXpFRXNWVGtTUlltZVk3RDk4b1JIWElDR3g4R0NNQVFqaGZhczBXbGJwNHp6V0E0?oc=5"
+    }
+   ],
+   "score": 31.5,
+   "video_url": "https://www.youtube.com/watch?v=A5DjncJ1PjQ",
+   "video_canal": "CNN Brasil",
+   "video_por_hora": 1450,
+   "video_acima_mediana": 1.4,
+   "videos": [
+    {
+     "canal": "CNN Brasil",
+     "titulo": "Dólar fecha estável; bolsa sobe com mudanças no Banco do Brasil | CNN MERCADO",
+     "url": "https://www.youtube.com/watch?v=A5DjncJ1PjQ",
+     "por_hora": 1450
+    }
+   ]
   },
   {
    "id": "4c616389c0",
@@ -727,11 +949,11 @@
      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5FdWRVWXI1MDlhM3JnZHlmR3dod0x5MmprUHhCdEcyT1FYSGdKX291aFo1ZmFadUNJaHFfUjJ0aDV1ZGJ4bkE?oc=5"
     }
    ],
-   "score": 31.7,
+   "score": 31.4,
    "video_url": "https://www.youtube.com/watch?v=bltYx88u4zk",
    "video_canal": "InfoMoney",
    "video_por_hora": 625,
-   "video_acima_mediana": 7.1,
+   "video_acima_mediana": 6.5,
    "videos": [
     {
      "canal": "InfoMoney",
@@ -743,15 +965,56 @@
      "canal": "Poder360",
      "titulo": "Malafaia critica veto de Moraes a visita e diz que queria confortar Bolsonaro",
      "url": "https://www.youtube.com/watch?v=WO0MKOruFkY",
-     "por_hora": 416
+     "por_hora": 402
     }
    ]
   },
   {
-   "id": "b12e422211",
-   "titulo": "Ibovespa fecha em alta com apoio de Petrobras, mas volume reduzido",
-   "url": "https://www.infomoney.com.br/mercados/ibovespa-fecha-em-alta-com-apoio-de-petrobras-mas-volume-reduzido/",
-   "veiculo": "InfoMoney",
+   "id": "b8b53efabb",
+   "titulo": "Trump convoca aliados após bombardeio dos EUA em Cuba | Jornal da Band",
+   "url": "https://www.youtube.com/watch?v=ULqJz3-f1Es",
+   "veiculo": "Band Jornalismo",
+   "publicado": "2026-12-29T23:32:12+00:00",
+   "temas": [
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Trump+convoca+aliados+ap%C3%B3s+bombardeio+dos+EUA+Cuba+Jornal",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Band Jornalismo",
+     "titulo": "Ataque dos EUA a Cuba gera críticas na ONU e reação internacional | Jornal da Band",
+     "url": "https://www.youtube.com/watch?v=bGXA8sNqNTA"
+    }
+   ],
+   "score": 30.8,
+   "video_url": "https://www.youtube.com/watch?v=ULqJz3-f1Es",
+   "video_canal": "Band Jornalismo",
+   "video_por_hora": 55389,
+   "video_acima_mediana": 207.3,
+   "videos": [
+    {
+     "canal": "Band Jornalismo",
+     "titulo": "Trump convoca aliados após bombardeio dos EUA em Cuba | Jornal da Band",
+     "url": "https://www.youtube.com/watch?v=ULqJz3-f1Es",
+     "por_hora": 55389
+    },
+    {
+     "canal": "Band Jornalismo",
+     "titulo": "Ataque dos EUA a Cuba gera críticas na ONU e reação internacional | Jornal da Band",
+     "url": "https://www.youtube.com/watch?v=bGXA8sNqNTA",
+     "por_hora": 3616
+    }
+   ]
+  },
+  {
+   "id": "5b12414c50",
+   "titulo": "Ações do BB disparam com mudança no comando do banco no foco",
+   "url": "https://valor.globo.com/financas/noticia/2026/12/29/aes-do-bb-avanam-mais-de-1-pontos-percentuais-com-notcia-sobre-mudana-no-comando-do-banco.ghtml",
+   "veiculo": "Valor",
    "publicado": "2026-12-29T22:40:32+00:00",
    "temas": [
     "economia",
@@ -759,8 +1022,8 @@
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Ibovespa+fecha+alta+com+apoio+Petrobras%2C+mas+volume+reduzido",
-   "veiculos": 23,
+   "busca_video": "https://www.youtube.com/results?search_query=A%C3%A7%C3%B5es+disparam+com+mudan%C3%A7a+comando+banco+foco",
+   "veiculos": 16,
    "rotina": true,
    "outras": [
     {
@@ -784,96 +1047,69 @@
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLVJrd09sbXVsdmVvSG1ubm5VeU5yOTVmblZTWFgzemttVTd3ZnAwOWFsbUtOSWU4Z1JfZjFDRlpWQUNSTUlmajg5T2RsTzBVMk1IZ1dIcnAyZlczRUtIOExOY2dnNXdIQjU5QWZ2SjZNZWszczRaSElocGNYSlhWOVRaVEV2YWVZMXExTXZpS2RnUm1hVW00dEpHUHJpN25v?oc=5"
     }
    ],
-   "score": 31.0,
+   "score": 30.7,
    "video_url": "https://www.youtube.com/watch?v=W3yApKe6sOA",
    "video_canal": "Record News",
-   "video_por_hora": 700,
-   "video_acima_mediana": 1.7,
+   "video_por_hora": 667,
+   "video_acima_mediana": 1.3,
    "videos": [
     {
      "canal": "Record News",
      "titulo": "Dólar e Ibovespa fecham em leve alta em meio às tensões internacionais",
      "url": "https://www.youtube.com/watch?v=W3yApKe6sOA",
-     "por_hora": 700
+     "por_hora": 667
     }
    ]
   },
   {
-   "id": "9cb5c41543",
-   "titulo": "Bitcoin opera estável à espera da ata do Fed",
-   "url": "https://valor.globo.com/financas/noticia/2026/12/29/bitcoin-opera-estavel-a-espera-da-ata-do-fed.ghtml",
-   "veiculo": "Valor",
-   "publicado": "2026-12-29T22:33:00+00:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Bitcoin+opera+est%C3%A1vel+espera+ata+Fed",
-   "veiculos": 9,
-   "rotina": true,
-   "outras": [
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "Dólar cai 0,07% a R$ 5,68 à espera da ata do Fed",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVHA5MHZFT0VOdzhRTnpWWVQ5dkhPRjVxOXhlOWdvR21nZEpvN3hyRFhtdDZnSFctTFpkdlp4ekpxWnBNTHlWeENhV3dCN240MDhOa1NhaTBMaXZSYXp2eWxHdnpWWVpZQ3A1RGZmX2xaS2wyU1lsV2JUb3A0LW1ROGRrZjlvelBXQXk4U29jMjE?oc=5"
-    },
-    {
-     "veiculo": "Monitor do Mercado",
-     "titulo": "Câmbio: Dólar fica estável com liquidez baixa e espera por ata do Fed",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZGMxYnNUN2pmd1htWU56a1pzbEpxX05uQ1NEVUpOSEcxVjJvQzRhN1lxRHB4aFhJLV81Y2p3eU9zY3VUSC1qaldOS2NMRFZ2MWNaLUxrZW1GdmtZdWo1QkF0bE9fcGpKd0JPU3NoVnN0UE0tR01NSnpEQnlmU3NqZ2hKUlNoRTJ3alNRSGJtei1ZQlViRUFFN0Q0aVJlNm4yOGhnVXVHZ2ZfX0dvUFBVVXplaGlmaWhR?oc=5"
-    },
-    {
-     "veiculo": "CNN Brasil",
-     "titulo": "Ouro volta a cair com dólar forte e expectativa por ata do Fed",
-     "url": "https://www.cnnbrasil.com.br/economia/money/mercado/ouro-volta-a-cair-com-dolar-forte-e-expectativa-por-ata-do-fed/"
-    },
-    {
-     "veiculo": "BPMoney",
-     "titulo": "Ouro cai pelo segundo dia e fecha a US$ 3.564 com dólar forte e à espera do Fed",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYS1jcXpuQlE4ZEE1YVowdWdNOFdvYzdsdVBHMjlSMzdHeS04MWJ6WkpGQ0xTM2t5bmVKbTRjOUppOFJvbENTdjNia3ZYLWpGOUwtbGFYVmFWVEZUZXlxMHZpb2tqNkt1d1hWbUdGS0ZKWDN1b0xsOTJQRUx4a1YtbUlwekdSRjE1M280?oc=5"
-    }
-   ],
-   "score": 30.7
-  },
-  {
-   "id": "90bfcaa028",
-   "titulo": "Nikolas ironiza esquerdistas e sugere passagem \"só de ida\" para Cuba",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZERVQTEwcHRUVGcwN2gybmxpZTRmazZvdzlXLURPbEZJLXJRckZfMWNzMWw1X25wYW9QS2pNa3JfQ3pDNHU4am1FTHg4LUV3bVdGYTI1VHlHQVlXU0ZHdFNyUWVsQkJicG9IVjA5Si1PWDZhTU90M0ZiMmxmWW9LUzNVUVIwMFZvSEl5ekI1clAxTEZ3X3BUVWhTekw4WWtjNDNNR1doa2hxQQ?oc=5",
-   "veiculo": "Metrópoles",
-   "publicado": "2026-12-29T19:18:22+00:00",
+   "id": "bdf50b08a8",
+   "titulo": "Brasil aciona Lei da Reciprocidade contra União Europeia",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
+   "veiculo": "Agência Brasil",
+   "publicado": "2026-12-29T23:10:35+00:00",
    "temas": [
     "politica"
    ],
-   "video": false,
-   "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=Nikolas+ironiza+esquerdistas+sugere+passagem+ida+para+Cuba",
-   "veiculos": 8,
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Brasil+aciona+Lei+Reciprocidade+contra+Uni%C3%A3o+Europeia",
+   "veiculos": 5,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "alfinetei.com.br",
-     "titulo": "Nikolas Ferreira usa ataque dos EUA a Cuba para provocar petistas e Lula",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc0NwTGhPYjZhUnpYS3N2TmZPWlhFT0hZMENad1FLcnBuYXhkbWROTC1FejY5NmMxU29vTnE4Nk9lYVA1eG5VenY3SVBkaHBwaGpYNFk3MEliZGpKMDZSOFdHWllqMEpXUVZpNGc5aElQcGIxajd6cFRmSlhKdUwySlNqbmQxZTRMUElFempWVHpwYmtQMk9ySFlvNFNxaHBkc3NSMmdxdGdQUDA?oc=5"
+     "veiculo": "Band Jornalismo",
+     "titulo": "Brasil adota lei de reciprocidade após restrições da União  | Jornal da Band",
+     "url": "https://www.youtube.com/watch?v=4r1D8oeRrB8"
     },
     {
-     "veiculo": "n3news.com.br",
-     "titulo": "Nikolas Ferreira sugere passagem só de ida para Cuba para \"petistas\"",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZVloTy1HUndwQ1V5UU0xZXZ6alVBUl96WlRGRXozSUdRLXVqZzh0TlF1bHIyVnBqZ2RvWnl1bi1VTnQ0bXNqRWowTnROWEtaQzB1YzVYWXRURkVFS29RUm1mM1MtUEFObml0MVJaNmNzZ0Y3aENqbkFoQnFoTkhNZ0ppZ1lraHVqYmUzUEVvMA?oc=5"
+     "veiculo": "Folha",
+     "titulo": "Governo aciona Lei de Reciprocidade contra União Europeia por restrições ao agro brasileiro",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-aciona-lei-de-reciprocidade-contra-uniao-europeia-por-restricoes-ao-agro-brasileiro.shtml"
     },
     {
-     "veiculo": "Rede Onda Digital",
-     "titulo": "Nikolas ironiza esquerda e sugere que petistas vão a Cuba lutar contra os EUA",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUURHc3BibDM5TkhUNUFIcnlyODhKbGdRZ2NMUHB2WDNTbXg4d1VVcF9KTjg0ZHN1TzBJRGNBaFZVenVnaEM3bnlURXp5SVFNSXN6bVE3RkpkWnNiM0xmdTN0RGstY3lCR3hJRGh0WEdPTzZyZVJKSk4tSElEQlE0QmJmWkZlWUhNd09UUFpyQmdtcF9LUDZvazVrM0lHQm5Ick9mZkRFalBBaHExN1lTcTY5X05oZjRE?oc=5"
+     "veiculo": "CNN Brasil",
+     "titulo": "Governo inicia processo para acionar lei de reciprocidade contra UE",
+     "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-inicia-processo-para-acionar-lei-de-reciprocidade-contra-ue/"
     },
     {
-     "veiculo": "Portal do Zacarias",
-     "titulo": "Nikolas Ferreira ironiza esquerda e sugere passagem só de ida para Cuba",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbGJVdVFjZXR1MjBxMG5sbnp3OVhDN1ZocjZYVDdac25SLVB3UU1CdmxzcGYySlhrR1BQZ2xuUHBURml4eXhmVWtYQ0xpR2pVNUhvVXRCSWlXdG1HWnJFWjNMWGNfNlJRYTVzamNFUmhBTFpxM1JuYkJCWE9FMHhBcWVXZF9iRll1UU02dWViNlFXT1BqS1lpVFU1N292UjZIZGczaHhvVUEyNnFlUXNaRDNOb01JVjZW?oc=5"
+     "veiculo": "g1",
+     "titulo": "Governo pede aplicação de Lei da Reciprocidade contra UE por barreiras ao agro brasileiro",
+     "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/29/governo-pede-aplicacao-de-lei-da-reciprocidade-contra-ue-por-barreiras-ao-agro-brasileiro.ghtml"
     }
    ],
-   "score": 30.3
+   "score": 30.1,
+   "video_url": "https://www.youtube.com/watch?v=4r1D8oeRrB8",
+   "video_canal": "Band Jornalismo",
+   "video_por_hora": 1247,
+   "video_acima_mediana": 4.7,
+   "videos": [
+    {
+     "canal": "Band Jornalismo",
+     "titulo": "Brasil adota lei de reciprocidade após restrições da União  | Jornal da Band",
+     "url": "https://www.youtube.com/watch?v=4r1D8oeRrB8",
+     "por_hora": 1247
+    }
+   ]
   },
   {
    "id": "f7dd119f93",
@@ -903,131 +1139,46 @@
      "url": "https://www.youtube.com/watch?v=xU7K2R9AOVk"
     }
    ],
-   "score": 30.1,
+   "score": 29.7,
    "video_url": "https://www.youtube.com/watch?v=xU7K2R9AOVk",
    "video_canal": "GloboNews",
-   "video_por_hora": 193,
-   "video_acima_mediana": 0.4,
+   "video_por_hora": 189,
+   "video_acima_mediana": 0.3,
    "videos": [
     {
      "canal": "GloboNews",
      "titulo": "Dívida pública pode crescer até 2031, aponta Tesouro",
      "url": "https://www.youtube.com/watch?v=xU7K2R9AOVk",
-     "por_hora": 193
+     "por_hora": 189
     }
    ]
   },
   {
-   "id": "d6d01c7905",
-   "titulo": "CEOs de empresas de IA irão depor ao Congresso dos EUA",
-   "url": "https://c-level.folha.uol.com.br/ia/2026/12/ceos-de-empresas-de-ia-irao-depor-ao-congresso-dos-eua.shtml",
-   "veiculo": "Folha",
-   "publicado": "2026-12-29T23:17:08.004510+00:00",
+   "id": "db0a20422e",
+   "titulo": "JORNAL DO SBT NEWS | 29/12/2026",
+   "url": "https://www.youtube.com/watch?v=xiq39shdp7s",
+   "veiculo": "SBT News",
+   "publicado": "2026-12-29T23:37:24+00:00",
    "temas": [
-    "mercado",
-    "politica"
+    "economia"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=CEOs+empresas+ir%C3%A3o+depor+Congresso+dos+EUA",
-   "veiculos": 4,
+   "busca_video": "https://www.youtube.com/results?search_query=JORNAL+SBT+NEWS+2026",
+   "veiculos": 1,
    "rotina": false,
-   "outras": [
-    {
-     "veiculo": "CNN Brasil",
-     "titulo": "Marco Rubio é convocado para depor no Congresso dos EUA para explicar ataque contra Cuba | HORA H",
-     "url": "https://www.youtube.com/watch?v=_A7l8RLiCLE"
-    },
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "Dólar sobe 0,56% a R$ 5,68 com ataque dos EUA a Cuba",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdWR3T1hPTTNzb2NXSmV0OFlfY1dHdGVzR3FDY1Q0TkxtSWNPc0RaUWVIZnZmU3FVVWdoT2g0bGRyVS1IZkF3V2xIekhPamhNR1NpT2M0WWpQQmt0NkN0b21aTUEtWnJpVWYzZkdlNnZlSE9iaEQzVWo2cFBzRlVXUVNnNXpBc0VET21DTzN0STBqN2JKZlE?oc=5"
-    },
-    {
-     "veiculo": "InfoMoney",
-     "titulo": "Lula prepara carta à ONU contra ataque dos EUA a Cuba | InfoMoney News",
-     "url": "https://www.youtube.com/watch?v=t5vl_DW0PNc"
-    }
-   ],
-   "score": 29.7,
-   "video_url": "https://www.youtube.com/watch?v=t5vl_DW0PNc",
-   "video_canal": "InfoMoney",
-   "video_por_hora": 1750,
-   "video_acima_mediana": 20.0,
+   "outras": [],
+   "score": 28.6,
+   "video_url": "https://www.youtube.com/watch?v=xiq39shdp7s",
+   "video_canal": "SBT News",
+   "video_por_hora": 29510,
+   "video_acima_mediana": 50.5,
    "videos": [
     {
-     "canal": "InfoMoney",
-     "titulo": "Lula prepara carta à ONU contra ataque dos EUA a Cuba | InfoMoney News",
-     "url": "https://www.youtube.com/watch?v=t5vl_DW0PNc",
-     "por_hora": 1750
-    },
-    {
-     "canal": "CNN Brasil",
-     "titulo": "Marco Rubio é convocado para depor no Congresso dos EUA para explicar ataque contra Cuba | HORA H",
-     "url": "https://www.youtube.com/watch?v=_A7l8RLiCLE",
-     "por_hora": 52
-    }
-   ]
-  },
-  {
-   "id": "e8833e4c68",
-   "titulo": "Lula escolhe Marco Aurélio para assumir o Ministério da Justiça",
-   "url": "https://www.poder360.com.br/poder-governo/lula-escolhe-marco-aurelio-para-assumir-o-ministerio-da-justica/",
-   "veiculo": "Poder360",
-   "publicado": "2026-12-29T20:54:28+00:00",
-   "temas": [
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Lula+escolhe+Marco+Aur%C3%A9lio+para+assumir+Minist%C3%A9rio+Justi%C3%A7a",
-   "veiculos": 4,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "UOL",
-     "titulo": "Lula e Marco Aurélio serem próximos é positivo e negativo para o comando da Justiça | Charleaux",
-     "url": "https://www.youtube.com/watch?v=h7TmAJ_WkvU"
-    },
-    {
-     "veiculo": "UOL",
-     "titulo": "Lula escolhe Marco Aurélio de Carvalho para o Ministério da Justiça e comunica atual ministro",
-     "url": "https://www.youtube.com/watch?v=AamUtjqmpJ4"
-    },
-    {
-     "veiculo": "CNN Brasil",
-     "titulo": "Lula convida Marco Aurélio para pasta da Justiça; advogado deve recriar Judiciário | CNN 360°",
-     "url": "https://www.youtube.com/watch?v=KyoZJ8fTqmE"
-    },
-    {
-     "veiculo": "Valor",
-     "titulo": "Lula define Marco Aurélio Carvalho para o Ministério da Justiça",
-     "url": "https://valor.globo.com/politica/noticia/2026/12/29/lula-define-marco-aurlio-carvalho-para-o-ministrio-da-justia.ghtml"
-    }
-   ],
-   "score": 28.8,
-   "video_url": "https://www.youtube.com/watch?v=AamUtjqmpJ4",
-   "video_canal": "UOL",
-   "video_por_hora": 7000,
-   "video_acima_mediana": 4.7,
-   "videos": [
-    {
-     "canal": "UOL",
-     "titulo": "Lula escolhe Marco Aurélio de Carvalho para o Ministério da Justiça e comunica atual ministro",
-     "url": "https://www.youtube.com/watch?v=AamUtjqmpJ4",
-     "por_hora": 7000
-    },
-    {
-     "canal": "UOL",
-     "titulo": "Lula e Marco Aurélio serem próximos é positivo e negativo para o comando da Justiça | Charleaux",
-     "url": "https://www.youtube.com/watch?v=h7TmAJ_WkvU",
-     "por_hora": 1105
-    },
-    {
-     "canal": "CNN Brasil",
-     "titulo": "Lula convida Marco Aurélio para pasta da Justiça; advogado deve recriar Judiciário | CNN 360°",
-     "url": "https://www.youtube.com/watch?v=KyoZJ8fTqmE",
-     "por_hora": 1100
+     "canal": "SBT News",
+     "titulo": "JORNAL DO SBT NEWS | 29/12/2026",
+     "url": "https://www.youtube.com/watch?v=xiq39shdp7s",
+     "por_hora": 29510
     }
    ]
   },
@@ -1063,76 +1214,46 @@
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT19hMmxvQ0dRRk5EeHQ4WDQ4ZFdCUThCOWFQY2IzbFN1bVNVV05pcmhJanFzc0g5NXBNUmhhV3RaaE9jbmhiejl1ODJIZG5yYVZ2VTFnWC10YmpPV1E2ZGFHdU52Q2tvcG4taU90T3g3WU9VWmVBZ0F5bk1xRGJIdDY0Y2RDTmhYYWVYOUNIM3ZybnZDOE1OS2pQRkpQOEtyazJmODhha3BPS3Nybm84Z2M5QnJHZ3l6bVE?oc=5"
     }
    ],
-   "score": 28.1
+   "score": 27.8
   },
   {
-   "id": "4775a6c71d",
-   "titulo": "Ibovespa sobe e ronda 168 mil pontos com apoio de Petrobras",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcGdzQTJodHlvNDBnLXV4ODFBNDVKRjAwc2xWdV9HTTh3WjZSUlptZmlyWTdZV2hXUjVhWjZHYjIwUkxScEtVcmxyOElfb01QQm94eHl3WThtenktX3h2anpOMVlnMTNIQUdmSXI1OVoxblh6U21TbVozYjJodzZaY01oZk95R2lYcU0yZHozVlRQdHlmWUgzdEFRa2Y3YVJIZmlsSlBoYUpfWC1lWjhXenJIMFYtTklQMWl3?oc=5",
-   "veiculo": "UOL Economia",
-   "publicado": "2026-12-29T22:59:56+00:00",
+   "id": "9cb5c41543",
+   "titulo": "Bitcoin opera estável à espera da ata do Fed",
+   "url": "https://valor.globo.com/financas/noticia/2026/12/29/bitcoin-opera-estavel-a-espera-da-ata-do-fed.ghtml",
+   "veiculo": "Valor",
+   "publicado": "2026-12-29T22:33:00+00:00",
    "temas": [
     "economia",
     "mercado"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Ibovespa+sobe+ronda+168+mil+pontos+com+apoio+Petrobras",
-   "veiculos": 16,
+   "busca_video": "https://www.youtube.com/results?search_query=Bitcoin+opera+est%C3%A1vel+espera+ata+Fed",
+   "veiculos": 6,
    "rotina": true,
    "outras": [
     {
-     "veiculo": "Exame",
-     "titulo": "Ibovespa sobe e retoma os 168 mil pontos no penúltimo pregão do ano; dólar fica de lado",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GSVhXcjVLdlFvclNFRXAxRDF2Y01XSE9EQzUwY1RHZTZoa0JyeUJUbUdiYmhXU0FDejNLQXpFRXNWVGtTUlltZVk3RDk4b1JIWElDR3g4R0NNQVFqaGZhczBXbGJwNHp6V0E0?oc=5"
+     "veiculo": "SpaceMoney",
+     "titulo": "Dólar cai 0,07% a R$ 5,68 à espera da ata do Fed",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVHA5MHZFT0VOdzhRTnpWWVQ5dkhPRjVxOXhlOWdvR21nZEpvN3hyRFhtdDZnSFctTFpkdlp4ekpxWnBNTHlWeENhV3dCN240MDhOa1NhaTBMaXZSYXp2eWxHdnpWWVpZQ3A1RGZmX2xaS2wyU1lsV2JUb3A0LW1ROGRrZjlvelBXQXk4U29jMjE?oc=5"
     },
     {
-     "veiculo": "Exame",
-     "titulo": "Ibovespa sobe e retoma os 168 mil pontos no penúltimo pregão do ano; dólar fica de lado",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GSVhXcjVLdlFvclNFRXAxRDF2Y01XSE9EQzUwY1RHZTZoa0JyeUJUbUdiYmhXU0FDejNLQXpFRXNWVGtTUlltZVk3RDk4b1JIWElDR3g4R0NNQVFqaGZhczBXbGJwNHp6V0E0?oc=5"
+     "veiculo": "Monitor do Mercado",
+     "titulo": "Câmbio: Dólar fica estável com liquidez baixa e espera por ata do Fed",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZGMxYnNUN2pmd1htWU56a1pzbEpxX05uQ1NEVUpOSEcxVjJvQzRhN1lxRHB4aFhJLV81Y2p3eU9zY3VUSC1qaldOS2NMRFZ2MWNaLUxrZW1GdmtZdWo1QkF0bE9fcGpKd0JPU3NoVnN0UE0tR01NSnpEQnlmU3NqZ2hKUlNoRTJ3alNRSGJtei1ZQlViRUFFN0Q0aVJlNm4yOGhnVXVHZ2ZfX0dvUFBVVXplaGlmaWhR?oc=5"
     },
     {
-     "veiculo": "VEJA",
-     "titulo": "Ibovespa sobe e dólar anda de lado no penúltimo pregão do ano",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSVQzbzNDUDlmWVJxbnVlVW1lMjh5dmpUZzU2VzVqWlE0TWl3OWxGdnhtdnE4WGxVanllRG44d1ltYmtfOEZ5MDlNVkk3cE14OEtqb0VDUnJsamptWTNXTnNQOWZlcXFERXlxcEhwZ1ZZZVYwMVE1QWYzd1FQdUctNW9LVVhaSXJEdlBhR0EyRGZxdjRoTDdMQkJnYUx1dw?oc=5"
+     "veiculo": "CNN Brasil",
+     "titulo": "Ouro volta a cair com dólar forte e expectativa por ata do Fed",
+     "url": "https://www.cnnbrasil.com.br/economia/money/mercado/ouro-volta-a-cair-com-dolar-forte-e-expectativa-por-ata-do-fed/"
     },
     {
-     "veiculo": "VEJA",
-     "titulo": "Ibovespa sobe e dólar anda de lado no penúltimo pregão do ano",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSVQzbzNDUDlmWVJxbnVlVW1lMjh5dmpUZzU2VzVqWlE0TWl3OWxGdnhtdnE4WGxVanllRG44d1ltYmtfOEZ5MDlNVkk3cE14OEtqb0VDUnJsamptWTNXTnNQOWZlcXFERXlxcEhwZ1ZZZVYwMVE1QWYzd1FQdUctNW9LVVhaSXJEdlBhR0EyRGZxdjRoTDdMQkJnYUx1dw?oc=5"
+     "veiculo": "BPMoney",
+     "titulo": "Ouro cai pelo segundo dia e fecha a US$ 3.564 com dólar forte e à espera do Fed",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYS1jcXpuQlE4ZEE1YVowdWdNOFdvYzdsdVBHMjlSMzdHeS04MWJ6WkpGQ0xTM2t5bmVKbTRjOUppOFJvbENTdjNia3ZYLWpGOUwtbGFYVmFWVEZUZXlxMHZpb2tqNkt1d1hWbUdGS0ZKWDN1b0xsOTJQRUx4a1YtbUlwekdSRjE1M280?oc=5"
     }
    ],
-   "score": 27.9
-  },
-  {
-   "id": "d8b98c5791",
-   "titulo": "Ministros do STF criticam escolha de Lula para o Ministério da Justiça | HORA H",
-   "url": "https://www.youtube.com/watch?v=cjIxCyMdX8g",
-   "veiculo": "CNN Brasil",
-   "publicado": "2026-12-29T21:51:11+00:00",
-   "temas": [
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Ministros+STF+criticam+escolha+Lula+para+Minist%C3%A9rio+Justi%C3%A7a+HORA",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 27.1,
-   "video_url": "https://www.youtube.com/watch?v=cjIxCyMdX8g",
-   "video_canal": "CNN Brasil",
-   "video_por_hora": 1886,
-   "video_acima_mediana": 2.6,
-   "videos": [
-    {
-     "canal": "CNN Brasil",
-     "titulo": "Ministros do STF criticam escolha de Lula para o Ministério da Justiça | HORA H",
-     "url": "https://www.youtube.com/watch?v=cjIxCyMdX8g",
-     "por_hora": 1886
-    }
-   ]
+   "score": 27.4
   },
   {
    "id": "08fc481c52",
@@ -1161,7 +1282,7 @@
      "url": "https://valor.globo.com/financas/noticia/2026/12/29/petroleo-cai-com-dolar-forte-e-apesar-de-ataques-a-petroleiros-em-ormuz.ghtml"
     }
    ],
-   "score": 26.9
+   "score": 26.6
   },
   {
    "id": "069e1a4f46",
@@ -1178,162 +1299,67 @@
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 26.6,
+   "score": 26.3,
    "video_url": "https://www.youtube.com/watch?v=zcVj0N95_xc",
    "video_canal": "CNN Brasil",
-   "video_por_hora": 136,
-   "video_acima_mediana": 0.2,
+   "video_por_hora": 97,
+   "video_acima_mediana": 0.1,
    "videos": [
     {
      "canal": "CNN Brasil",
      "titulo": "Nexus: Lula inicia novo mandato com 49% de aprovação e terá desafio de ampliar popularidade | HORA H",
      "url": "https://www.youtube.com/watch?v=zcVj0N95_xc",
-     "por_hora": 136
+     "por_hora": 97
     }
    ]
   },
   {
-   "id": "ed63513d46",
-   "titulo": "Inadimplência volta a crescer e deve se manter elevada em 2027, dizem analistas",
-   "url": "https://www1.folha.uol.com.br/mercado/2026/12/inadimplencia-volta-a-crescer-e-deve-se-manter-elevada-em-2027-dizem-analistas.shtml",
-   "veiculo": "Folha",
-   "publicado": "2026-12-29T11:40:54+00:00",
+   "id": "e54b582311",
+   "titulo": "Subsídios aos combustíveis impediram superávit em 2026, diz Tesouro",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/subsidios-aos-combustiveis-impediram-superavit-em-2026-diz-tesouro",
+   "veiculo": "Agência Brasil",
+   "publicado": "2026-12-29T21:32:14+00:00",
    "temas": [
     "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Inadimpl%C3%AAncia+volta+crescer+deve+manter+elevada+2027%2C+dizem+analistas",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Jornal da Fronteira",
-     "titulo": "Inadimplência bate recorde e deve continuar elevada em 2027",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BeEtxTWluM0hhRWs5WjFmaEtFSkJJYmlQUmVXd2s3QWxHNElRUG1helRIWlBHYUY5ZXJ2WjNRZm1Xb3MtOFdCRm9wazFpUXRsWnU2YXBMWXJFbjFCNHJ5NlE2TXp0SmZSRDJsZQ?oc=5"
-    }
-   ],
-   "score": 26.1
-  },
-  {
-   "id": "bdf50b08a8",
-   "titulo": "Brasil aciona Lei da Reciprocidade contra União Europeia",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
-   "veiculo": "Agência Brasil",
-   "publicado": "2026-12-29T23:10:35+00:00",
-   "temas": [
+    "mercado",
     "politica"
    ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Brasil+aciona+Lei+Reciprocidade+contra+Uni%C3%A3o+Europeia",
-   "veiculos": 5,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Band Jornalismo",
-     "titulo": "Brasil adota lei de reciprocidade após restrições da União",
-     "url": "https://www.youtube.com/watch?v=4r1D8oeRrB8"
-    },
-    {
-     "veiculo": "Folha",
-     "titulo": "Governo aciona Lei de Reciprocidade contra União Europeia por restrições ao agro brasileiro",
-     "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-aciona-lei-de-reciprocidade-contra-uniao-europeia-por-restricoes-ao-agro-brasileiro.shtml"
-    },
-    {
-     "veiculo": "CNN Brasil",
-     "titulo": "Governo inicia processo para acionar lei de reciprocidade contra UE",
-     "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-inicia-processo-para-acionar-lei-de-reciprocidade-contra-ue/"
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Governo pede aplicação de Lei da Reciprocidade contra UE por barreiras ao agro brasileiro",
-     "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/29/governo-pede-aplicacao-de-lei-da-reciprocidade-contra-ue-por-barreiras-ao-agro-brasileiro.ghtml"
-    }
-   ],
-   "score": 26.0,
-   "video_url": "https://www.youtube.com/watch?v=4r1D8oeRrB8",
-   "video_canal": "Band Jornalismo",
-   "video_por_hora": 104,
-   "video_acima_mediana": 0.5,
-   "videos": [
-    {
-     "canal": "Band Jornalismo",
-     "titulo": "Brasil adota lei de reciprocidade após restrições da União",
-     "url": "https://www.youtube.com/watch?v=4r1D8oeRrB8",
-     "por_hora": 104
-    }
-   ]
-  },
-  {
-   "id": "681259a2f3",
-   "titulo": "Endividamento e cartão de crédito pressionam famílias brasileiras",
-   "url": "https://www.youtube.com/watch?v=hfdh5c39aIg",
-   "veiculo": "Band Jornalismo",
-   "publicado": "2026-12-29T22:51:18+00:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Endividamento+cart%C3%A3o+cr%C3%A9dito+pressionam+fam%C3%ADlias+brasileiras",
+   "video": false,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=Subs%C3%ADdios+aos+combust%C3%ADveis+impediram+super%C3%A1vit+2026%2C+diz+Tesouro",
    "veiculos": 2,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Folha do Estado da Bahia",
-     "titulo": "Endividamento bate recorde e brasileiros recorrem a crédito caro para pagar faturas do cartão",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSmtURnZGSG1pckJYYkdxYTlTeUtjZHd1cnJPSnI0T0tRZmRabjJ3clBmaW9jRlBGNGY0aXFqWkhIOWdiVE1uX2RCMTNWNnk0T2hTVzhESER3NWlZRVpISDhqOTlPYkdsUmdVV1Z3cGRMRzJkRHQ5UFB4YTVxTHVaVWlXRmJaTnBrYmJlM2VmS1lPQU1RcDNiQURPZ3ZfUGdyRGJFUTg5TnF0bFZONlcwbU03V0NfZTU0RXRRS0E3YmFhM2pHMmZfYWEwb0h1S2VEQlo4?oc=5"
+     "veiculo": "Agora Litoral",
+     "titulo": "Subsídios aos combustíveis impediram superávit em 2026, diz Tesouro",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT0ZaYlgyNVVfekJhSzJKMkxYckUxQ0Vmb1NGM0F5aDJtUGg1ZnEtWERVSHJqcWk0NmdIVnpUMGt1ZjRZd3VWWC11bnVkVHVqbEFCSjJpY2gzZWppanNCeEY1Wm5UbHpXLWpZTGN2blFfNFBQQWktS2VfYk9EdzZJMExYSVpoRHN0WkQ5MzNVQWZKYWhYdHZNbkdEcUl6MmZZZFpsYXUtM29mdw?oc=5"
     }
    ],
-   "score": 24.8,
-   "video_url": "https://www.youtube.com/watch?v=hfdh5c39aIg",
-   "video_canal": "Band Jornalismo",
-   "video_por_hora": 92,
-   "video_acima_mediana": 0.4,
-   "videos": [
-    {
-     "canal": "Band Jornalismo",
-     "titulo": "Endividamento e cartão de crédito pressionam famílias brasileiras",
-     "url": "https://www.youtube.com/watch?v=hfdh5c39aIg",
-     "por_hora": 92
-    }
-   ]
+   "score": 25.9
   },
   {
-   "id": "3abe489bf4",
-   "titulo": "Axia (AXIA3) pode investir até R$ 15 bi em 2027; veja onde",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQzBtdlpaR3N2cUVwVE4ya005a01Xci1id0dZa05ZX3hBdnpFQXljLUVEMnkyYVFwcW1hUVFkVm5weHRhTkdCTGRzaVVSVkNBWGRNRWFLS2VPR2EyOHdzQU4waEpybmVtVjU1c1Z3Ny1XWXNCcFozSGdlUXFtVENRbTF6NzFOTDhCMHpld9IBkgFBVV95cUxQWVdwOTFEZ3JvY3dEaTl6WWVRcVdYcE9BRE5PUU53alVmeGszMUc0WXMzNU9SS1EtbFF6ZGYzclE2T1pGcWRLMUZsOV9reTZBZVBlYnEyQmRDRl9oVUFXSmZTRU9zZDBTb3NqbGhPM1kzaW1Bb2lCMU5Pb0FGU05OSGxZS0lBY2xyYXN0aWZlRk81UQ?oc=5",
-   "veiculo": "Suno - Investimentos Inteligentes",
-   "publicado": "2026-12-29T22:48:18+00:00",
+   "id": "ab7bb48187",
+   "titulo": "Aegea conclui operação de R$ 1,5 bilhão com fundo ligado à Perfin e ao Bradesco",
+   "url": "https://valor.globo.com/empresas/noticia/2026/12/29/aegea-conclui-operao-de-r-15-bilho-com-fundo-ligado-perfin-e-ao-bradesco.ghtml",
+   "veiculo": "Valor",
+   "publicado": "2026-12-30T00:02:46+00:00",
    "temas": [
     "mercado"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Axia+AXIA3+pode+investir+at%C3%A9+2027+veja+onde",
-   "veiculos": 4,
+   "busca_video": "https://www.youtube.com/results?search_query=Aegea+conclui+opera%C3%A7%C3%A3o+1%2C5+bilh%C3%A3o+com+fundo+ligado+Perfin",
+   "veiculos": 2,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "melhorinvestimento.net",
-     "titulo": "Axia Energia eleva investimento de 2027 para até R$ 15 bilhões; veja o retorno de cada projeto",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kaTNfQVJZX3diQ01ZMDBqdWR1UDFKOUFWNS1zWVp0d1BqTmtIMmVWTkVkcXl0WWNWdHg4NlNWU0V4OTZNOHJmWEc3bmkxX0wxc0ppdGg5akltYmVoeUV3UWVXcXdJd3R2eFFWOWFobjhBSUpvVGg5b3ZuRQ?oc=5"
-    },
-    {
-     "veiculo": "ADVFN",
-     "titulo": "Axia Energia eleva projeção de investimentos para 2027 e prevê aportes de até R$ 15 bilhões",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZkx6U3B2QTdjV05uVk85clFIUEU4M0dwRkpmUER6dmpfVlVRS0I2QlBGWklYaG00UlBfWGhSS3d6TmNRSXpKWVhNSWpSVU9JbTN4RE1CSU4tSUhvcDA3d2tueUZ6ek1CN0xDOVJ4Z1h2aEdBZmhzMm1yUEo5LTkzQzJvUGZSYWJMYlRBZ0l3a2l3Z1lnMm4ybl80NzZvMGExRy1KbENzQmVqdlQ3R01Ua2luVmctTUp6MEU0dlFQWXRuTDRX?oc=5"
-    },
-    {
-     "veiculo": "BOL",
-     "titulo": "Axia eleva previsão de investimentos para até R$ 15 bilhões em 2027",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPb2U5d2wtaHZvcXlnU1hHT2ZtRHNjLTkyNVVLREZxQW4ycTRQZzl0SXZ3LXg0cFJuamtLb0ZlQmJhV2hGU1FJbDZDNUNHU3lsOGd1M0QwWE5jc0tPWF9BZS1VVlJleWRzMTdzaFFSeTVOTFNYTlRNaGFtRkZJZ0FtdkdQZnREcnpXd01oSzdON3pQay05aWJBb0dsbTV3TzBRRTJaVGhibkxESXZVc01oYWx1NVZpSVRYaTVFQUln0gG-AUFVX3lxTE9vZTl3bC1odm9xeWdTWEdPZm1Ec2MtOTI1VUtERnFBbjJxNFBnOXRJdncteDRwUm5qa0tvRmVCYmFXaEZTUUlsNkM1Q0dTeWw4Z3UzRDBYTmNzS09YX0FlLVVWUmV5ZHMxN3NoUVJ5NU5MU1hOVE1oYW1GRklnQW12R1BmdERyeld3TWhLN043elBrLTlpYkFvR2xtNXdPMFFFMlpUaGJuTERJdlVzTWhhbHU1VmlJVFhpNUVBSWc?oc=5"
+     "veiculo": "atlaspublico.com.br",
+     "titulo": "Fundo da Perfin e do Bradesco entra na Vêneto, holding da Aegea, em operação de R$1,5 bilhão",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOHNDZGoxcTZLaVhxd0QzMUtndkluOVRsZjNhN005NUpuTkdVQURYRVkyOUh3c2dTU0tpOUNfcVB6dEt3dGNFNnlBcjRITDJZb1lHYTJwM0dkclJxaXVLeWxESE5Wanp4a1dKWDQydVMydjJNNjFjSXZLZmF6aTJXUDhXXzJNd0d3NDI5NDhxVGplYUdLSG8wRlRyMVI4ZlV5TEhUODBnSQ?oc=5"
     }
    ],
-   "score": 24.8
+   "score": 25.0
   },
   {
    "id": "0691f52bc3",
@@ -1350,7 +1376,7 @@
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 23.6
+   "score": 23.3
   },
   {
    "id": "3b82e97501",
@@ -1384,7 +1410,43 @@
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVThsdHRGbmREN3AtLXRNdWw4d0hkNFU2dFdBQllQM0VHeTBPM29hb2RHNGswQ1lLeHoyeWRJa0p5cDMwbnlRdDhYSHNsclM3c1ZVbXBlTDlHWUhqR3Q4XzUzT2xhMXFPR2wtYnJrb3ZIS3ZPcEh3bUQ1OXlIUXY0OHlfeUlRM0lmZ01UbG5XNnZDTzM3bDMzWmpyWVlLZTc2Mk9GVUxFcldHQk5VdEE?oc=5"
     }
    ],
-   "score": 23.6
+   "score": 23.3
+  },
+  {
+   "id": "c424797800",
+   "titulo": "EUA violaram direito internacional em Cuba? Quais as consequências para Trump?",
+   "url": "https://www.bbc.com/portuguese/articles/cmvgge379gp8o?at_medium=RSS&at_campaign=rss",
+   "veiculo": "BBC News Brasil",
+   "publicado": "2026-12-29T23:32:55+00:00",
+   "temas": [
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=EUA+violaram+direito+internacional+Cuba+Quais+consequ%C3%AAncias+para+Trump",
+   "veiculos": 2,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Jovem Pan News",
+     "titulo": "\"Ação ilegal que fere o direito internacional\" diz professor sobre ataque dos EUA a Cuba",
+     "url": "https://www.youtube.com/watch?v=Xv6X_S1cHgA"
+    }
+   ],
+   "score": 23.0,
+   "video_url": "https://www.youtube.com/watch?v=Xv6X_S1cHgA",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 2995,
+   "video_acima_mediana": 8.0,
+   "videos": [
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "\"Ação ilegal que fere o direito internacional\" diz professor sobre ataque dos EUA a Cuba",
+     "url": "https://www.youtube.com/watch?v=Xv6X_S1cHgA",
+     "por_hora": 2995
+    }
+   ]
   },
   {
    "id": "e16f9a92f3",
@@ -1402,7 +1464,7 @@
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 23.1
+   "score": 22.8
   },
   {
    "id": "9cc9562e04",
@@ -1431,26 +1493,63 @@
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jUWxuTjcxTjRKVGVnUTE5dDhZQ1J4aHlmNVRWdFN1X0x2cmtZZlpIenFZYU1LcTBJOXBkT29BZzBXVkhzbk10LUtmZ2tlSk1zV01Qck90ZkhwRTdfOEc0ckQwQ3pPRXJ1VUV2dGhxUndaUlBIaGZjeFBhcGNEa2M?oc=5"
     }
    ],
-   "score": 23.1
+   "score": 22.8
   },
   {
-   "id": "e54b582311",
-   "titulo": "Subsídios aos combustíveis impediram superávit em 2026, diz Tesouro",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/subsidios-aos-combustiveis-impediram-superavit-em-2026-diz-tesouro",
-   "veiculo": "Agência Brasil",
-   "publicado": "2026-12-29T17:33:00-03:00",
+   "id": "90bfcaa028",
+   "titulo": "Nikolas ironiza esquerdistas e sugere passagem \"só de ida\" para Cuba",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZERVQTEwcHRUVGcwN2gybmxpZTRmazZvdzlXLURPbEZJLXJRckZfMWNzMWw1X25wYW9QS2pNa3JfQ3pDNHU4am1FTHg4LUV3bVdGYTI1VHlHQVlXU0ZHdFNyUWVsQkJicG9IVjA5Si1PWDZhTU90M0ZiMmxmWW9LUzNVUVIwMFZvSEl5ekI1clAxTEZ3X3BUVWhTekw4WWtjNDNNR1doa2hxQQ?oc=5",
+   "veiculo": "Metrópoles",
+   "publicado": "2026-12-29T13:58:00+00:00",
    "temas": [
-    "economia",
-    "mercado",
     "politica"
    ],
    "video": false,
    "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=Subs%C3%ADdios+aos+combust%C3%ADveis+impediram+super%C3%A1vit+2026%2C+diz+Tesouro",
+   "busca_video": "https://www.youtube.com/results?search_query=Nikolas+ironiza+esquerdistas+sugere+passagem+ida+para+Cuba",
+   "veiculos": 6,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Rede Onda Digital",
+     "titulo": "Nikolas ironiza esquerda e sugere que petistas vão a Cuba lutar contra os EUA",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUURHc3BibDM5TkhUNUFIcnlyODhKbGdRZ2NMUHB2WDNTbXg4d1VVcF9KTjg0ZHN1TzBJRGNBaFZVenVnaEM3bnlURXp5SVFNSXN6bVE3RkpkWnNiM0xmdTN0RGstY3lCR3hJRGh0WEdPTzZyZVJKSk4tSElEQlE0QmJmWkZlWUhNd09UUFpyQmdtcF9LUDZvazVrM0lHQm5Ick9mZkRFalBBaHExN1lTcTY5X05oZjRE?oc=5"
+    },
+    {
+     "veiculo": "Portal do Zacarias",
+     "titulo": "Nikolas Ferreira ironiza esquerda e sugere passagem só de ida para Cuba",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbGJVdVFjZXR1MjBxMG5sbnp3OVhDN1ZocjZYVDdac25SLVB3UU1CdmxzcGYySlhrR1BQZ2xuUHBURml4eXhmVWtYQ0xpR2pVNUhvVXRCSWlXdG1HWnJFWjNMWGNfNlJRYTVzamNFUmhBTFpxM1JuYkJCWE9FMHhBcWVXZF9iRll1UU02dWViNlFXT1BqS1lpVFU1N292UjZIZGczaHhvVUEyNnFlUXNaRDNOb01JVjZW?oc=5"
+    },
+    {
+     "veiculo": "180graus",
+     "titulo": "Nikolas Ferreira ironiza esquerdistas e sugere passagem só de ida para Cuba",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNXByaWJEMDdiTGZVLXNNRVpXeVlILURGaUJkMUZtSWlZSnhGMjViTDZWallLRk1ENVEya1prQlJHQjd3THVuc3pNWmlsZjhLUmprUG51UHU3RVRmSWUtenl2SkM1RHYySmhIUWl6NGxsTXJqYUtERFRvY0x3WkhFYkc5TDFfQmUwS1YtUUxHQlVhVGtGeS1ua0VQTWxoVzd5NWZnYlpqcE5XUDlhVWc?oc=5"
+    },
+    {
+     "veiculo": "Plox",
+     "titulo": "Nikolas Ferreira critica atos em apoio a Cuba no Brasil e questiona mobilização da esquerda",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMWZHYi1HQ2luSWFoN1MzNGZWZEFpMTB3TUt3SFAwdkR5OEQtWklnMFZyODRsSW8zMkIwZTdxUUEyYzNQU3FmTFlKMUxPUkVTcExvcVQtU3pvMEtGWVZuMGl3bGJSUjVEaFM3NFRlQ09oekRLZnZ0d3dOSkpzQUh4MVVmc1U0Rl9YTG5OSUQ0TnZIYUZUTHdyazBmMzlFNGlNakE?oc=5"
+    }
+   ],
+   "score": 22.8
+  },
+  {
+   "id": "3900f467f5",
+   "titulo": "Contas públicas registram déficit de R$ 9,1 bilhões em novembro, aponta Tesouro",
+   "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/contas-publicas-registram-deficit-de-r-91-bilhoes-em-novembro-aponta-tesouro/",
+   "veiculo": "CNN Brasil",
+   "publicado": "2026-12-29T17:51:03+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Contas+p%C3%BAblicas+registram+d%C3%A9ficit+9%2C1+bilh%C3%B5es+novembro%2C+aponta+Tesouro",
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 22.8
+   "score": 22.4
   },
   {
    "id": "7d22854627",
@@ -1469,7 +1568,7 @@
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 22.7
+   "score": 22.3
   },
   {
    "id": "3c778ae4d9",
@@ -1488,161 +1587,158 @@
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 22.7
+   "score": 22.3
   },
   {
-   "id": "3900f467f5",
-   "titulo": "Contas públicas registram déficit de R$ 9,1 bilhões em novembro, aponta Tesouro",
-   "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/contas-publicas-registram-deficit-de-r-91-bilhoes-em-novembro-aponta-tesouro/",
-   "veiculo": "CNN Brasil",
-   "publicado": "2026-12-29T17:51:03+00:00",
+   "id": "d6d01c7905",
+   "titulo": "CEOs de empresas de IA irão depor ao Congresso dos EUA",
+   "url": "https://c-level.folha.uol.com.br/ia/2026/12/ceos-de-empresas-de-ia-irao-depor-ao-congresso-dos-eua.shtml",
+   "veiculo": "Folha",
+   "publicado": "2026-12-29T23:17:09+00:00",
    "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Contas+p%C3%BAblicas+registram+d%C3%A9ficit+9%2C1+bilh%C3%B5es+novembro%2C+aponta+Tesouro",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 22.7
-  },
-  {
-   "id": "b913e27dd5",
-   "titulo": "Na ONU, Brasil diz que justificativa dos EUA para atacar Cuba “parece ficção”",
-   "url": "https://www.cnnbrasil.com.br/internacional/na-onu-brasil-diz-que-ataque-dos-eua-a-cuba-e-uma-afronta-a-soberania-cubana/",
-   "veiculo": "CNN Brasil",
-   "publicado": "2026-12-29T18:57:59+00:00",
-   "temas": [
-    "mercado",
     "politica"
    ],
    "video": true,
-   "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=ONU%2C+Brasil+diz+que+justificativa+dos+EUA+para+atacar",
-   "veiculos": 3,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=CEOs+empresas+ir%C3%A3o+depor+Congresso+dos+EUA",
+   "veiculos": 2,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Valor",
-     "titulo": "Na ONU, Brasil chama de 'ficção' justificativa dos EUA contra Cuba e critica interferência ampla na região",
-     "url": "https://valor.globo.com/mundo/noticia/2026/12/29/na-onu-brasil-chama-de-fico-justificativa-dos-eua-contra-cuba-e-critica-interferncia-ampla-na-regio.ghtml"
-    },
-    {
-     "veiculo": "Record News",
-     "titulo": "Lula cobra reação da ONU a ataque dos EUA contra Cuba e critica ‘unilateralismo’",
-     "url": "https://www.youtube.com/watch?v=aEN8pKnfRiE"
+     "veiculo": "CNN Brasil",
+     "titulo": "Marco Rubio é convocado para depor no Congresso dos EUA para explicar ataque contra Cuba | HORA H",
+     "url": "https://www.youtube.com/watch?v=_A7l8RLiCLE"
     }
    ],
-   "score": 22.6,
-   "video_url": "https://www.youtube.com/watch?v=aEN8pKnfRiE",
-   "video_canal": "Record News",
-   "video_por_hora": 3619,
-   "video_acima_mediana": 9.0,
+   "score": 21.9,
+   "video_url": "https://www.youtube.com/watch?v=_A7l8RLiCLE",
+   "video_canal": "CNN Brasil",
+   "video_por_hora": 3047,
+   "video_acima_mediana": 3.0,
    "videos": [
     {
-     "canal": "Record News",
-     "titulo": "Lula cobra reação da ONU a ataque dos EUA contra Cuba e critica ‘unilateralismo’",
-     "url": "https://www.youtube.com/watch?v=aEN8pKnfRiE",
-     "por_hora": 3619
+     "canal": "CNN Brasil",
+     "titulo": "Marco Rubio é convocado para depor no Congresso dos EUA para explicar ataque contra Cuba | HORA H",
+     "url": "https://www.youtube.com/watch?v=_A7l8RLiCLE",
+     "por_hora": 3047
     }
    ]
   },
   {
-   "id": "5ddf64b525",
-   "titulo": "Dívida pública, Selic e inflação: os desafios da economia no governo Lula | Em Ponto",
-   "url": "https://www.youtube.com/watch?v=AuHC2UMqXLs",
-   "veiculo": "GloboNews",
-   "publicado": "2026-12-29T13:20:08.004510+00:00",
+   "id": "3765514ce1",
+   "titulo": "Onda de calor impulsiona venda de ar-condicionado e anima setor após ano fraco",
+   "url": "https://c-level.folha.uol.com.br/negocios/2026/12/onda-de-calor-impulsiona-venda-de-ar-condicionado-e-anima-setor-apos-ano-fraco.shtml",
+   "veiculo": "Folha",
+   "publicado": "2026-12-29T23:24:50+00:00",
    "temas": [
     "economia",
-    "mercado",
-    "politica"
+    "mercado"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=D%C3%ADvida+p%C3%BAblica%2C+Selic+infla%C3%A7%C3%A3o+desafios+economia+governo+Lula+Ponto",
-   "veiculos": 1,
+   "busca_video": "https://www.youtube.com/results?search_query=Onda+calor+impulsiona+venda+condicionado+anima+setor+ap%C3%B3s+ano",
+   "veiculos": 2,
    "rotina": false,
-   "outras": [],
-   "score": 22.1,
-   "video_url": "https://www.youtube.com/watch?v=AuHC2UMqXLs",
-   "video_canal": "GloboNews",
-   "video_por_hora": 660,
-   "video_acima_mediana": 1.5,
+   "outras": [
+    {
+     "veiculo": "SBT News",
+     "titulo": "Onda de calor impulsiona vendas de ar-condicionado, ventiladores e climatizadores | #SBTBrasil",
+     "url": "https://www.youtube.com/watch?v=P6m6kMlmCYA"
+    }
+   ],
+   "score": 21.8,
+   "video_url": "https://www.youtube.com/watch?v=P6m6kMlmCYA",
+   "video_canal": "SBT News",
+   "video_por_hora": 160,
+   "video_acima_mediana": 0.3,
    "videos": [
     {
-     "canal": "GloboNews",
-     "titulo": "Dívida pública, Selic e inflação: os desafios da economia no governo Lula | Em Ponto",
-     "url": "https://www.youtube.com/watch?v=AuHC2UMqXLs",
-     "por_hora": 660
+     "canal": "SBT News",
+     "titulo": "Onda de calor impulsiona vendas de ar-condicionado, ventiladores e climatizadores | #SBTBrasil",
+     "url": "https://www.youtube.com/watch?v=P6m6kMlmCYA",
+     "por_hora": 160
     }
    ]
   }
  ],
  "falas_e_videos": [
   {
-   "id": "f5beaa670e",
-   "titulo": "Quem é Rossano Maranhão, que voltará ao comando do BB",
-   "url": "https://valor.globo.com/financas/noticia/2026/12/29/quem-rossano-maranho-que-deve-voltar-ao-comando-do-bb.ghtml",
-   "veiculo": "Valor",
-   "publicado": "2026-12-29T20:20:08.004510+00:00",
+   "id": "462fc96809",
+   "titulo": "Lula prepara carta à ONU contra ataque dos EUA a Cuba | InfoMoney News",
+   "url": "https://www.youtube.com/watch?v=t5vl_DW0PNc",
+   "veiculo": "InfoMoney",
+   "publicado": "2026-12-30T00:01:33.108803+00:00",
    "temas": [
-    "economia",
-    "mercado",
     "politica"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Quem+Rossano+Maranh%C3%A3o%2C+que+voltar%C3%A1+comando",
-   "veiculos": 13,
+   "busca_video": "https://www.youtube.com/results?search_query=Lula+prepara+carta+ONU+contra+ataque+dos+EUA+Cuba",
+   "veiculos": 9,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "UOL Economia",
-     "titulo": "Trabuco deu aval � indica��o de Rossano Maranh�o para o comando do BB",
-     "url": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/29/trabuco-deu-aval-a-indicacao-de-rossano-maranhao-para-o-comando-do-bb.htm"
+     "veiculo": "Jovem Pan News",
+     "titulo": "Lula telefona para presidente de Cuba e critica omissão da ONU após ataque dos EUA",
+     "url": "https://www.youtube.com/watch?v=iIyE2Ll0IJk"
     },
     {
-     "veiculo": "UOL",
-     "titulo": "Trabuco deu aval à indicação de Rossano Maranhão para o comando do Banco do Brasil",
-     "url": "https://www.youtube.com/watch?v=d1MyO7rD1DE"
+     "veiculo": "Exame",
+     "titulo": "Lula liga para presidente de Cuba após ataque dos EUA e critica omissão da ONU",
+     "url": "https://exame.com/brasil/lula-liga-para-presidente-de-cuba-apos-ataque-dos-eua-e-critica-omissao-da-onu/"
     },
     {
-     "veiculo": "SBT News",
-     "titulo": "Banco do Brasil confirma indicação de Rossano Maranhão para presidência | #PoderExpresso",
-     "url": "https://www.youtube.com/watch?v=A0Id5CJzwfo"
+     "veiculo": "Metrópoles",
+     "titulo": "Lula fala com presidente de Cuba e presta solidariedade após ataque dos EUA",
+     "url": "https://www.metropoles.com/brasil/lula-fala-com-presidente-de-cuba-e-presta-solidariedade-apos-ataque-dos-eua"
     },
     {
-     "veiculo": "GloboNews",
-     "titulo": "Valdo Cruz: Lula convida Rossano Maranhão para presidência do Banco do Brasil",
-     "url": "https://www.youtube.com/watch?v=yj0XC6lwAxc"
+     "veiculo": "Jovem Pan News",
+     "titulo": "DECLARAÇÃO DO BRASIL APÓS ATAQUE DOS EUA EM CUBA / MINISTROS DE LULA | OS PINGOS NOS IS - 29/12/2026",
+     "url": "https://www.youtube.com/watch?v=fNlpKOcaXx8"
     }
    ],
-   "score": 42.6,
-   "video_url": "https://www.youtube.com/watch?v=yj0XC6lwAxc",
-   "video_canal": "GloboNews",
-   "video_por_hora": 2054,
-   "video_acima_mediana": 4.5,
+   "score": 56.0,
+   "video_url": "https://www.youtube.com/watch?v=fNlpKOcaXx8",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 30794,
+   "video_acima_mediana": 82.1,
    "videos": [
     {
-     "canal": "GloboNews",
-     "titulo": "Valdo Cruz: Lula convida Rossano Maranhão para presidência do Banco do Brasil",
-     "url": "https://www.youtube.com/watch?v=yj0XC6lwAxc",
-     "por_hora": 2054
+     "canal": "Jovem Pan News",
+     "titulo": "DECLARAÇÃO DO BRASIL APÓS ATAQUE DOS EUA EM CUBA / MINISTROS DE LULA | OS PINGOS NOS IS - 29/12/2026",
+     "url": "https://www.youtube.com/watch?v=fNlpKOcaXx8",
+     "por_hora": 30794
     },
     {
-     "canal": "UOL",
-     "titulo": "Trabuco deu aval à indicação de Rossano Maranhão para o comando do Banco do Brasil",
-     "url": "https://www.youtube.com/watch?v=d1MyO7rD1DE",
-     "por_hora": 1033
+     "canal": "InfoMoney",
+     "titulo": "Lula condena ataque dos EUA a Cuba e cobra reação da ONU  | InfoMoney News",
+     "url": "https://www.youtube.com/watch?v=TiaqzqZCjes",
+     "por_hora": 15200
+    },
+    {
+     "canal": "Record News",
+     "titulo": "Lula cobra reação da ONU a ataque dos EUA contra Cuba e critica ‘unilateralismo’",
+     "url": "https://www.youtube.com/watch?v=aEN8pKnfRiE",
+     "por_hora": 3455
+    },
+    {
+     "canal": "InfoMoney",
+     "titulo": "Lula prepara carta à ONU contra ataque dos EUA a Cuba | InfoMoney News",
+     "url": "https://www.youtube.com/watch?v=t5vl_DW0PNc",
+     "por_hora": 1750
     },
     {
      "canal": "SBT News",
-     "titulo": "Banco do Brasil confirma indicação de Rossano Maranhão para presidência | #PoderExpresso",
-     "url": "https://www.youtube.com/watch?v=A0Id5CJzwfo",
-     "por_hora": 533
+     "titulo": "Lula deve ligar para Díaz-Canel após ataque dos EUA a Cuba | #JornaldoSBTNews",
+     "url": "https://www.youtube.com/watch?v=QnPewmQKVbk",
+     "por_hora": 1412
+    },
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Lula telefona para presidente de Cuba e critica omissão da ONU após ataque dos EUA",
+     "url": "https://www.youtube.com/watch?v=iIyE2Ll0IJk",
+     "por_hora": 54
     }
    ]
   },
@@ -1659,7 +1755,7 @@
    "video": true,
    "declaracao": false,
    "busca_video": "https://www.youtube.com/results?search_query=Quem+Rossano+Maranh%C3%A3o%2C+executivo+que+volta+comando+Banco+Brasil",
-   "veiculos": 9,
+   "veiculos": 8,
    "rotina": false,
    "outras": [
     {
@@ -1669,7 +1765,7 @@
     },
     {
      "veiculo": "Band Jornalismo",
-     "titulo": "Lula define Rossano Maranhão no Banco do Brasil e troca no GSI",
+     "titulo": "Lula define Rossano Maranhão no Banco do Brasil e troca no GSI  | Jornal da Band",
      "url": "https://www.youtube.com/watch?v=VJFjFu_Fl6I"
     },
     {
@@ -1683,35 +1779,167 @@
      "url": "https://www.youtube.com/watch?v=hvvsN3UrqMg"
     }
    ],
-   "score": 40.4,
-   "video_url": "https://www.youtube.com/watch?v=dvSCqnNpLdk",
-   "video_canal": "CNN Brasil",
-   "video_por_hora": 1133,
-   "video_acima_mediana": 1.6,
+   "score": 43.4,
+   "video_url": "https://www.youtube.com/watch?v=yj0XC6lwAxc",
+   "video_canal": "GloboNews",
+   "video_por_hora": 2087,
+   "video_acima_mediana": 3.1,
    "videos": [
     {
-     "canal": "CNN Brasil",
-     "titulo": "Lula indica Rossano Maranhão para assumir comando do Banco do Brasil | CNN 360°",
-     "url": "https://www.youtube.com/watch?v=dvSCqnNpLdk",
-     "por_hora": 1133
-    },
-    {
-     "canal": "Band Jornalismo",
-     "titulo": "Lula define Rossano Maranhão no Banco do Brasil e troca no GSI",
-     "url": "https://www.youtube.com/watch?v=VJFjFu_Fl6I",
-     "por_hora": 200
+     "canal": "GloboNews",
+     "titulo": "Valdo Cruz: Lula convida Rossano Maranhão para presidência do Banco do Brasil",
+     "url": "https://www.youtube.com/watch?v=yj0XC6lwAxc",
+     "por_hora": 2087
     },
     {
      "canal": "GloboNews",
      "titulo": "Lula troca comando do Banco do Brasil e define novos nomes para ministérios",
      "url": "https://www.youtube.com/watch?v=yuAhCUX8V98",
-     "por_hora": 152
+     "por_hora": 442
     },
     {
      "canal": "InfoMoney",
      "titulo": "Lula confirma Rossano Maranhão na presidência do Banco do Brasil | InfoMoney News",
      "url": "https://www.youtube.com/watch?v=hvvsN3UrqMg",
-     "por_hora": 148
+     "por_hora": 349
+    },
+    {
+     "canal": "Band Jornalismo",
+     "titulo": "Lula define Rossano Maranhão no Banco do Brasil e troca no GSI  | Jornal da Band",
+     "url": "https://www.youtube.com/watch?v=VJFjFu_Fl6I",
+     "por_hora": 192
+    }
+   ]
+  },
+  {
+   "id": "28a018b611",
+   "titulo": "Marco Aurélio terá na Justiça a missão mais espinhosa de Lula 4",
+   "url": "https://www.metropoles.com/colunas/matheus-leitao/marco-aurelio-tera-na-justica-a-missao-mais-espinhosa-de-lula-4",
+   "veiculo": "Metrópoles",
+   "publicado": "2026-12-29T23:47:50+00:00",
+   "temas": [
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Marco+Aur%C3%A9lio+ter%C3%A1+Justi%C3%A7a+miss%C3%A3o+mais+espinhosa+Lula",
+   "veiculos": 4,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "UOL",
+     "titulo": "Lula e Marco Aurélio serem próximos é positivo e negativo para o comando da Justiça | Charleaux",
+     "url": "https://www.youtube.com/watch?v=h7TmAJ_WkvU"
+    },
+    {
+     "veiculo": "UOL",
+     "titulo": "Marco Aurélio terá prova de fogo na Justiça: vencer alas mais articuladas do STF | Dani Lima",
+     "url": "https://www.youtube.com/watch?v=ZnbO1xzKQRY"
+    },
+    {
+     "veiculo": "UOL",
+     "titulo": "Lula escolhe Marco Aurélio de Carvalho para o Ministério da Justiça e comunica atual ministro",
+     "url": "https://www.youtube.com/watch?v=AamUtjqmpJ4"
+    },
+    {
+     "veiculo": "CNN Brasil",
+     "titulo": "Lula convida Marco Aurélio para pasta da Justiça; advogado deve recriar Judiciário | CNN 360°",
+     "url": "https://www.youtube.com/watch?v=KyoZJ8fTqmE"
+    }
+   ],
+   "score": 41.0,
+   "video_url": "https://www.youtube.com/watch?v=AamUtjqmpJ4",
+   "video_canal": "UOL",
+   "video_por_hora": 7750,
+   "video_acima_mediana": 6.0,
+   "videos": [
+    {
+     "canal": "UOL",
+     "titulo": "Lula escolhe Marco Aurélio de Carvalho para o Ministério da Justiça e comunica atual ministro",
+     "url": "https://www.youtube.com/watch?v=AamUtjqmpJ4",
+     "por_hora": 7750
+    },
+    {
+     "canal": "UOL",
+     "titulo": "Marco Aurélio terá prova de fogo na Justiça: vencer alas mais articuladas do STF | Dani Lima",
+     "url": "https://www.youtube.com/watch?v=ZnbO1xzKQRY",
+     "por_hora": 1552
+    },
+    {
+     "canal": "UOL",
+     "titulo": "Lula e Marco Aurélio serem próximos é positivo e negativo para o comando da Justiça | Charleaux",
+     "url": "https://www.youtube.com/watch?v=h7TmAJ_WkvU",
+     "por_hora": 1291
+    },
+    {
+     "canal": "CNN Brasil",
+     "titulo": "Lula convida Marco Aurélio para pasta da Justiça; advogado deve recriar Judiciário | CNN 360°",
+     "url": "https://www.youtube.com/watch?v=KyoZJ8fTqmE",
+     "por_hora": 950
+    }
+   ]
+  },
+  {
+   "id": "d40dad7362",
+   "titulo": "Alcolumbre aumenta auxílio-moradia e cota de senadores | InfoMoney News",
+   "url": "https://www.youtube.com/watch?v=-mcaZ7vNleY",
+   "veiculo": "InfoMoney",
+   "publicado": "2026-12-29T23:36:40+00:00",
+   "temas": [
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Alcolumbre+aumenta+aux%C3%ADlio+moradia+cota+senadores+InfoMoney+News",
+   "veiculos": 7,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "SBT News",
+     "titulo": "Davi Alcolumbre autoriza aumento de 90% no auxílio-moradia de senadores | #SBTBrasil",
+     "url": "https://www.youtube.com/watch?v=zMo8biA_W-s"
+    },
+    {
+     "veiculo": "Valor",
+     "titulo": "Alcolumbre autoriza aumento do auxílio-moradia e da cota parlamentar dos senadores",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/29/alcolumbre-autoriza-aumento-do-auxilio-moradia-e-da-cota-parlamentar-dos-senadores.ghtml"
+    },
+    {
+     "veiculo": "Portal Terra da Luz",
+     "titulo": "Senado reajusta auxílio-moradia e cota parlamentar para 2027",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZm9fWnhYemZQYk54dF93UFpfbkw3S3NObDFwSExiOGpNTkhPbmNHdEwtaFVkTkR3N09qemg5WExRRXNRMnRLcWdmMTI2YWk3LXpSbFg2cEpaeTN5elE5a2VNRUV2a1JTVzFBX0Q2a2k0Mk9nam55VjY2NEJkOEtSUU8xMUd3MGFoeFRDVmdqeVJkUUVEUTJBazRYdlBwM3B0RjZwUlVVQ2kweHVDSmwwNU5B?oc=5"
+    },
+    {
+     "veiculo": "GloboNews",
+     "titulo": "Alcolumbre autoriza aumento de 90% no auxílio-moradia dos senadores",
+     "url": "https://www.youtube.com/watch?v=RTsxZQ5FNhY"
+    }
+   ],
+   "score": 39.2,
+   "video_url": "https://www.youtube.com/watch?v=RTsxZQ5FNhY",
+   "video_canal": "GloboNews",
+   "video_por_hora": 1016,
+   "video_acima_mediana": 1.5,
+   "videos": [
+    {
+     "canal": "GloboNews",
+     "titulo": "Alcolumbre autoriza aumento de 90% no auxílio-moradia dos senadores",
+     "url": "https://www.youtube.com/watch?v=RTsxZQ5FNhY",
+     "por_hora": 1016
+    },
+    {
+     "canal": "SBT News",
+     "titulo": "Davi Alcolumbre autoriza aumento de 90% no auxílio-moradia de senadores | #SBTBrasil",
+     "url": "https://www.youtube.com/watch?v=zMo8biA_W-s",
+     "por_hora": 588
+    },
+    {
+     "canal": "InfoMoney",
+     "titulo": "Alcolumbre aumenta auxílio-moradia e cota de senadores | InfoMoney News",
+     "url": "https://www.youtube.com/watch?v=-mcaZ7vNleY",
+     "por_hora": 461
     }
    ]
   },
@@ -1729,7 +1957,7 @@
    "video": true,
    "declaracao": false,
    "busca_video": "https://www.youtube.com/results?search_query=Desemprego+cai+para+5%25%2C+menor+taxa+desde+2012",
-   "veiculos": 13,
+   "veiculos": 11,
    "rotina": false,
    "outras": [
     {
@@ -1739,7 +1967,7 @@
     },
     {
      "veiculo": "Band Jornalismo",
-     "titulo": "Desemprego em novembro atinge menor nível histórico, aponta IBGE",
+     "titulo": "Desemprego em novembro atinge menor nível histórico, aponta IBGE | Jornal da Band",
      "url": "https://www.youtube.com/watch?v=m7YOyN_Dj6A"
     },
     {
@@ -1753,41 +1981,105 @@
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWWdIM3oySXR1RGRPU1JtYkE3b1plRzMzY25QVUFmZnd6anRULWVOWG8yMmc1SHJfRnFnd2dTcjRhXzFHeEJKOUVfZmtiS3VveWVDZGJMa0JibmgwRnhRejQ0cWU2RjNmQjQya25wVEtSNnpKQ01HZGF4RVNBVEdLODB6R3FYdmpMQUxKVE9DLWFBQUFlbzhRdnNHZ2VDYm9NZ21aRXlLT2VoVTN1Slp0aDJ6bFRvQ0NO?oc=5"
     }
    ],
-   "score": 40.1,
-   "video_url": "https://www.youtube.com/watch?v=y3KQzHWB6Oo",
-   "video_canal": "GloboNews",
-   "video_por_hora": 515,
-   "video_acima_mediana": 1.1,
+   "score": 38.8,
+   "video_url": "https://www.youtube.com/watch?v=KTHGX9tOdqs",
+   "video_canal": "SBT News",
+   "video_por_hora": 600,
+   "video_acima_mediana": 1.0,
    "videos": [
+    {
+     "canal": "SBT News",
+     "titulo": "Desemprego cai para 5% no trimestre até novembro, menor taxa da história | #PoderExpresso",
+     "url": "https://www.youtube.com/watch?v=KTHGX9tOdqs",
+     "por_hora": 600
+    },
     {
      "canal": "GloboNews",
      "titulo": "Desemprego no Brasil atinge 5%, menor patamar da série histórica do IBGE",
      "url": "https://www.youtube.com/watch?v=y3KQzHWB6Oo",
-     "por_hora": 515
+     "por_hora": 463
     },
     {
      "canal": "UOL",
      "titulo": "Taxa de desemprego cai para 5% até novembro, a menor da série histórica, aponta o IBGE",
      "url": "https://www.youtube.com/watch?v=ZHfePo-eB-Q",
-     "por_hora": 400
+     "por_hora": 429
     },
     {
      "canal": "Band Jornalismo",
      "titulo": "PNAD: Taxa de desemprego cai para 5% no Brasil | BandNews TV",
      "url": "https://www.youtube.com/watch?v=7fvkwCaHw7w",
-     "por_hora": 250
-    },
-    {
-     "canal": "SBT News",
-     "titulo": "Desemprego cai para 5% no trimestre até novembro, menor taxa da história | #PoderExpresso",
-     "url": "https://www.youtube.com/watch?v=KTHGX9tOdqs",
-     "por_hora": 131
+     "por_hora": 300
     },
     {
      "canal": "Band Jornalismo",
-     "titulo": "Desemprego em novembro atinge menor nível histórico, aponta IBGE",
+     "titulo": "Desemprego em novembro atinge menor nível histórico, aponta IBGE | Jornal da Band",
      "url": "https://www.youtube.com/watch?v=m7YOyN_Dj6A",
-     "por_hora": 64
+     "por_hora": 124
+    }
+   ]
+  },
+  {
+   "id": "f5beaa670e",
+   "titulo": "Quem é Rossano Maranhão, que voltará ao comando do BB",
+   "url": "https://valor.globo.com/financas/noticia/2026/12/29/quem-rossano-maranho-que-deve-voltar-ao-comando-do-bb.ghtml",
+   "veiculo": "Valor",
+   "publicado": "2026-12-29T20:06:33.108803+00:00",
+   "temas": [
+    "economia",
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Quem+Rossano+Maranh%C3%A3o%2C+que+voltar%C3%A1+comando",
+   "veiculos": 12,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "UOL Economia",
+     "titulo": "Trabuco deu aval � indica��o de Rossano Maranh�o para o comando do BB",
+     "url": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/29/trabuco-deu-aval-a-indicacao-de-rossano-maranhao-para-o-comando-do-bb.htm"
+    },
+    {
+     "veiculo": "UOL",
+     "titulo": "Trabuco deu aval à indicação de Rossano Maranhão para o comando do Banco do Brasil",
+     "url": "https://www.youtube.com/watch?v=d1MyO7rD1DE"
+    },
+    {
+     "veiculo": "CNN Brasil",
+     "titulo": "Lula indica Rossano Maranhão para assumir comando do Banco do Brasil | CNN 360°",
+     "url": "https://www.youtube.com/watch?v=dvSCqnNpLdk"
+    },
+    {
+     "veiculo": "SBT News",
+     "titulo": "Banco do Brasil confirma indicação de Rossano Maranhão para presidência | #PoderExpresso",
+     "url": "https://www.youtube.com/watch?v=A0Id5CJzwfo"
+    }
+   ],
+   "score": 37.8,
+   "video_url": "https://www.youtube.com/watch?v=d1MyO7rD1DE",
+   "video_canal": "UOL",
+   "video_por_hora": 1125,
+   "video_acima_mediana": 0.9,
+   "videos": [
+    {
+     "canal": "UOL",
+     "titulo": "Trabuco deu aval à indicação de Rossano Maranhão para o comando do Banco do Brasil",
+     "url": "https://www.youtube.com/watch?v=d1MyO7rD1DE",
+     "por_hora": 1125
+    },
+    {
+     "canal": "CNN Brasil",
+     "titulo": "Lula indica Rossano Maranhão para assumir comando do Banco do Brasil | CNN 360°",
+     "url": "https://www.youtube.com/watch?v=dvSCqnNpLdk",
+     "por_hora": 1000
+    },
+    {
+     "canal": "SBT News",
+     "titulo": "Banco do Brasil confirma indicação de Rossano Maranhão para presidência | #PoderExpresso",
+     "url": "https://www.youtube.com/watch?v=A0Id5CJzwfo",
+     "por_hora": 425
     }
    ]
   },
@@ -1829,86 +2121,23 @@
      "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-planeja-retirar-gradualmente-subsidio-a-gasolina-a-partir-de-janeiro.shtml"
     }
    ],
-   "score": 37.6,
+   "score": 37.3,
    "video_url": "https://www.youtube.com/watch?v=uMWiTbdW1NA",
    "video_canal": "InfoMoney",
-   "video_por_hora": 88,
-   "video_acima_mediana": 1.0,
+   "video_por_hora": 83,
+   "video_acima_mediana": 0.9,
    "videos": [
     {
      "canal": "InfoMoney",
      "titulo": "Governo reduz desoneração da gasolina e combustível pode ficar mais caro em janeiro | InfoMoney News",
      "url": "https://www.youtube.com/watch?v=uMWiTbdW1NA",
-     "por_hora": 88
+     "por_hora": 83
     },
     {
      "canal": "InfoMoney",
      "titulo": "Moraes reduz pena de mais 47 condenados pelo 8 de janeiro | InfoMoney News",
      "url": "https://www.youtube.com/watch?v=MtDlejyYWaA",
-     "por_hora": 41
-    }
-   ]
-  },
-  {
-   "id": "d40dad7362",
-   "titulo": "Alcolumbre aumenta auxílio-moradia e cota de senadores | InfoMoney News",
-   "url": "https://www.youtube.com/watch?v=-mcaZ7vNleY",
-   "veiculo": "InfoMoney",
-   "publicado": "2026-12-29T23:06:42+00:00",
-   "temas": [
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Alcolumbre+aumenta+aux%C3%ADlio+moradia+cota+senadores+InfoMoney+News",
-   "veiculos": 7,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Valor",
-     "titulo": "Alcolumbre autoriza aumento do auxílio-moradia e da cota parlamentar dos senadores",
-     "url": "https://valor.globo.com/politica/noticia/2026/12/29/alcolumbre-autoriza-aumento-do-auxilio-moradia-e-da-cota-parlamentar-dos-senadores.ghtml"
-    },
-    {
-     "veiculo": "Band Jornalismo",
-     "titulo": "Senado aprova reajuste de 90% no auxílio-moradia para senadores",
-     "url": "https://www.youtube.com/watch?v=rXq8Bw-o2dI"
-    },
-    {
-     "veiculo": "Portal Terra da Luz",
-     "titulo": "Senado reajusta auxílio-moradia e cota parlamentar para 2027",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZm9fWnhYemZQYk54dF93UFpfbkw3S3NObDFwSExiOGpNTkhPbmNHdEwtaFVkTkR3N09qemg5WExRRXNRMnRLcWdmMTI2YWk3LXpSbFg2cEpaeTN5elE5a2VNRUV2a1JTVzFBX0Q2a2k0Mk9nam55VjY2NEJkOEtSUU8xMUd3MGFoeFRDVmdqeVJkUUVEUTJBazRYdlBwM3B0RjZwUlVVQ2kweHVDSmwwNU5B?oc=5"
-    },
-    {
-     "veiculo": "GloboNews",
-     "titulo": "Alcolumbre autoriza aumento de 90% no auxílio-moradia dos senadores",
-     "url": "https://www.youtube.com/watch?v=RTsxZQ5FNhY"
-    }
-   ],
-   "score": 35.3,
-   "video_url": "https://www.youtube.com/watch?v=RTsxZQ5FNhY",
-   "video_canal": "GloboNews",
-   "video_por_hora": 1038,
-   "video_acima_mediana": 2.3,
-   "videos": [
-    {
-     "canal": "GloboNews",
-     "titulo": "Alcolumbre autoriza aumento de 90% no auxílio-moradia dos senadores",
-     "url": "https://www.youtube.com/watch?v=RTsxZQ5FNhY",
-     "por_hora": 1038
-    },
-    {
-     "canal": "Band Jornalismo",
-     "titulo": "Senado aprova reajuste de 90% no auxílio-moradia para senadores",
-     "url": "https://www.youtube.com/watch?v=rXq8Bw-o2dI",
-     "por_hora": 956
-    },
-    {
-     "canal": "InfoMoney",
-     "titulo": "Alcolumbre aumenta auxílio-moradia e cota de senadores | InfoMoney News",
-     "url": "https://www.youtube.com/watch?v=-mcaZ7vNleY",
-     "por_hora": 407
+     "por_hora": 42
     }
    ]
   },
@@ -1948,11 +2177,11 @@
      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5FdWRVWXI1MDlhM3JnZHlmR3dod0x5MmprUHhCdEcyT1FYSGdKX291aFo1ZmFadUNJaHFfUjJ0aDV1ZGJ4bkE?oc=5"
     }
    ],
-   "score": 31.7,
+   "score": 31.4,
    "video_url": "https://www.youtube.com/watch?v=bltYx88u4zk",
    "video_canal": "InfoMoney",
    "video_por_hora": 625,
-   "video_acima_mediana": 7.1,
+   "video_acima_mediana": 6.5,
    "videos": [
     {
      "canal": "InfoMoney",
@@ -1964,7 +2193,98 @@
      "canal": "Poder360",
      "titulo": "Malafaia critica veto de Moraes a visita e diz que queria confortar Bolsonaro",
      "url": "https://www.youtube.com/watch?v=WO0MKOruFkY",
-     "por_hora": 416
+     "por_hora": 402
+    }
+   ]
+  },
+  {
+   "id": "b8b53efabb",
+   "titulo": "Trump convoca aliados após bombardeio dos EUA em Cuba | Jornal da Band",
+   "url": "https://www.youtube.com/watch?v=ULqJz3-f1Es",
+   "veiculo": "Band Jornalismo",
+   "publicado": "2026-12-29T23:32:12+00:00",
+   "temas": [
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Trump+convoca+aliados+ap%C3%B3s+bombardeio+dos+EUA+Cuba+Jornal",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Band Jornalismo",
+     "titulo": "Ataque dos EUA a Cuba gera críticas na ONU e reação internacional | Jornal da Band",
+     "url": "https://www.youtube.com/watch?v=bGXA8sNqNTA"
+    }
+   ],
+   "score": 30.8,
+   "video_url": "https://www.youtube.com/watch?v=ULqJz3-f1Es",
+   "video_canal": "Band Jornalismo",
+   "video_por_hora": 55389,
+   "video_acima_mediana": 207.3,
+   "videos": [
+    {
+     "canal": "Band Jornalismo",
+     "titulo": "Trump convoca aliados após bombardeio dos EUA em Cuba | Jornal da Band",
+     "url": "https://www.youtube.com/watch?v=ULqJz3-f1Es",
+     "por_hora": 55389
+    },
+    {
+     "canal": "Band Jornalismo",
+     "titulo": "Ataque dos EUA a Cuba gera críticas na ONU e reação internacional | Jornal da Band",
+     "url": "https://www.youtube.com/watch?v=bGXA8sNqNTA",
+     "por_hora": 3616
+    }
+   ]
+  },
+  {
+   "id": "bdf50b08a8",
+   "titulo": "Brasil aciona Lei da Reciprocidade contra União Europeia",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
+   "veiculo": "Agência Brasil",
+   "publicado": "2026-12-29T23:10:35+00:00",
+   "temas": [
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Brasil+aciona+Lei+Reciprocidade+contra+Uni%C3%A3o+Europeia",
+   "veiculos": 5,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Band Jornalismo",
+     "titulo": "Brasil adota lei de reciprocidade após restrições da União  | Jornal da Band",
+     "url": "https://www.youtube.com/watch?v=4r1D8oeRrB8"
+    },
+    {
+     "veiculo": "Folha",
+     "titulo": "Governo aciona Lei de Reciprocidade contra União Europeia por restrições ao agro brasileiro",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-aciona-lei-de-reciprocidade-contra-uniao-europeia-por-restricoes-ao-agro-brasileiro.shtml"
+    },
+    {
+     "veiculo": "CNN Brasil",
+     "titulo": "Governo inicia processo para acionar lei de reciprocidade contra UE",
+     "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-inicia-processo-para-acionar-lei-de-reciprocidade-contra-ue/"
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Governo pede aplicação de Lei da Reciprocidade contra UE por barreiras ao agro brasileiro",
+     "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/29/governo-pede-aplicacao-de-lei-da-reciprocidade-contra-ue-por-barreiras-ao-agro-brasileiro.ghtml"
+    }
+   ],
+   "score": 30.1,
+   "video_url": "https://www.youtube.com/watch?v=4r1D8oeRrB8",
+   "video_canal": "Band Jornalismo",
+   "video_por_hora": 1247,
+   "video_acima_mediana": 4.7,
+   "videos": [
+    {
+     "canal": "Band Jornalismo",
+     "titulo": "Brasil adota lei de reciprocidade após restrições da União  | Jornal da Band",
+     "url": "https://www.youtube.com/watch?v=4r1D8oeRrB8",
+     "por_hora": 1247
     }
    ]
   },
@@ -1996,265 +2316,107 @@
      "url": "https://www.youtube.com/watch?v=xU7K2R9AOVk"
     }
    ],
-   "score": 30.1,
+   "score": 29.7,
    "video_url": "https://www.youtube.com/watch?v=xU7K2R9AOVk",
    "video_canal": "GloboNews",
-   "video_por_hora": 193,
-   "video_acima_mediana": 0.4,
+   "video_por_hora": 189,
+   "video_acima_mediana": 0.3,
    "videos": [
     {
      "canal": "GloboNews",
      "titulo": "Dívida pública pode crescer até 2031, aponta Tesouro",
      "url": "https://www.youtube.com/watch?v=xU7K2R9AOVk",
-     "por_hora": 193
+     "por_hora": 189
     }
    ]
   },
   {
-   "id": "d6d01c7905",
-   "titulo": "CEOs de empresas de IA irão depor ao Congresso dos EUA",
-   "url": "https://c-level.folha.uol.com.br/ia/2026/12/ceos-de-empresas-de-ia-irao-depor-ao-congresso-dos-eua.shtml",
-   "veiculo": "Folha",
-   "publicado": "2026-12-29T23:17:08.004510+00:00",
+   "id": "db0a20422e",
+   "titulo": "JORNAL DO SBT NEWS | 29/12/2026",
+   "url": "https://www.youtube.com/watch?v=xiq39shdp7s",
+   "veiculo": "SBT News",
+   "publicado": "2026-12-29T23:37:24+00:00",
    "temas": [
-    "mercado",
-    "politica"
+    "economia"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=CEOs+empresas+ir%C3%A3o+depor+Congresso+dos+EUA",
-   "veiculos": 4,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "CNN Brasil",
-     "titulo": "Marco Rubio é convocado para depor no Congresso dos EUA para explicar ataque contra Cuba | HORA H",
-     "url": "https://www.youtube.com/watch?v=_A7l8RLiCLE"
-    },
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "Dólar sobe 0,56% a R$ 5,68 com ataque dos EUA a Cuba",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdWR3T1hPTTNzb2NXSmV0OFlfY1dHdGVzR3FDY1Q0TkxtSWNPc0RaUWVIZnZmU3FVVWdoT2g0bGRyVS1IZkF3V2xIekhPamhNR1NpT2M0WWpQQmt0NkN0b21aTUEtWnJpVWYzZkdlNnZlSE9iaEQzVWo2cFBzRlVXUVNnNXpBc0VET21DTzN0STBqN2JKZlE?oc=5"
-    },
-    {
-     "veiculo": "InfoMoney",
-     "titulo": "Lula prepara carta à ONU contra ataque dos EUA a Cuba | InfoMoney News",
-     "url": "https://www.youtube.com/watch?v=t5vl_DW0PNc"
-    }
-   ],
-   "score": 29.7,
-   "video_url": "https://www.youtube.com/watch?v=t5vl_DW0PNc",
-   "video_canal": "InfoMoney",
-   "video_por_hora": 1750,
-   "video_acima_mediana": 20.0,
-   "videos": [
-    {
-     "canal": "InfoMoney",
-     "titulo": "Lula prepara carta à ONU contra ataque dos EUA a Cuba | InfoMoney News",
-     "url": "https://www.youtube.com/watch?v=t5vl_DW0PNc",
-     "por_hora": 1750
-    },
-    {
-     "canal": "CNN Brasil",
-     "titulo": "Marco Rubio é convocado para depor no Congresso dos EUA para explicar ataque contra Cuba | HORA H",
-     "url": "https://www.youtube.com/watch?v=_A7l8RLiCLE",
-     "por_hora": 52
-    }
-   ]
-  },
-  {
-   "id": "e8833e4c68",
-   "titulo": "Lula escolhe Marco Aurélio para assumir o Ministério da Justiça",
-   "url": "https://www.poder360.com.br/poder-governo/lula-escolhe-marco-aurelio-para-assumir-o-ministerio-da-justica/",
-   "veiculo": "Poder360",
-   "publicado": "2026-12-29T20:54:28+00:00",
-   "temas": [
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Lula+escolhe+Marco+Aur%C3%A9lio+para+assumir+Minist%C3%A9rio+Justi%C3%A7a",
-   "veiculos": 4,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "UOL",
-     "titulo": "Lula e Marco Aurélio serem próximos é positivo e negativo para o comando da Justiça | Charleaux",
-     "url": "https://www.youtube.com/watch?v=h7TmAJ_WkvU"
-    },
-    {
-     "veiculo": "UOL",
-     "titulo": "Lula escolhe Marco Aurélio de Carvalho para o Ministério da Justiça e comunica atual ministro",
-     "url": "https://www.youtube.com/watch?v=AamUtjqmpJ4"
-    },
-    {
-     "veiculo": "CNN Brasil",
-     "titulo": "Lula convida Marco Aurélio para pasta da Justiça; advogado deve recriar Judiciário | CNN 360°",
-     "url": "https://www.youtube.com/watch?v=KyoZJ8fTqmE"
-    },
-    {
-     "veiculo": "Valor",
-     "titulo": "Lula define Marco Aurélio Carvalho para o Ministério da Justiça",
-     "url": "https://valor.globo.com/politica/noticia/2026/12/29/lula-define-marco-aurlio-carvalho-para-o-ministrio-da-justia.ghtml"
-    }
-   ],
-   "score": 28.8,
-   "video_url": "https://www.youtube.com/watch?v=AamUtjqmpJ4",
-   "video_canal": "UOL",
-   "video_por_hora": 7000,
-   "video_acima_mediana": 4.7,
-   "videos": [
-    {
-     "canal": "UOL",
-     "titulo": "Lula escolhe Marco Aurélio de Carvalho para o Ministério da Justiça e comunica atual ministro",
-     "url": "https://www.youtube.com/watch?v=AamUtjqmpJ4",
-     "por_hora": 7000
-    },
-    {
-     "canal": "UOL",
-     "titulo": "Lula e Marco Aurélio serem próximos é positivo e negativo para o comando da Justiça | Charleaux",
-     "url": "https://www.youtube.com/watch?v=h7TmAJ_WkvU",
-     "por_hora": 1105
-    },
-    {
-     "canal": "CNN Brasil",
-     "titulo": "Lula convida Marco Aurélio para pasta da Justiça; advogado deve recriar Judiciário | CNN 360°",
-     "url": "https://www.youtube.com/watch?v=KyoZJ8fTqmE",
-     "por_hora": 1100
-    }
-   ]
-  },
-  {
-   "id": "d8b98c5791",
-   "titulo": "Ministros do STF criticam escolha de Lula para o Ministério da Justiça | HORA H",
-   "url": "https://www.youtube.com/watch?v=cjIxCyMdX8g",
-   "veiculo": "CNN Brasil",
-   "publicado": "2026-12-29T21:51:11+00:00",
-   "temas": [
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Ministros+STF+criticam+escolha+Lula+para+Minist%C3%A9rio+Justi%C3%A7a+HORA",
+   "busca_video": "https://www.youtube.com/results?search_query=JORNAL+SBT+NEWS+2026",
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 27.1,
-   "video_url": "https://www.youtube.com/watch?v=cjIxCyMdX8g",
-   "video_canal": "CNN Brasil",
-   "video_por_hora": 1886,
-   "video_acima_mediana": 2.6,
+   "score": 28.6,
+   "video_url": "https://www.youtube.com/watch?v=xiq39shdp7s",
+   "video_canal": "SBT News",
+   "video_por_hora": 29510,
+   "video_acima_mediana": 50.5,
    "videos": [
     {
-     "canal": "CNN Brasil",
-     "titulo": "Ministros do STF criticam escolha de Lula para o Ministério da Justiça | HORA H",
-     "url": "https://www.youtube.com/watch?v=cjIxCyMdX8g",
-     "por_hora": 1886
-    }
-   ]
-  },
-  {
-   "id": "069e1a4f46",
-   "titulo": "Nexus: Lula inicia novo mandato com 49% de aprovação e terá desafio de ampliar popularidade | HORA H",
-   "url": "https://www.youtube.com/watch?v=zcVj0N95_xc",
-   "veiculo": "CNN Brasil",
-   "publicado": "2026-12-29T22:15:36+00:00",
-   "temas": [
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Nexus+Lula+inicia+novo+mandato+com+49%25+aprova%C3%A7%C3%A3o+ter%C3%A1",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 26.6,
-   "video_url": "https://www.youtube.com/watch?v=zcVj0N95_xc",
-   "video_canal": "CNN Brasil",
-   "video_por_hora": 136,
-   "video_acima_mediana": 0.2,
-   "videos": [
-    {
-     "canal": "CNN Brasil",
-     "titulo": "Nexus: Lula inicia novo mandato com 49% de aprovação e terá desafio de ampliar popularidade | HORA H",
-     "url": "https://www.youtube.com/watch?v=zcVj0N95_xc",
-     "por_hora": 136
-    }
-   ]
-  },
-  {
-   "id": "bdf50b08a8",
-   "titulo": "Brasil aciona Lei da Reciprocidade contra União Europeia",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
-   "veiculo": "Agência Brasil",
-   "publicado": "2026-12-29T23:10:35+00:00",
-   "temas": [
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Brasil+aciona+Lei+Reciprocidade+contra+Uni%C3%A3o+Europeia",
-   "veiculos": 5,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Band Jornalismo",
-     "titulo": "Brasil adota lei de reciprocidade após restrições da União",
-     "url": "https://www.youtube.com/watch?v=4r1D8oeRrB8"
-    },
-    {
-     "veiculo": "Folha",
-     "titulo": "Governo aciona Lei de Reciprocidade contra União Europeia por restrições ao agro brasileiro",
-     "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-aciona-lei-de-reciprocidade-contra-uniao-europeia-por-restricoes-ao-agro-brasileiro.shtml"
-    },
-    {
-     "veiculo": "CNN Brasil",
-     "titulo": "Governo inicia processo para acionar lei de reciprocidade contra UE",
-     "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-inicia-processo-para-acionar-lei-de-reciprocidade-contra-ue/"
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Governo pede aplicação de Lei da Reciprocidade contra UE por barreiras ao agro brasileiro",
-     "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/29/governo-pede-aplicacao-de-lei-da-reciprocidade-contra-ue-por-barreiras-ao-agro-brasileiro.ghtml"
-    }
-   ],
-   "score": 26.0,
-   "video_url": "https://www.youtube.com/watch?v=4r1D8oeRrB8",
-   "video_canal": "Band Jornalismo",
-   "video_por_hora": 104,
-   "video_acima_mediana": 0.5,
-   "videos": [
-    {
-     "canal": "Band Jornalismo",
-     "titulo": "Brasil adota lei de reciprocidade após restrições da União",
-     "url": "https://www.youtube.com/watch?v=4r1D8oeRrB8",
-     "por_hora": 104
+     "canal": "SBT News",
+     "titulo": "JORNAL DO SBT NEWS | 29/12/2026",
+     "url": "https://www.youtube.com/watch?v=xiq39shdp7s",
+     "por_hora": 29510
     }
    ]
   }
  ],
  "youtube": [
   {
-   "titulo": "Advogado descobre tentativa de golpe e mostra o bumbum para 'juiz' em falsa audiência em SP; vídeo",
-   "url": "https://www.youtube.com/watch?v=D3KXrn5W-Sc",
-   "canal": "UOL",
-   "publicado": "2026-12-29T13:20:08.004510+00:00",
-   "views": 183000,
-   "por_hora": 18300,
-   "acima_mediana": 12.3,
+   "titulo": "[AO VIVO] Benefícios de parlamentares serão reajustados | JORNAL DA BAND - 29/12/2026",
+   "url": "https://www.youtube.com/watch?v=Z8YklY3DOoI",
+   "canal": "Band Jornalismo",
+   "publicado": "2026-12-29T23:35:42+00:00",
+   "views": 64788,
+   "por_hora": 125998,
+   "acima_mediana": 471.5,
    "temas": [
-    "comportamento"
+    "politica"
+   ]
+  },
+  {
+   "titulo": "Trump convoca aliados após bombardeio dos EUA em Cuba | Jornal da Band",
+   "url": "https://www.youtube.com/watch?v=ULqJz3-f1Es",
+   "canal": "Band Jornalismo",
+   "publicado": "2026-12-29T23:20:52+00:00",
+   "views": 42174,
+   "por_hora": 55389,
+   "acima_mediana": 207.3,
+   "temas": [
+    "politica"
+   ]
+  },
+  {
+   "titulo": "DECLARAÇÃO DO BRASIL APÓS ATAQUE DOS EUA EM CUBA / MINISTROS DE LULA | OS PINGOS NOS IS - 29/12/2026",
+   "url": "https://www.youtube.com/watch?v=fNlpKOcaXx8",
+   "canal": "Jovem Pan News",
+   "publicado": "2026-12-29T23:15:50+00:00",
+   "views": 26030,
+   "por_hora": 30794,
+   "acima_mediana": 82.1,
+   "temas": [
+    "politica"
+   ]
+  },
+  {
+   "titulo": "JORNAL DO SBT NEWS | 29/12/2026",
+   "url": "https://www.youtube.com/watch?v=xiq39shdp7s",
+   "canal": "SBT News",
+   "publicado": "2026-12-29T23:37:24+00:00",
+   "views": 14755,
+   "por_hora": 29510,
+   "acima_mediana": 50.5,
+   "temas": [
+    "economia"
    ]
   },
   {
    "titulo": "Lula condena ataque dos EUA a Cuba e cobra reação da ONU  | InfoMoney News",
    "url": "https://www.youtube.com/watch?v=TiaqzqZCjes",
    "canal": "InfoMoney",
-   "publicado": "2026-12-29T14:20:08.004510+00:00",
+   "publicado": "2026-12-29T14:06:33.108803+00:00",
    "views": 152000,
-   "por_hora": 16889,
-   "acima_mediana": 193.0,
+   "por_hora": 15200,
+   "acima_mediana": 157.2,
    "temas": [
     "politica"
    ]
@@ -2263,10 +2425,10 @@
    "titulo": "Lula escolhe Marco Aurélio de Carvalho para o Ministério da Justiça e comunica atual ministro",
    "url": "https://www.youtube.com/watch?v=AamUtjqmpJ4",
    "canal": "UOL",
-   "publicado": "2026-12-29T20:20:08.004510+00:00",
-   "views": 21000,
-   "por_hora": 7000,
-   "acima_mediana": 4.7,
+   "publicado": "2026-12-29T20:06:33.108803+00:00",
+   "views": 31000,
+   "por_hora": 7750,
+   "acima_mediana": 6.0,
    "temas": [
     "politica"
    ]
@@ -2276,33 +2438,45 @@
    "url": "https://www.youtube.com/watch?v=L0k-3gdgl18",
    "canal": "Poder360",
    "publicado": "2026-12-29T18:36:43+00:00",
-   "views": 29577,
-   "por_hora": 6262,
-   "acima_mediana": 9.6,
+   "views": 29917,
+   "por_hora": 5442,
+   "acima_mediana": 8.4,
    "temas": [
     "politica"
    ]
   },
   {
-   "titulo": "Análise da CNN contradiz alegações de Trump sobre \"ameaça direta\" de Cuba | CNN 360º",
-   "url": "https://www.youtube.com/watch?v=IbG58I6MLHo",
-   "canal": "CNN Brasil",
-   "publicado": "2026-12-29T21:36:49+00:00",
-   "views": 9219,
-   "por_hora": 5354,
-   "acima_mediana": 7.4,
+   "titulo": "ONU: Ameaça cubana é uma \"ficção\" dos EUA, diz embaixador do Brasil durante reunião | #SBTBrasil",
+   "url": "https://www.youtube.com/watch?v=TfCZxSvbKjc",
+   "canal": "SBT News",
+   "publicado": "2026-12-29T23:35:00+00:00",
+   "views": 2206,
+   "por_hora": 4195,
+   "acima_mediana": 7.2,
    "temas": [
     "politica"
    ]
   },
   {
-   "titulo": "Ministro da Justiça: 'Ala do STF vê com restrições indicado por Lula', diz Dani Lima",
-   "url": "https://www.youtube.com/watch?v=pHDf_w9MZWs",
+   "titulo": "Ataque a Cuba foi ilegal e ato de guerra; teve pouco apoio fora da Flórida, diz ex-diplomata dos EUA",
+   "url": "https://www.youtube.com/watch?v=doUK_rHJEqg",
    "canal": "UOL",
-   "publicado": "2026-12-29T20:13:32+00:00",
-   "views": 15269,
-   "por_hora": 4910,
-   "acima_mediana": 3.3,
+   "publicado": "2026-12-29T20:45:24+00:00",
+   "views": 13114,
+   "por_hora": 3912,
+   "acima_mediana": 3.0,
+   "temas": [
+    "politica"
+   ]
+  },
+  {
+   "titulo": "Ataque dos EUA a Cuba gera críticas na ONU e reação internacional | Jornal da Band",
+   "url": "https://www.youtube.com/watch?v=bGXA8sNqNTA",
+   "canal": "Band Jornalismo",
+   "publicado": "2026-12-29T23:32:12+00:00",
+   "views": 2070,
+   "por_hora": 3616,
+   "acima_mediana": 13.5,
    "temas": [
     "politica"
    ]
@@ -2311,10 +2485,22 @@
    "titulo": "Lula cobra reação da ONU a ataque dos EUA contra Cuba e critica ‘unilateralismo’",
    "url": "https://www.youtube.com/watch?v=aEN8pKnfRiE",
    "canal": "Record News",
-   "publicado": "2026-12-29T02:20:08.004510+00:00",
+   "publicado": "2026-12-29T02:06:33.108803+00:00",
    "views": 76000,
-   "por_hora": 3619,
-   "acima_mediana": 9.0,
+   "por_hora": 3455,
+   "acima_mediana": 6.9,
+   "temas": [
+    "politica"
+   ]
+  },
+  {
+   "titulo": "Marco Rubio é convocado para depor no Congresso dos EUA para explicar ataque contra Cuba | HORA H",
+   "url": "https://www.youtube.com/watch?v=_A7l8RLiCLE",
+   "canal": "CNN Brasil",
+   "publicado": "2026-12-29T23:17:09+00:00",
+   "views": 2509,
+   "por_hora": 3047,
+   "acima_mediana": 3.0,
    "temas": [
     "politica"
    ]
@@ -2323,149 +2509,89 @@
    "titulo": "Lula decide trocar comando do Banco do Brasil e diz querer reorganizar bancos públicos",
    "url": "https://www.youtube.com/watch?v=DwIHyHma54M",
    "canal": "UOL",
-   "publicado": "2026-12-29T16:20:08.004510+00:00",
-   "views": 23000,
-   "por_hora": 3286,
-   "acima_mediana": 2.2,
+   "publicado": "2026-12-29T16:06:33.108803+00:00",
+   "views": 24000,
+   "por_hora": 3000,
+   "acima_mediana": 2.3,
    "temas": [
     "mercado",
     "politica"
    ]
   },
   {
-   "titulo": "Lula pretende enviar carta ao Conselho de Segurança da ONU sobre ataque a Cuba",
-   "url": "https://www.youtube.com/watch?v=2aY35AphS7g",
-   "canal": "GloboNews",
-   "publicado": "2026-12-28T23:20:08.004510+00:00",
-   "views": 56000,
-   "por_hora": 2333,
-   "acima_mediana": 5.1,
-   "temas": [
-    "politica"
-   ]
-  },
-  {
-   "titulo": "Valdo Cruz: Lula convida Rossano Maranhão para presidência do Banco do Brasil",
-   "url": "https://www.youtube.com/watch?v=yj0XC6lwAxc",
-   "canal": "GloboNews",
-   "publicado": "2026-12-29T20:09:52+00:00",
-   "views": 6513,
-   "por_hora": 2054,
-   "acima_mediana": 4.5,
-   "temas": [
-    "mercado",
-    "politica"
-   ]
-  },
-  {
-   "titulo": "Ministros do STF criticam escolha de Lula para o Ministério da Justiça | HORA H",
-   "url": "https://www.youtube.com/watch?v=cjIxCyMdX8g",
-   "canal": "CNN Brasil",
-   "publicado": "2026-12-29T21:51:11+00:00",
-   "views": 2796,
-   "por_hora": 1886,
-   "acima_mediana": 2.6,
-   "temas": [
-    "mercado",
-    "politica"
-   ]
-  },
-  {
-   "titulo": "Lula prepara carta à ONU contra ataque dos EUA a Cuba | InfoMoney News",
-   "url": "https://www.youtube.com/watch?v=t5vl_DW0PNc",
-   "canal": "InfoMoney",
-   "publicado": "2026-12-28T23:20:08.004510+00:00",
-   "views": 42000,
-   "por_hora": 1750,
-   "acima_mediana": 20.0,
-   "temas": [
-    "politica"
-   ]
-  },
-  {
-   "titulo": "Fachin propõe regra para barrar guerra de liminares no STF; Matheus Machado analisa | TEMPO REAL",
-   "url": "https://www.youtube.com/watch?v=qnSqSspNcZ8",
+   "titulo": "\"Ação ilegal que fere o direito internacional\" diz professor sobre ataque dos EUA a Cuba",
+   "url": "https://www.youtube.com/watch?v=Xv6X_S1cHgA",
    "canal": "Jovem Pan News",
-   "publicado": "2026-12-29T18:20:08.004510+00:00",
-   "views": 8700,
-   "por_hora": 1740,
-   "acima_mediana": 5.3,
+   "publicado": "2026-12-29T23:32:55+00:00",
+   "views": 1679,
+   "por_hora": 2995,
+   "acima_mediana": 8.0,
    "temas": [
     "politica"
    ]
   },
   {
-   "titulo": "Criminosos fogem pelo Cemitério de Inhaúma durante operação da PM no Rio",
-   "url": "https://www.youtube.com/watch?v=SthScDj-SGE",
-   "canal": "SBT News",
-   "publicado": "2026-12-29T21:04:30+00:00",
-   "views": 3703,
-   "por_hora": 1638,
-   "acima_mediana": 3.6,
-   "temas": [
-    "mercado"
-   ]
-  },
-  {
-   "titulo": "Lula 4 é um governo de união nacional, diz Gilberto Kassab | BASTIDORES CNN",
-   "url": "https://www.youtube.com/watch?v=3d8-TaVx-gI",
+   "titulo": "Economia no Brasil e os caminhos da IA: o que esperar em 2027?",
+   "url": "https://www.youtube.com/watch?v=dve9IJ-OxfI",
    "canal": "CNN Brasil",
-   "publicado": "2026-12-29T18:20:08.004510+00:00",
-   "views": 7800,
-   "por_hora": 1560,
+   "publicado": "2026-12-29T23:00:43+00:00",
+   "views": 2425,
+   "por_hora": 2210,
    "acima_mediana": 2.2,
    "temas": [
-    "politica"
+    "economia"
    ]
   }
  ],
  "faro": [
   {
-   "tipo": "pauta",
-   "titulo": "Memes de 2026 ironizam caminhada de Nikolas, ministros do STF e Flávio Bolsonaro",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMW14emVfSjRFQ3YxT3JrZXdoczRQWFlpS0VlZWdhbU9lMDhYajkxdTRlSm1HZUxiRV9MTU4yaTBKLUl6VDJvSExzUkRQMVR5eHlvbms0a1MySlk1RGZJSDRwNWgtd0lCNGgzamRSRnRhWVJXTXMxTWp3WS1taWt6dW9OZ1VxVUxTNG5sN2NnUWtNQlA1TjJSaTd4a1dmV3pfOFhmLTFscGx1STEyazhSdGhOOGRaS3B0V2NHNHhnWWpWZkpDbnlVa1NIWXdUaHQ2eEl0RzVHOA?oc=5",
-   "veiculos": [
-    "Tribuna do Agreste"
-   ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-29T19:29-03:00",
+   "tipo": "video",
+   "titulo": "JORNAL DO SBT NEWS | 29/12/2026",
+   "url": "https://www.youtube.com/watch?v=xiq39shdp7s",
+   "video_url": "https://www.youtube.com/watch?v=xiq39shdp7s",
+   "canal": "SBT News",
+   "views_h": 29510,
+   "acima_mediana": 50.5,
+   "publicado": "2026-12-29T20:37-03:00",
+   "veiculos": [],
+   "qtd_veiculos": 0,
    "temas": [
-    "politica"
+    "economia"
    ],
-   "forca": 31.6,
-   "porque": "só 1 veículo (Tribuna do Agreste); apareceu às 19h29"
+   "forca": 38.8,
+   "porque": "vídeo do SBT News com 29.510 views/h (50.5x o normal do canal); nenhum veículo deu ainda"
   },
   {
    "tipo": "pauta",
-   "titulo": "Risco de calote na renda fixa privada está aumentando? Itaú BBA analisou o endividamento de 348 empresas para chegar à resposta",
-   "url": "https://www.seudinheiro.com/2026/renda-fixa/risco-de-calote-na-renda-fixa-privada-esta-aumentando-itau-bba-responde-mlim/",
+   "titulo": "Aegea conclui operação de R$ 1,5 bilhão com fundo ligado à Perfin e ao Bradesco",
+   "url": "https://valor.globo.com/empresas/noticia/2026/12/29/aegea-conclui-operao-de-r-15-bilho-com-fundo-ligado-perfin-e-ao-bradesco.ghtml",
    "veiculos": [
-    "Seu Dinheiro"
+    "Valor",
+    "atlaspublico.com.br"
    ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-29T19:50-03:00",
+   "qtd_veiculos": 2,
+   "primeira_vez": "2026-12-29T20:33-03:00",
    "temas": [
-    "economia",
     "mercado"
    ],
-   "forca": 29.8,
-   "porque": "só 1 veículo (Seu Dinheiro); apareceu às 19h50"
+   "forca": 31.0,
+   "porque": "só 2 veículos (Valor, atlaspublico.com.br); apareceu às 20h33"
   },
   {
    "tipo": "pauta",
-   "titulo": "Governo de Pernambuco apresenta balanço na economia com crescimento 12,1% e avanço acima da média nacional e regional",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZUtPMlIzbnNfUkc0WHNZMnRHcmpUUFZETmUxVzJoZTUzUW5BcTViSTlMbGFRN2NGTGhrV3JPUXM1Z1daQnRMUjI1dEFGS0Y3ZEpLaUtoWkRlcW5Na2lSTlVXLTRJRnZzR281LTdKcy12WFBOdzdNTmZLMHd5eWVOcUJSRjd6ejZrUFFBbUN5TU9IYlcycUkwRW9fNlMzNEYxbUdEc09objZlR1pLMUxmVkpra0s5TVY0ZEdTS2NDbE50NmhTVHNUUlBrZ2FsNV96dF9ZdXV4RHdMdw?oc=5",
+   "titulo": "DAY TRADE 30/12/2026 | Abertura de mercado e minicontratos",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRDJnVmVhR0hPcFNHSTNSYkc3dVVXb3ZCdHh0SUVlOHhfdnhLOE9ZNHBiRWpHRmJzVmpzSTctZ0lBVng1MV9DSnF1U0NrUDdTcTM3bXNIWjhIUFZDM09oakdsVkhFRFlWMWREdkZKcWUxYkNMbUdoeGQxbW5VQU9UNEpFdzFKdE9SYU14eFdCX2QwdWtEWFh3X1FsOEVPVjY3b0l1MU1LM1ZCaFYtLURvajdmdw?oc=5",
    "veiculos": [
-    "Blog Edmar Lyra"
+    "XP Investimentos"
    ],
    "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-29T19:30-03:00",
+   "primeira_vez": "2026-12-29T20:57-03:00",
    "temas": [
-    "economia",
-    "politica"
+    "comportamento",
+    "mercado"
    ],
-   "forca": 28.7,
-   "porque": "só 1 veículo (Blog Edmar Lyra); apareceu às 19h30"
+   "forca": 28.9,
+   "porque": "só 1 veículo (XP Investimentos); apareceu às 20h57"
   },
   {
    "tipo": "pauta",
@@ -2480,8 +2606,23 @@
    "temas": [
     "mercado"
    ],
-   "forca": 28.0,
+   "forca": 27.6,
    "porque": "só 2 veículos (CNN Brasil, InfoMoney); apareceu às 18h58"
+  },
+  {
+   "tipo": "pauta",
+   "titulo": "ETFs de XRP em 2026: US$ 585 mi em entradas, saídas recordes e Blackrock",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONEw1SEUxXzdIY2x6bDI5RDdXQWlHbnlYbU12RzNFenppUVNFcjA2YW5WdVJoRlIzMnBWTXdwa0xOWUt5Yy04VWNvTzd6cFBkRWU2TGxKWHRrSEpmVFJWM1lWZWxycmduVEhLSXpIejVyTlRvRUtLb0tteWF3MGNTMGZ5Z0l3d1lhZUluSG1FRUpJa3Ztd1BmZUQxb21tTkZCeU5LaWpGYW1FUjQ?oc=5",
+   "veiculos": [
+    "Bitcoin News"
+   ],
+   "qtd_veiculos": 1,
+   "primeira_vez": "2026-12-29T20:26-03:00",
+   "temas": [
+    "mercado"
+   ],
+   "forca": 26.7,
+   "porque": "só 1 veículo (Bitcoin News); apareceu às 20h26"
   },
   {
    "tipo": "pauta",
@@ -2495,84 +2636,70 @@
    "temas": [
     "mercado"
    ],
-   "forca": 26.9,
+   "forca": 26.6,
    "porque": "só 1 veículo (CNN Brasil); apareceu às 20h12"
   },
   {
    "tipo": "pauta",
-   "titulo": "Taxas dos DIs perdem força no fim da sessão e fecham com níveis baixos",
-   "url": "https://www.cnnbrasil.com.br/economia/money/taxas-dos-dis-perdem-forca-no-fim-da-sessao-e-fecham-com-niveis-baixos/",
-   "veiculos": [
-    "CNN Brasil"
-   ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-29T19:54-03:00",
-   "temas": [
-    "mercado"
-   ],
-   "forca": 26.8,
-   "porque": "só 1 veículo (CNN Brasil); apareceu às 19h54"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "Dono do 1º CNPJ do Brasil, BB recebe também o primeiro código alfanumérico",
-   "url": "https://valor.globo.com/financas/noticia/2026/12/29/dono-do-1-cnpj-do-brasil-bb-recebe-tambm-o-primeiro-cdigo-alfanumrico.ghtml",
+   "titulo": "OAB manifesta apoio à proposta de Fachin para conter guerra de liminares no STF",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/29/oab-manifesta-apoio-proposta-de-fachin-para-conter-guerra-de-liminares-no-stf.ghtml",
    "veiculos": [
     "Valor"
    ],
    "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-29T20:08-03:00",
+   "primeira_vez": "2026-12-29T20:48-03:00",
+   "temas": [
+    "mercado",
+    "politica"
+   ],
+   "forca": 24.9,
+   "porque": "só 1 veículo (Valor); apareceu às 20h48"
+  },
+  {
+   "tipo": "pauta",
+   "titulo": "Shopping centers batem recorde no Natal de 2026 e movimentam R$ 6,83 bilhões",
+   "url": "https://valor.globo.com/empresas/noticia/2026/12/29/shopping-centers-batem-recorde-no-natal-de-2026-e-movimentam-r-683-bilhes.ghtml",
+   "veiculos": [
+    "Valor"
+   ],
+   "qtd_veiculos": 1,
+   "primeira_vez": "2026-12-29T20:45-03:00",
    "temas": [
     "mercado"
    ],
    "forca": 23.9,
-   "porque": "só 1 veículo (Valor); apareceu às 20h08"
+   "porque": "só 1 veículo (Valor); apareceu às 20h45"
   },
   {
    "tipo": "pauta",
-   "titulo": "20 acontecimentos que impactaram empresas, mercados e a economia em 2026",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSUVsa1h6MzRyYjJSYVhmTjlUcnJkdXVVUkZHVWtsaGtwTHo3Z3laZmtsdUQ4VURZOENNVE1xSkc3YmxfTng4WDN0dnFzMEFMeTNON25Mb3A4T1Zkc0hqSjJPc1RpRC1PaU5tUXR0aG1VWVB1cjVZUEdSOVdaRTJicDVraWlDTFRfS2I2RlgwVE1JQUpWY2FONjZ0d3dPWWx0c2FacXZWYlI0TGNWaHdDcTFkSXdGNDAtWTZv?oc=5",
+   "titulo": "Gasolina vai subir em janeiro? O que muda no imposto em 2027",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvalNHQWJvUVF4RU43UlVRM0Y2ZnV2bGJXZUpDRUJxV1dIWFpfaGc5MmhsYkc0eU9lN3BfZ2ZuRkZYSm9ZY1BfeUxNemF2eWNoMDlRNjB4NmlJZU4taUFSNFpBRTQ0VERDQ1JFR0xyY0FIQmZPeERDUA?oc=5",
    "veiculos": [
-    "Times Brasil | CNBC"
+    "folhadepatrocinio.com"
    ],
    "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-29T20:00-03:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "forca": 23.9,
-   "porque": "só 1 veículo (Times Brasil | CNBC); apareceu às 20h00"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "Mudança climática custou 2,5 bilhões de libras à economia de Londres no último verão",
-   "url": "https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/mudanca-climatica-custou-25-bilhoes-de-libras-a-economia-de-londres-no-ultimo-verao.shtml",
-   "veiculos": [
-    "Folha"
-   ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-29T19:50-03:00",
+   "primeira_vez": "2026-12-29T20:38-03:00",
    "temas": [
     "economia"
    ],
    "forca": 23.8,
-   "porque": "só 1 veículo (Folha); apareceu às 19h50"
+   "porque": "só 1 veículo (folhadepatrocinio.com); apareceu às 20h38"
   },
   {
    "tipo": "pauta",
-   "titulo": "Ataque a Cuba escancarou 'fragmentação ideológica' na América Latina, diz pesquisadora",
-   "url": "https://exame.com/mundo/ataque-a-cuba-escancarou-fragmentacao-ideologica-na-america-latina-diz-pesquisadora/",
+   "titulo": "Lula define novos ministros, e PT deve controlar maioria das pastas em 2027",
+   "url": "https://www.metropoles.com/brasil/lula-define-novos-ministros-e-pt-deve-controlar-maioria-das-pastas-em-2027",
    "veiculos": [
-    "Exame"
+    "Metrópoles"
    ],
    "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-29T19:20-03:00",
+   "primeira_vez": "2026-12-29T20:30-03:00",
    "temas": [
+    "comportamento",
     "politica"
    ],
-   "forca": 23.1,
-   "porque": "só 1 veículo (Exame); apareceu às 19h20"
+   "forca": 23.8,
+   "porque": "só 1 veículo (Metrópoles); apareceu às 20h30"
   }
  ],
  "fontes_ok": 64,
