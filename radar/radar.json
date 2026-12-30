@@ -1,6 +1,32 @@
 {
- "atualizado": "2026-12-30T14:32-03:00",
+ "atualizado": "2026-12-30T15:06-03:00",
  "em_alta": [
+  {
+   "termo": "binance",
+   "trafego": "100+",
+   "temas": [
+    "mercado"
+   ],
+   "video": false,
+   "noticias": [
+    {
+     "titulo": "Abraxas Capital-linked wallets withdrew 2,919.8 BTC worth $141.97 million from Kraken and Binance.",
+     "url": "https://pluang.com/en/news-feed/abraxas-capital-tarik-bitcoin-senilai-142-juta-dolar",
+     "veiculo": "Pluang"
+    },
+    {
+     "titulo": "Abraxas Capital withdraws $142m in Bitcoin from Kraken and Binance",
+     "url": "https://crypto.news/abraxas-capital-withdraws-142m-in-bitcoin-from-kraken-and-binance/",
+     "veiculo": "Crypto News"
+    },
+    {
+     "titulo": "Abraxas Capital Withdraws 2,920 Bitcoin from Binance and Kraken, Worth $142 Million",
+     "url": "https://finance.biggo.com/news/4c5b1f4c-b61b-4d57-b015-72f86b2c913e",
+     "veiculo": "BigGo Finance"
+    }
+   ],
+   "publicado": "2026-12-30T09:50:00-08:00"
+  },
   {
    "termo": "lucas moura",
    "trafego": "200+",
@@ -34,7 +60,7 @@
    "titulo": "Lula liga para presidente de Cuba após ataque dos EUA | InfoMoney News",
    "url": "https://www.youtube.com/watch?v=dlYpl2UzqRQ",
    "veiculo": "InfoMoney",
-   "publicado": "2026-12-30T17:30:44.750138+00:00",
+   "publicado": "2026-12-30T17:30:08+00:00",
    "temas": [
     "politica"
    ],
@@ -65,23 +91,29 @@
      "url": "https://www.youtube.com/watch?v=yCnxsbErdQE"
     }
    ],
-   "score": 53.0,
+   "score": 54.2,
    "video_url": "https://www.youtube.com/watch?v=qxDVuuzIVCw",
    "video_canal": "SBT News",
-   "video_por_hora": 22533,
-   "video_acima_mediana": 31.9,
+   "video_por_hora": 21062,
+   "video_acima_mediana": 32.4,
    "videos": [
     {
      "canal": "SBT News",
      "titulo": "Presidente cubano agradece a Lula por condenar ataque dos EUA | #NewsNoite",
      "url": "https://www.youtube.com/watch?v=qxDVuuzIVCw",
-     "por_hora": 22533
+     "por_hora": 21062
     },
     {
      "canal": "UOL",
      "titulo": "Trump envia representante especial e  novo embaixador dos EUA no Brasil para a posse de Lula",
      "url": "https://www.youtube.com/watch?v=yCnxsbErdQE",
-     "por_hora": 9500
+     "por_hora": 9000
+    },
+    {
+     "canal": "UOL",
+     "titulo": "Trump envia representante especial e novo embaixador dos EUA no Brasil para a posse de Lula",
+     "url": "https://www.youtube.com/watch?v=UvR615GHaYQ",
+     "por_hora": 4311
     },
     {
      "canal": "Record News",
@@ -90,88 +122,58 @@
      "por_hora": 3208
     },
     {
-     "canal": "UOL",
-     "titulo": "Trump envia representante especial e novo embaixador dos EUA no Brasil para a posse de Lula",
-     "url": "https://www.youtube.com/watch?v=UvR615GHaYQ",
-     "por_hora": 2846
-    },
-    {
      "canal": "Band Jornalismo",
      "titulo": "Lula conversa com presidente de Cuba após ataque dos EUA | Bora Brasil",
      "url": "https://www.youtube.com/watch?v=Xp6OIoAnjWc",
-     "por_hora": 1140
+     "por_hora": 1180
     },
     {
      "canal": "SBT News",
      "titulo": "Lula liga para presidente de Cuba e condena ataque dos EUA | #NewsNoite",
      "url": "https://www.youtube.com/watch?v=XBun2-kutOo",
-     "por_hora": 1125
+     "por_hora": 1059
     }
    ]
   },
   {
-   "id": "7c24f70f6d",
-   "titulo": "Banco do Brasil confirma indicação de Rossano Maranhão à presidência",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-confirma-indicacao-de-rossano-maranhao-presidencia",
+   "id": "0483a1557f",
+   "titulo": "Brasil perde 12 mil empregos em novembro; saldo do ano é positivo",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo",
    "veiculo": "Agência Brasil",
-   "publicado": "2026-12-30T16:18:32+00:00",
+   "publicado": "2026-12-30T17:30:44+00:00",
    "temas": [
     "economia",
     "mercado",
     "politica"
    ],
-   "video": true,
+   "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Banco+Brasil+confirma+indica%C3%A7%C3%A3o+Rossano+Maranh%C3%A3o+presid%C3%AAncia",
-   "veiculos": 22,
+   "busca_video": "https://www.youtube.com/results?search_query=Brasil+perde+mil+empregos+novembro+saldo+ano+positivo",
+   "veiculos": 6,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "BM&C",
-     "titulo": "Banco do Brasil muda comando e mercado reage, mas crise rural segue aberta",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdVdMUnZ1X3lScXYxSnhXOWFDVHJPczFnUUl4dXNwR0FicUdId1RwdDZDaTk4bVEwYWtuX3ota0o2U1ktWlJCWm05R2NFRnVRS3pYUnBmYW54alhOdDZnejBZMnpJRXlXMm8zQVZqOXZoc2FvQWpLdy1kUmFyMkdTT1Rqak5BNlpNN09zUjM0WkpNTnBONXFTZWxnNjRRZEVHZ1pRbHhMOUY0eE1Xb1RLdHpNWUtYRHM?oc=5"
+     "veiculo": "UOL Economia",
+     "titulo": "Brasil perde 12,7 mil empregos formais no pior novembro desde 2020",
+     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/30/brasil-fecha-127-mil-vagas-de-trabalha-em-novembro-aponta-caged.htm"
     },
     {
-     "veiculo": "ADVFN",
-     "titulo": "Banco do Brasil troca comando em meio à crise de inadimplência no agronegócio",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdk5qUllqLUh1WnB1Mk1ySHFXVFBxcDNYcVdDWEZhdFNFUXN4bE5lMG84Y0NkTXI3YU5JNkViVzhiRG5HM05pRnJ0cmJVRzUzZk5Ya3ZfWXdEX3BieWpTN29vblhFUDlnb3pveFZVRldaTFFjWUlKUkFUbXE4Ujh4YXVsb0I3eklwTUZaR2UtMV9aQTRMMGdRbFhDRGxGUQ?oc=5"
+     "veiculo": "CNN Brasil",
+     "titulo": "Brasil fecha quase 13 mil vagas formais em novembro, pior resultado para o mês desde 2020, aponta Caged",
+     "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/brasil-fecha-quase-13-mil-vagas-formais-em-novembro-pior-resultado-para-o-mes-desde-2020-aponta-caged/"
     },
     {
-     "veiculo": "VEJA",
-     "titulo": "Banco do Brasil: O que o mercado espera de Rossano Maranhão",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdnRMcmlzbWEzN2ZRQUM1YU5HRkJLdEZjektJMzhKaG1RZlo0b1hYSDZRVnZENV9Rdk52MUh3OEhzZmZGUVlWZ3pYaHA0UFBzQVRKWDBNclJfMGFWMS1UYV8yaWJtUnNyMnh5Rl9kcTQ1QnNPdER5cmwzYWh6dm9UWWRHTkNXRFZfd19SbXJOczA4Ti1GOW5zeEJ5M2x1SHVjWlNVVFBSa0pNclFoM19Zaw?oc=5"
+     "veiculo": "Folha",
+     "titulo": "Brasil elimina 12,7 mil vagas com carteira em novembro, pior resultado desde 2020",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/brasil-elimina-127-mil-vagas-com-carteira-assinada-em-novembro-aponta-caged.shtml"
     },
     {
-     "veiculo": "Portal NE9",
-     "titulo": "Rossano Maranhão é indicado para voltar ao comando do Banco do Brasil",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMXZncExaWUQybDRJclhweVBaS1VkNWp4ZEstN01Mb2JKMWI2dDB3ckpPN09qa0RlTWZWNVRTYTV6TGswYnNOMFBIYk5BWVFHX2oxOWdNd0xpcVNEblFELU9rV3NmOEFQNUFLbEtTbWlaV0thaHdIZEw3bDIwUnA0SDBFWUFfOHhQSlU5V3RpNnZqcHc?oc=5"
+     "veiculo": "Valor",
+     "titulo": "Brasil fecha 12.751 vagas com carteira em novembro, pior resultado para o mês desde 2020, aponta Caged",
+     "url": "https://valor.globo.com/brasil/noticia/2026/12/30/brasil-fecha-12751-vagas-com-carteira-em-novembro-pior-resultado-para-o-mes-desde-2020-aponta-caged.ghtml"
     }
    ],
-   "score": 42.7,
-   "video_url": "https://www.youtube.com/watch?v=yuAhCUX8V98",
-   "video_canal": "GloboNews",
-   "video_por_hora": 611,
-   "video_acima_mediana": 1.4,
-   "videos": [
-    {
-     "canal": "GloboNews",
-     "titulo": "Lula troca comando do Banco do Brasil e define novos nomes para ministérios",
-     "url": "https://www.youtube.com/watch?v=yuAhCUX8V98",
-     "por_hora": 611
-    },
-    {
-     "canal": "InfoMoney",
-     "titulo": "Lula confirma Rossano Maranhão na presidência do Banco do Brasil | InfoMoney News",
-     "url": "https://www.youtube.com/watch?v=hvvsN3UrqMg",
-     "por_hora": 140
-    },
-    {
-     "canal": "Band Jornalismo",
-     "titulo": "Governo Lula indica Rossano Maranhão para presidência do Banco do Brasil | Jornal da Noite",
-     "url": "https://www.youtube.com/watch?v=RFHUVTQO4_g",
-     "por_hora": 92
-    }
-   ]
+   "score": 41.7
   },
   {
    "id": "d40dad7362",
@@ -187,7 +189,7 @@
    "video": true,
    "declaracao": false,
    "busca_video": "https://www.youtube.com/results?search_query=Alcolumbre+aumenta+aux%C3%ADlio+moradia+cota+senadores+InfoMoney+News",
-   "veiculos": 12,
+   "veiculos": 11,
    "rotina": false,
    "outras": [
     {
@@ -196,14 +198,14 @@
      "url": "https://www.youtube.com/watch?v=1TkiTChmaJY"
     },
     {
-     "veiculo": "CNN Brasil",
-     "titulo": "Cleitinho aciona TCU contra aumento de 90% no auxílio-moradia de senadores a partir de 2027",
-     "url": "https://www.cnnbrasil.com.br/politica/cleitinho-aciona-tcu-contra-aumento-de-90-no-auxilio-moradia-de-senadores-a-partir-de-2027/"
-    },
-    {
      "veiculo": "pnba.com.br",
      "titulo": "Auxílio-moradia de senadores pode subir 90% em 2027 | PNBA",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNHFrT0NJMUlVMXlCTGxMZExzN0RnYVh5N0YxRlF4aDl2T2dmR1hzQVM3cHk0M0x6RGhvaFNCZERqdk5qekRsRVQtdGlKQ3E1UjJacVdpa085MUJwbGhVVFVWNjkycjJySS1HLWVrWTNXeE9nbVNQc3FUODFSMU5DWU5YNWcxTkZySHlWN203UHIydw?oc=5"
+    },
+    {
+     "veiculo": "Paraíba Dia a Dia",
+     "titulo": "Alcolumbre aumenta auxílio-moradia do Senado em 90%, reajusta cota e permite gasto com IA",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUG9YRXdwTHRpNVhGWndjY3I4czE2MjlwMmpCeTl5YXBrVURDVDQ5VDFvZEVYaFNRcTctODVKdVFyN1o2Q0FHUDAzQ3ViLXdrU3NwSExQUEN0N0o1MHBobk9yNzdpZHFadnNBMm83QWpnZ3JsV0hVUXlKTUxxNW1Ebm5wMmg4SlJmamFYd2ozcW40ZEZ5SHJpdE5MWWxLa2VNdFpmUTBmVk0tVkw2NnlYRmZoTVhpYWpXYlE?oc=5"
     },
     {
      "veiculo": "www.radio96fmns.com.br",
@@ -211,29 +213,29 @@
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQY2l3ZDhXS1pwNzhNR2JITXUxUEo3NFF4Mi0tcUdFYWFEVF9vNll4c2EwM0VBeFotbS10dEZZWEJqejJEaUpqTjdtSVM2VDVPQW1oT2J1SlBOdE95bXVGTjFJV05sdWx4M01PWGZJYUVYSlktVGZtNGNTZk5jSEY5RFgteGp6cGVFNG1GTGFaMU5LdlZRRGU2dGdSX0xsMmNVREJkUGI2c2NyX2RJM2dGZU1HTVlZUk1FeDFhcVRrMFNWRURnVnc?oc=5"
     }
    ],
-   "score": 39.9,
+   "score": 39.7,
    "video_url": "https://www.youtube.com/watch?v=RTsxZQ5FNhY",
    "video_canal": "GloboNews",
-   "video_por_hora": 545,
-   "video_acima_mediana": 1.2,
+   "video_por_hora": 522,
+   "video_acima_mediana": 1.0,
    "videos": [
     {
      "canal": "GloboNews",
      "titulo": "Alcolumbre autoriza aumento de 90% no auxílio-moradia dos senadores",
      "url": "https://www.youtube.com/watch?v=RTsxZQ5FNhY",
-     "por_hora": 545
+     "por_hora": 522
     },
     {
      "canal": "UOL",
      "titulo": "Alcolumbre aumenta auxílio-moradia e cota parlamentar para senadores a partir de 2027",
      "url": "https://www.youtube.com/watch?v=1TkiTChmaJY",
-     "por_hora": 135
+     "por_hora": 142
     },
     {
      "canal": "InfoMoney",
      "titulo": "Alcolumbre aumenta auxílio-moradia e cota de senadores | InfoMoney News",
      "url": "https://www.youtube.com/watch?v=-mcaZ7vNleY",
-     "por_hora": 100
+     "por_hora": 95
     }
    ]
   },
@@ -244,6 +246,7 @@
    "veiculo": "Valor",
    "publicado": "2026-12-30T16:25:17+00:00",
    "temas": [
+    "economia",
     "mercado",
     "politica"
    ],
@@ -274,113 +277,29 @@
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQd2JkeHQ5VUYxWWZjanRibVczMndjRzEtaGdiQUpxS0tVbng4TDdKNkpkV0FZX1F6U19paGdoaExaaVdtRGtCdUpPUmUxV3ZtcHdaNTNmdmVsQ25tLVFhRURYU1o5UzF0c3JUNXVJaG15TnlBeFZrVlBVbGlrMGtfS3QycWtwem1zTjBqcDgxOWFLeHlOSkVlUlBtZ0xfbXBVZnZvbXd0ekpBM0FhekNyYUFKYTRzdG95WkZ4ZkpMMG5FR1RG?oc=5"
     }
    ],
-   "score": 39.5
+   "score": 39.3
   },
   {
-   "id": "0483a1557f",
-   "titulo": "Brasil perde 12 mil empregos em novembro; saldo do ano é positivo",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo",
-   "veiculo": "Agência Brasil",
-   "publicado": "2026-12-30T12:08:00-03:00",
+   "id": "75ef23c6c2",
+   "titulo": "Dívida pública sobe para 83,6% do PIB em novembro, maior patamar desde março de 2021",
+   "url": "https://www.estadao.com.br/economia/divida-publica-sobe-para-836-do-pib-em-novembro-maior-patamar-desde-marco-de-2021/",
+   "veiculo": "Estadão",
+   "publicado": "2026-12-30T17:58:06+00:00",
    "temas": [
     "economia",
     "mercado",
     "politica"
    ],
-   "video": false,
+   "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Brasil+perde+mil+empregos+novembro+saldo+ano+positivo",
+   "busca_video": "https://www.youtube.com/results?search_query=D%C3%ADvida+p%C3%BAblica+sobe+para+83%2C6%25+PIB+novembro%2C+maior+patamar",
    "veiculos": 5,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "UOL Economia",
-     "titulo": "Brasil perde 12,7 mil empregos formais no pior novembro desde 2020",
-     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/30/brasil-fecha-127-mil-vagas-de-trabalha-em-novembro-aponta-caged.htm"
-    },
-    {
-     "veiculo": "Folha",
-     "titulo": "Brasil elimina 12,7 mil vagas com carteira em novembro, pior resultado desde 2020",
-     "url": "https://www1.folha.uol.com.br/mercado/2026/12/brasil-elimina-127-mil-vagas-com-carteira-assinada-em-novembro-aponta-caged.shtml"
-    },
-    {
-     "veiculo": "Valor",
-     "titulo": "Brasil fecha 12.751 vagas com carteira em novembro, pior resultado para o mês desde 2020, aponta Caged",
-     "url": "https://valor.globo.com/brasil/noticia/2026/12/30/brasil-fecha-12751-vagas-com-carteira-em-novembro-pior-resultado-para-o-mes-desde-2020-aponta-caged.ghtml"
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Brasil fecha 12,7 mil empregos formais em novembro, pior resultado para o mês desde 2020, diz Ministério do Trabalho",
-     "url": "https://g1.globo.com/economia/noticia/2026/12/30/brasil-fecha-127-mil-empregos-formais-em-novembro-pior-resultado-para-o-mes-desde-2020.ghtml"
-    }
-   ],
-   "score": 38.0
-  },
-  {
-   "id": "cc8cd17f70",
-   "titulo": "Dólar tem leve queda e fecha a R$ 5,67; Ibovespa sobe com emprego recorde e mudança no BB no radar",
-   "url": "https://g1.globo.com/economia/noticia/2026/12/29/dolar-ibovespa.ghtml",
-   "veiculo": "g1",
-   "publicado": "2026-12-30T17:18:00+00:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=D%C3%B3lar+tem+leve+queda+fecha+5%2C67+Ibovespa+sobe+com",
-   "veiculos": 18,
-   "rotina": true,
-   "outras": [
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "SpaceNow ao vivo (30/12): Ibovespa, dólar, bolsas e cripto hoje",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55T0hsRllUX01JNEVXMUNhWjFaUy10UTdEY0t5Vk15ME1HZC1fSG5QcEVUR0hKM0JHaGpCZWFsTUs4OEtZNXpvRlhuLTVOZlVfU1BSNHdWNWtJM0dweUJFdmUyM2JXckxwMl96ck40WTJKekNNWGc?oc=5"
-    },
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "SpaceNow ao vivo (30/12): Ibovespa, dólar, bolsas e cripto hoje",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55T0hsRllUX01JNEVXMUNhWjFaUy10UTdEY0t5Vk15ME1HZC1fSG5QcEVUR0hKM0JHaGpCZWFsTUs4OEtZNXpvRlhuLTVOZlVfU1BSNHdWNWtJM0dweUJFdmUyM2JXckxwMl96ck40WTJKekNNWGc?oc=5"
-    },
-    {
-     "veiculo": "GZH",
-     "titulo": "Dólar hoje: siga ao vivo o valor da cotação",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdEI2V1F5ZTZtdkZBZXl2OWtvamFlYS1GQ0twWXZJeF8ydkFuMGFaQkdndjZ3M18zQlZ4RVJDN3JJcGZyc3FQRXBrWTRIS3Z1bUd2Vll4ZVVxY3BnT3V4RTJBVTFKaDhDblZraGxfcTFXWmdCWE5IYnRRSEpPRUg3YXF2SENRaElYakxQMTV2Z1gwLVpMdWxJZTByRW9RVG5oVUZKZFRqSjJMeXFhQWFScjVXTzkwck95emFINzNjRmIxTFd4UkE?oc=5"
-    },
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "SpaceNow ao vivo (29/12): Ibovespa, dólar, bolsas e cripto hoje",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wcE1RNjV5RkFNemhhbmplTlh0QVZCUGs2RUdfckxIVGMtNndKWHNuOTdSbEhXVGNkQktfanVrZE1EVGxZSkdqQkI0TUFxajFvSGVLNWJ1b1FZVm9hX3N5X1NtT3dhUFhIQTJxcjNLRkJmVndneVE?oc=5"
-    }
-   ],
-   "score": 36.9
-  },
-  {
-   "id": "47ed36be5c",
-   "titulo": "Estatais federais têm déficit de R$ 11,823 bi de janeiro a novembro, diz BC",
-   "url": "https://valor.globo.com/brasil/noticia/2026/12/30/estatais-federais-tem-deficit-de-r-11823-bi-de-janeiro-a-novembro-diz-bc.ghtml",
-   "veiculo": "Valor",
-   "publicado": "2026-12-30T16:57:45+00:00",
-   "temas": [
-    "economia",
-    "mercado",
-    "politica"
-   ],
-   "video": false,
-   "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=Estatais+federais+t%C3%AAm+d%C3%A9ficit+11%2C823+janeiro+novembro%2C+diz",
-   "veiculos": 4,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "Estatais federais têm déficit de R$ 11,8 bi até novembro",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOEN0bmlIQ0E4V19xWHVqZjBKY3hhYkpBVTZCUFRQUzd4MnYwUlkwRnRBZl9BcWw5Nk9yMWJHeWlrU2tZVXBtb3p0ZUFOUnRQUFhWY2MyeHBpRk53OGtvcVJQSTZKRHhQekdxajZxSHh6cXJBRGk1clV6Z0ZRUGdJbExMcURfMFRWeEdmSXBVcEx6enBzX3c5TlNWY18?oc=5"
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Estatais federais acumulam déficit recorde de R$ 11,8 bilhões até novembro, mais que o dobro de todo ano passado",
-     "url": "https://g1.globo.com/economia/noticia/2026/12/30/estatais-federais-acumulam-deficit-recorde-de-r-118-bilhoes-ate-novembro-mais-que-o-dobro-de-todo-ano-passado.ghtml"
+     "veiculo": "Jovem Pan News",
+     "titulo": "Dívida pública chega a 83,6% do PIB e atinge maior nível desde 2021 | TEMPO REAL",
+     "url": "https://www.youtube.com/watch?v=eyuW_IFk8T4"
     },
     {
      "veiculo": "g1",
@@ -388,12 +307,68 @@
      "url": "https://g1.globo.com/economia/noticia/2026/12/30/contas-publicas-tem-deficit-de-r-124-bilhoes-em-novembro-divida-sobe-para-836percent-do-pib-maior-nivel-em-quase-seis-anos.ghtml"
     },
     {
+     "veiculo": "SpaceMoney",
+     "titulo": "Dólar americano atinge maior nível desde março de 2025",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZkpsU0s5NG1WRngwRjQzRjk0MEFtMkVydVI0YkVyMGZTZkN5TDlwdmcwTGRMMDg5Q0JsanY3MnV4M2d5dEJQaUNGdWsyY2t3bElGSmhkT0pSUVF5N0RKMVdXNU1fWFlTNEo0dF82ZjNQeXBudHRUQU1ER3IwY21EZ29yclFvdXhLSmlHclNPczlEdFJTX1E?oc=5"
+    },
+    {
      "veiculo": "Folha",
      "titulo": "Contas públicas têm déficit de R$ 47 bilhões no ano até novembro, melhor resultado de Lula 3",
      "url": "https://www1.folha.uol.com.br/mercado/2026/12/contas-publicas-tem-deficit-de-r-47-bilhoes-no-ano-ate-novembro-melhor-resultado-de-lula-3.shtml"
     }
    ],
-   "score": 36.8
+   "score": 38.1,
+   "video_url": "https://www.youtube.com/watch?v=eyuW_IFk8T4",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 484,
+   "video_acima_mediana": 0.6,
+   "videos": [
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Dívida pública chega a 83,6% do PIB e atinge maior nível desde 2021 | TEMPO REAL",
+     "url": "https://www.youtube.com/watch?v=eyuW_IFk8T4",
+     "por_hora": 484
+    }
+   ]
+  },
+  {
+   "id": "44fc390b7b",
+   "titulo": "Dívida pública federal sobe R$ 1 trilhão em 11 meses",
+   "url": "https://www.poder360.com.br/poder-economia/divida-publica-federal-sobe-r-1-trilhao-em-11-meses/",
+   "veiculo": "Poder360",
+   "publicado": "2026-12-30T17:59:17+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=D%C3%ADvida+p%C3%BAblica+federal+sobe+trilh%C3%A3o+meses",
+   "veiculos": 5,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Valor",
+     "titulo": "Dívida Pública Federal alcança R$ 9,674 trilhões em novembro, alta de 1,82% em relação a outubro",
+     "url": "https://valor.globo.com/financas/noticia/2026/12/30/divida-publica-federal-alcanca-r-9674-trilhoes-em-novembro-alta-de-182percent-em-relacao-a-outubro.ghtml"
+    },
+    {
+     "veiculo": "Metrópoles",
+     "titulo": "Dívida pública federal sobe 1,82% e atinge R$ 9,67 trilhões em novembro",
+     "url": "https://www.metropoles.com/brasil/divida-publica-federal-atingiu-r-967-trilhoes-em-novembro-de-2026"
+    },
+    {
+     "veiculo": "CNN Brasil",
+     "titulo": "Dívida pública federal cresce 1,82% em novembro e atinge R$ 9,67 trilhões, diz Tesouro",
+     "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/divida-publica-federal-cresce-182-em-novembro-e-atinge-r-967-trilhoes-diz-tesouro/"
+    },
+    {
+     "veiculo": "ADVFN",
+     "titulo": "Brasil: Dívida pública sobe para 83,6% do PIB em novembro. Endividamento chega a R$ 11,3 trilhões",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTS1OMm1YelpNc2Q0c2NjeVI0anZQNGZvN1RRdmVNdV9QOWFacHk5ZzVUWEh4QVY2OXozNjNuZDdUMzZ0akRjU3gwTnFsWW1zTnExR1N0c2oxdlhMTTNGNmFmOFc5dGlGUW83WnRhd19BaVN4UmJiMUdMU1otT21ScmFYMmVMYTNRVUJPNHNBSFlHaUs1ajBWeHVPTjJjbU5MMVJZUkhheWZULVRDZDkwRjZJYkJEUDBvc1gwc3VsWWZWemJpODhZUA?oc=5"
+    }
+   ],
+   "score": 36.9
   },
   {
    "id": "2b1afa3443",
@@ -408,7 +383,7 @@
    "video": false,
    "declaracao": false,
    "busca_video": "https://www.youtube.com/results?search_query=Bolsas+recuam+espera+ata+Fed%2C+meio+liquidez+reduzida",
-   "veiculos": 7,
+   "veiculos": 8,
    "rotina": false,
    "outras": [
     {
@@ -432,56 +407,56 @@
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUlBmdG5ZZlhHSlJ0WmVnUjJHUUxReDd1NjdXaEd0RlZaaE1VLW1yaExucnJYZHVnQnlwc0Z4eGp2SG5XQ3N1U0JaOEhuWUcyV1RtRGYwT1JtYi0zeGthN2UyTlhNZE4zWHk1ZVlyZ25kSEpLTzdpTkdNa3AxY0sxcmhPTUNuQzdUTXdDV2haaWhGZmlNdG5xbVFYYzVReFo4dXctMDhacXlnVWtPeVdVcVNUVUdRRkhzUHl2eFpUTld5eGNj?oc=5"
     }
    ],
-   "score": 36.0
+   "score": 35.8
   },
   {
-   "id": "56b6d2620b",
-   "titulo": "Governo cassa aposentadoria de Silvinei Vasques, ex-diretor da PRF",
-   "url": "https://www.cnnbrasil.com.br/politica/governo-cassa-aposentadoria-de-silvinei-vasques-ex-diretor-da-prf/",
-   "veiculo": "CNN Brasil",
-   "publicado": "2026-12-30T16:13:51+00:00",
+   "id": "756696c8e7",
+   "titulo": "Dívida bruta do Brasil chega a 83,6% do PIB, maior nível desde 2021",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/divida-bruta-do-brasil-chega-a-836-do-pib-maior-nivel-desde-2021.shtml",
+   "veiculo": "Folha",
+   "publicado": "2026-12-30T10:21:00-03:00",
    "temas": [
-    "comportamento",
+    "economia",
     "mercado",
     "politica"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Governo+cassa+aposentadoria+Silvinei+Vasques%2C+diretor+PRF",
+   "busca_video": "https://www.youtube.com/results?search_query=D%C3%ADvida+bruta+Brasil+chega+83%2C6%25+PIB%2C+maior+n%C3%ADvel+desde",
    "veiculos": 3,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "GloboNews",
-     "titulo": "Preso na Papudinha, Silvinei Vasques perde aposentadoria de R$ 23 mil",
-     "url": "https://www.youtube.com/watch?v=Yce_7ma6rNs"
+     "veiculo": "UOL Economia",
+     "titulo": "D�vida bruta do Brasil chega a 83,6% do PIB, maior n�vel desde a pandemia",
+     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/30/divida-bruta-do-brasil-vai-a-836-do-pib-em-novembro-diz-bc.ghtm"
     },
     {
-     "veiculo": "InfoMoney",
-     "titulo": "Ministro da Justiça cassa aposentadoria de Silvinei, da PRF, que perde R$ 23 mil",
-     "url": "https://www.infomoney.com.br/politica/ministro-da-justica-cassa-aposentadoria-de-silvinei-da-prf-que-perde-r-23-mil/"
+     "veiculo": "Jovem Pan News",
+     "titulo": "MORTE DE GOLEIRO DIÓGENES | DÍVIDA PÚBLICA ATINGE MAIOR NÍVEL DESDE 2021 | TEMPO REAL - 30/12/2026",
+     "url": "https://www.youtube.com/watch?v=VCCeLpBd7lY"
     }
    ],
-   "score": 34.8,
-   "video_url": "https://www.youtube.com/watch?v=Yce_7ma6rNs",
-   "video_canal": "GloboNews",
-   "video_por_hora": 3342,
-   "video_acima_mediana": 7.6,
+   "score": 34.1,
+   "video_url": "https://www.youtube.com/watch?v=VCCeLpBd7lY",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 251,
+   "video_acima_mediana": 0.3,
    "videos": [
     {
-     "canal": "GloboNews",
-     "titulo": "Preso na Papudinha, Silvinei Vasques perde aposentadoria de R$ 23 mil",
-     "url": "https://www.youtube.com/watch?v=Yce_7ma6rNs",
-     "por_hora": 3342
+     "canal": "Jovem Pan News",
+     "titulo": "MORTE DE GOLEIRO DIÓGENES | DÍVIDA PÚBLICA ATINGE MAIOR NÍVEL DESDE 2021 | TEMPO REAL - 30/12/2026",
+     "url": "https://www.youtube.com/watch?v=VCCeLpBd7lY",
+     "por_hora": 251
     }
    ]
   },
   {
-   "id": "41643f9d8d",
-   "titulo": "Governo planeja retirar gradualmente subsídio à gasolina a partir de janeiro",
-   "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-planeja-retirar-gradualmente-subsidio-a-gasolina-a-partir-de-janeiro.shtml",
-   "veiculo": "Folha",
-   "publicado": "2026-12-30T15:01:17+00:00",
+   "id": "7c24f70f6d",
+   "titulo": "Banco do Brasil confirma indicação de Rossano Maranhão à presidência",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-confirma-indicacao-de-rossano-maranhao-presidencia",
+   "veiculo": "Agência Brasil",
+   "publicado": "2026-12-30T15:44:27+00:00",
    "temas": [
     "economia",
     "mercado",
@@ -489,96 +464,80 @@
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Governo+planeja+retirar+gradualmente+subs%C3%ADdio+gasolina+partir+janeiro",
-   "veiculos": 5,
-   "rotina": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Banco+Brasil+confirma+indica%C3%A7%C3%A3o+Rossano+Maranh%C3%A3o+presid%C3%AAncia",
+   "veiculos": 18,
+   "rotina": true,
    "outras": [
     {
-     "veiculo": "Agora RN",
-     "titulo": "Gasolina pode subir em 1º de janeiro com a volta de R$ 0,10 por litro de imposto federal",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CSWx5LWcwdTVXX3d4dk1MRG94S0JJUzg2aFlBc3ZoT0R4Y1JQeXJWVTlVakEwZWVpZFd0bzk1dG4wSlRFVDVyd2RVTGVGX3RCOVR4QUxKblZVV1dpVnVQdXBXaFFGVkF1MnlQVkhMZHo3S2pLbHc?oc=5"
+     "veiculo": "Estadão",
+     "titulo": "Cabe a Rossano Maranhão resgatar confiança entre o Banco do Brasil e o agronegócio; leia análise",
+     "url": "https://www.estadao.com.br/economia/agronegocios/cabe-a-rossano-maranhao-resgatar-confianca-entre-o-banco-do-brasil-e-o-agronegocio-leia-analise/"
     },
     {
-     "veiculo": "folhadepatrocinio.com",
-     "titulo": "Gasolina vai subir em janeiro? O que muda no imposto em 2027",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvalNHQWJvUVF4RU43UlVRM0Y2ZnV2bGJXZUpDRUJxV1dIWFpfaGc5MmhsYkc0eU9lN3BfZ2ZuRkZYSm9ZY1BfeUxNemF2eWNoMDlRNjB4NmlJZU4taUFSNFpBRTQ0VERDQ1JFR0xyY0FIQmZPeERDUA?oc=5"
+     "veiculo": "VEJA",
+     "titulo": "Banco do Brasil: O que o mercado espera de Rossano Maranhão",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdnRMcmlzbWEzN2ZRQUM1YU5HRkJLdEZjektJMzhKaG1RZlo0b1hYSDZRVnZENV9Rdk52MUh3OEhzZmZGUVlWZ3pYaHA0UFBzQVRKWDBNclJfMGFWMS1UYV8yaWJtUnNyMnh5Rl9kcTQ1QnNPdER5cmwzYWh6dm9UWWRHTkNXRFZfd19SbXJOczA4Ti1GOW5zeEJ5M2x1SHVjWlNVVFBSa0pNclFoM19Zaw?oc=5"
     },
     {
-     "veiculo": "Por Dentro de Tudo",
-     "titulo": "Gasolina pode ficar mais cara em janeiro: governo planeja cortar desconto no imposto",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUJBTExUWWtvUm0xSGh6dmtXU1RuMUpIaUJUTThOdC1hODVrUWRmd2xCODVKSnd1eEU0eUo4R004cnRBZEZCa2hDeWl1cUFTNVdUakRSUlZhVmU4TFo2UE8ybjU3M3hNWE5aS3FFVlJxNWNmVUpFNHRjTnpZZEFiUHZNd0F1amh6Vm16cTNaWnVnLWF2aFlSdGdaVG85OV9HNFoyYkFlSGIxa3I5Ti03MG5uR2tPUQ?oc=5"
+     "veiculo": "Portal NE9",
+     "titulo": "Rossano Maranhão é indicado para voltar ao comando do Banco do Brasil",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMXZncExaWUQybDRJclhweVBaS1VkNWp4ZEstN01Mb2JKMWI2dDB3ckpPN09qa0RlTWZWNVRTYTV6TGswYnNOMFBIYk5BWVFHX2oxOWdNd0xpcVNEblFELU9rV3NmOEFQNUFLbEtTbWlaV0thaHdIZEw3bDIwUnA0SDBFWUFfOHhQSlU5V3RpNnZqcHc?oc=5"
     },
     {
-     "veiculo": "InfoMoney",
-     "titulo": "Governo reduz desoneração da gasolina e combustível pode ficar mais caro em janeiro | InfoMoney News",
-     "url": "https://www.youtube.com/watch?v=uMWiTbdW1NA"
+     "veiculo": "Band Jornalismo",
+     "titulo": "Governo Lula indica Rossano Maranhão para presidência do Banco do Brasil | Jornal da Noite",
+     "url": "https://www.youtube.com/watch?v=RFHUVTQO4_g"
     }
    ],
-   "score": 34.0,
-   "video_url": "https://www.youtube.com/watch?v=uMWiTbdW1NA",
+   "score": 34.1,
+   "video_url": "https://www.youtube.com/watch?v=hvvsN3UrqMg",
    "video_canal": "InfoMoney",
-   "video_por_hora": 29,
-   "video_acima_mediana": 0.6,
+   "video_por_hora": 140,
+   "video_acima_mediana": 3.1,
    "videos": [
     {
      "canal": "InfoMoney",
-     "titulo": "Governo reduz desoneração da gasolina e combustível pode ficar mais caro em janeiro | InfoMoney News",
-     "url": "https://www.youtube.com/watch?v=uMWiTbdW1NA",
-     "por_hora": 29
+     "titulo": "Lula confirma Rossano Maranhão na presidência do Banco do Brasil | InfoMoney News",
+     "url": "https://www.youtube.com/watch?v=hvvsN3UrqMg",
+     "por_hora": 140
+    },
+    {
+     "canal": "Band Jornalismo",
+     "titulo": "Governo Lula indica Rossano Maranhão para presidência do Banco do Brasil | Jornal da Noite",
+     "url": "https://www.youtube.com/watch?v=RFHUVTQO4_g",
+     "por_hora": 86
     }
    ]
   },
   {
-   "id": "8c0ec03e92",
-   "titulo": "Desemprego fica em 5% até novembro, menor nível da série histórica, diz IBGE",
-   "url": "https://www1.folha.uol.com.br/mercado/2026/12/desemprego-fica-em-5-ate-novembro-menor-nivel-da-serie-historica-diz-ibge.shtml",
-   "veiculo": "Folha",
-   "publicado": "2026-12-30T11:51:49+00:00",
+   "id": "47ed36be5c",
+   "titulo": "Estatais federais têm déficit de R$ 11,823 bi de janeiro a novembro, diz BC",
+   "url": "https://valor.globo.com/brasil/noticia/2026/12/30/estatais-federais-tem-deficit-de-r-11823-bi-de-janeiro-a-novembro-diz-bc.ghtml",
+   "veiculo": "Valor",
+   "publicado": "2026-12-30T16:57:45+00:00",
    "temas": [
     "economia",
     "mercado",
     "politica"
    ],
-   "video": true,
+   "video": false,
    "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=Desemprego+fica+at%C3%A9+novembro%2C+menor+n%C3%ADvel+s%C3%A9rie+hist%C3%B3rica%2C+diz",
-   "veiculos": 6,
+   "busca_video": "https://www.youtube.com/results?search_query=Estatais+federais+t%C3%AAm+d%C3%A9ficit+11%2C823+janeiro+novembro%2C+diz",
+   "veiculos": 3,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Imprensa 24h",
-     "titulo": "Desemprego em Sergipe cai a 7,4%, menor taxa em 14 anos",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCdUFLR2VldlpOQ0hIUTRqaW5rQ0dDckQ3bEZJdXhNVlNGTzlSQzI0LXFLSFUwT1V2TWhQS0NvVjZEZUZqa1BJWTVzZjJQNGVCQVN6NXlTdEVkenRwRFdLRlBNSG9CYkREeTJmVnBxNGU3RjhVUTNaOQ?oc=5"
+     "veiculo": "SpaceMoney",
+     "titulo": "Estatais federais têm déficit de R$ 11,8 bi até novembro",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOEN0bmlIQ0E4V19xWHVqZjBKY3hhYkpBVTZCUFRQUzd4MnYwUlkwRnRBZl9BcWw5Nk9yMWJHeWlrU2tZVXBtb3p0ZUFOUnRQUFhWY2MyeHBpRk53OGtvcVJQSTZKRHhQekdxajZxSHh6cXJBRGk1clV6Z0ZRUGdJbExMcURfMFRWeEdmSXBVcEx6enBzX3c5TlNWY18?oc=5"
     },
     {
-     "veiculo": "SBT News",
-     "titulo": "Desemprego cai para 5% no trimestre até novembro, menor índice da série histórica | #SBTBrasil",
-     "url": "https://www.youtube.com/watch?v=EufeBexdh28"
-    },
-    {
-     "veiculo": "TopElegance",
-     "titulo": "Desemprego cai para 5% e atinge a menor taxa da história no Brasil, aponta IBGE",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWWdIM3oySXR1RGRPU1JtYkE3b1plRzMzY25QVUFmZnd6anRULWVOWG8yMmc1SHJfRnFnd2dTcjRhXzFHeEJKOUVfZmtiS3VveWVDZGJMa0JibmgwRnhRejQ0cWU2RjNmQjQya25wVEtSNnpKQ01HZGF4RVNBVEdLODB6R3FYdmpMQUxKVE9DLWFBQUFlbzhRdnNHZ2VDYm9NZ21aRXlLT2VoVTN1Slp0aDJ6bFRvQ0NO?oc=5"
-    },
-    {
-     "veiculo": "Estadão",
-     "titulo": "Taxa de desemprego fica em 5% no trimestre encerrado em novembro, menor nível da série histórica",
-     "url": "https://www.estadao.com.br/economia/taxa-de-desemprego-ibge-pnad-continua-novembro-2026/"
+     "veiculo": "g1",
+     "titulo": "Estatais federais acumulam déficit recorde de R$ 11,8 bilhões até novembro, mais que o dobro de todo ano passado",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/30/estatais-federais-acumulam-deficit-recorde-de-r-118-bilhoes-ate-novembro-mais-que-o-dobro-de-todo-ano-passado.ghtml"
     }
    ],
-   "score": 33.7,
-   "video_url": "https://www.youtube.com/watch?v=EufeBexdh28",
-   "video_canal": "SBT News",
-   "video_por_hora": 82,
-   "video_acima_mediana": 0.1,
-   "videos": [
-    {
-     "canal": "SBT News",
-     "titulo": "Desemprego cai para 5% no trimestre até novembro, menor índice da série histórica | #SBTBrasil",
-     "url": "https://www.youtube.com/watch?v=EufeBexdh28",
-     "por_hora": 82
-    }
-   ]
+   "score": 33.5
   },
   {
    "id": "39322166a9",
@@ -617,32 +576,46 @@
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tMDVzc3JDdkdtdDV4dXN4bTljTUFTMWhoNHBkRFBEYTFwM0hxNXVYTDBSdGNJdk1VblpndVhHTmNPTG5LOXMyR2hndFlNcEpiMlhSRXVLN20xVFNKOTBja25NLWVualJjX0prQml6a2Z2RE10akJ5UdIBhwFBVV95cUxQTlZmT1hYZUpWS2JZbXRsaEs5QjRBUzJCVV9RTWIyaU1ZbXlOcTRTSGhlaWV2MG44NG9YdUpWRXNFV2pfTHBadzRjWDE0MnRtOGQ4Q296NlNMSXNHeUVoY2FodE9QamU0X2NZbmVPbmxyUlZLb05LQmI1UndZOVBnTnNVck1rTVk?oc=5"
     }
    ],
-   "score": 31.8
+   "score": 31.5
   },
   {
-   "id": "756696c8e7",
-   "titulo": "Dívida bruta do Brasil chega a 83,6% do PIB, maior nível desde 2021",
-   "url": "https://www1.folha.uol.com.br/mercado/2026/12/divida-bruta-do-brasil-chega-a-836-do-pib-maior-nivel-desde-2021.shtml",
-   "veiculo": "Folha",
-   "publicado": "2026-12-30T10:21:00-03:00",
+   "id": "a40fca853e",
+   "titulo": "Ibovespa sobe e retoma os 168 mil pontos no penúltimo pregão do ano; dólar fica de lado",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GSVhXcjVLdlFvclNFRXAxRDF2Y01XSE9EQzUwY1RHZTZoa0JyeUJUbUdiYmhXU0FDejNLQXpFRXNWVGtTUlltZVk3RDk4b1JIWElDR3g4R0NNQVFqaGZhczBXbGJwNHp6V0E0?oc=5",
+   "veiculo": "Exame",
+   "publicado": "2026-12-30T18:03:00+00:00",
    "temas": [
     "economia",
-    "mercado",
-    "politica"
+    "mercado"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=D%C3%ADvida+bruta+Brasil+chega+83%2C6%25+PIB%2C+maior+n%C3%ADvel+desde",
-   "veiculos": 2,
-   "rotina": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Ibovespa+sobe+retoma+168+mil+pontos+pen%C3%BAltimo+preg%C3%A3o+ano",
+   "veiculos": 17,
+   "rotina": true,
    "outras": [
     {
-     "veiculo": "UOL Economia",
-     "titulo": "D�vida bruta do Brasil chega a 83,6% do PIB, maior n�vel desde a pandemia",
-     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/30/divida-bruta-do-brasil-vai-a-836-do-pib-em-novembro-diz-bc.ghtm"
+     "veiculo": "SpaceMoney",
+     "titulo": "SpaceNow ao vivo (30/12): Ibovespa, dólar, bolsas e cripto hoje",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55T0hsRllUX01JNEVXMUNhWjFaUy10UTdEY0t5Vk15ME1HZC1fSG5QcEVUR0hKM0JHaGpCZWFsTUs4OEtZNXpvRlhuLTVOZlVfU1BSNHdWNWtJM0dweUJFdmUyM2JXckxwMl96ck40WTJKekNNWGc?oc=5"
+    },
+    {
+     "veiculo": "SpaceMoney",
+     "titulo": "SpaceNow ao vivo (30/12): Ibovespa, dólar, bolsas e cripto hoje",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55T0hsRllUX01JNEVXMUNhWjFaUy10UTdEY0t5Vk15ME1HZC1fSG5QcEVUR0hKM0JHaGpCZWFsTUs4OEtZNXpvRlhuLTVOZlVfU1BSNHdWNWtJM0dweUJFdmUyM2JXckxwMl96ck40WTJKekNNWGc?oc=5"
+    },
+    {
+     "veiculo": "GZH",
+     "titulo": "Dólar hoje: siga ao vivo o valor da cotação",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdEI2V1F5ZTZtdkZBZXl2OWtvamFlYS1GQ0twWXZJeF8ydkFuMGFaQkdndjZ3M18zQlZ4RVJDN3JJcGZyc3FQRXBrWTRIS3Z1bUd2Vll4ZVVxY3BnT3V4RTJBVTFKaDhDblZraGxfcTFXWmdCWE5IYnRRSEpPRUg3YXF2SENRaElYakxQMTV2Z1gwLVpMdWxJZTByRW9RVG5oVUZKZFRqSjJMeXFhQWFScjVXTzkwck95emFINzNjRmIxTFd4UkE?oc=5"
+    },
+    {
+     "veiculo": "SpaceMoney",
+     "titulo": "SpaceNow ao vivo (29/12): Ibovespa, dólar, bolsas e cripto hoje",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wcE1RNjV5RkFNemhhbmplTlh0QVZCUGs2RUdfckxIVGMtNndKWHNuOTdSbEhXVGNkQktfanVrZE1EVGxZSkdqQkI0TUFxajFvSGVLNWJ1b1FZVm9hX3N5X1NtT3dhUFhIQTJxcjNLRkJmVndneVE?oc=5"
     }
    ],
-   "score": 31.3
+   "score": 31.0
   },
   {
    "id": "040a92bae0",
@@ -666,7 +639,130 @@
      "url": "https://valor.globo.com/empresas/noticia/2026/12/30/ft-cinco-gigantes-de-tecnologia-devem-investir-mais-que-o-restante-do-sp-500.ghtml"
     }
    ],
-   "score": 29.7
+   "score": 29.4
+  },
+  {
+   "id": "b9f3406c30",
+   "titulo": "Preso na Papudinha, Silvinei Vasques perde aposentadoria de R$ 23 mil",
+   "url": "https://www.youtube.com/watch?v=Yce_7ma6rNs",
+   "veiculo": "GloboNews",
+   "publicado": "2026-12-30T16:13:51+00:00",
+   "temas": [
+    "comportamento",
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Preso+Papudinha%2C+Silvinei+Vasques+perde+aposentadoria+mil",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 28.3,
+   "video_url": "https://www.youtube.com/watch?v=Yce_7ma6rNs",
+   "video_canal": "GloboNews",
+   "video_por_hora": 2799,
+   "video_acima_mediana": 5.6,
+   "videos": [
+    {
+     "canal": "GloboNews",
+     "titulo": "Preso na Papudinha, Silvinei Vasques perde aposentadoria de R$ 23 mil",
+     "url": "https://www.youtube.com/watch?v=Yce_7ma6rNs",
+     "por_hora": 2799
+    }
+   ]
+  },
+  {
+   "id": "e67d93c08f",
+   "titulo": "Bolsas europeias fecham em alta modesta com tecnologia e petróleo em queda",
+   "url": "https://www.infomoney.com.br/mercados/bolsas-europeias-fecham-em-alta-modesta-com-tecnologia-e-petroleo-em-queda/",
+   "veiculo": "InfoMoney",
+   "publicado": "2026-12-30T18:05:11+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Bolsas+europeias+fecham+alta+modesta+com+tecnologia+petr%C3%B3leo+queda",
+   "veiculos": 3,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Money Times",
+     "titulo": "Bolsas da Europa fecham em leve alta com tecnologia e petróleo em queda à espera do Fed",
+     "url": "https://www.moneytimes.com.br/bolsas-da-europa-fecham-em-leve-alta-com-tecnologia-e-petroleo-em-queda-a-espera-do-fed-jcav/"
+    },
+    {
+     "veiculo": "TradeMap",
+     "titulo": "Bolsas americanas em queda: ata do Fed e gigantes de tecnologia no radar",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vblJpZndNaHpPZk01TTdwcHdZOHVlclVadzEyTTVkdzNfNWNObE0tcFlxSkJuTGRoTjc5ekJOTEVUaXA4QlNCUXIzRzlQM19DT2FBai1aeks?oc=5"
+    }
+   ],
+   "score": 28.0
+  },
+  {
+   "id": "9d4154fc18",
+   "titulo": "GPA fecha acordo que prevê desconto de 76% em dívidas federais de R$ 10,3 bi",
+   "url": "https://www.moneytimes.com.br/gpa-faz-acordo-que-garante-desconto-de-76-em-dividas-federais-de-r103-bi-mazv/",
+   "veiculo": "Money Times",
+   "publicado": "2026-12-30T17:36:33+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=GPA+fecha+acordo+que+prev%C3%AA+desconto+76%25+d%C3%ADvidas+federais",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Money Times",
+     "titulo": "GPA fecha acordo que prevê desconto de 76% em dívidas federais de R$ 10,3 bi",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeDB6OEpkSS1KZThEQWJFU01vN2l6c1RmNjRoVlA4WU9MMmwxd1BLMVVOZnVGRE9URVpxU2pRZWFTY243MEJjQVBtcEtKNnBXUk5zWFY1N2FtUGZJeGx2SVE4bmNmWlFkdTlNSThMUnlJR3dwTHdOSUdUcFc1elVDRWlNUWtrMmFxWllnaUJ3bllYX09tV3dQanQ4ZG96UjV2WUdhRE1BSXYyYU1z?oc=5"
+    }
+   ],
+   "score": 27.8
+  },
+  {
+   "id": "8ef9ac2185",
+   "titulo": "Ibovespa sobe 0,74% com Petrobras; Wall Street cai",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPY0dxd012ang3OWlWVWExTWc4WE50MnUyYWJxeVlWM0FESzhfNndFdWJSaW9IUXZsbkRmOHhiWjNOTlhadUNQVVpzNkF5NWJDZmtSLUFSVU1pQ1pIcmx5eVVGSzNaMVdzeHpHdE5UdUw2d2JiZnlmdHNRQTlQa1M0UERnY20tQkU3OUF6S0JWanlqQVRMYk14b3hlSkI3Njg2VjA2cTR3aGU5elF0aEswWDlYRjZNaHV1a3BEajhObFBuTExIZS1VWFFR?oc=5",
+   "veiculo": "Gazeta do Povo",
+   "publicado": "2026-12-30T17:35:45+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Ibovespa+sobe+0%2C74%25+com+Petrobras+Wall+Street+cai",
+   "veiculos": 9,
+   "rotina": true,
+   "outras": [
+    {
+     "veiculo": "Visno Invest",
+     "titulo": "AZEV3 sobe 12,1% e GFSA3 cai 4,8% na bolsa; Ibovespa fica estável",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbVVFbzhvRjhKNE00V2RaZnA0UllNZXdwU3B5M3V0UExyeHlkbmFrVXZoaE40Nl9RMFltVG9RbEk2VkZQOHBCcm5YRmFFWmswNE1RX3ZOckNtMFI2NDVMTFg1azl2ZDJCXy1laU5YWXViNlZ2eUEtVzFMT0ExYnNsZXdPTkhTN1RQVUNfSG8zcnRSTS1tS09sYUIwWjJLMjQ?oc=5"
+    },
+    {
+     "veiculo": "Visno Invest",
+     "titulo": "MBRF3 sobe 7,2% e PMAM3 cai 9,1% na bolsa hoje; Ibovespa avança 0,2%",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ0hSUkl1MEV0N2twQ1RQOWtGR1NNQ1JELWt4T2pOb21ERzhvZGpWNnB6Zy1adEVaQURoMFlQWkdTUWNFTWhFV0VaNWR1Q0U1LTc5Q01PMzg0cS13MW12T3JqZXliT0RGVFBsbG9ITHhaQTRWTm9BOUFxQkpNeVdmWlVZSFRWdEcxYjcxYlBkcmhhb0RSdWNseHZzRVR4NDhi?oc=5"
+    },
+    {
+     "veiculo": "Visno Invest",
+     "titulo": "AZEV3 avança 10,8% e PMAM3 recua 9,1% na bolsa hoje; Ibovespa estável",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcVhsdkZQUlZWZjZCcmtKUGdEY2pHWV9wVjUwOUJOYjlzdlV3R2lsZjdRckk5bFM1bmhvZXViSjVPNzdscTE3TUZpYjd1WHFSTVBGOXZYaXVxWEZra3hEZG5LeHhWeHFLSlljQWJDYU14Q3lOa1U0UW5OaHdycnRIaFdzLXNfY3RDUXdvNHc3NkN5NUJxbDVudWZBa0VDVmtfd3g1VQ?oc=5"
+    },
+    {
+     "veiculo": "Visno Invest",
+     "titulo": "AZEV3 sobe 9,9% e Ibovespa avança 0,3% na B3 nesta sessão",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObGh4NkszZGoyQzE1SnluUEJ2cG95aFp0TlVvaUVyVTFCaFREcVVLaVMxSk8wVUpNcUJlTzBHMkFBdUZZdUFLUVRrTHROU2Jta1pHN01Ndkx1cHhveGxNTmFDR2lzY0d2QWRja0pXclZBakNBUXFVQ2RvZWtmSHdzU012SVhaZUMxUXJCSFhUdi1seFVtTGc?oc=5"
+    }
+   ],
+   "score": 27.8
   },
   {
    "id": "c01a3f359e",
@@ -704,7 +800,7 @@
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTzdhVmp0WWY1STBsdlYybkNaTFZJX0pzYW9sZm1ONHltVWJUTWg0eTFDSWRsc2dtWGlITHlBNUhHb3pZNWZtY0I3a3lEQ19WTlpETFJsR2tyczl4SVI5bnFONUlDbEk4a3lvV0Y1b09pNzJZUXF0bGhjTkxZb05IVlR4bFB2MHNYQ0VraTYyZ3hsS1c5eGUzd2p5UlFkUlNFMkhpOGZ5QTVpOEdMNW9YeEFEVWVFS1hkYzAyUEVsOGpyTmNFLXJOVGR4cU5qMXVPZ2F30gHiAUFVX3lxTE01WkRmZjU3ekZkY201Sk9Xc1h2bXRCck1VMVNuLVZ4ZWctWWN1dnUwdS1KTUs4eWhBUFpPWU1zUG93dzU4UTByNmJ2a1NEdWx4MnVNN2p3SlNnRlZuTk5XVDRudC1aUjZ2Q2g1T0w4US13blZQR3h2U0owRzN3eXJVRW9PWjg5ZVVwRElBbmg2YUE0bU5iXzZqYnEydnJhb296WkZJTXhfYWpkRGNzUE96YndIOU9YVktGbGw2VkdyaTZHRXB2elZ2OG5jd1Rfc0tmem9sQU5CdVRJaHRxeEFUSWc?oc=5"
     }
    ],
-   "score": 27.9
+   "score": 27.7
   },
   {
    "id": "8f31b44e66",
@@ -728,7 +824,80 @@
      "url": "https://www.moneytimes.com.br/sp-avalia-o-credito-da-raizen-energia-apos-reestruturacao-bilionaria-mlim/"
     }
    ],
-   "score": 27.7
+   "score": 27.5
+  },
+  {
+   "id": "f0fac252bd",
+   "titulo": "Lula sanciona lei que tributa streaming e cria cota para obras nacionais",
+   "url": "https://www.metropoles.com/brasil/lula-sanciona-lei-que-tributa-streaming-e-cria-cota-para-obras-nacionais",
+   "veiculo": "Metrópoles",
+   "publicado": "2026-12-30T18:03:28+00:00",
+   "temas": [
+    "mercado",
+    "politica"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Lula+sanciona+lei+que+tributa+streaming+cria+cota+para",
+   "veiculos": 4,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Rádio Sampaio FM",
+     "titulo": "Lula sanciona lei do streaming com vetos à cota nacional e à dedução para formação profissional",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxON0VoalVuVDltYzlPLVJxY25jWU4zdHRpc0pZOHF1Wl8xSU9ERnpBd2pNNklsS2hDSFF0Qi1lb0V4TDRWTTdoVUFXMjhlbWExUHB6el9JYzNfZlVhTXNYQXp3NGp0WnRmX2FSVG9mWUk0SzdBQnhpT1FkTGkzaV8xdS1rVkJWN2E1REtORFlJUzU4YkhPRnFOZzJCdXA3MGlFYUpLMUw4aDFpbFRoSHFPbnhkdk9CX2t1UFZCSm1yTDIxdw?oc=5"
+    },
+    {
+     "veiculo": "CNN Brasil",
+     "titulo": "Lula sanciona lei do streaming com vetos à cota nacional e à dedução para formação profissional",
+     "url": "https://www.cnnbrasil.com.br/politica/lula-sanciona-lei-do-streaming-com-vetos-a-cota-nacional-e-a-deducao-para-formacao-profissional/"
+    },
+    {
+     "veiculo": "TELA VIVA News",
+     "titulo": "Lula sanciona Lei do Streaming com vetos significativos",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYzRBSXlBd1NqbGVxQlpiN3RNanlvbHVzYkFhcHNBN0N3Y2VncF81WVdoTFNkZ2JfekcwN2ZzLU5LN0pfbFpWS2V0cDFJVlNuRzQ4eGs3UktWUEV2WkN3cXhETGJMRWlXUWI3cmlZbWxqQTRtdm94ZU10a0xuR3VUR2lqb2Q5ZFpvbUxIY2hjY0F0cXc3YkE?oc=5"
+    }
+   ],
+   "score": 27.0
+  },
+  {
+   "id": "8e13cb9bba",
+   "titulo": "Dólar fecha perto da estabilidade em dia de cautela e baixa liquidez; Bolsa avança",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-perto-da-estabilidade-com-investidores-atentos-ao-cenario-internacional.shtml",
+   "veiculo": "Folha",
+   "publicado": "2026-12-30T15:34:41+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=D%C3%B3lar+fecha+perto+estabilidade+dia+cautela+baixa+liquidez+Bolsa",
+   "veiculos": 8,
+   "rotina": true,
+   "outras": [
+    {
+     "veiculo": "Jornal do Comércio",
+     "titulo": "Dólar abre último pregão do ano em queda, com mercado à espera de ata do Fed",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVDdLQThUWkhfTGVkai0yM3BQcklGdVowVmFIT2MwbXBJTjlGNG1TVFVQeF9KLUNWal9vM0VMcWNmZDVCX1RvaEZIX3kteWRZNGYwamY4Z0N2MjJxakZwenBzMDZaZUdPd1pyNjkzNzBwSDBYWjI4V2RNQ3pUdWw3MllRQzVWN2pXMFRLcWIyd1gyY0xrM3BBOElBQkk3RnV2WXAwODJCVVF3MExvZUVOTWlxaXNtcmRPZExUeXJrR19MQ3JkR3U4dlZReXBSSmVYZWVTVg?oc=5"
+    },
+    {
+     "veiculo": "Gazeta Mercantil",
+     "titulo": "Ata do Fed concentra atenções no último pregão de 2026 e pode movimentar dólar e Ibovespa",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUZXJDakZ5c1Z3Y1hwUHRlY1dRTlpBUmE2MUhZUnItZ0hUdlJBTFdGYi1rbXA5RkRfT2FuVkhqdnptN3V6ZUNORzFoZ0loSzZwcFNKQ3pDbkVGaGdCQUNkZWJfdHJHbGtyZmxhUmEtNWtuODNDYlhhcg?oc=5"
+    },
+    {
+     "veiculo": "Gazeta Mercantil",
+     "titulo": "Ata do Fed concentra atenções no último pregão de 2026 e pode movimentar dólar e Ibovespa",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUZXJDakZ5c1Z3Y1hwUHRlY1dRTlpBUmE2MUhZUnItZ0hUdlJBTFdGYi1rbXA5RkRfT2FuVkhqdnptN3V6ZUNORzFoZ0loSzZwcFNKQ3pDbkVGaGdCQUNkZWJfdHJHbGtyZmxhUmEtNWtuODNDYlhhcg?oc=5"
+    },
+    {
+     "veiculo": "NCNews",
+     "titulo": "Dólar fecha a R$ 5,68 e Ibovespa sobe no penúltimo pregão de 2026",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GVXNPNU1RMS1EaHlDQXdzeXNOejhJZExMazB2UE1vZzFxczFFN1dHMTI2TEZ5QkFELXNWZFotU21yVzdSMm9neGRKMkZRNUpDd2FUTUg1N0I5WXI0R09zYXlXUGFjQ24zMVUxcnZ0UFBwV0czVEJFTzdfYw?oc=5"
+    }
+   ],
+   "score": 26.9
   },
   {
    "id": "1cc7e97e91",
@@ -746,17 +915,17 @@
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 27.0,
+   "score": 26.8,
    "video_url": "https://www.youtube.com/watch?v=Vtbop7pU8PM",
    "video_canal": "CNN Brasil",
-   "video_por_hora": 168,
-   "video_acima_mediana": 0.1,
+   "video_por_hora": 307,
+   "video_acima_mediana": 0.2,
    "videos": [
     {
      "canal": "CNN Brasil",
      "titulo": "Lula delega a Marco Aurélio articulação com o STF; ministros criticam escolha | BASTIDORES CNN",
      "url": "https://www.youtube.com/watch?v=Vtbop7pU8PM",
-     "por_hora": 168
+     "por_hora": 307
     }
    ]
   },
@@ -773,7 +942,7 @@
    "video": false,
    "declaracao": false,
    "busca_video": "https://www.youtube.com/results?search_query=Ibovespa+tem+alta+modesta+nos+primeiros+neg%C3%B3cios+%C3%BAltimo+preg%C3%A3o",
-   "veiculos": 9,
+   "veiculos": 8,
    "rotina": true,
    "outras": [
     {
@@ -797,45 +966,7 @@
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTXRZODRycXV3N01Fc245VUxWN1dCbG9QNjZ5ZjhUZ3pjR1E4STBUdHhINWhmWTVRejc1UWNzcF93NExiaHFWRXZrM0ZZZEFZdDdmY0VVMEVoTDdpOGo0emJqWFRMcGhSa1VhSjZkVjFVV09pR0k5OFFYMzFjbmhOeGViTF9TeXZRZEFFRjd3b0xWazg3d29lYzZQRDhydHp6Q3RfY2tR?oc=5"
     }
    ],
-   "score": 27.0
-  },
-  {
-   "id": "8e13cb9bba",
-   "titulo": "Dólar fecha perto da estabilidade em dia de cautela e baixa liquidez; Bolsa avança",
-   "url": "https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-perto-da-estabilidade-com-investidores-atentos-ao-cenario-internacional.shtml",
-   "veiculo": "Folha",
-   "publicado": "2026-12-30T15:00:00+00:00",
-   "temas": [
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=D%C3%B3lar+fecha+perto+estabilidade+dia+cautela+baixa+liquidez+Bolsa",
-   "veiculos": 7,
-   "rotina": true,
-   "outras": [
-    {
-     "veiculo": "Blog do Toninho",
-     "titulo": "Dólar opera em queda de olho em ata do Fed e tensões entre EUA e Cuba; Ibovespa avança",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRkFGUk83NGszNFpXa3I3SkFJRlVoRWF1WmZNOWFaVVJRb1NvUHc4a2ZiVHduZjEwS1cyT3RLdFlkZlFGZEpwZ3JlNV9VMUYxbTVJVkNjTElYU3FMdUdqTnU0akFHZlYxbkZ2SUdweU5GaVJ6TzIzQXdfOHVZem1yWEp5X3NLLU9QTlZLeTRMZngxWEFzNW54eWxPN05pejNXRHJ5RDZ2b0s3MnFfLThjNGp2VmF1ZF94YzRn?oc=5"
-    },
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "Ibovespa avança 0,15% e dólar fica perto de R$ 5,67",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR3B3ZG1nTDVIcEh4WVlIOGZSV1BTRVd2SDNJa0tDZTRUZlhWRmJESW05cGsxUUVSVVdaazE0d3RpUlFQQUpZNUl2RThaUHFEczZpVVZ4MFFRc2wtWjJ4WnhtaklyZlRPTTEydWtVOTJZTF9XWmVTWldINkIxTzU2MjNxMVFzdm9kZDlOVTFwTnc?oc=5"
-    },
-    {
-     "veiculo": "www.radioviramundo.com",
-     "titulo": "Dólar abre de olho em ata do Fed e tensões entre EUA e Cuba",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZExtaGZuTzR3dEFfTWRuUUNJZEZxMFZkRXZnaHNvN1RsQ2YwQm96MFUtMGxGMVNodzdMVjNsXzZ5UlZqRjJaajM0UGpFSVZKTlRPb0ZDSk1BYUJzZjJsMm1jSFlKcFZhYjZjcHpBMC1LXzgwc0dNYW1YM3ZXVE1DcjZQeGp0aU1tbC1va2dXWWVnNE8xcFptMzlEYw?oc=5"
-    },
-    {
-     "veiculo": "Metrópoles",
-     "titulo": "Ibovespa fecha em alta de 0,74% e dólar fica estável, cotado a R$ 5,67",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLVJrd09sbXVsdmVvSG1ubm5VeU5yOTVmblZTWFgzemttVTd3ZnAwOWFsbUtOSWU4Z1JfZjFDRlpWQUNSTUlmajg5T2RsTzBVMk1IZ1dIcnAyZlczRUtIOExOY2dnNXdIQjU5QWZ2SjZNZWszczRaSElocGNYSlhWOVRaVEV2YWVZMXExTXZpS2RnUm1hVW00dEpHUHJpN25v?oc=5"
-    }
-   ],
-   "score": 26.9
+   "score": 26.8
   },
   {
    "id": "bdf50b08a8",
@@ -873,25 +1004,82 @@
      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/29/governo-pede-aplicacao-de-lei-da-reciprocidade-contra-ue-por-barreiras-ao-agro-brasileiro.ghtml"
     }
    ],
-   "score": 26.2,
+   "score": 26.0,
    "video_url": "https://www.youtube.com/watch?v=cuDCyqbFTHs",
    "video_canal": "UOL",
-   "video_por_hora": 1500,
-   "video_acima_mediana": 0.8,
+   "video_por_hora": 1633,
+   "video_acima_mediana": 1.0,
    "videos": [
     {
      "canal": "UOL",
      "titulo": "Governo Lula inicia processo de reciprocidade contra a União Europeia por embargos à carne e às aves",
      "url": "https://www.youtube.com/watch?v=cuDCyqbFTHs",
-     "por_hora": 1500
+     "por_hora": 1633
     },
     {
      "canal": "SBT News",
      "titulo": "Brasil inicia processo para acionar Lei de Reciprocidade contra UE | #RadarNews",
      "url": "https://www.youtube.com/watch?v=ZcM8RRFhcbE",
-     "por_hora": 1184
+     "por_hora": 841
     }
    ]
+  },
+  {
+   "id": "abf7c20e85",
+   "titulo": "Lula deve anunciar novos ministros do quarto mandato",
+   "url": "https://www.youtube.com/watch?v=03T5bK1mccQ",
+   "veiculo": "Record News",
+   "publicado": "2026-12-30T17:15:19+00:00",
+   "temas": [
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Lula+deve+anunciar+novos+ministros+quarto+mandato",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 25.8,
+   "video_url": "https://www.youtube.com/watch?v=03T5bK1mccQ",
+   "video_canal": "Record News",
+   "video_por_hora": 483,
+   "video_acima_mediana": 4.1,
+   "videos": [
+    {
+     "canal": "Record News",
+     "titulo": "Lula deve anunciar novos ministros do quarto mandato",
+     "url": "https://www.youtube.com/watch?v=03T5bK1mccQ",
+     "por_hora": 483
+    }
+   ]
+  },
+  {
+   "id": "88c9f9974a",
+   "titulo": "GPA fecha acordo que reduz dívida tributária de R$ 10 bi",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeDRkNnhpbWs4ejFSdjJLekRZUk9HWHJWTmxKT3R6cThyMWxXSHM1U0dHYmJWSTBUd2FDM0kyZm8xbUJHcnZMeUhldU1OaC1mcmZEU2hZc2s1ZjNxQnRwMWQ3UEdNTkRLam84ZUh1aFNpY1FkSk5UT2RheTd1N0trR3kzSW94V0Fz?oc=5",
+   "veiculo": "Brazil Journal",
+   "publicado": "2026-12-30T17:53:39+00:00",
+   "temas": [
+    "economia"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=GPA+fecha+acordo+que+reduz+d%C3%ADvida+tribut%C3%A1ria",
+   "veiculos": 3,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "melhorinvestimento.net",
+     "titulo": "Dívida tributária do GPA (PCAR3) cai 76% em acordo com a Receita; Assaí garante R$ 2,42 bi",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lM3RUVjY3emNRQUgydUVkTHA2OGFsTlR5UHdRRVJvd3lDTUwtT1RLMDVvbjlyRWUtU0d5V2x3X0VBT1psRzQtQ1FQTlN5WFJUZ1BpaTBiYWFjckFmVm43Y1dOS2JmNkVuSW1RYjlnd21KeG45RWpqVXlZQQ?oc=5"
+    },
+    {
+     "veiculo": "ativovirtual.com.br",
+     "titulo": "Fato relevante GPA (PCAR3): o acordo que reduz dívida tributária e mexe com o caixa",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGdvU1FnWkViMGV4OUxOblVieGJueTFpVS1TVWJFLXdCdWZ2ZGUzWlhqNHFIVEJfVEF6V1hwb01LYjF5dGpfb0NsNkhsQjBzbkZzLVJSaGQ2THkwT3MzUG1VVXVCbEdkYTBFcW1ERVUxczdUNDFOakNSdUhlaURmRUQzSFQ3T29pVGJsQ1BXaXJaLWtzNndQUFFMZnoyeGdkOGgwMnFnMnc4STNSMTZWbEhMWWNWdHFSNzUyUjJMVm1sSU5ocmc?oc=5"
+    }
+   ],
+   "score": 24.9
   },
   {
    "id": "9cb8540368",
@@ -928,30 +1116,6 @@
      "veiculo": "Portal Maratimba",
      "titulo": "Inflação do aluguel desacelera em dezembro, mas fecha 2026 com alta de 6,73%",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR21jdGhRSUVGSHpkMFl3dWRWcURZWXZhVU1Iekp2RUNXZ3E5YmN1Q05NVzAtS2FlVGtmRUJWdUw2Y1pXZmRISUJRNkNRV2NiMXJnMURpY2RobEM1RWh6ZHpQbHh2RjJsVzJuYVZUZkNINmFlLUFwRmF2REFSTmIxSlI3NA?oc=5"
-    }
-   ],
-   "score": 25.2
-  },
-  {
-   "id": "4b9a4f4959",
-   "titulo": "Bolsas da Europa fecham em leve alta com tecnologia e petróleo em queda à espera do Fed",
-   "url": "https://www.moneytimes.com.br/bolsas-da-europa-fecham-em-leve-alta-com-tecnologia-e-petroleo-em-queda-a-espera-do-fed-jcav/",
-   "veiculo": "Money Times",
-   "publicado": "2026-12-30T17:21:18+00:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Bolsas+Europa+fecham+leve+alta+com+tecnologia+petr%C3%B3leo+queda",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "TradeMap",
-     "titulo": "Bolsas americanas em queda: ata do Fed e gigantes de tecnologia no radar",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vblJpZndNaHpPZk01TTdwcHdZOHVlclVadzEyTTVkdzNfNWNObE0tcFlxSkJuTGRoTjc5ekJOTEVUaXA4QlNCUXIzRzlQM19DT2FBai1aeks?oc=5"
     }
    ],
    "score": 24.9
@@ -993,86 +1157,30 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWnVaWFpBbnVMSFJqV2FnQ2RNLWZnLURlMkxRY1RaNGNWMlprZTBDZGZYYUwxLVk2aGd3TXBIRUpBWlMwc09WTlhCRE9DT1JrajA5X2tjQVhTT20teHNDMXdHRm51LVMxeHJRLTJ1b0RZbG1ObVJ4R2lvVHFaWFFjM2J0V2VkWlBnWWNoNGpGbTZldEVnazJ2UXJnajVTRnVpaWRJeHhPY2pPNi1WMmpYZl90WQ?oc=5"
     }
    ],
-   "score": 24.8
+   "score": 24.6
   },
   {
-   "id": "ab6875bdfa",
-   "titulo": "GPA fecha acordo de R$ 10 bi com PGFN, com aval do Assaí e encerramento de arbitragem",
-   "url": "https://valor.globo.com/empresas/noticia/2026/12/30/gpa-fecha-acordo-de-r-10-bi-com-pgfn-com-aval-do-assai-e-encerramento-de-arbitragem.ghtml",
-   "veiculo": "Valor",
-   "publicado": "2026-12-30T16:57:34+00:00",
+   "id": "86abc7d753",
+   "titulo": "Moraes nega redução de pena e mantém condenação de Augusto Heleno",
+   "url": "https://www.metropoles.com/colunas/manoela-alcantara/moraes-nega-reducao-de-pena-e-mantem-condenacao-de-augusto-heleno",
+   "veiculo": "Metrópoles",
+   "publicado": "2026-12-30T18:04:01+00:00",
    "temas": [
-    "economia",
-    "mercado"
+    "politica"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=GPA+fecha+acordo+com+PGFN%2C+com+aval+Assa%C3%AD+encerramento",
-   "veiculos": 3,
+   "busca_video": "https://www.youtube.com/results?search_query=Moraes+nega+redu%C3%A7%C3%A3o+pena+mant%C3%A9m+condena%C3%A7%C3%A3o+Augusto+Heleno",
+   "veiculos": 1,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Brazil Journal",
-     "titulo": "GPA fecha acordo que reduz dívida tributária de R$ 10 bi",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeDRkNnhpbWs4ejFSdjJLekRZUk9HWHJWTmxKT3R6cThyMWxXSHM1U0dHYmJWSTBUd2FDM0kyZm8xbUJHcnZMeUhldU1OaC1mcmZEU2hZc2s1ZjNxQnRwMWQ3UEdNTkRLam84ZUh1aFNpY1FkSk5UT2RheTd1N0trR3kzSW94V0Fz?oc=5"
-    },
-    {
-     "veiculo": "ativovirtual.com.br",
-     "titulo": "Fato relevante GPA (PCAR3): o acordo que reduz dívida tributária e mexe com o caixa",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGdvU1FnWkViMGV4OUxOblVieGJueTFpVS1TVWJFLXdCdWZ2ZGUzWlhqNHFIVEJfVEF6V1hwb01LYjF5dGpfb0NsNkhsQjBzbkZzLVJSaGQ2THkwT3MzUG1VVXVCbEdkYTBFcW1ERVUxczdUNDFOakNSdUhlaURmRUQzSFQ3T29pVGJsQ1BXaXJaLWtzNndQUFFMZnoyeGdkOGgwMnFnMnc4STNSMTZWbEhMWWNWdHFSNzUyUjJMVm1sSU5ocmc?oc=5"
+     "veiculo": "Metrópoles",
+     "titulo": "Moraes nega redução de pena de Bolsonaro e mantém condenação de 27 anos",
+     "url": "https://www.metropoles.com/colunas/manoela-alcantara/moraes-nega-reducao-de-pena-de-bolsonaro-e-mantem-condenacao-de-27-anos"
     }
    ],
-   "score": 24.8
-  },
-  {
-   "id": "f086ab3adc",
-   "titulo": "Ibovespa oscila no último pregão do ano com pressão de Petrobras",
-   "url": "https://www.infomoney.com.br/mercados/ibovespa-abertura-fechamento-30122026/",
-   "veiculo": "InfoMoney",
-   "publicado": "2026-12-30T16:20:00+00:00",
-   "temas": [
-    "mercado"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Ibovespa+oscila+%C3%BAltimo+preg%C3%A3o+ano+com+press%C3%A3o+Petrobras",
-   "veiculos": 6,
-   "rotina": true,
-   "outras": [
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "Petrobras cai e segura Ibovespa no último pregão do ano",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYkYxUFZZWmxrWTRlczZ6YlpxenhicVcyTjg4VmpIUzh2SV9YVmNmTGhEVGVWeHJ0Q0hlR3ZPM2RpUUVIdFZJQUtiZVJ4dE5GV2xZUXJrZ0tIRUNWdzFWaV8xdWVkdml2aWVhdlV0d2ItdGN6eEdiQ2ptLTFfYUVucHp1NmFsV3BBVzRSUHU0ZWdCbERjMHlwdlhJWkdzUjh2LUUtYkQyU25iNlF5TmtN?oc=5"
-    },
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "Petrobras cai e segura Ibovespa no último pregão do ano",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYkYxUFZZWmxrWTRlczZ6YlpxenhicVcyTjg4VmpIUzh2SV9YVmNmTGhEVGVWeHJ0Q0hlR3ZPM2RpUUVIdFZJQUtiZVJ4dE5GV2xZUXJrZ0tIRUNWdzFWaV8xdWVkdml2aWVhdlV0d2ItdGN6eEdiQ2ptLTFfYUVucHp1NmFsV3BBVzRSUHU0ZWdCbERjMHlwdlhJWkdzUjh2LUUtYkQyU25iNlF5TmtN?oc=5"
-    },
-    {
-     "veiculo": "InfoMoney",
-     "titulo": "Ibovespa oscila no último pregão do ano com pressão de Petrobras",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZlBpUjdyQWtRcGdqUlR0ZV9BYXUwejc3N2ZBd0FOdUEwRGRtZW9paVpEQ0xIdndwZHRwblYxbnpvd3NGbmZEWjRxUGtCMGhMcE1yYUlxcFdQMFNOUWlLRUcyNUwtZ1pPSlNxMHFaOE1UU0FUblNhekN4YzhwZUhvTUN30gGHAUFVX3lxTE5CTnI5b2s0VFFGRGI1VUpwX25aZVlhNVdHWl9LNzNwM2UzZVY5dEtWVVVtOXc4d1VDcDJmcHBJbGRzSXB4cUxVekNKNG1MaE9lMFFsUWZETkpoTkhncXYyZXJYTjdTcmNoZmloOThGcXMwMURRTm1PbFp2bXJPeHkxNHJMM21vSQ?oc=5"
-    },
-    {
-     "veiculo": "InfoMoney",
-     "titulo": "Ibovespa oscila no último pregão do ano com pressão de Petrobras",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZlBpUjdyQWtRcGdqUlR0ZV9BYXUwejc3N2ZBd0FOdUEwRGRtZW9paVpEQ0xIdndwZHRwblYxbnpvd3NGbmZEWjRxUGtCMGhMcE1yYUlxcFdQMFNOUWlLRUcyNUwtZ1pPSlNxMHFaOE1UU0FUblNhekN4YzhwZUhvTUN30gGHAUFVX3lxTE5CTnI5b2s0VFFGRGI1VUpwX25aZVlhNVdHWl9LNzNwM2UzZVY5dEtWVVVtOXc4d1VDcDJmcHBJbGRzSXB4cUxVekNKNG1MaE9lMFFsUWZETkpoTkhncXYyZXJYTjdTcmNoZmloOThGcXMwMURRTm1PbFp2bXJPeHkxNHJMM21vSQ?oc=5"
-    }
-   ],
-   "score": 24.6,
-   "video_url": "https://www.youtube.com/watch?v=oA2iDQiB6Lw",
-   "video_canal": "CNN Brasil",
-   "video_por_hora": 350,
-   "video_acima_mediana": 0.2,
-   "videos": [
-    {
-     "canal": "CNN Brasil",
-     "titulo": "Ibovespa tem último pregão do ano com Caged em foco | CNN MERCADO",
-     "url": "https://www.youtube.com/watch?v=oA2iDQiB6Lw",
-     "por_hora": 350
-    }
-   ]
+   "score": 24.0
   },
   {
    "id": "56111be78e",
@@ -1100,85 +1208,51 @@
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ0lLNHpxampIYTRNR2dTeXBTT21KVTl3Yk9RLWxlSkViempJZnZndTZxZTNRWFl1emVtWFc0eF9MdVI2YWJXQW9UNm9MOWFvc29Icm0xcXpma0I3SzlKdTdleGJiRWxCQUFkbU5fVGpwczFTYmI0bkRUa1dIcGZEQWI3VWMxdEVnZ2h4RTRncWlpWnFGci1RbW0wbWM3ek1fSUl3RXlmU2ZsMEh4Y2ZyZ09mLXRxWDhGY2s1Zw?oc=5"
     }
    ],
-   "score": 24.3
+   "score": 24.0
   },
   {
-   "id": "c4dfb257b2",
-   "titulo": "Dólar passa a subir ante o real no último pregão do ano à espera de ata do Fed",
-   "url": "https://valor.globo.com/financas/noticia/2026/12/30/dolar-a-vista-cai-e-real-se-destaca-de-olho-em-ata-do-fed-e-ptax-de-fim-de-mes.ghtml",
-   "veiculo": "Valor",
-   "publicado": "2026-12-30T15:34:41+00:00",
+   "id": "40fd2b61d2",
+   "titulo": "SP encerra ciclo de quatro anos com expansão dos serviços públicos e recordes na saúde e na segurança",
+   "url": "https://www.cnnbrasil.com.br/branded-content/nacional/sudeste/sp/sp-encerra-ciclo-de-quatro-anos-com-expansao-dos-servicos-publicos-e-recordes-na-saude-e-na-seguranca/",
+   "veiculo": "CNN Brasil",
+   "publicado": "2026-12-30T17:53:39+00:00",
    "temas": [
-    "mercado"
+    "economia",
+    "mercado",
+    "politica"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=D%C3%B3lar+passa+subir+ante+real+%C3%BAltimo+preg%C3%A3o+ano+espera",
-   "veiculos": 3,
+   "busca_video": "https://www.youtube.com/results?search_query=encerra+ciclo+quatro+anos+com+expans%C3%A3o+dos+servi%C3%A7os+p%C3%BAblicos",
+   "veiculos": 1,
    "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Jornal do Comércio",
-     "titulo": "Dólar abre último pregão do ano em queda, com mercado à espera de ata do Fed",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVDdLQThUWkhfTGVkai0yM3BQcklGdVowVmFIT2MwbXBJTjlGNG1TVFVQeF9KLUNWal9vM0VMcWNmZDVCX1RvaEZIX3kteWRZNGYwamY4Z0N2MjJxakZwenBzMDZaZUdPd1pyNjkzNzBwSDBYWjI4V2RNQ3pUdWw3MllRQzVWN2pXMFRLcWIyd1gyY0xrM3BBOElBQkk3RnV2WXAwODJCVVF3MExvZUVOTWlxaXNtcmRPZExUeXJrR19MQ3JkR3U4dlZReXBSSmVYZWVTVg?oc=5"
-    },
-    {
-     "veiculo": "Gazeta Mercantil",
-     "titulo": "Ata do Fed concentra atenções no último pregão de 2026 e pode movimentar dólar e Ibovespa",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUZXJDakZ5c1Z3Y1hwUHRlY1dRTlpBUmE2MUhZUnItZ0hUdlJBTFdGYi1rbXA5RkRfT2FuVkhqdnptN3V6ZUNORzFoZ0loSzZwcFNKQ3pDbkVGaGdCQUNkZWJfdHJHbGtyZmxhUmEtNWtuODNDYlhhcg?oc=5"
-    },
-    {
-     "veiculo": "Gazeta Mercantil",
-     "titulo": "Ata do Fed concentra atenções no último pregão de 2026 e pode movimentar dólar e Ibovespa",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUZXJDakZ5c1Z3Y1hwUHRlY1dRTlpBUmE2MUhZUnItZ0hUdlJBTFdGYi1rbXA5RkRfT2FuVkhqdnptN3V6ZUNORzFoZ0loSzZwcFNKQ3pDbkVGaGdCQUNkZWJfdHJHbGtyZmxhUmEtNWtuODNDYlhhcg?oc=5"
-    }
-   ],
-   "score": 24.2
+   "outras": [],
+   "score": 23.9
   },
   {
-   "id": "873444d286",
-   "titulo": "Alcolumbre aumenta auxílio-moradia no Senado em 90% mirando reeleição | CNN NOVO DIA",
-   "url": "https://www.youtube.com/watch?v=ACtQWvKVjdo",
-   "veiculo": "CNN Brasil",
-   "publicado": "2026-12-30T12:32:44.750138+00:00",
+   "id": "7e4835729e",
+   "titulo": "Inadimplência no crédito rural chega a 10% e bate recorde",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB1WTB6QVFULThyUWpiQlhkZVZ1R1ByRWlLRGVhOVhRd3FNZTFYYzZueWpWYTRZOVdDMlk4OWZaLU8wNjBtQXVoVDlIbHFOWm1YbmRCbExQQWVNUUdQd2hXVm5sYUZNb2stSDlMUWx4dUF5Vnoxdm1pUNIBgAFBVV95cUxPQk16M0FYckVyVklPeHlUTnppZXYwdkRpOGZoalc3NVJjNWdKQjFQUTNYYjY3Rl9kR0hOX2h6TUVFbFNhZ3ZqQ3JfSVF4TXkyZ1dBZTFHYkZPd0E2alZXdk8xN2lNZTRhZUtPaVFtWFo5Q1dXZ1hMTDlDd09XZlM0Vw?oc=5",
+   "veiculo": "Acre Agora",
+   "publicado": "2026-12-30T17:20:04+00:00",
    "temas": [
+    "economia",
+    "mercado",
     "politica"
    ],
-   "video": true,
+   "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Alcolumbre+aumenta+aux%C3%ADlio+moradia+Senado+90%25+mirando+reelei%C3%A7%C3%A3o+CNN",
-   "veiculos": 4,
+   "busca_video": "https://www.youtube.com/results?search_query=Inadimpl%C3%AAncia+cr%C3%A9dito+rural+chega+10%25+bate+recorde",
+   "veiculos": 2,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Metrovale Notícias",
-     "titulo": "Auxílio-moradia do Senado sobe 90%: Alcolumbre reajusta valor de R$ 5,5 mil para R$ 10,5 mil",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ1R3TktKQjdXWjVicmx2Y1JmNVNQbzlVM1ZLVmRaa1haRmhBN0JsVHRKMGM1NHVPT3FhT2hFWTBsV2FaWlhhRXNpZTJjejBDYkFLOEd0MXk3TnN1dzYzcDZsR0U1MG4zT3NiWHAwcmljVWU3RDhvc2JqZVluWDlfMEVhQTl6QTBjLVNvcGQ3ZG50c2Zla09GWm9n?oc=5"
-    },
-    {
-     "veiculo": "Plantão Brasil",
-     "titulo": "Senado aprova reajuste que quase dobra valor do auxílio-moradia para parlamentares",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYNGhEMDNBN0xxT3BHQUI5aWFZS3llaGdPbEsxcFNoVV9FekFBbEhtQnY0WjR4RGpZZld5WXRzT1p0LVpHcUNYSzBudFJNRFB0TXFPTktXVXo?oc=5"
-    },
-    {
-     "veiculo": "coroataonlinema.com",
-     "titulo": "Auxílio-moradia de senadores sobe 90% e vai a R$ 10,4 mil por mês",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbmxyTDViallVVktSSERSUmoweUNHWDRQbkZmSmItb3VxTVVnbFNDN18wZFNmZTNxTjRVdVlsS2lqRXp6NzBsRDF0WEpmWmVRWmxwbk1fS2F1WWcwM0hGNE1PVk9EMXRMRzJGOGM2UTNCUURyTEFYaTlvUnFYN1BxOEVuaUNIcnU0MzVtVG95LWVraEx2QmNLUjdQUmFDdW01NEdDWUhTZ2s?oc=5"
+     "veiculo": "Agência Tocantins",
+     "titulo": "Investimento do Governo do Tocantins em ciência, tecnologia e inovação bate recorde e chega a cerca de R$ 80 milhões em quatro anos",
+     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOWGdnb3llODVTbllOeDRXVnRpN1RMU3N2XzFkamxKMWtOR3hzZm5MYjRhbWQzTW1qU0ppdWdNTThOQ1RLV0ZkTDM5SDE3SkVwOGFsb1c5TS1FR1VmcFRmdnE5SnFSRGlWVXdPNXpheWp6RWZ5bmNiMVNBZ3NfOUx5V0xWaHU0RXhiNG1GVjB6STZwdktrdklaSmhGaS1FeWV0R1luZm9TOHZ0eDhoR1JxMTRnT2VhZjRKbDdfaGtLajV3emlRcFlWWHFQTzJReER1bEdPTV9DM0VwZXpMd3dHa1YxQUlVTWM1WGNVQkEtQlhCOGpRZl9qM3JCV2pTQ3Z2dFh4VGZYaE1jNGFl?oc=5"
     }
    ],
-   "score": 24.1,
-   "video_url": "https://www.youtube.com/watch?v=ACtQWvKVjdo",
-   "video_canal": "CNN Brasil",
-   "video_por_hora": 440,
-   "video_acima_mediana": 0.2,
-   "videos": [
-    {
-     "canal": "CNN Brasil",
-     "titulo": "Alcolumbre aumenta auxílio-moradia no Senado em 90% mirando reeleição | CNN NOVO DIA",
-     "url": "https://www.youtube.com/watch?v=ACtQWvKVjdo",
-     "por_hora": 440
-    }
-   ]
+   "score": 23.7
   },
   {
    "id": "c90aab4f69",
@@ -1206,32 +1280,31 @@
      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUS1LN3FNSndaelNSYkptY1l1QnZTbDhJSmlVaHBBOElSbF9PM013dG1WQnpaNkFUaFUwZ1RoZGdOcUxqZFhRLWVzS1hOMGJiT2FubkxTZjZfc1RJQklTM0xyM2RaR0VJbGlJaDNyMHpjZ2llaTBCRV9idy1TRi1iMWMyUXNmTmVvTHZmYTdCbllEaG53MjVTVnJUR3FIeUNONEtWdEVLanU3NzZoazFqT3JQQU4xNzJCczV3aEN2WlJCMjVhLUFhMG1qV1JpN0hxbjlNT3NwZm8?oc=5"
     }
    ],
-   "score": 24.0
+   "score": 23.7
   },
   {
-   "id": "7e4835729e",
-   "titulo": "Inadimplência no crédito rural chega a 10% e bate recorde",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB1WTB6QVFULThyUWpiQlhkZVZ1R1ByRWlLRGVhOVhRd3FNZTFYYzZueWpWYTRZOVdDMlk4OWZaLU8wNjBtQXVoVDlIbHFOWm1YbmRCbExQQWVNUUdQd2hXVm5sYUZNb2stSDlMUWx4dUF5Vnoxdm1pUNIBgAFBVV95cUxPQk16M0FYckVyVklPeHlUTnppZXYwdkRpOGZoalc3NVJjNWdKQjFQUTNYYjY3Rl9kR0hOX2h6TUVFbFNhZ3ZqQ3JfSVF4TXkyZ1dBZTFHYkZPd0E2alZXdk8xN2lNZTRhZUtPaVFtWFo5Q1dXZ1hMTDlDd09XZlM0Vw?oc=5",
-   "veiculo": "Acre Agora",
-   "publicado": "2026-12-30T17:20:04+00:00",
+   "id": "763ef07411",
+   "titulo": "Gasolina vai subir em janeiro? O que muda no imposto em 2027",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvalNHQWJvUVF4RU43UlVRM0Y2ZnV2bGJXZUpDRUJxV1dIWFpfaGc5MmhsYkc0eU9lN3BfZ2ZuRkZYSm9ZY1BfeUxNemF2eWNoMDlRNjB4NmlJZU4taUFSNFpBRTQ0VERDQ1JFR0xyY0FIQmZPeERDUA?oc=5",
+   "veiculo": "folhadepatrocinio.com",
+   "publicado": "2026-12-30T15:01:17+00:00",
    "temas": [
     "economia",
-    "mercado",
-    "politica"
+    "mercado"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Inadimpl%C3%AAncia+cr%C3%A9dito+rural+chega+10%25+bate+recorde",
+   "busca_video": "https://www.youtube.com/results?search_query=Gasolina+vai+subir+janeiro+que+muda+imposto+2027",
    "veiculos": 2,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Agência Tocantins",
-     "titulo": "Investimento do Governo do Tocantins em ciência, tecnologia e inovação bate recorde e chega a cerca de R$ 80 milhões em quatro anos",
-     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOWGdnb3llODVTbllOeDRXVnRpN1RMU3N2XzFkamxKMWtOR3hzZm5MYjRhbWQzTW1qU0ppdWdNTThOQ1RLV0ZkTDM5SDE3SkVwOGFsb1c5TS1FR1VmcFRmdnE5SnFSRGlWVXdPNXpheWp6RWZ5bmNiMVNBZ3NfOUx5V0xWaHU0RXhiNG1GVjB6STZwdktrdklaSmhGaS1FeWV0R1luZm9TOHZ0eDhoR1JxMTRnT2VhZjRKbDdfaGtLajV3emlRcFlWWHFQTzJReER1bEdPTV9DM0VwZXpMd3dHa1YxQUlVTWM1WGNVQkEtQlhCOGpRZl9qM3JCV2pTQ3Z2dFh4VGZYaE1jNGFl?oc=5"
+     "veiculo": "Agora RN",
+     "titulo": "Gasolina pode subir em 1º de janeiro com a volta de R$ 0,10 por litro de imposto federal",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CSWx5LWcwdTVXX3d4dk1MRG94S0JJUzg2aFlBc3ZoT0R4Y1JQeXJWVTlVakEwZWVpZFd0bzk1dG4wSlRFVDVyd2RVTGVGX3RCOVR4QUxKblZVV1dpVnVQdXBXaFFGVkF1MnlQVkhMZHo3S2pLbHc?oc=5"
     }
    ],
-   "score": 23.9
+   "score": 23.7
   },
   {
    "id": "431a4f7158",
@@ -1249,14 +1322,53 @@
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 23.8
+   "score": 23.6
   },
   {
-   "id": "d7791e3876",
-   "titulo": "Cartas de Leitores",
-   "url": "https://valor.globo.com/opiniao/noticia/2026/12/30/2126979f-cartas-de-leitores.ghtml",
-   "veiculo": "Valor",
-   "publicado": "2026-12-30T08:00:01+00:00",
+   "id": "801fc88417",
+   "titulo": "Ibovespa sobe 0,74% e fecha aos 168.225 pontos",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaFY4SmhCUjl2OFFveEpLMUlsUWZ2NFlkeEdoU19DN1dPaUlGLWJEb1FScURuT2x0ZlY2MXhxTHBGcUUzSEFoWUE4U210QUZWM0dibV9NWTNQLVFqTGJyNDNUWm9Bc2JzUVc2MlFWbTBFeHBnNzdnX1ZsYUwtSUdMVDJjNzZ2Qk1zMmV6RTd6MA?oc=5",
+   "veiculo": "SpaceMoney",
+   "publicado": "2026-12-30T13:29:20+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Ibovespa+sobe+0%2C74%25+fecha+aos+168.225+pontos",
+   "veiculos": 6,
+   "rotina": true,
+   "outras": [
+    {
+     "veiculo": "Guia do Investidor",
+     "titulo": "Ibovespa: B3 não confirma abertura aos 168.583 pontos",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZ3dmTHJpTWc4cldiUFhUVFhCUThZenI5T3dHSlpoRTRic2pEMW5qcDh5TGhGMUU4OWVGUTFvdEZfb0F1R3dVTFRtSS1UVHFGaGwxNGgxNTU5YTd5YTVFXzdEVmxBY1dXMUZxQ0pQck55MTYwZjlqRE5GMWVuYTJyZ1JPamlQM2hNRk9VbFFQNzE?oc=5"
+    },
+    {
+     "veiculo": "Jovem Pan",
+     "titulo": "Ibovespa abre em alta de 0,21%, aos 168.583 pontos, nesta quarta-feira (30/12)",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tMkRQdGQ2MlZhYkY4UzlPcWtYSGlBUzFtVkQzeDhHcEhHX1d4R085bEhWZnJaN0IzbmxCQmxtUUNpVllxNlZiZmVIYmp6VzdQSFFIb09lZ09QaEJNZ1d2Nk56QUUwLWIxUnc?oc=5"
+    },
+    {
+     "veiculo": "SpaceMoney",
+     "titulo": "Ibovespa sobe 0,74% e fecha aos 168.225 pontos",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaFY4SmhCUjl2OFFveEpLMUlsUWZ2NFlkeEdoU19DN1dPaUlGLWJEb1FScURuT2x0ZlY2MXhxTHBGcUUzSEFoWUE4U210QUZWM0dibV9NWTNQLVFqTGJyNDNUWm9Bc2JzUVc2MlFWbTBFeHBnNzdnX1ZsYUwtSUdMVDJjNzZ2Qk1zMmV6RTd6MA?oc=5"
+    },
+    {
+     "veiculo": "Tribuna do Sertão",
+     "titulo": "Ibovespa sobe 0,74% e fecha aos 168.224 pontos",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYzltTGp4SDNfMU12emlXNDBMbUkteTdUbnlXSVNxWURPMVFlM1QtQnhoSnhIdzlxQ2dVZnlhTUxpa3kxZENvYjB1OW0xLUNJelNQU3ZyN1lUZ3NHNlFuQllCUktKdlhEb3IxQ01JTFRXV01ZaEVkUGNPLWthOXA1aFlzQ1RnRjBEcGRiV244OG9IZklWY24yeC00UkQzS2RSSWkwT3d3?oc=5"
+    }
+   ],
+   "score": 23.1
+  },
+  {
+   "id": "41643f9d8d",
+   "titulo": "Governo planeja retirar gradualmente subsídio à gasolina a partir de janeiro",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-planeja-retirar-gradualmente-subsidio-a-gasolina-a-partir-de-janeiro.shtml",
+   "veiculo": "Folha",
+   "publicado": "2026-12-30T10:30:00+00:00",
    "temas": [
     "economia",
     "mercado",
@@ -1264,11 +1376,17 @@
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Cartas+Leitores",
-   "veiculos": 1,
+   "busca_video": "https://www.youtube.com/results?search_query=Governo+planeja+retirar+gradualmente+subs%C3%ADdio+gasolina+partir+janeiro",
+   "veiculos": 2,
    "rotina": false,
-   "outras": [],
-   "score": 23.0
+   "outras": [
+    {
+     "veiculo": "Jornal O Sul",
+     "titulo": "Governo federal planeja retirar gradualmente subsídio à gasolina a partir de janeiro",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVWlJbFRPS3hqRDZ1N3NNYXpJU0tBNkhhR1RXTTllUmQ0eTI2aUtWbWVSS0U5dDBfWnpsLVY4S2RzdGFNRGhEdUxYdG5QTEFRTWFJcHRQakpTRUF6LVFKTFBlbGQ5RkRBMkhHQU5HRkoxdHRxLXNHUkxKRHlkTVNrTmQxa2psNGlycGIxM2FXbGdaeXp6Z3IwNnRpSl9XYkk5ZEFYYVpPUlg5Y0wtM0HSAbMBQVVfeXFMTlBKMzVTbVNrZmNGOXRJWkM1LWxOYW5iRGtaTUI2RV9JTnhxanRwY2gzTDhtSzMydzkteGl2V2R0REdwaTV0cXFuNmpzQTF3ZjEwNHhGcmJSMjhvZmhqaFFqREx0Uy02NTlzOFV6bDI4NzlXenVoR3JLS2t3S3dnQm5IaGg4bnNycHBFbV82dm5nOEVPbkl5NXhaS2VTMGhQT3VYbU9FLWtKTnkxRGt3VTNveU0?oc=5"
+    }
+   ],
+   "score": 22.8
   },
   {
    "id": "dad009e7b9",
@@ -1298,35 +1416,7 @@
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd0gzQlhFYXl4dTRHZWswazNrRFEwTUk0bmFmVmo2clBiRUVkVkhPX2F2ekxIR3hRSnpaSjRoQjVYOUhQRTJSdU4tXzVzRnVFN2xYS2V3VW15UEtIOGFsT0tvZ3RkQ1FaUUkwRzRLQXdfc0FleFNzaG1IZ3ZvTmFsVnRBSGhKOHBROGdFR0NicXFSZw?oc=5"
     }
    ],
-   "score": 22.8
-  },
-  {
-   "id": "813b15c79b",
-   "titulo": "Bradesco, Totvs, Minerva e mais ações para acompanhar hoje",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZlZSTkd0UkVMR3pwV2J2RXlvZkdRenhHWkVQQ2d6SVA0ZG1NWkNPVF91SFEzRGY2QWFKNV9ZUTRZaF9wazB4eXFkQ3p5VDRVaGFDcnY3d3dwbzNlTVlDVnhPQU16aDNIWnhzLVJSN3lHUU1GS1ZIVHBpeUVGNUlnZnpodDdhRFhYaHFFTDVpT2w2My1UR1dDZzRrY9IBoAFBVV95cUxOVWdOV21qdUJkb3ZrdmVvQWFMdnotZUttU2c2Z3BIT21zOTluakRtbmhkYkd5SkU4SjJCMFZMUVh5bkRuSjZRS0Nhb1dRaC1yS0RWc0Uwb0J6VFhCWGxqcjhSTVR0ZGlSZ0xzVFlPaXZDSmQtcTlHWi1WZGZOd3hYbGdMLW9nTUVlb0xWUXhkOFJqMGlPY092a0pSd2ZTNWtF?oc=5",
-   "veiculo": "InfoMoney",
-   "publicado": "2026-12-30T12:00:00+00:00",
-   "temas": [
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Bradesco%2C+Totvs%2C+Minerva+mais+a%C3%A7%C3%B5es+para+acompanhar+hoje",
-   "veiculos": 3,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-     "titulo": "Mata-mata de ações do Ibovespa hoje: Itaú (ITUB4) x Bradesco (BBDC4)4",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZFdJZnlCa0h1ek82XzVUZXhjeVdwVzVua3N3M0FiSjdGVnlKTVB1YVBUa0gwMmpFMzczUmFobHpjQ010V1BzT3oybUpUU0ZWeDZEVldZakpjbnFETW9BTS1Ua2stMnBWTncyUC05SUtWbkhiTloySUlZQmlzejZFdFpDTjJVaThmellseElzRlRlYWJtMTBZRndoQTVGY2ljeWtpZTBTQU0tOE0?oc=5"
-    },
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "Itaú, B3 e mais 7 ações: prazo para proventos acaba hoje",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNDlUak9xUmlEc3BBWHoyYmJtX3FiYk96X1N3M0t2dGVDODJJcXF3Ni1HSjNYZF96LWI5RWVJN3ZqMGZkbWxDUnZ5S2hkU3BYMFkwYTFNYkZFUFVXU2xoZ2tvWnlYNDQ0VEE2bUpaWTBReVNkU29PaDVEX1RvTEtaLWcyY1FvOGtnc0I5N0xLcnM?oc=5"
-    }
-   ],
-   "score": 22.7
+   "score": 22.6
   },
   {
    "id": "8ccc638dfb",
@@ -1349,7 +1439,7 @@
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQ2cwdm9icHBKRWlTb0tSRnctM0F2Z1lOQzVJRUptVDJwbTZvSnZBOW00Um96aWZXRHZiSnVEY2UyOGZiYXpxWGY2UUJWZE9id253NEtaZ3BvaEhlTmRxZXg2RzdQOFBrVjgyZE1Jb0NKNGFjVXEtUDhScnItenAyaVc0eXhabmdXYzJDM2RtcHVXcEY5MDZOYUtOVmdTbG1PN2h0WGl6Rkk1MVpqTlF4Q2JlLTNwbTZPRENnWHZ2WGF1elo2S0JyZUZfRnAxaFB3R0dvYkFMSW12OExaa3ZoX2ZR0gHwAUFVX3lxTFBsRVBKeDRMallpTWoxdTBqWnZfY29PQnduTXJ6emNMem1vRWNSTWtKWUxlZVRydlFnQklOXzB1Y1o4N0YzMFBXOWlzUmFROU9PMDlmVnZVY2lhMVdTTVUtak9ablJtNG5seVJtVHJiVmZWOUwxV3ZadFhyMzY5M19oMkNGb1ZndnROUjNSdmxjVF9RLXdqZ0EyRDRQOUtyLTJkOHNzZWpBbzRxcjNPR2hFQXRsdmJqUjA4RzY5NXVxUm1LalUzTWJiaFR3SENrTU9pZXQ5MC1IQXFHc3NyOE9GVW45NkNCSjV0dUg2WEhBYQ?oc=5"
     }
    ],
-   "score": 22.5
+   "score": 22.2
   },
   {
    "id": "c249a40e86",
@@ -1372,97 +1462,7 @@
      "url": "https://www.bbc.com/portuguese/articles/cmn889x61ldqo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "score": 22.4
-  },
-  {
-   "id": "8c2cf73ca8",
-   "titulo": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda",
-   "veiculo": "Agência Brasil",
-   "publicado": "2026-12-30T08:06:00-03:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=LCI+LCA+passam+pagar+2027+veja+que+muda",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 22.3
-  },
-  {
-   "id": "93d0e8a84a",
-   "titulo": "ENTENDA A ALIANÇA OCULTA DA ELITE BRASILEIRA COM OS EUA PARA TRAVAR O PAÍS",
-   "url": "https://www.youtube.com/watch?v=p7y7MUXuvFU",
-   "veiculo": "MyNews",
-   "publicado": "2026-12-30T15:00:36+00:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=ENTENDA+ALIAN%C3%87A+OCULTA+ELITE+BRASILEIRA+COM+EUA+PARA+TRAVAR",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 22.1,
-   "video_url": "https://www.youtube.com/watch?v=p7y7MUXuvFU",
-   "video_canal": "MyNews",
-   "video_por_hora": 373,
-   "video_acima_mediana": 4.2,
-   "videos": [
-    {
-     "canal": "MyNews",
-     "titulo": "ENTENDA A ALIANÇA OCULTA DA ELITE BRASILEIRA COM OS EUA PARA TRAVAR O PAÍS",
-     "url": "https://www.youtube.com/watch?v=p7y7MUXuvFU",
-     "por_hora": 373
-    }
-   ]
-  },
-  {
-   "id": "f6b63a93d1",
-   "titulo": "Abono salarial: prazo para saque termina nesta quarta-feira",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/abono-salarial-prazo-para-saque-termina-nesta-quarta-feira",
-   "veiculo": "Agência Brasil",
-   "publicado": "2026-12-30T07:27:00-03:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Abono+salarial+prazo+para+saque+termina+nesta+quarta+feira",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Folha",
-     "titulo": "Prazo do PIS/Pasep termina nesta quarta com 239 mil saques pendentes; veja como consultar e receber",
-     "url": "https://www1.folha.uol.com.br/mercado/2026/12/prazo-do-pispasep-termina-nesta-quarta-com-239-mil-saques-pendentes-veja-como-consultar-e-receber.shtml"
-    }
-   ],
-   "score": 22.0
-  },
-  {
-   "id": "98ace6d21f",
-   "titulo": "Alta da dívida bruta expõe desequilíbrio entre juros e avanço do PIB",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oZEpDc3pGOEZpaWplTzVsRTZ3U3BjbVo4VUdXRThNU2ZUdExlbDN1VHEwYTlCM3B3RVlmRGFTdk1KcUxTcXFENlp0S1dYRG9Kc1c2Q2dVMXFSQ1NVdnZpc1N0M05KcWVWa3ZSQl9rNXNvdDZR?oc=5",
-   "veiculo": "Economic News Brasil",
-   "publicado": "2026-12-30T17:16:00+00:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Alta+d%C3%ADvida+bruta+exp%C3%B5e+desequil%C3%ADbrio+entre+juros+avan%C3%A7o+PIB",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 21.9
+   "score": 22.2
   }
  ],
  "falas_e_videos": [
@@ -1471,7 +1471,7 @@
    "titulo": "Lula liga para presidente de Cuba após ataque dos EUA | InfoMoney News",
    "url": "https://www.youtube.com/watch?v=dlYpl2UzqRQ",
    "veiculo": "InfoMoney",
-   "publicado": "2026-12-30T17:30:44.750138+00:00",
+   "publicado": "2026-12-30T17:30:08+00:00",
    "temas": [
     "politica"
    ],
@@ -1502,23 +1502,29 @@
      "url": "https://www.youtube.com/watch?v=yCnxsbErdQE"
     }
    ],
-   "score": 53.0,
+   "score": 54.2,
    "video_url": "https://www.youtube.com/watch?v=qxDVuuzIVCw",
    "video_canal": "SBT News",
-   "video_por_hora": 22533,
-   "video_acima_mediana": 31.9,
+   "video_por_hora": 21062,
+   "video_acima_mediana": 32.4,
    "videos": [
     {
      "canal": "SBT News",
      "titulo": "Presidente cubano agradece a Lula por condenar ataque dos EUA | #NewsNoite",
      "url": "https://www.youtube.com/watch?v=qxDVuuzIVCw",
-     "por_hora": 22533
+     "por_hora": 21062
     },
     {
      "canal": "UOL",
      "titulo": "Trump envia representante especial e  novo embaixador dos EUA no Brasil para a posse de Lula",
      "url": "https://www.youtube.com/watch?v=yCnxsbErdQE",
-     "por_hora": 9500
+     "por_hora": 9000
+    },
+    {
+     "canal": "UOL",
+     "titulo": "Trump envia representante especial e novo embaixador dos EUA no Brasil para a posse de Lula",
+     "url": "https://www.youtube.com/watch?v=UvR615GHaYQ",
+     "por_hora": 4311
     },
     {
      "canal": "Record News",
@@ -1527,86 +1533,16 @@
      "por_hora": 3208
     },
     {
-     "canal": "UOL",
-     "titulo": "Trump envia representante especial e novo embaixador dos EUA no Brasil para a posse de Lula",
-     "url": "https://www.youtube.com/watch?v=UvR615GHaYQ",
-     "por_hora": 2846
-    },
-    {
      "canal": "Band Jornalismo",
      "titulo": "Lula conversa com presidente de Cuba após ataque dos EUA | Bora Brasil",
      "url": "https://www.youtube.com/watch?v=Xp6OIoAnjWc",
-     "por_hora": 1140
+     "por_hora": 1180
     },
     {
      "canal": "SBT News",
      "titulo": "Lula liga para presidente de Cuba e condena ataque dos EUA | #NewsNoite",
      "url": "https://www.youtube.com/watch?v=XBun2-kutOo",
-     "por_hora": 1125
-    }
-   ]
-  },
-  {
-   "id": "7c24f70f6d",
-   "titulo": "Banco do Brasil confirma indicação de Rossano Maranhão à presidência",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-confirma-indicacao-de-rossano-maranhao-presidencia",
-   "veiculo": "Agência Brasil",
-   "publicado": "2026-12-30T16:18:32+00:00",
-   "temas": [
-    "economia",
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Banco+Brasil+confirma+indica%C3%A7%C3%A3o+Rossano+Maranh%C3%A3o+presid%C3%AAncia",
-   "veiculos": 22,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "BM&C",
-     "titulo": "Banco do Brasil muda comando e mercado reage, mas crise rural segue aberta",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdVdMUnZ1X3lScXYxSnhXOWFDVHJPczFnUUl4dXNwR0FicUdId1RwdDZDaTk4bVEwYWtuX3ota0o2U1ktWlJCWm05R2NFRnVRS3pYUnBmYW54alhOdDZnejBZMnpJRXlXMm8zQVZqOXZoc2FvQWpLdy1kUmFyMkdTT1Rqak5BNlpNN09zUjM0WkpNTnBONXFTZWxnNjRRZEVHZ1pRbHhMOUY0eE1Xb1RLdHpNWUtYRHM?oc=5"
-    },
-    {
-     "veiculo": "ADVFN",
-     "titulo": "Banco do Brasil troca comando em meio à crise de inadimplência no agronegócio",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdk5qUllqLUh1WnB1Mk1ySHFXVFBxcDNYcVdDWEZhdFNFUXN4bE5lMG84Y0NkTXI3YU5JNkViVzhiRG5HM05pRnJ0cmJVRzUzZk5Ya3ZfWXdEX3BieWpTN29vblhFUDlnb3pveFZVRldaTFFjWUlKUkFUbXE4Ujh4YXVsb0I3eklwTUZaR2UtMV9aQTRMMGdRbFhDRGxGUQ?oc=5"
-    },
-    {
-     "veiculo": "VEJA",
-     "titulo": "Banco do Brasil: O que o mercado espera de Rossano Maranhão",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdnRMcmlzbWEzN2ZRQUM1YU5HRkJLdEZjektJMzhKaG1RZlo0b1hYSDZRVnZENV9Rdk52MUh3OEhzZmZGUVlWZ3pYaHA0UFBzQVRKWDBNclJfMGFWMS1UYV8yaWJtUnNyMnh5Rl9kcTQ1QnNPdER5cmwzYWh6dm9UWWRHTkNXRFZfd19SbXJOczA4Ti1GOW5zeEJ5M2x1SHVjWlNVVFBSa0pNclFoM19Zaw?oc=5"
-    },
-    {
-     "veiculo": "Portal NE9",
-     "titulo": "Rossano Maranhão é indicado para voltar ao comando do Banco do Brasil",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMXZncExaWUQybDRJclhweVBaS1VkNWp4ZEstN01Mb2JKMWI2dDB3ckpPN09qa0RlTWZWNVRTYTV6TGswYnNOMFBIYk5BWVFHX2oxOWdNd0xpcVNEblFELU9rV3NmOEFQNUFLbEtTbWlaV0thaHdIZEw3bDIwUnA0SDBFWUFfOHhQSlU5V3RpNnZqcHc?oc=5"
-    }
-   ],
-   "score": 42.7,
-   "video_url": "https://www.youtube.com/watch?v=yuAhCUX8V98",
-   "video_canal": "GloboNews",
-   "video_por_hora": 611,
-   "video_acima_mediana": 1.4,
-   "videos": [
-    {
-     "canal": "GloboNews",
-     "titulo": "Lula troca comando do Banco do Brasil e define novos nomes para ministérios",
-     "url": "https://www.youtube.com/watch?v=yuAhCUX8V98",
-     "por_hora": 611
-    },
-    {
-     "canal": "InfoMoney",
-     "titulo": "Lula confirma Rossano Maranhão na presidência do Banco do Brasil | InfoMoney News",
-     "url": "https://www.youtube.com/watch?v=hvvsN3UrqMg",
-     "por_hora": 140
-    },
-    {
-     "canal": "Band Jornalismo",
-     "titulo": "Governo Lula indica Rossano Maranhão para presidência do Banco do Brasil | Jornal da Noite",
-     "url": "https://www.youtube.com/watch?v=RFHUVTQO4_g",
-     "por_hora": 92
+     "por_hora": 1059
     }
    ]
   },
@@ -1624,7 +1560,7 @@
    "video": true,
    "declaracao": false,
    "busca_video": "https://www.youtube.com/results?search_query=Alcolumbre+aumenta+aux%C3%ADlio+moradia+cota+senadores+InfoMoney+News",
-   "veiculos": 12,
+   "veiculos": 11,
    "rotina": false,
    "outras": [
     {
@@ -1633,14 +1569,14 @@
      "url": "https://www.youtube.com/watch?v=1TkiTChmaJY"
     },
     {
-     "veiculo": "CNN Brasil",
-     "titulo": "Cleitinho aciona TCU contra aumento de 90% no auxílio-moradia de senadores a partir de 2027",
-     "url": "https://www.cnnbrasil.com.br/politica/cleitinho-aciona-tcu-contra-aumento-de-90-no-auxilio-moradia-de-senadores-a-partir-de-2027/"
-    },
-    {
      "veiculo": "pnba.com.br",
      "titulo": "Auxílio-moradia de senadores pode subir 90% em 2027 | PNBA",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNHFrT0NJMUlVMXlCTGxMZExzN0RnYVh5N0YxRlF4aDl2T2dmR1hzQVM3cHk0M0x6RGhvaFNCZERqdk5qekRsRVQtdGlKQ3E1UjJacVdpa085MUJwbGhVVFVWNjkycjJySS1HLWVrWTNXeE9nbVNQc3FUODFSMU5DWU5YNWcxTkZySHlWN203UHIydw?oc=5"
+    },
+    {
+     "veiculo": "Paraíba Dia a Dia",
+     "titulo": "Alcolumbre aumenta auxílio-moradia do Senado em 90%, reajusta cota e permite gasto com IA",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUG9YRXdwTHRpNVhGWndjY3I4czE2MjlwMmpCeTl5YXBrVURDVDQ5VDFvZEVYaFNRcTctODVKdVFyN1o2Q0FHUDAzQ3ViLXdrU3NwSExQUEN0N0o1MHBobk9yNzdpZHFadnNBMm83QWpnZ3JsV0hVUXlKTUxxNW1Ebm5wMmg4SlJmamFYd2ozcW40ZEZ5SHJpdE5MWWxLa2VNdFpmUTBmVk0tVkw2NnlYRmZoTVhpYWpXYlE?oc=5"
     },
     {
      "veiculo": "www.radio96fmns.com.br",
@@ -1648,37 +1584,131 @@
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQY2l3ZDhXS1pwNzhNR2JITXUxUEo3NFF4Mi0tcUdFYWFEVF9vNll4c2EwM0VBeFotbS10dEZZWEJqejJEaUpqTjdtSVM2VDVPQW1oT2J1SlBOdE95bXVGTjFJV05sdWx4M01PWGZJYUVYSlktVGZtNGNTZk5jSEY5RFgteGp6cGVFNG1GTGFaMU5LdlZRRGU2dGdSX0xsMmNVREJkUGI2c2NyX2RJM2dGZU1HTVlZUk1FeDFhcVRrMFNWRURnVnc?oc=5"
     }
    ],
-   "score": 39.9,
+   "score": 39.7,
    "video_url": "https://www.youtube.com/watch?v=RTsxZQ5FNhY",
    "video_canal": "GloboNews",
-   "video_por_hora": 545,
-   "video_acima_mediana": 1.2,
+   "video_por_hora": 522,
+   "video_acima_mediana": 1.0,
    "videos": [
     {
      "canal": "GloboNews",
      "titulo": "Alcolumbre autoriza aumento de 90% no auxílio-moradia dos senadores",
      "url": "https://www.youtube.com/watch?v=RTsxZQ5FNhY",
-     "por_hora": 545
+     "por_hora": 522
     },
     {
      "canal": "UOL",
      "titulo": "Alcolumbre aumenta auxílio-moradia e cota parlamentar para senadores a partir de 2027",
      "url": "https://www.youtube.com/watch?v=1TkiTChmaJY",
-     "por_hora": 135
+     "por_hora": 142
     },
     {
      "canal": "InfoMoney",
      "titulo": "Alcolumbre aumenta auxílio-moradia e cota de senadores | InfoMoney News",
      "url": "https://www.youtube.com/watch?v=-mcaZ7vNleY",
-     "por_hora": 100
+     "por_hora": 95
     }
    ]
   },
   {
-   "id": "56b6d2620b",
-   "titulo": "Governo cassa aposentadoria de Silvinei Vasques, ex-diretor da PRF",
-   "url": "https://www.cnnbrasil.com.br/politica/governo-cassa-aposentadoria-de-silvinei-vasques-ex-diretor-da-prf/",
-   "veiculo": "CNN Brasil",
+   "id": "75ef23c6c2",
+   "titulo": "Dívida pública sobe para 83,6% do PIB em novembro, maior patamar desde março de 2021",
+   "url": "https://www.estadao.com.br/economia/divida-publica-sobe-para-836-do-pib-em-novembro-maior-patamar-desde-marco-de-2021/",
+   "veiculo": "Estadão",
+   "publicado": "2026-12-30T17:58:06+00:00",
+   "temas": [
+    "economia",
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=D%C3%ADvida+p%C3%BAblica+sobe+para+83%2C6%25+PIB+novembro%2C+maior+patamar",
+   "veiculos": 5,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Jovem Pan News",
+     "titulo": "Dívida pública chega a 83,6% do PIB e atinge maior nível desde 2021 | TEMPO REAL",
+     "url": "https://www.youtube.com/watch?v=eyuW_IFk8T4"
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Contas públicas têm déficit de R$ 12,4 bilhões em novembro; dívida sobe para 83,6% do PIB, maior nível em quase seis anos",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/30/contas-publicas-tem-deficit-de-r-124-bilhoes-em-novembro-divida-sobe-para-836percent-do-pib-maior-nivel-em-quase-seis-anos.ghtml"
+    },
+    {
+     "veiculo": "SpaceMoney",
+     "titulo": "Dólar americano atinge maior nível desde março de 2025",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZkpsU0s5NG1WRngwRjQzRjk0MEFtMkVydVI0YkVyMGZTZkN5TDlwdmcwTGRMMDg5Q0JsanY3MnV4M2d5dEJQaUNGdWsyY2t3bElGSmhkT0pSUVF5N0RKMVdXNU1fWFlTNEo0dF82ZjNQeXBudHRUQU1ER3IwY21EZ29yclFvdXhLSmlHclNPczlEdFJTX1E?oc=5"
+    },
+    {
+     "veiculo": "Folha",
+     "titulo": "Contas públicas têm déficit de R$ 47 bilhões no ano até novembro, melhor resultado de Lula 3",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/contas-publicas-tem-deficit-de-r-47-bilhoes-no-ano-ate-novembro-melhor-resultado-de-lula-3.shtml"
+    }
+   ],
+   "score": 38.1,
+   "video_url": "https://www.youtube.com/watch?v=eyuW_IFk8T4",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 484,
+   "video_acima_mediana": 0.6,
+   "videos": [
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Dívida pública chega a 83,6% do PIB e atinge maior nível desde 2021 | TEMPO REAL",
+     "url": "https://www.youtube.com/watch?v=eyuW_IFk8T4",
+     "por_hora": 484
+    }
+   ]
+  },
+  {
+   "id": "756696c8e7",
+   "titulo": "Dívida bruta do Brasil chega a 83,6% do PIB, maior nível desde 2021",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/divida-bruta-do-brasil-chega-a-836-do-pib-maior-nivel-desde-2021.shtml",
+   "veiculo": "Folha",
+   "publicado": "2026-12-30T10:21:00-03:00",
+   "temas": [
+    "economia",
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=D%C3%ADvida+bruta+Brasil+chega+83%2C6%25+PIB%2C+maior+n%C3%ADvel+desde",
+   "veiculos": 3,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "UOL Economia",
+     "titulo": "D�vida bruta do Brasil chega a 83,6% do PIB, maior n�vel desde a pandemia",
+     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/30/divida-bruta-do-brasil-vai-a-836-do-pib-em-novembro-diz-bc.ghtm"
+    },
+    {
+     "veiculo": "Jovem Pan News",
+     "titulo": "MORTE DE GOLEIRO DIÓGENES | DÍVIDA PÚBLICA ATINGE MAIOR NÍVEL DESDE 2021 | TEMPO REAL - 30/12/2026",
+     "url": "https://www.youtube.com/watch?v=VCCeLpBd7lY"
+    }
+   ],
+   "score": 34.1,
+   "video_url": "https://www.youtube.com/watch?v=VCCeLpBd7lY",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 251,
+   "video_acima_mediana": 0.3,
+   "videos": [
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "MORTE DE GOLEIRO DIÓGENES | DÍVIDA PÚBLICA ATINGE MAIOR NÍVEL DESDE 2021 | TEMPO REAL - 30/12/2026",
+     "url": "https://www.youtube.com/watch?v=VCCeLpBd7lY",
+     "por_hora": 251
+    }
+   ]
+  },
+  {
+   "id": "b9f3406c30",
+   "titulo": "Preso na Papudinha, Silvinei Vasques perde aposentadoria de R$ 23 mil",
+   "url": "https://www.youtube.com/watch?v=Yce_7ma6rNs",
+   "veiculo": "GloboNews",
    "publicado": "2026-12-30T16:13:51+00:00",
    "temas": [
     "comportamento",
@@ -1687,136 +1717,21 @@
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Governo+cassa+aposentadoria+Silvinei+Vasques%2C+diretor+PRF",
-   "veiculos": 3,
+   "busca_video": "https://www.youtube.com/results?search_query=Preso+Papudinha%2C+Silvinei+Vasques+perde+aposentadoria+mil",
+   "veiculos": 1,
    "rotina": false,
-   "outras": [
-    {
-     "veiculo": "GloboNews",
-     "titulo": "Preso na Papudinha, Silvinei Vasques perde aposentadoria de R$ 23 mil",
-     "url": "https://www.youtube.com/watch?v=Yce_7ma6rNs"
-    },
-    {
-     "veiculo": "InfoMoney",
-     "titulo": "Ministro da Justiça cassa aposentadoria de Silvinei, da PRF, que perde R$ 23 mil",
-     "url": "https://www.infomoney.com.br/politica/ministro-da-justica-cassa-aposentadoria-de-silvinei-da-prf-que-perde-r-23-mil/"
-    }
-   ],
-   "score": 34.8,
+   "outras": [],
+   "score": 28.3,
    "video_url": "https://www.youtube.com/watch?v=Yce_7ma6rNs",
    "video_canal": "GloboNews",
-   "video_por_hora": 3342,
-   "video_acima_mediana": 7.6,
+   "video_por_hora": 2799,
+   "video_acima_mediana": 5.6,
    "videos": [
     {
      "canal": "GloboNews",
      "titulo": "Preso na Papudinha, Silvinei Vasques perde aposentadoria de R$ 23 mil",
      "url": "https://www.youtube.com/watch?v=Yce_7ma6rNs",
-     "por_hora": 3342
-    }
-   ]
-  },
-  {
-   "id": "41643f9d8d",
-   "titulo": "Governo planeja retirar gradualmente subsídio à gasolina a partir de janeiro",
-   "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-planeja-retirar-gradualmente-subsidio-a-gasolina-a-partir-de-janeiro.shtml",
-   "veiculo": "Folha",
-   "publicado": "2026-12-30T15:01:17+00:00",
-   "temas": [
-    "economia",
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Governo+planeja+retirar+gradualmente+subs%C3%ADdio+gasolina+partir+janeiro",
-   "veiculos": 5,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Agora RN",
-     "titulo": "Gasolina pode subir em 1º de janeiro com a volta de R$ 0,10 por litro de imposto federal",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CSWx5LWcwdTVXX3d4dk1MRG94S0JJUzg2aFlBc3ZoT0R4Y1JQeXJWVTlVakEwZWVpZFd0bzk1dG4wSlRFVDVyd2RVTGVGX3RCOVR4QUxKblZVV1dpVnVQdXBXaFFGVkF1MnlQVkhMZHo3S2pLbHc?oc=5"
-    },
-    {
-     "veiculo": "folhadepatrocinio.com",
-     "titulo": "Gasolina vai subir em janeiro? O que muda no imposto em 2027",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvalNHQWJvUVF4RU43UlVRM0Y2ZnV2bGJXZUpDRUJxV1dIWFpfaGc5MmhsYkc0eU9lN3BfZ2ZuRkZYSm9ZY1BfeUxNemF2eWNoMDlRNjB4NmlJZU4taUFSNFpBRTQ0VERDQ1JFR0xyY0FIQmZPeERDUA?oc=5"
-    },
-    {
-     "veiculo": "Por Dentro de Tudo",
-     "titulo": "Gasolina pode ficar mais cara em janeiro: governo planeja cortar desconto no imposto",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUJBTExUWWtvUm0xSGh6dmtXU1RuMUpIaUJUTThOdC1hODVrUWRmd2xCODVKSnd1eEU0eUo4R004cnRBZEZCa2hDeWl1cUFTNVdUakRSUlZhVmU4TFo2UE8ybjU3M3hNWE5aS3FFVlJxNWNmVUpFNHRjTnpZZEFiUHZNd0F1amh6Vm16cTNaWnVnLWF2aFlSdGdaVG85OV9HNFoyYkFlSGIxa3I5Ti03MG5uR2tPUQ?oc=5"
-    },
-    {
-     "veiculo": "InfoMoney",
-     "titulo": "Governo reduz desoneração da gasolina e combustível pode ficar mais caro em janeiro | InfoMoney News",
-     "url": "https://www.youtube.com/watch?v=uMWiTbdW1NA"
-    }
-   ],
-   "score": 34.0,
-   "video_url": "https://www.youtube.com/watch?v=uMWiTbdW1NA",
-   "video_canal": "InfoMoney",
-   "video_por_hora": 29,
-   "video_acima_mediana": 0.6,
-   "videos": [
-    {
-     "canal": "InfoMoney",
-     "titulo": "Governo reduz desoneração da gasolina e combustível pode ficar mais caro em janeiro | InfoMoney News",
-     "url": "https://www.youtube.com/watch?v=uMWiTbdW1NA",
-     "por_hora": 29
-    }
-   ]
-  },
-  {
-   "id": "8c0ec03e92",
-   "titulo": "Desemprego fica em 5% até novembro, menor nível da série histórica, diz IBGE",
-   "url": "https://www1.folha.uol.com.br/mercado/2026/12/desemprego-fica-em-5-ate-novembro-menor-nivel-da-serie-historica-diz-ibge.shtml",
-   "veiculo": "Folha",
-   "publicado": "2026-12-30T11:51:49+00:00",
-   "temas": [
-    "economia",
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=Desemprego+fica+at%C3%A9+novembro%2C+menor+n%C3%ADvel+s%C3%A9rie+hist%C3%B3rica%2C+diz",
-   "veiculos": 6,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Imprensa 24h",
-     "titulo": "Desemprego em Sergipe cai a 7,4%, menor taxa em 14 anos",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCdUFLR2VldlpOQ0hIUTRqaW5rQ0dDckQ3bEZJdXhNVlNGTzlSQzI0LXFLSFUwT1V2TWhQS0NvVjZEZUZqa1BJWTVzZjJQNGVCQVN6NXlTdEVkenRwRFdLRlBNSG9CYkREeTJmVnBxNGU3RjhVUTNaOQ?oc=5"
-    },
-    {
-     "veiculo": "SBT News",
-     "titulo": "Desemprego cai para 5% no trimestre até novembro, menor índice da série histórica | #SBTBrasil",
-     "url": "https://www.youtube.com/watch?v=EufeBexdh28"
-    },
-    {
-     "veiculo": "TopElegance",
-     "titulo": "Desemprego cai para 5% e atinge a menor taxa da história no Brasil, aponta IBGE",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWWdIM3oySXR1RGRPU1JtYkE3b1plRzMzY25QVUFmZnd6anRULWVOWG8yMmc1SHJfRnFnd2dTcjRhXzFHeEJKOUVfZmtiS3VveWVDZGJMa0JibmgwRnhRejQ0cWU2RjNmQjQya25wVEtSNnpKQ01HZGF4RVNBVEdLODB6R3FYdmpMQUxKVE9DLWFBQUFlbzhRdnNHZ2VDYm9NZ21aRXlLT2VoVTN1Slp0aDJ6bFRvQ0NO?oc=5"
-    },
-    {
-     "veiculo": "Estadão",
-     "titulo": "Taxa de desemprego fica em 5% no trimestre encerrado em novembro, menor nível da série histórica",
-     "url": "https://www.estadao.com.br/economia/taxa-de-desemprego-ibge-pnad-continua-novembro-2026/"
-    }
-   ],
-   "score": 33.7,
-   "video_url": "https://www.youtube.com/watch?v=EufeBexdh28",
-   "video_canal": "SBT News",
-   "video_por_hora": 82,
-   "video_acima_mediana": 0.1,
-   "videos": [
-    {
-     "canal": "SBT News",
-     "titulo": "Desemprego cai para 5% no trimestre até novembro, menor índice da série histórica | #SBTBrasil",
-     "url": "https://www.youtube.com/watch?v=EufeBexdh28",
-     "por_hora": 82
+     "por_hora": 2799
     }
    ]
   },
@@ -1836,17 +1751,17 @@
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 27.0,
+   "score": 26.8,
    "video_url": "https://www.youtube.com/watch?v=Vtbop7pU8PM",
    "video_canal": "CNN Brasil",
-   "video_por_hora": 168,
-   "video_acima_mediana": 0.1,
+   "video_por_hora": 307,
+   "video_acima_mediana": 0.2,
    "videos": [
     {
      "canal": "CNN Brasil",
      "titulo": "Lula delega a Marco Aurélio articulação com o STF; ministros criticam escolha | BASTIDORES CNN",
      "url": "https://www.youtube.com/watch?v=Vtbop7pU8PM",
-     "por_hora": 168
+     "por_hora": 307
     }
    ]
   },
@@ -1886,68 +1801,52 @@
      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/29/governo-pede-aplicacao-de-lei-da-reciprocidade-contra-ue-por-barreiras-ao-agro-brasileiro.ghtml"
     }
    ],
-   "score": 26.2,
+   "score": 26.0,
    "video_url": "https://www.youtube.com/watch?v=cuDCyqbFTHs",
    "video_canal": "UOL",
-   "video_por_hora": 1500,
-   "video_acima_mediana": 0.8,
+   "video_por_hora": 1633,
+   "video_acima_mediana": 1.0,
    "videos": [
     {
      "canal": "UOL",
      "titulo": "Governo Lula inicia processo de reciprocidade contra a União Europeia por embargos à carne e às aves",
      "url": "https://www.youtube.com/watch?v=cuDCyqbFTHs",
-     "por_hora": 1500
+     "por_hora": 1633
     },
     {
      "canal": "SBT News",
      "titulo": "Brasil inicia processo para acionar Lei de Reciprocidade contra UE | #RadarNews",
      "url": "https://www.youtube.com/watch?v=ZcM8RRFhcbE",
-     "por_hora": 1184
+     "por_hora": 841
     }
    ]
   },
   {
-   "id": "873444d286",
-   "titulo": "Alcolumbre aumenta auxílio-moradia no Senado em 90% mirando reeleição | CNN NOVO DIA",
-   "url": "https://www.youtube.com/watch?v=ACtQWvKVjdo",
-   "veiculo": "CNN Brasil",
-   "publicado": "2026-12-30T12:32:44.750138+00:00",
+   "id": "abf7c20e85",
+   "titulo": "Lula deve anunciar novos ministros do quarto mandato",
+   "url": "https://www.youtube.com/watch?v=03T5bK1mccQ",
+   "veiculo": "Record News",
+   "publicado": "2026-12-30T17:15:19+00:00",
    "temas": [
     "politica"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Alcolumbre+aumenta+aux%C3%ADlio+moradia+Senado+90%25+mirando+reelei%C3%A7%C3%A3o+CNN",
-   "veiculos": 4,
+   "busca_video": "https://www.youtube.com/results?search_query=Lula+deve+anunciar+novos+ministros+quarto+mandato",
+   "veiculos": 1,
    "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Metrovale Notícias",
-     "titulo": "Auxílio-moradia do Senado sobe 90%: Alcolumbre reajusta valor de R$ 5,5 mil para R$ 10,5 mil",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ1R3TktKQjdXWjVicmx2Y1JmNVNQbzlVM1ZLVmRaa1haRmhBN0JsVHRKMGM1NHVPT3FhT2hFWTBsV2FaWlhhRXNpZTJjejBDYkFLOEd0MXk3TnN1dzYzcDZsR0U1MG4zT3NiWHAwcmljVWU3RDhvc2JqZVluWDlfMEVhQTl6QTBjLVNvcGQ3ZG50c2Zla09GWm9n?oc=5"
-    },
-    {
-     "veiculo": "Plantão Brasil",
-     "titulo": "Senado aprova reajuste que quase dobra valor do auxílio-moradia para parlamentares",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYNGhEMDNBN0xxT3BHQUI5aWFZS3llaGdPbEsxcFNoVV9FekFBbEhtQnY0WjR4RGpZZld5WXRzT1p0LVpHcUNYSzBudFJNRFB0TXFPTktXVXo?oc=5"
-    },
-    {
-     "veiculo": "coroataonlinema.com",
-     "titulo": "Auxílio-moradia de senadores sobe 90% e vai a R$ 10,4 mil por mês",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbmxyTDViallVVktSSERSUmoweUNHWDRQbkZmSmItb3VxTVVnbFNDN18wZFNmZTNxTjRVdVlsS2lqRXp6NzBsRDF0WEpmWmVRWmxwbk1fS2F1WWcwM0hGNE1PVk9EMXRMRzJGOGM2UTNCUURyTEFYaTlvUnFYN1BxOEVuaUNIcnU0MzVtVG95LWVraEx2QmNLUjdQUmFDdW01NEdDWUhTZ2s?oc=5"
-    }
-   ],
-   "score": 24.1,
-   "video_url": "https://www.youtube.com/watch?v=ACtQWvKVjdo",
-   "video_canal": "CNN Brasil",
-   "video_por_hora": 440,
-   "video_acima_mediana": 0.2,
+   "outras": [],
+   "score": 25.8,
+   "video_url": "https://www.youtube.com/watch?v=03T5bK1mccQ",
+   "video_canal": "Record News",
+   "video_por_hora": 483,
+   "video_acima_mediana": 4.1,
    "videos": [
     {
-     "canal": "CNN Brasil",
-     "titulo": "Alcolumbre aumenta auxílio-moradia no Senado em 90% mirando reeleição | CNN NOVO DIA",
-     "url": "https://www.youtube.com/watch?v=ACtQWvKVjdo",
-     "por_hora": 440
+     "canal": "Record News",
+     "titulo": "Lula deve anunciar novos ministros do quarto mandato",
+     "url": "https://www.youtube.com/watch?v=03T5bK1mccQ",
+     "por_hora": 483
     }
    ]
   },
@@ -1967,46 +1866,17 @@
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 22.1,
+   "score": 21.9,
    "video_url": "https://www.youtube.com/watch?v=p7y7MUXuvFU",
    "video_canal": "MyNews",
-   "video_por_hora": 373,
-   "video_acima_mediana": 4.2,
+   "video_por_hora": 550,
+   "video_acima_mediana": 6.4,
    "videos": [
     {
      "canal": "MyNews",
      "titulo": "ENTENDA A ALIANÇA OCULTA DA ELITE BRASILEIRA COM OS EUA PARA TRAVAR O PAÍS",
      "url": "https://www.youtube.com/watch?v=p7y7MUXuvFU",
-     "por_hora": 373
-    }
-   ]
-  },
-  {
-   "id": "abf7c20e85",
-   "titulo": "Lula deve anunciar novos ministros do quarto mandato",
-   "url": "https://www.youtube.com/watch?v=03T5bK1mccQ",
-   "veiculo": "Record News",
-   "publicado": "2026-12-30T17:15:19+00:00",
-   "temas": [
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Lula+deve+anunciar+novos+ministros+quarto+mandato",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 21.9,
-   "video_url": "https://www.youtube.com/watch?v=03T5bK1mccQ",
-   "video_canal": "Record News",
-   "video_por_hora": 124,
-   "video_acima_mediana": 1.0,
-   "videos": [
-    {
-     "canal": "Record News",
-     "titulo": "Lula deve anunciar novos ministros do quarto mandato",
-     "url": "https://www.youtube.com/watch?v=03T5bK1mccQ",
-     "por_hora": 124
+     "por_hora": 550
     }
    ]
   },
@@ -2032,17 +1902,98 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZWFyc1locHlvWWJYR3liU0ZLVmdvMmNFUmxQQ29MMEtlUk51dHdVOHpHUE9QZkpKVldhT2k4MmJWYjdoZ3hycFY1MDRCeTZPM2Z3NGY4U2daQVJMVFRGS0pqN1ZaMWIzMmFOMk9NbjNObldiN1dSNU9SNDMyWmlJVjFsOUo4eHZqaXctY3F1NXJpR25VN2JtNGdpQ3ozSGtyclpkM1FLM2lzbzRCUG40dC1ROA?oc=5"
     }
    ],
-   "score": 21.9,
+   "score": 21.8,
    "video_url": "https://www.youtube.com/watch?v=5x_TZY3QVb0",
    "video_canal": "UOL",
-   "video_por_hora": 104,
-   "video_acima_mediana": 0.1,
+   "video_por_hora": 302,
+   "video_acima_mediana": 0.2,
    "videos": [
     {
      "canal": "UOL",
      "titulo": "Lula não indicar ministro ao STF trava nomeações em 16 agências e deixa 43 vagas abertas",
      "url": "https://www.youtube.com/watch?v=5x_TZY3QVb0",
-     "por_hora": 104
+     "por_hora": 302
+    }
+   ]
+  },
+  {
+   "id": "e4cb5f8d3d",
+   "titulo": "Lula decide indicar Tomás Paiva, comandante do Exército, ao GSI | InfoMoney News",
+   "url": "https://www.youtube.com/watch?v=MNv5HDrpt24",
+   "veiculo": "InfoMoney",
+   "publicado": "2026-12-30T14:48:57+00:00",
+   "temas": [
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Lula+decide+indicar+Tom%C3%A1s+Paiva%2C+comandante+Ex%C3%A9rcito%2C+GSI+InfoMoney",
+   "veiculos": 2,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Jovem Pan News",
+     "titulo": "Lula escolhe general Tomás Paiva para assumir comando do GSI",
+     "url": "https://www.youtube.com/watch?v=Bno-9axdlb8"
+    }
+   ],
+   "score": 20.7,
+   "video_url": "https://www.youtube.com/watch?v=Bno-9axdlb8",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 2600,
+   "video_acima_mediana": 3.4,
+   "videos": [
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Lula escolhe general Tomás Paiva para assumir comando do GSI",
+     "url": "https://www.youtube.com/watch?v=Bno-9axdlb8",
+     "por_hora": 2600
+    },
+    {
+     "canal": "InfoMoney",
+     "titulo": "Lula decide indicar Tomás Paiva, comandante do Exército, ao GSI | InfoMoney News",
+     "url": "https://www.youtube.com/watch?v=MNv5HDrpt24",
+     "por_hora": 745
+    }
+   ]
+  },
+  {
+   "id": "873444d286",
+   "titulo": "Alcolumbre aumenta auxílio-moradia no Senado em 90% mirando reeleição | CNN NOVO DIA",
+   "url": "https://www.youtube.com/watch?v=ACtQWvKVjdo",
+   "veiculo": "CNN Brasil",
+   "publicado": "2026-12-30T12:06:45.109665+00:00",
+   "temas": [
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Alcolumbre+aumenta+aux%C3%ADlio+moradia+Senado+90%25+mirando+reelei%C3%A7%C3%A3o+CNN",
+   "veiculos": 3,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Metrovale Notícias",
+     "titulo": "Auxílio-moradia do Senado sobe 90%: Alcolumbre reajusta valor de R$ 5,5 mil para R$ 10,5 mil",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ1R3TktKQjdXWjVicmx2Y1JmNVNQbzlVM1ZLVmRaa1haRmhBN0JsVHRKMGM1NHVPT3FhT2hFWTBsV2FaWlhhRXNpZTJjejBDYkFLOEd0MXk3TnN1dzYzcDZsR0U1MG4zT3NiWHAwcmljVWU3RDhvc2JqZVluWDlfMEVhQTl6QTBjLVNvcGQ3ZG50c2Zla09GWm9n?oc=5"
+    },
+    {
+     "veiculo": "Plantão Brasil",
+     "titulo": "Senado aprova reajuste que quase dobra valor do auxílio-moradia para parlamentares",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYNGhEMDNBN0xxT3BHQUI5aWFZS3llaGdPbEsxcFNoVV9FekFBbEhtQnY0WjR4RGpZZld5WXRzT1p0LVpHcUNYSzBudFJNRFB0TXFPTktXVXo?oc=5"
+    }
+   ],
+   "score": 20.7,
+   "video_url": "https://www.youtube.com/watch?v=ACtQWvKVjdo",
+   "video_canal": "CNN Brasil",
+   "video_por_hora": 400,
+   "video_acima_mediana": 0.3,
+   "videos": [
+    {
+     "canal": "CNN Brasil",
+     "titulo": "Alcolumbre aumenta auxílio-moradia no Senado em 90% mirando reeleição | CNN NOVO DIA",
+     "url": "https://www.youtube.com/watch?v=ACtQWvKVjdo",
+     "por_hora": 400
     }
    ]
   }
@@ -2052,22 +2003,10 @@
    "titulo": "Presidente cubano agradece a Lula por condenar ataque dos EUA | #NewsNoite",
    "url": "https://www.youtube.com/watch?v=qxDVuuzIVCw",
    "canal": "SBT News",
-   "publicado": "2026-12-30T02:32:44.750138+00:00",
-   "views": 338000,
-   "por_hora": 22533,
-   "acima_mediana": 31.9,
-   "temas": [
-    "politica"
-   ]
-  },
-  {
-   "titulo": "Ameaça de drones cubanos aos EUA vira meme nas redes sociais",
-   "url": "https://www.youtube.com/watch?v=8PaWuXfbRjI",
-   "canal": "GloboNews",
-   "publicado": "2026-12-30T03:26:55+00:00",
-   "views": 154663,
-   "por_hora": 10971,
-   "acima_mediana": 24.8,
+   "publicado": "2026-12-30T02:06:45.109665+00:00",
+   "views": 337000,
+   "por_hora": 21062,
+   "acima_mediana": 32.4,
    "temas": [
     "politica"
    ]
@@ -2076,24 +2015,12 @@
    "titulo": "Trump envia representante especial e  novo embaixador dos EUA no Brasil para a posse de Lula",
    "url": "https://www.youtube.com/watch?v=yCnxsbErdQE",
    "canal": "UOL",
-   "publicado": "2026-12-30T16:32:44.750138+00:00",
-   "views": 9500,
-   "por_hora": 9500,
-   "acima_mediana": 5.2,
+   "publicado": "2026-12-30T16:06:45.109665+00:00",
+   "views": 18000,
+   "por_hora": 9000,
+   "acima_mediana": 5.5,
    "temas": [
     "politica"
-   ]
-  },
-  {
-   "titulo": "Inteligência de Israel alertou Trump sobre drones do Irã em Cuba",
-   "url": "https://www.youtube.com/watch?v=y4rJDpCwDRM",
-   "canal": "Jovem Pan News",
-   "publicado": "2026-12-30T12:38:18+00:00",
-   "views": 44229,
-   "por_hora": 9013,
-   "acima_mediana": 17.0,
-   "temas": [
-    "economia"
    ]
   },
   {
@@ -2101,9 +2028,9 @@
    "url": "https://www.youtube.com/watch?v=sncVXxIfu1c",
    "canal": "SBT News",
    "publicado": "2026-12-30T14:06:08+00:00",
-   "views": 19703,
-   "por_hora": 5722,
-   "acima_mediana": 8.1,
+   "views": 20378,
+   "por_hora": 5081,
+   "acima_mediana": 7.8,
    "temas": [
     "mercado"
    ]
@@ -2113,9 +2040,9 @@
    "url": "https://www.youtube.com/watch?v=6w5bkqC8kyA",
    "canal": "Band Jornalismo",
    "publicado": "2026-12-30T13:43:54+00:00",
-   "views": 21410,
-   "por_hora": 5613,
-   "acima_mediana": 8.9,
+   "views": 21979,
+   "por_hora": 5017,
+   "acima_mediana": 7.0,
    "temas": [
     "mercado"
    ]
@@ -2124,36 +2051,10 @@
    "titulo": "Governo de Cuba prende opositores após ataques militares dos EUA",
    "url": "https://www.youtube.com/watch?v=Z8B4622kDyA",
    "canal": "Jovem Pan News",
-   "publicado": "2026-12-30T12:32:44.750138+00:00",
-   "views": 20000,
-   "por_hora": 4000,
-   "acima_mediana": 7.5,
-   "temas": [
-    "politica"
-   ]
-  },
-  {
-   "titulo": "Preso na Papudinha, Silvinei Vasques perde aposentadoria de R$ 23 mil",
-   "url": "https://www.youtube.com/watch?v=Yce_7ma6rNs",
-   "canal": "GloboNews",
-   "publicado": "2026-12-30T16:13:51+00:00",
-   "views": 4394,
-   "por_hora": 3342,
-   "acima_mediana": 7.6,
-   "temas": [
-    "mercado",
-    "politica",
-    "comportamento"
-   ]
-  },
-  {
-   "titulo": "Lula cobra reação da ONU a ataque dos EUA contra Cuba e critica ‘unilateralismo’",
-   "url": "https://www.youtube.com/watch?v=aEN8pKnfRiE",
-   "canal": "Record News",
-   "publicado": "2026-12-29T17:32:44.750138+00:00",
-   "views": 77000,
-   "por_hora": 3208,
-   "acima_mediana": 26.5,
+   "publicado": "2026-12-30T13:06:45.109665+00:00",
+   "views": 23000,
+   "por_hora": 4600,
+   "acima_mediana": 6.1,
    "temas": [
     "politica"
    ]
@@ -2163,60 +2064,86 @@
    "url": "https://www.youtube.com/watch?v=UvR615GHaYQ",
    "canal": "UOL",
    "publicado": "2026-12-30T16:59:44+00:00",
-   "views": 1566,
-   "por_hora": 2846,
-   "acima_mediana": 1.6,
+   "views": 4815,
+   "por_hora": 4311,
+   "acima_mediana": 2.6,
    "temas": [
     "politica"
    ]
   },
   {
-   "titulo": "Lula pretende enviar carta ao Conselho de Segurança da ONU sobre ataque a Cuba",
-   "url": "https://www.youtube.com/watch?v=2aY35AphS7g",
-   "canal": "GloboNews",
-   "publicado": "2026-12-29T17:32:44.750138+00:00",
-   "views": 58000,
-   "por_hora": 2417,
-   "acima_mediana": 5.5,
+   "titulo": "Lula cobra reação da ONU a ataque dos EUA contra Cuba e critica ‘unilateralismo’",
+   "url": "https://www.youtube.com/watch?v=aEN8pKnfRiE",
+   "canal": "Record News",
+   "publicado": "2026-12-29T18:06:45.109665+00:00",
+   "views": 77000,
+   "por_hora": 3208,
+   "acima_mediana": 27.5,
    "temas": [
     "politica"
+   ]
+  },
+  {
+   "titulo": "Preso na Papudinha, Silvinei Vasques perde aposentadoria de R$ 23 mil",
+   "url": "https://www.youtube.com/watch?v=Yce_7ma6rNs",
+   "canal": "GloboNews",
+   "publicado": "2026-12-30T16:13:51+00:00",
+   "views": 5267,
+   "por_hora": 2799,
+   "acima_mediana": 5.6,
+   "temas": [
+    "mercado",
+    "politica",
+    "comportamento"
    ]
   },
   {
    "titulo": "Lula escolhe general Tomás Paiva para assumir comando do GSI",
    "url": "https://www.youtube.com/watch?v=Bno-9axdlb8",
    "canal": "Jovem Pan News",
-   "publicado": "2026-12-30T12:32:09+00:00",
-   "views": 11743,
-   "por_hora": 2344,
-   "acima_mediana": 4.4,
+   "publicado": "2026-12-30T13:06:45.109665+00:00",
+   "views": 13000,
+   "por_hora": 2600,
+   "acima_mediana": 3.4,
    "temas": [
     "politica"
+   ]
+  },
+  {
+   "titulo": "Posse de Lula: Juíza dá 48 horas para governo explicar como será controle de show de Roger Waters",
+   "url": "https://www.youtube.com/watch?v=0PimOLPcq9s",
+   "canal": "UOL",
+   "publicado": "2026-12-30T16:06:45.109665+00:00",
+   "views": 4200,
+   "por_hora": 2100,
+   "acima_mediana": 1.3,
+   "temas": [
+    "politica"
+   ]
+  },
+  {
+   "titulo": "Chuva derruba torre centenária de igreja histórica em Cuiabá #shorts",
+   "url": "https://www.youtube.com/watch?v=-tzqlAVWz38",
+   "canal": "Jovem Pan News",
+   "publicado": "2026-12-30T17:30:25+00:00",
+   "views": 1256,
+   "por_hora": 2074,
+   "acima_mediana": 2.7,
+   "temas": [
+    "mercado"
    ]
   },
   {
    "titulo": "Entenda o que causou o endividamento recorde do brasileiro | CNN NOVO DIA",
    "url": "https://www.youtube.com/watch?v=19F3LbGleyE",
    "canal": "CNN Brasil",
-   "publicado": "2026-12-30T12:32:44.750138+00:00",
-   "views": 10000,
-   "por_hora": 2000,
-   "acima_mediana": 1.1,
+   "publicado": "2026-12-30T12:06:45.109665+00:00",
+   "views": 11000,
+   "por_hora": 1833,
+   "acima_mediana": 1.4,
    "temas": [
     "mercado",
     "economia"
-   ]
-  },
-  {
-   "titulo": "Lula liga para líder de Cuba e presta solidariedade após ataques dos EUA ordenados por Trump",
-   "url": "https://www.youtube.com/watch?v=TP-zv8hjcxE",
-   "canal": "UOL",
-   "publicado": "2026-12-30T15:32:44.750138+00:00",
-   "views": 3900,
-   "por_hora": 1950,
-   "acima_mediana": 1.1,
-   "temas": [
-    "politica"
    ]
   },
   {
@@ -2224,11 +2151,35 @@
    "url": "https://www.youtube.com/watch?v=WW6XJd-xCJQ",
    "canal": "CNN Brasil",
    "publicado": "2026-12-30T17:09:35+00:00",
-   "views": 940,
-   "por_hora": 1880,
-   "acima_mediana": 1.0,
+   "views": 1711,
+   "por_hora": 1796,
+   "acima_mediana": 1.3,
    "temas": [
     "economia",
+    "politica"
+   ]
+  },
+  {
+   "titulo": "Lula liga para líder de Cuba e presta solidariedade após ataques dos EUA ordenados por Trump",
+   "url": "https://www.youtube.com/watch?v=TP-zv8hjcxE",
+   "canal": "UOL",
+   "publicado": "2026-12-30T15:06:45.109665+00:00",
+   "views": 5100,
+   "por_hora": 1700,
+   "acima_mediana": 1.0,
+   "temas": [
+    "politica"
+   ]
+  },
+  {
+   "titulo": "Após ataque, governo cubano convoca manifestação para demonstrar força e apoio popular ao regime",
+   "url": "https://www.youtube.com/watch?v=P42LCRlXCxE",
+   "canal": "GloboNews",
+   "publicado": "2026-12-29T18:06:45.109665+00:00",
+   "views": 38000,
+   "por_hora": 1583,
+   "acima_mediana": 3.2,
+   "temas": [
     "politica"
    ]
   }
@@ -2236,20 +2187,69 @@
  "faro": [
   {
    "tipo": "pauta",
-   "titulo": "S&P atribui nota de crédito global ‘B’ e perspectiva estável à Raízen Energia",
-   "url": "https://valor.globo.com/empresas/noticia/2026/12/30/sp-atribui-nota-de-crdito-global-b-e-perspectiva-estvel-razen-energia.ghtml",
+   "titulo": "GPA fecha acordo que prevê desconto de 76% em dívidas federais de R$ 10,3 bi",
+   "url": "https://www.moneytimes.com.br/gpa-faz-acordo-que-garante-desconto-de-76-em-dividas-federais-de-r103-bi-mazv/",
    "veiculos": [
-    "Money Times",
-    "Valor"
+    "Money Times"
    ],
-   "qtd_veiculos": 2,
-   "primeira_vez": "2026-12-30T12:15-03:00",
+   "qtd_veiculos": 1,
+   "primeira_vez": "2026-12-30T14:36-03:00",
    "temas": [
     "economia",
     "mercado"
    ],
-   "forca": 33.7,
-   "porque": "só 2 veículos (Money Times, Valor); apareceu às 12h15"
+   "forca": 35.8,
+   "porque": "só 1 veículo (Money Times); apareceu às 14h36"
+  },
+  {
+   "tipo": "pauta",
+   "titulo": "Bolsas europeias fecham em alta modesta com tecnologia e petróleo em queda",
+   "url": "https://www.infomoney.com.br/mercados/bolsas-europeias-fecham-em-alta-modesta-com-tecnologia-e-petroleo-em-queda/",
+   "veiculos": [
+    "InfoMoney",
+    "Money Times",
+    "TradeMap"
+   ],
+   "qtd_veiculos": 3,
+   "primeira_vez": "2026-12-30T13:02-03:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "forca": 32.0,
+   "porque": "só 3 veículos (InfoMoney, Money Times, TradeMap); apareceu às 13h02"
+  },
+  {
+   "tipo": "pauta",
+   "titulo": "Moraes nega redução de pena e mantém condenação de Augusto Heleno",
+   "url": "https://www.metropoles.com/colunas/manoela-alcantara/moraes-nega-reducao-de-pena-e-mantem-condenacao-de-augusto-heleno",
+   "veiculos": [
+    "Metrópoles"
+   ],
+   "qtd_veiculos": 1,
+   "primeira_vez": "2026-12-30T15:01-03:00",
+   "temas": [
+    "politica"
+   ],
+   "forca": 32.0,
+   "porque": "só 1 veículo (Metrópoles); apareceu às 15h01"
+  },
+  {
+   "tipo": "pauta",
+   "titulo": "SP encerra ciclo de quatro anos com expansão dos serviços públicos e recordes na saúde e na segurança",
+   "url": "https://www.cnnbrasil.com.br/branded-content/nacional/sudeste/sp/sp-encerra-ciclo-de-quatro-anos-com-expansao-dos-servicos-publicos-e-recordes-na-saude-e-na-seguranca/",
+   "veiculos": [
+    "CNN Brasil"
+   ],
+   "qtd_veiculos": 1,
+   "primeira_vez": "2026-12-30T14:53-03:00",
+   "temas": [
+    "economia",
+    "mercado",
+    "politica"
+   ],
+   "forca": 31.9,
+   "porque": "só 1 veículo (CNN Brasil); apareceu às 14h53"
   },
   {
    "tipo": "pauta",
@@ -2265,25 +2265,8 @@
    "temas": [
     "mercado"
    ],
-   "forca": 31.9,
+   "forca": 31.7,
    "porque": "só 3 veículos (Brasil 247, O GLOBO, www.plantaobrasil.net); apareceu às 13h51"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "Bolsas da Europa fecham em leve alta com tecnologia e petróleo em queda à espera do Fed",
-   "url": "https://www.moneytimes.com.br/bolsas-da-europa-fecham-em-leve-alta-com-tecnologia-e-petroleo-em-queda-a-espera-do-fed-jcav/",
-   "veiculos": [
-    "Money Times",
-    "TradeMap"
-   ],
-   "qtd_veiculos": 2,
-   "primeira_vez": "2026-12-30T13:02-03:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "forca": 30.9,
-   "porque": "só 2 veículos (Money Times, TradeMap); apareceu às 13h02"
   },
   {
    "tipo": "pauta",
@@ -2298,105 +2281,75 @@
     "economia",
     "mercado"
    ],
-   "forca": 29.9,
+   "forca": 29.6,
    "porque": "só 1 veículo (Economic News Brasil); apareceu às 14h16"
   },
   {
    "tipo": "pauta",
-   "titulo": "GPA fecha acordo de R$ 10 bi com PGFN, com aval do Assaí e encerramento de arbitragem",
-   "url": "https://valor.globo.com/empresas/noticia/2026/12/30/gpa-fecha-acordo-de-r-10-bi-com-pgfn-com-aval-do-assai-e-encerramento-de-arbitragem.ghtml",
+   "titulo": "GPA fecha acordo que reduz dívida tributária de R$ 10 bi",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeDRkNnhpbWs4ejFSdjJLekRZUk9HWHJWTmxKT3R6cThyMWxXSHM1U0dHYmJWSTBUd2FDM0kyZm8xbUJHcnZMeUhldU1OaC1mcmZEU2hZc2s1ZjNxQnRwMWQ3UEdNTkRLam84ZUh1aFNpY1FkSk5UT2RheTd1N0trR3kzSW94V0Fz?oc=5",
    "veiculos": [
     "Brazil Journal",
-    "Valor",
-    "ativovirtual.com.br"
+    "ativovirtual.com.br",
+    "melhorinvestimento.net"
    ],
    "qtd_veiculos": 3,
    "primeira_vez": "2026-12-30T13:15-03:00",
    "temas": [
-    "economia",
-    "mercado"
-   ],
-   "forca": 28.8,
-   "porque": "só 3 veículos (Brazil Journal, Valor, ativovirtual.com.br); apareceu às 13h15"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "Mercado prevê Selic a 13% ao ano no fim de 2027",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZMko2ZElPODJRXzlNa0VUbDIzMjB3d2ZFcnBqUkZlbWxjQ3VHNGNQc21ZcWowQ1NrUGRWcmxJWUFudnowNWhkTTUtcWp4dU9zTnQxQnV4OG1CUTYzc0JXZ216YVFSSVpaTTRIX0JTNGdtQV84OEE?oc=5",
-   "veiculos": [
-    "Acia Araçatuba"
-   ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-30T14:27-03:00",
-   "temas": [
-    "mercado"
-   ],
-   "forca": 27.0,
-   "porque": "só 1 veículo (Acia Araçatuba); apareceu às 14h27"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "Economia dos EUA mudou de patamar: Fed revisa regras antigas de juros e aponta novo equilíbrio",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPZjFrRVRJQnhZX0llUmh5aW5ERjFXYXFMdzFzbHMzaGNmOFMxSF9UY0tEYXNrYTRjQlJiTThtNVdLWVE1aVFQcnRyYy1iZEVPclhpSHdmZFMxYzNka3JPbVJ5S0xjSjJrRjlfUUMzU19CUQ?oc=5",
-   "veiculos": [
-    "pravdapt.com"
-   ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-30T14:13-03:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "forca": 26.9,
-   "porque": "só 1 veículo (pravdapt.com); apareceu às 14h13"
-  },
-  {
-   "tipo": "video",
-   "titulo": "NEWS MANHÃ | 30/12/2026",
-   "url": "https://www.youtube.com/watch?v=sncVXxIfu1c",
-   "video_url": "https://www.youtube.com/watch?v=sncVXxIfu1c",
-   "canal": "SBT News",
-   "views_h": 5722,
-   "acima_mediana": 8.1,
-   "publicado": "2026-12-30T11:06-03:00",
-   "veiculos": [],
-   "qtd_veiculos": 0,
-   "temas": [
-    "mercado"
-   ],
-   "forca": 26.9,
-   "porque": "vídeo do SBT News com 5.722 views/h (8.1x o normal do canal); nenhum veículo deu ainda"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "Como calcular o preço certo de um produto e evitar prejuízo nas vendas?",
-   "url": "https://www.seudinheiro.com/2026/seu-negocio/como-calcular-o-preco-certo-de-um-produto-e-evitar-prejuizo-nas-vendas-cbcb/",
-   "veiculos": [
-    "Seu Dinheiro"
-   ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-30T14:02-03:00",
-   "temas": [
     "economia"
    ],
-   "forca": 26.8,
-   "porque": "só 1 veículo (Seu Dinheiro); apareceu às 14h02"
+   "forca": 28.9,
+   "porque": "só 3 veículos (Brazil Journal, ativovirtual.com.br, melhorinvestimento.net); apareceu às 13h15"
   },
   {
    "tipo": "pauta",
-   "titulo": "Restaurantes dos EUA têm recorde de proteção contra credores",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRTNNNV9fd1dTUlFQZ2NqY0hRTnlIalFhMVM5Qk1SN2tlRUl2ZmJGa1p6WGowclJnRmNDN2d1a0l4V0hqR3ZkTGNWYXFyQjdPdkpCUXFQdDBlOFJzb0R0VWZfczNCVjQtRjFFWmdjSEdhWEZoR0duZk54T2VOOU1XN0Y5T2dXSWY3VTloblhGb0lPN2RTWVk1RUdOQWc?oc=5",
+   "titulo": "São Paulo registra 4,9 milhões de cirurgias e amplia acesso a serviços públicos em quatro anos",
+   "url": "https://www.cnnbrasil.com.br/branded-content/nacional/sudeste/sp/sao-paulo-registra-49-milhoes-de-cirurgias-e-amplia-acesso-a-servicos-publicos-em-quatro-anos/",
    "veiculos": [
-    "SpaceMoney"
+    "CNN Brasil"
    ],
    "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-30T13:49-03:00",
+   "primeira_vez": "2026-12-30T14:49-03:00",
    "temas": [
     "economia",
+    "mercado",
+    "politica"
+   ],
+   "forca": 28.9,
+   "porque": "só 1 veículo (CNN Brasil); apareceu às 14h49"
+  },
+  {
+   "tipo": "pauta",
+   "titulo": "Marinho: cenário externo e tarifaço dos EUA afetaram emprego no Brasil",
+   "url": "https://www.infomoney.com.br/politica/marinho-cenario-externo-e-tarifaco-dos-eua-afetaram-emprego-no-brasil/",
+   "veiculos": [
+    "Agência Brasil",
+    "InfoMoney"
+   ],
+   "qtd_veiculos": 2,
+   "primeira_vez": "2026-12-30T14:04-03:00",
+   "temas": [
+    "economia",
+    "mercado",
+    "politica"
+   ],
+   "forca": 26.9,
+   "porque": "só 2 veículos (Agência Brasil, InfoMoney); apareceu às 14h04"
+  },
+  {
+   "tipo": "pauta",
+   "titulo": "Brasil tem fluxo cambial negativo de US$ 4,8 bilhões em dezembro até dia 24, diz BC",
+   "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/brasil-tem-fluxo-cambial-negativo-de-us-48-bilhoes-em-dezembro-ate-dia-24-diz-bc/",
+   "veiculos": [
+    "CNN Brasil"
+   ],
+   "qtd_veiculos": 1,
+   "primeira_vez": "2026-12-30T14:56-03:00",
+   "temas": [
     "mercado"
    ],
-   "forca": 26.7,
-   "porque": "só 1 veículo (SpaceMoney); apareceu às 13h49"
+   "forca": 26.9,
+   "porque": "só 1 veículo (CNN Brasil); apareceu às 14h56"
   }
  ],
  "fontes_ok": 64,
