@@ -1,35 +1,319 @@
 {
- "atualizado": "2026-12-31T11:06-03:00",
+ "atualizado": "2026-12-31T13:06-03:00",
  "em_alta": [
   {
-   "termo": "gasolina",
-   "trafego": "100+",
+   "termo": "réveillon de copacabana",
+   "trafego": "200+",
    "temas": [
-    "economia",
-    "politica"
+    "mercado"
    ],
    "video": false,
    "noticias": [
     {
-     "titulo": "Governo mantém desoneração do etanol até o fim de janeiro, mas reduz benefício da gasolina em R$ 0,10 por litro",
-     "url": "https://g1.globo.com/economia/noticia/2026/12/31/governo-mantem-desoneracao-do-etanol-ate-o-fim-de-janeiro-mas-reduz-beneficio-da-gasolina-em-r-010-por-litro.ghtml",
+     "titulo": "Réveillon 2027 em Copacabana: veja como chegar, onde assistir aos shows, o que é proibido e as mudanças no trânsito",
+     "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/31/reveillon-2027-em-copacabana-veja-como-chegar-onde-assistir-aos-shows-o-que-e-proibido-e-as-mudancas-no-transito.ghtml",
      "veiculo": "G1"
     },
     {
-     "titulo": "Governo prorroga desoneração da gasolina até 31 de janeiro e reduz desconto",
-     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/31/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-e-reduz-desconto.ghtm",
-     "veiculo": "UOL Economia"
+     "titulo": "Maior do mundo, Réveillon de Copacabana mobiliza cerca de 3 mil trabalhadores",
+     "url": "https://veja.abril.com.br/brasil/maior-do-mundo-reveillon-de-copacabana-mobiliza-cerca-de-3-mil-trabalhadores/",
+     "veiculo": "VEJA"
     },
     {
-     "titulo": "Lula reduz desoneração da gasolina a partir de 1º de janeiro",
-     "url": "https://sbtnews.sbt.com.br/colunas/coluna-do-gayer/lula-reduz-desoneracao-da-gasolina-a-partir-de-amanha",
-     "veiculo": "SBT News"
+     "titulo": "Operação de transportes para o Réveillon inclui reforço da frota de ônibus, entre outras ações",
+     "url": "https://prefeitura.rio/noticias/operacao-de-transportes-para-o-reveillon-inclui-reforco-da-frota-de-onibus-entre-outras-acoes/",
+     "veiculo": "Prefeitura da Cidade do Rio de Janeiro"
     }
    ],
-   "publicado": "2026-12-31T05:20:00-08:00"
+   "publicado": "2026-12-31T07:20:00-08:00"
   }
  ],
  "pautas": [
+  {
+   "id": "0f1f21d9c6",
+   "titulo": "Lula diz que Marina Silva “está cansada de ser ministra”",
+   "url": "https://www.youtube.com/watch?v=K4efwjVw-y8",
+   "veiculo": "Poder360",
+   "publicado": "2026-12-31T15:55:00+00:00",
+   "temas": [
+    "politica"
+   ],
+   "video": true,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=Lula+diz+que+Marina+Silva+est%C3%A1+cansada+ser+ministra",
+   "veiculos": 7,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "InfoMoney",
+     "titulo": "Marina rebate Lula: ‘Concordar que estou cansada seria concordar que cansei de viver’",
+     "url": "https://www.infomoney.com.br/politica/marina-rebate-lula-concordar-que-estou-cansada-seria-concordar-que-cansei-de-viver/"
+    },
+    {
+     "veiculo": "BBC News Brasil",
+     "titulo": "'Concordar que estou cansada seria concordar que estou cansada de viver', diz Marina após ser preterida por Lula",
+     "url": "https://www.bbc.com/portuguese/articles/c64gg9km0pkxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "veiculo": "GloboNews",
+     "titulo": "Marina rebate Lulae diz que não está cansada de ser ministra",
+     "url": "https://www.youtube.com/watch?v=6HLnEB8Mt00"
+    },
+    {
+     "veiculo": "SBT News",
+     "titulo": "Marina Silva rebate Lula e nega estar cansada da causa ambiental | #NewsNoite",
+     "url": "https://www.youtube.com/watch?v=tTSZCiByacc"
+    }
+   ],
+   "score": 46.0,
+   "video_url": "https://www.youtube.com/watch?v=IZnsKOL5tos",
+   "video_canal": "UOL",
+   "video_por_hora": 5167,
+   "video_acima_mediana": 6.5,
+   "videos": [
+    {
+     "canal": "UOL",
+     "titulo": "Marina Silva está 'cansada' de ser ministra, diz Lula: 'Ela apanha muito'",
+     "url": "https://www.youtube.com/watch?v=IZnsKOL5tos",
+     "por_hora": 5167
+    },
+    {
+     "canal": "GloboNews",
+     "titulo": "Marina rebate Lulae diz que não está cansada de ser ministra",
+     "url": "https://www.youtube.com/watch?v=6HLnEB8Mt00",
+     "por_hora": 3290
+    },
+    {
+     "canal": "UOL",
+     "titulo": "Lula diz que Marina Silva está cansada de ser ministra; petista anuncia Jorge Viana no Meio Ambiente",
+     "url": "https://www.youtube.com/watch?v=VrOfW8PHYiA",
+     "por_hora": 2313
+    },
+    {
+     "canal": "SBT News",
+     "titulo": "Marina Silva rebate Lula e nega estar cansada da causa ambiental | #NewsNoite",
+     "url": "https://www.youtube.com/watch?v=tTSZCiByacc",
+     "por_hora": 1154
+    },
+    {
+     "canal": "Poder360",
+     "titulo": "Lula diz que Marina Silva “está cansada de ser ministra”",
+     "url": "https://www.youtube.com/watch?v=K4efwjVw-y8",
+     "por_hora": 199
+    }
+   ]
+  },
+  {
+   "id": "c7310acf18",
+   "titulo": "Quem é Domingos Neto, novo ministro da Agricultura e Pecuária",
+   "url": "https://www.cnnbrasil.com.br/agro/quem-e-domingos-neto-novo-ministro-da-agricultura-e-pecuaria/",
+   "veiculo": "CNN Brasil",
+   "publicado": "2026-12-31T15:48:00+00:00",
+   "temas": [
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Quem+Domingos+Neto%2C+novo+ministro+Agricultura+Pecu%C3%A1ria",
+   "veiculos": 7,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "InfoMoney",
+     "titulo": "Produtor rural e deputado, veja quem é Domingos Neto, futuro ministro da Agricultura",
+     "url": "https://www.infomoney.com.br/politica/produtor-rural-e-deputado-veja-quem-e-domingos-neto-futuro-ministro-da-agricultura/"
+    },
+    {
+     "veiculo": "Exame",
+     "titulo": "Quem é Domingos Neto, novo ministro da Agricultura do governo Lula",
+     "url": "https://exame.com/agro/quem-e-domingos-neto-novo-ministro-da-agricultura-do-governo-lula/"
+    },
+    {
+     "veiculo": "Agora Litoral",
+     "titulo": "Jorge Viana é o novo ministro do Meio Ambiente do governo Lula",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVThZbWpMbnRIUDdwWEUzVk9QeDhubDNNX3lIUXZBd0RzdThDOG5FZm5FTnY0Qnhia1VBREU0SGpKNXdCUllYVDhFbktveGVUcUFfbExwb3ktSWhSS3ZuY0NEN3dWM3VhOVQzRnFFUXRiamdyTEhhMVpiSVYwWUVTSXRGUFdMXzFzLXZtazZmbFpIdDhkamFQbWVsUWxhMkFEYmhDNHd5akR5TnhLdmFaWQ?oc=5"
+    },
+    {
+     "veiculo": "GloboNews",
+     "titulo": "Jorge Viana foi anunciado por Lula para assumir o Ministério do Meio Ambiente",
+     "url": "https://www.youtube.com/watch?v=LCsLUScbNKo"
+    }
+   ],
+   "score": 45.0,
+   "video_url": "https://www.youtube.com/watch?v=LCsLUScbNKo",
+   "video_canal": "GloboNews",
+   "video_por_hora": 361,
+   "video_acima_mediana": 1.0,
+   "videos": [
+    {
+     "canal": "GloboNews",
+     "titulo": "Jorge Viana foi anunciado por Lula para assumir o Ministério do Meio Ambiente",
+     "url": "https://www.youtube.com/watch?v=LCsLUScbNKo",
+     "por_hora": 361
+    }
+   ]
+  },
+  {
+   "id": "013710f518",
+   "titulo": "Juros futuros recuam com Caged fraco, mas ata do Fed limita queda",
+   "url": "https://valor.globo.com/financas/noticia/2026/12/30/juros-futuros-recuam-com-caged-fraco-mas-ata-do-fed-limita-queda.ghtml",
+   "veiculo": "Valor",
+   "publicado": "2026-12-31T12:27:42+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Juros+futuros+recuam+com+Caged+fraco%2C+mas+ata+Fed",
+   "veiculos": 35,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Radio Shiga",
+     "titulo": "Quase todos os dirigentes do Fed veem novas altas de juros nos EUA",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSm1hOW5WU2dFWDRKR01zWVNvd1c5cy1FT3NEd2kteWRrd3lkc2VjZkFiamZNSXpyLTlBY1BaSDRIY0dTSk94Z1NlcnRmd0VSeWNRRFRNNGRlWVJOc3VVWHMxcjZKMVdhODhyaHp5eWFyVUFMbTRWc2o5TjdobVVPQTZFRnNqRDkwLVBrMDdUdXo0cGpNc2FMQkF1UjliWXJsTGVJ?oc=5"
+    },
+    {
+     "veiculo": "Valor",
+     "titulo": "Dólar sobe no exterior e ronda máxima de quase dois anos após ata do Fed sinalizar novas altas de juros",
+     "url": "https://valor.globo.com/financas/noticia/2026/12/31/dlar-sobe-no-exterior-e-ronda-mxima-de-quase-dois-anos-aps-ata-do-fed-sinalizar-novas-altas-de-juros.ghtml"
+    },
+    {
+     "veiculo": "Valor Econômico",
+     "titulo": "Dólar sobe no exterior e ronda máxima de quase dois anos após ata do Fed sinalizar novas altas de juros",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVl9GNVJIOVJPNlF4ZTdnLTh2X0dDelF3d2Fsa0Vjc0UxeWlFNGlqdHJXNFBKNHV2SzBkbFNqVjJSUHZaS01tZHNiNWF2ZnhPbDhyNmRQZm1HRU5TRDR0R0Y3UE9xZ2E1RHFDSXdzWlVfTXpZd0JzaWF1YlN5MF8zUWlnUGYzYVZCWllucDVWR3JTUHMydEV3THdaRVFkbktxT0N5TU4tVE1mcVY1ZGRuNDJrX0RBQWZERXhneGRzUkloSjRQNnh3c1hMMUVScWtKS01lRWVRanAwbFVZNGxDd1ZjaW1pVEI1dWY1NURLQdIB_gFBVV95cUxPZVpkdHZnRlV2eHVFWkpyRDdhWUoxWU84aWdFS2dhdEtVWGcwSGZJcmthS3kzaDRlVXZQbndqRzR3NE56ZzhnS2hUeWJ6WDdIdGNZdEdqSS1FX0xGbldKR2ljZUl5REFfUXlmWDc5ZVYxT0FERnFMZFJHSllXa3pMX2hOVGxSMUZQY01sR0x4NjBwRXNVXzdYRUszRTJqT1pfc1JwUm5PTTU0SWd6MXAwLXF6WEJBN0RFbXA2c0F5YUtZeUVEOTBUSWNNY050T1o4cHZtTndjOW9BajNsanRBVDlVNzlscHZhanFQMFR0cmpFRU1yTzFBV2ZZZzZNdw?oc=5"
+    },
+    {
+     "veiculo": "IDNFinancials",
+     "titulo": "Ata do Fed: juros voltarão a subir em 2027",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZE9iTXdpTHQxM3diZHZuMWI3em4wX2wxU0ZwS2o5akFhV21Qd1M4X01vUTBoNW51MS1aeVRzMmtsN1FDVldRWnVUdlh0ZFROZjl2OVRtcGVEemhNbXMxYklSQzFpbEVwZlh6S2JqSG9MNzlmQWEtSnltNDRWWUtxX3FOZW5CNE9UMmozaDdUbkxwM3JB?oc=5"
+    }
+   ],
+   "score": 44.5
+  },
+  {
+   "id": "d9bcb4a601",
+   "titulo": "Moraes nega redução da pena de Bolsonaro pela Lei da Dosimetria | InfoMoney News",
+   "url": "https://www.youtube.com/watch?v=eJz6sWcYZjA",
+   "veiculo": "InfoMoney",
+   "publicado": "2026-12-31T11:52:24+00:00",
+   "temas": [
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Moraes+nega+redu%C3%A7%C3%A3o+pena+Bolsonaro+pela+Lei+Dosimetria+InfoMoney",
+   "veiculos": 8,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Jovem Pan News",
+     "titulo": "O que diz a Lei da Dosimetria no caso de Jair Bolsonaro? Advogado explica",
+     "url": "https://www.youtube.com/watch?v=SQRumeiKkbg"
+    },
+    {
+     "veiculo": "Jovem Pan News",
+     "titulo": "Moraes nega redução de pena de Bolsonaro pela Lei da Dosimetria; advogado comenta",
+     "url": "https://www.youtube.com/watch?v=xm640z1qpOw"
+    },
+    {
+     "veiculo": "Band Jornalismo",
+     "titulo": "Moraes nega redução da pena de Jair Bolsonaro | Jornal da Noite",
+     "url": "https://www.youtube.com/watch?v=7wz036FFkvY"
+    },
+    {
+     "veiculo": "Jovem Pan News",
+     "titulo": "Professor da UFF avalia decisão de Moraes que rejeitou redução de pena de Bolsonaro",
+     "url": "https://www.youtube.com/watch?v=p0sItlQ3LFk"
+    }
+   ],
+   "score": 43.3,
+   "video_url": "https://www.youtube.com/watch?v=1pU2hlDblOw",
+   "video_canal": "UOL",
+   "video_por_hora": 10100,
+   "video_acima_mediana": 12.8,
+   "videos": [
+    {
+     "canal": "UOL",
+     "titulo": "Lei da Dosimetria não alcançou seu principal destinatário até o momento: Jair Bolsonaro | Dani Lima",
+     "url": "https://www.youtube.com/watch?v=1pU2hlDblOw",
+     "por_hora": 10100
+    },
+    {
+     "canal": "UOL",
+     "titulo": "Moraes nega redução de pena de Bolsonaro e mantém prisão de 27 anos pela trama golpista",
+     "url": "https://www.youtube.com/watch?v=dCrKn2cWbrY",
+     "por_hora": 5800
+    },
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Professor da UFF avalia decisão de Moraes que rejeitou redução de pena de Bolsonaro",
+     "url": "https://www.youtube.com/watch?v=p0sItlQ3LFk",
+     "por_hora": 1000
+    },
+    {
+     "canal": "Band Jornalismo",
+     "titulo": "Moraes nega redução da pena de Jair Bolsonaro | Jornal da Noite",
+     "url": "https://www.youtube.com/watch?v=7wz036FFkvY",
+     "por_hora": 500
+    },
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Moraes nega redução de pena de Bolsonaro pela Lei da Dosimetria; advogado comenta",
+     "url": "https://www.youtube.com/watch?v=xm640z1qpOw",
+     "por_hora": 453
+    },
+    {
+     "canal": "InfoMoney",
+     "titulo": "Moraes nega redução da pena de Bolsonaro pela Lei da Dosimetria | InfoMoney News",
+     "url": "https://www.youtube.com/watch?v=eJz6sWcYZjA",
+     "por_hora": 295
+    }
+   ]
+  },
+  {
+   "id": "9d824a09bb",
+   "titulo": "Desconto por litro da gasolina cai R$ 0,10 em janeiro",
+   "url": "https://www.estadao.com.br/economia/desconto-por-litro-da-gasolina-cai-r-010-em-janeiro/",
+   "veiculo": "Estadão",
+   "publicado": "2026-12-31T15:27:02+00:00",
+   "temas": [
+    "economia",
+    "mercado",
+    "politica"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Desconto+por+litro+gasolina+cai+0%2C10+janeiro",
+   "veiculos": 13,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "UOL Economia",
+     "titulo": "Governo prorroga desonera��o da gasolina at� 31 de janeiro e reduz desconto",
+     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/31/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-e-reduz-desconto.ghtm"
+    },
+    {
+     "veiculo": "Portal Correio",
+     "titulo": "Governo prorroga desoneração da gasolina até 31 de janeiro, com novo valor",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc29qcDVhZlZ4ajZRREtzb2gxZWVfamlJemNQUi0zcE1rR0RCdXJrdnlPcW80eTU5MjVXZU5vazFJc2lCZDlHMjJyVDZ1QVFQZkJXbGxJM1ZxS0h3aGZJU3VpR01uelpxMFZSdEVlMGFwS1VxMVFRT0dKekEwMXFQVVoycmI5RmRfUnVlRWhYWi00R3B4VUN1c1hyU1NKRF94UTVaaDB3?oc=5"
+    },
+    {
+     "veiculo": "Seu Dinheiro",
+     "titulo": "Desoneração da gasolina é prorrogada até 31 de janeiro, com novo valor",
+     "url": "https://www.seudinheiro.com/2026/economia/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor-cbcb/"
+    },
+    {
+     "veiculo": "Agência Brasil",
+     "titulo": "Desoneração da gasolina é prorrogada até 31 de janeiro, com novo valor",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor"
+    }
+   ],
+   "score": 41.7
+  },
   {
    "id": "82c6708c37",
    "titulo": "Lula fica irritado com divulgação de lista de ministros",
@@ -44,7 +328,7 @@
    "video": true,
    "declaracao": false,
    "busca_video": "https://www.youtube.com/results?search_query=Lula+fica+irritado+com+divulgac+lista+ministros",
-   "veiculos": 19,
+   "veiculos": 18,
    "rotina": false,
    "outras": [
     {
@@ -68,315 +352,41 @@
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlVmEyQW9xSFFPUm8zblJScHE5WVlYanNqaWtMWWlpb2NOY0NIX2pGMkZWZmhuSlg1dVczNG5POHpnZ2N0a2ZNOVFabjBkWUk5akxRelZuVVB2a0ZUMTA3VXlKQ19MOVR0SzhWdVFudDFxWHBLTUE?oc=5"
     }
    ],
-   "score": 47.9,
+   "score": 39.1,
    "video_url": "https://www.youtube.com/watch?v=oecn6rqaj24",
    "video_canal": "UOL",
-   "video_por_hora": 860,
-   "video_acima_mediana": 0.6,
+   "video_por_hora": 832,
+   "video_acima_mediana": 1.1,
    "videos": [
     {
      "canal": "UOL",
      "titulo": "Lula anuncia Rafael Fonteles na pasta da Educação e outros 20 ministros; veja lista",
      "url": "https://www.youtube.com/watch?v=oecn6rqaj24",
-     "por_hora": 860
+     "por_hora": 832
+    },
+    {
+     "canal": "GloboNews",
+     "titulo": "Lula troca comando do Banco do Brasil e define novos nomes para ministérios",
+     "url": "https://www.youtube.com/watch?v=yuAhCUX8V98",
+     "por_hora": 542
     },
     {
      "canal": "Record News",
      "titulo": "Lula anuncia mais 21 nomes para os ministérios do futuro governo",
      "url": "https://www.youtube.com/watch?v=X6_cLq9jkz0",
-     "por_hora": 354
+     "por_hora": 307
     },
     {
      "canal": "SBT News",
      "titulo": "Lula anuncia novos ministros e prepara Esplanada com 41 ministérios para 2027 | #SBTBrasil",
      "url": "https://www.youtube.com/watch?v=qZUSJLKjyl0",
-     "por_hora": 338
+     "por_hora": 300
     },
     {
      "canal": "Poder360",
      "titulo": "Lula fica irritado com divulgação de lista de ministros",
      "url": "https://www.youtube.com/watch?v=isrs6hGcx-4",
-     "por_hora": 278
-    }
-   ]
-  },
-  {
-   "id": "6472d60da2",
-   "titulo": "Moraes rejeita pedido de Jair Bolsonaro e mantém pena do ex-presidente em 27 anos e 3 meses",
-   "url": "https://valor.globo.com/politica/noticia/2026/12/30/stf-moraes-mantm-pena-de-jair-bolsonaro.ghtml",
-   "veiculo": "Valor",
-   "publicado": "2026-12-31T14:01:42.119868+00:00",
-   "temas": [
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Moraes+rejeita+pedido+Jair+Bolsonaro+mant%C3%A9m+pena+presidente+anos",
-   "veiculos": 6,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "CNN Brasil",
-     "titulo": "Defesa de Bolsonaro vai recorrer de decisão de Moraes de manter pena de ex-presidente | LIVE CNN",
-     "url": "https://www.youtube.com/watch?v=_5jE2IBEuSI"
-    },
-    {
-     "veiculo": "O Antagonista",
-     "titulo": "Moraes \"desrespeita\" Congresso ao manter pena de Bolsonaro, diz Moro",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcHdNWllWVXpCYzc0VEtfeExnTlpIY3FXcDMzejQ5ZXVpTzJlQ3NJRHhtbFRnVzFORnp0dVU3RmNfX08xQWtnRUZGMkhCLUJfeGwtN1hSMzY2ZWFBRnVtbXlNcTFlbE4xQy1nY2ZOdzhrbFA2bnpmNC1TcUZXbkpCdHluZEhhX1I5YjJhTFJZVU5fREUyalpwMHVYTkppUmVEelZ3?oc=5"
-    },
-    {
-     "veiculo": "Record News",
-     "titulo": "Moraes nega pedido de Bolsonaro e mantém pena",
-     "url": "https://www.youtube.com/watch?v=2IqRlQksa8g"
-    },
-    {
-     "veiculo": "Amazonas1",
-     "titulo": "Lei da Dosimetria não reduz pena de Bolsonaro, decide Moraes",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbWdRZHF3d284RFpPX1Z5WThhRVUwdDQxUkFJd1dkZ18yM2RGR0c2Z1cxcVNSNWZJVUt3Z0IxalVXSEpnaE93clFNYXdJR0RXb283M2NoZV9ybzhTdzJ2RlJCWEtmVEdVTE1vMFRINjFVWE9Zb05NbDFYel9OTzFOcGVoTGptdWRYcGpVYnF3?oc=5"
-    }
-   ],
-   "score": 46.1,
-   "video_url": "https://www.youtube.com/watch?v=2IqRlQksa8g",
-   "video_canal": "Record News",
-   "video_por_hora": 305,
-   "video_acima_mediana": 3.8,
-   "videos": [
-    {
-     "canal": "Record News",
-     "titulo": "Moraes nega pedido de Bolsonaro e mantém pena",
-     "url": "https://www.youtube.com/watch?v=2IqRlQksa8g",
-     "por_hora": 305
-    },
-    {
-     "canal": "CNN Brasil",
-     "titulo": "Defesa de Bolsonaro vai recorrer de decisão de Moraes de manter pena de ex-presidente | LIVE CNN",
-     "url": "https://www.youtube.com/watch?v=_5jE2IBEuSI",
-     "por_hora": 248
-    }
-   ]
-  },
-  {
-   "id": "0f1f21d9c6",
-   "titulo": "Lula diz que Marina Silva “está cansada de ser ministra”",
-   "url": "https://www.youtube.com/watch?v=K4efwjVw-y8",
-   "veiculo": "Poder360",
-   "publicado": "2026-12-31T12:37:11+00:00",
-   "temas": [
-    "politica"
-   ],
-   "video": true,
-   "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=Lula+diz+que+Marina+Silva+est%C3%A1+cansada+ser+ministra",
-   "veiculos": 7,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "BBC News Brasil",
-     "titulo": "'Concordar que estou cansada seria concordar que estou cansada de viver', diz Marina após ser preterida por Lula",
-     "url": "https://www.bbc.com/portuguese/articles/c64gg9km0pkxo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "veiculo": "GloboNews",
-     "titulo": "Marina rebate Lulae diz que não está cansada de ser ministra",
-     "url": "https://www.youtube.com/watch?v=6HLnEB8Mt00"
-    },
-    {
-     "veiculo": "SBT News",
-     "titulo": "Marina Silva rebate Lula e nega estar cansada da causa ambiental | #NewsNoite",
-     "url": "https://www.youtube.com/watch?v=tTSZCiByacc"
-    },
-    {
-     "veiculo": "Valor",
-     "titulo": "Em resposta a Lula, Marina diz que 'se cansar da causa é se cansar de viver'",
-     "url": "https://valor.globo.com/politica/noticia/2026/12/30/em-resposta-a-lula-marina-diz-que-se-cansar-da-causa-se-cansar-de-viver.ghtml"
-    }
-   ],
-   "score": 45.6,
-   "video_url": "https://www.youtube.com/watch?v=IZnsKOL5tos",
-   "video_canal": "UOL",
-   "video_por_hora": 5642,
-   "video_acima_mediana": 3.7,
-   "videos": [
-    {
-     "canal": "UOL",
-     "titulo": "Marina Silva está 'cansada' de ser ministra, diz Lula: 'Ela apanha muito'",
-     "url": "https://www.youtube.com/watch?v=IZnsKOL5tos",
-     "por_hora": 5642
-    },
-    {
-     "canal": "GloboNews",
-     "titulo": "Marina rebate Lulae diz que não está cansada de ser ministra",
-     "url": "https://www.youtube.com/watch?v=6HLnEB8Mt00",
-     "por_hora": 3405
-    },
-    {
-     "canal": "UOL",
-     "titulo": "Lula diz que Marina Silva está cansada de ser ministra; petista anuncia Jorge Viana no Meio Ambiente",
-     "url": "https://www.youtube.com/watch?v=VrOfW8PHYiA",
-     "por_hora": 2372
-    },
-    {
-     "canal": "SBT News",
-     "titulo": "Marina Silva rebate Lula e nega estar cansada da causa ambiental | #NewsNoite",
-     "url": "https://www.youtube.com/watch?v=tTSZCiByacc",
-     "por_hora": 1273
-    },
-    {
-     "canal": "Poder360",
-     "titulo": "Lula diz que Marina Silva “está cansada de ser ministra”",
-     "url": "https://www.youtube.com/watch?v=K4efwjVw-y8",
-     "por_hora": 393
-    },
-    {
-     "canal": "GloboNews",
-     "titulo": "Jorge Viana foi anunciado por Lula para assumir o Ministério do Meio Ambiente",
-     "url": "https://www.youtube.com/watch?v=LCsLUScbNKo",
-     "por_hora": 390
-    }
-   ]
-  },
-  {
-   "id": "013710f518",
-   "titulo": "Juros futuros recuam com Caged fraco, mas ata do Fed limita queda",
-   "url": "https://valor.globo.com/financas/noticia/2026/12/30/juros-futuros-recuam-com-caged-fraco-mas-ata-do-fed-limita-queda.ghtml",
-   "veiculo": "Valor",
-   "publicado": "2026-12-31T12:27:42+00:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Juros+futuros+recuam+com+Caged+fraco%2C+mas+ata+Fed",
-   "veiculos": 36,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Radio Shiga",
-     "titulo": "Quase todos os dirigentes do Fed veem novas altas de juros nos EUA",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSm1hOW5WU2dFWDRKR01zWVNvd1c5cy1FT3NEd2kteWRrd3lkc2VjZkFiamZNSXpyLTlBY1BaSDRIY0dTSk94Z1NlcnRmd0VSeWNRRFRNNGRlWVJOc3VVWHMxcjZKMVdhODhyaHp5eWFyVUFMbTRWc2o5TjdobVVPQTZFRnNqRDkwLVBrMDdUdXo0cGpNc2FMQkF1UjliWXJsTGVJ?oc=5"
-    },
-    {
-     "veiculo": "Valor",
-     "titulo": "Dólar sobe no exterior e ronda máxima de quase dois anos após ata do Fed sinalizar novas altas de juros",
-     "url": "https://valor.globo.com/financas/noticia/2026/12/31/dlar-sobe-no-exterior-e-ronda-mxima-de-quase-dois-anos-aps-ata-do-fed-sinalizar-novas-altas-de-juros.ghtml"
-    },
-    {
-     "veiculo": "Valor Econômico",
-     "titulo": "Dólar sobe no exterior e ronda máxima de quase dois anos após ata do Fed sinalizar novas altas de juros",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVl9GNVJIOVJPNlF4ZTdnLTh2X0dDelF3d2Fsa0Vjc0UxeWlFNGlqdHJXNFBKNHV2SzBkbFNqVjJSUHZaS01tZHNiNWF2ZnhPbDhyNmRQZm1HRU5TRDR0R0Y3UE9xZ2E1RHFDSXdzWlVfTXpZd0JzaWF1YlN5MF8zUWlnUGYzYVZCWllucDVWR3JTUHMydEV3THdaRVFkbktxT0N5TU4tVE1mcVY1ZGRuNDJrX0RBQWZERXhneGRzUkloSjRQNnh3c1hMMUVScWtKS01lRWVRanAwbFVZNGxDd1ZjaW1pVEI1dWY1NURLQdIB_gFBVV95cUxPZVpkdHZnRlV2eHVFWkpyRDdhWUoxWU84aWdFS2dhdEtVWGcwSGZJcmthS3kzaDRlVXZQbndqRzR3NE56ZzhnS2hUeWJ6WDdIdGNZdEdqSS1FX0xGbldKR2ljZUl5REFfUXlmWDc5ZVYxT0FERnFMZFJHSllXa3pMX2hOVGxSMUZQY01sR0x4NjBwRXNVXzdYRUszRTJqT1pfc1JwUm5PTTU0SWd6MXAwLXF6WEJBN0RFbXA2c0F5YUtZeUVEOTBUSWNNY050T1o4cHZtTndjOW9BajNsanRBVDlVNzlscHZhanFQMFR0cmpFRU1yTzFBV2ZZZzZNdw?oc=5"
-    },
-    {
-     "veiculo": "PIRANOT",
-     "titulo": "Ata do Fed indica mais altas de juros nos EUA em 2027, o que tende a pressionar o dólar",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZXdwMm5rcjMwaFFOWVhkWEJDQk5xeW83Qm03Y1BqcWJRT2ZaY1JaTUE1MDlwcy1hdmZFQVh1NlpyZU1hMENrUVljc3ZRUWpGWDFpNlo3SWFZSUZUTWpFa2g3LVFGdUlPenRmYkpkTG1iRWp6dUFjMnhEbmVmZHdtdUUyNGFXNm4wNmljbDVjZWJ2SVE?oc=5"
-    }
-   ],
-   "score": 45.3
-  },
-  {
-   "id": "9d824a09bb",
-   "titulo": "Desconto por litro da gasolina cai R$ 0,10 em janeiro",
-   "url": "https://www.estadao.com.br/economia/desconto-por-litro-da-gasolina-cai-r-010-em-janeiro/",
-   "veiculo": "Estadão",
-   "publicado": "2026-12-31T13:20:02+00:00",
-   "temas": [
-    "economia",
-    "mercado",
-    "politica"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Desconto+por+litro+gasolina+cai+0%2C10+janeiro",
-   "veiculos": 13,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "UOL Economia",
-     "titulo": "Governo prorroga desonera��o da gasolina at� 31 de janeiro e reduz desconto",
-     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/31/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-e-reduz-desconto.ghtm"
-    },
-    {
-     "veiculo": "O Tempo",
-     "titulo": "Governo prorroga desoneração da gasolina até 31 de janeiro; mas com isenção menor, preço deve subir",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaVVBMDJLUlBBeHQ4UHg3b1VGV0xLVDAyTFJ2Y2R6Z2o3QzdmM2NpdTNHZ0V4ZnZRYmtvelhHZThhVC1rN0hjZTZ6NVpTcm9vZHpnSjFqa2VvaXBHVXVHb2g5c3lNNHZiWjhKXzJobktwLURBMEtMTklNZElEY3plMGdaa3FjVGNfckplZnNmRnpMdW9mclhTSlRoWFNfR1M3VzRwTWVTTVdWZ2VXYTNaM2pzSGxXRG1sM3BqZTVLaGlRVWU2ZTZVWkVDNnpZQzB2cGhPUFFnWGZESUE?oc=5"
-    },
-    {
-     "veiculo": "Vietnam.vn",
-     "titulo": "A partir das 0h do dia 1º de janeiro de 2027, os preços da gasolina e do diesel aumentarão entre 1.760 e 2.152 VND por litro.",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdU81NHdEYWt3TERpZy1SX0VTWmpoMi1uLVZpekw4cEExSXQ5SUtZZ3E5WEpDczZvSVhQWHg4bjE3UFZ1bnVHUElRZkJqckFQLWY0Rmx1ZEROUHU1WjRSV1dOZFZBbHBpVWF0M1NZREw5WDB6bkZvS2lBNnl5ZlhuZlg5bzZveG8xbS0xMnhZQ0JKR2ZD?oc=5"
-    },
-    {
-     "veiculo": "Vietnam.vn",
-     "titulo": "Os preços da gasolina aumentarão em quase 2.000 VND por litro a partir do início da manhã de amanhã.",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUVVReXpjYzZvSGVSbGVYVzRqenlsVkd3Y3hBdURmd0tPXzVaMGp5Z3oydkRqdEt3aklXd1lFRWZ5VVg3WTJGc2x1d240MFphc1lQSWZ0cEhoT0ctQ3piZG1tWlJ6TzdnTDFfWlFqSjdiXzNEc3dpUFptMXg0SjllVG9PWU14WHpiOWVR?oc=5"
-    }
-   ],
-   "score": 41.7
-  },
-  {
-   "id": "5122ce2d4c",
-   "titulo": "Lula diz que EUA inventaram mentira para justificar ataque a Cuba",
-   "url": "https://www.youtube.com/watch?v=AarDT4vlIi0",
-   "veiculo": "Poder360",
-   "publicado": "2026-12-31T11:46:43+00:00",
-   "temas": [
-    "comportamento",
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=Lula+diz+que+EUA+inventaram+mentira+para+justificar+ataque",
-   "veiculos": 7,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "UOL",
-     "titulo": "Lula diz que Trump mente ao justificar ataque dos EUA a Havana: 'Cuba nunca pensou em invadir'",
-     "url": "https://www.youtube.com/watch?v=oha9g7MlMdw"
-    },
-    {
-     "veiculo": "Diário Carioca",
-     "titulo": "Lula acusa Trump de inventar justificativa para ataque a Cuba",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUk52dF8zM0ZLRzZ4OUFrbkY2RVdMbzNudzV4c0k3bGRUbC13OTJHLWZXLWp6TmdRd0Y4alN5b0FBR09ZbUhySnlJYWRlTW1mTEhoYkJEMWtHaUlZdV9hb21SeVA4aFpZOUxxY3dhMkVqX056T20yY0FzdXFwNjd6YUFjYmNiN2VPdjlXSlVNemQ1SnQ0b1FV?oc=5"
-    },
-    {
-     "veiculo": "UOL",
-     "titulo": "Lula diz que EUA mentem sobre drones cubanos: 'Cuba nunca pensou em invadir Miami'",
-     "url": "https://www.youtube.com/watch?v=eCS2Ejeu938"
-    },
-    {
-     "veiculo": "Valor",
-     "titulo": "Lula afirma que EUA mentiram sobre motivo de ataque a Cuba e diz que ficou 'muito nervoso'",
-     "url": "https://valor.globo.com/politica/noticia/2026/12/30/lula-afirma-que-eua-mentiram-sobre-motivo-de-ataque-a-cuba-e-diz-que-ficou-muito-nervoso.ghtml"
-    }
-   ],
-   "score": 37.2,
-   "video_url": "https://www.youtube.com/watch?v=eCS2Ejeu938",
-   "video_canal": "UOL",
-   "video_por_hora": 2997,
-   "video_acima_mediana": 2.0,
-   "videos": [
-    {
-     "canal": "UOL",
-     "titulo": "Lula diz que EUA mentem sobre drones cubanos: 'Cuba nunca pensou em invadir Miami'",
-     "url": "https://www.youtube.com/watch?v=eCS2Ejeu938",
-     "por_hora": 2997
-    },
-    {
-     "canal": "UOL",
-     "titulo": "Lula diz que Trump mente ao justificar ataque dos EUA a Havana: 'Cuba nunca pensou em invadir'",
-     "url": "https://www.youtube.com/watch?v=oha9g7MlMdw",
-     "por_hora": 2484
-    },
-    {
-     "canal": "Poder360",
-     "titulo": "Lula diz que EUA inventaram mentira para justificar ataque a Cuba",
-     "url": "https://www.youtube.com/watch?v=AarDT4vlIi0",
-     "por_hora": 78
+     "por_hora": 261
     }
    ]
   },
@@ -417,7 +427,7 @@
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbXRtRHZ6VnVmUUZsVUY1eGZrcHF2VFZ4NUZBbkUxbmJUTFJVRzRUeHlSMkdoX1dJQmRla1RvaVhvX21qdjJVMzVoZmg2VEVaeU1CLXpZTVUzblpqQjNnQVRDTzgwU2psMmIyQ0VDUjlOZEhUSDVBdDVodlRzalVYZHU2X2ExTXhTbE0wZktyaDVDRUtQemVlN0l6d21qUU5WTWs0ZXBER2JvOHVKYkVsd3R5czZCQkp2TUs3eDBOMDI3WmYzQWc?oc=5"
     }
    ],
-   "score": 36.9
+   "score": 36.1
   },
   {
    "id": "5025b5badb",
@@ -455,7 +465,7 @@
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ib3NHVTVwNE9wNkFlZWc5V3ZXNDRlOXVxbEpQM1F3VVRzWklzMGxVcmNrNElPdEg2YW1YZU1tckdFU3AwaEI4OUVISzRMOEthTGQyVnFHZXdIVy10RzQydEhzY0FGd3hwMHp0Qk1VRHUtQzlmVFHSAXtBVV95cUxOczU3dDJuYkdmVXpEZ1FtbTJWMDZwTC1ONzBKUGYyWG1XWk5zdEttZ3hzM0pmV091RXM3bUZ1bngtR2pwUmhleVhzdGFoeWVjSmZGYVNxZTZmY2JOc3VvYW1zRTNsNmljVnlqdEsyVzV1amxwQks1QUFvN3c?oc=5"
     }
    ],
-   "score": 36.7
+   "score": 35.8
   },
   {
    "id": "cfc1d7aa7e",
@@ -484,280 +494,118 @@
     },
     {
      "veiculo": "Seu Dinheiro",
-     "titulo": "Nem só de Petrobras viveu a bolsa em 2026: estas 5 ações subiram até 59% — e há uma 'surpresa' fora do radar do petróleo",
+     "titulo": "Nem só de Petrobras viveu a bolsa em 2026: estas 5 ações subiram até 68% — e há uma 'surpresa' fora do radar do petróleo",
      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOeElJUDJxdU1Wd2lRWnhtVk9kRV9ORXVCS0JJejdHNmwtb0twdHkxU1RNbFE3YzM0QWdqRmZxc3BNN2dyTTE4OElSZXhPZkJYMGYySV9fNWNjWlA5R0RZaS1IaWdUQ1NaMDJ4ejhwemxucUNCUExaZzdNVDFXYU1Fd0Ntd2JZSHBDRTFlLXlJYWtBYVNFZ0tlYVFKNVJBMWRHMGJFSWZmbWRXVDJ0RG1CaFgybklfbmI5d29iUE51aHZrUTg2M0ZZU3lsbjZzWjByOC1BcktON1I3bTM2NUhYSldETGZIOGRscjF3ZFVNWl9lWUZwc0dSQw?oc=5"
     },
     {
-     "veiculo": "Seu Dinheiro",
-     "titulo": "Nem só de Petrobras viveu a bolsa em 2026: estas 5 ações subiram até 59% — e há uma 'surpresa' fora do radar do petróleo",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOeElJUDJxdU1Wd2lRWnhtVk9kRV9ORXVCS0JJejdHNmwtb0twdHkxU1RNbFE3YzM0QWdqRmZxc3BNN2dyTTE4OElSZXhPZkJYMGYySV9fNWNjWlA5R0RZaS1IaWdUQ1NaMDJ4ejhwemxucUNCUExaZzdNVDFXYU1Fd0Ntd2JZSHBDRTFlLXlJYWtBYVNFZ0tlYVFKNVJBMWRHMGJFSWZmbWRXVDJ0RG1CaFgybklfbmI5d29iUE51aHZrUTg2M0ZZU3lsbjZzWjByOC1BcktON1I3bTM2NUhYSldETGZIOGRscjF3ZFVNWl9lWUZwc0dSQw?oc=5"
+     "veiculo": "InfoMoney",
+     "titulo": "As 10 ações que mais subiram no Ibovespa em 2026",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vRWJ6ekttVkJOTEo1d3lvYWlLREt5WjE1RmFHV0t6akUwUmpBc0traHlTUTJzaHFwNm9SNTlDb0t1UHZLYnFHWWtsUFhMeTg5S2U4VzdFTDJmbTY2ZlRwZU5tZzdTTkhpLVRpM1YtazQ1WUpa0gF6QVVfeXFMTUJ2UUxTeVF1N0RiaVVsZmlPd2hTQnlsMnJKMUNLQVdzalVqMy1HcW5mUUdRQnF5OFk5b1BpbFZ0WDNVaUprMzhtSjhzblp0UnhsVkFua0Jpdm5pN2hBYUpXMktwNzQyY251SGN0Nkk4akloY3AwNWRweEE?oc=5"
     }
    ],
-   "score": 36.5
+   "score": 35.7
   },
   {
-   "id": "a4e7ee4529",
-   "titulo": "Análise: Moraes nega reduzir penas de Bolsonaro | WW",
-   "url": "https://www.youtube.com/watch?v=cBBzoGMBz9k",
-   "veiculo": "CNN Brasil",
-   "publicado": "2026-12-31T11:52:24+00:00",
+   "id": "01b3ba31ee",
+   "titulo": "CMN reduz juros para parte de famílias do Minha Casa, Minha Vida",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-reduz-juros-para-parte-de-familias-do-minha-casa-minha-vida",
+   "veiculo": "Agência Brasil",
+   "publicado": "2026-12-31T11:22:00-03:00",
    "temas": [
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=An%C3%A1lise+Moraes+nega+reduzir+penas+Bolsonaro",
-   "veiculos": 8,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Jovem Pan News",
-     "titulo": "O que diz a Lei da Dosimetria no caso de Jair Bolsonaro? Advogado explica",
-     "url": "https://www.youtube.com/watch?v=SQRumeiKkbg"
-    },
-    {
-     "veiculo": "Jovem Pan News",
-     "titulo": "Moraes nega redução de pena de Bolsonaro pela Lei da Dosimetria; advogado comenta",
-     "url": "https://www.youtube.com/watch?v=xm640z1qpOw"
-    },
-    {
-     "veiculo": "Band Jornalismo",
-     "titulo": "Moraes nega redução da pena de Jair Bolsonaro | Jornal da Noite",
-     "url": "https://www.youtube.com/watch?v=7wz036FFkvY"
-    },
-    {
-     "veiculo": "Jovem Pan News",
-     "titulo": "Professor da UFF avalia decisão de Moraes que rejeitou redução de pena de Bolsonaro",
-     "url": "https://www.youtube.com/watch?v=p0sItlQ3LFk"
-    }
-   ],
-   "score": 36.5,
-   "video_url": "https://www.youtube.com/watch?v=p0sItlQ3LFk",
-   "video_canal": "Jovem Pan News",
-   "video_por_hora": 1077,
-   "video_acima_mediana": 2.6,
-   "videos": [
-    {
-     "canal": "Jovem Pan News",
-     "titulo": "Professor da UFF avalia decisão de Moraes que rejeitou redução de pena de Bolsonaro",
-     "url": "https://www.youtube.com/watch?v=p0sItlQ3LFk",
-     "por_hora": 1077
-    },
-    {
-     "canal": "CNN Brasil",
-     "titulo": "Análise: Moraes nega reduzir penas de Bolsonaro | WW",
-     "url": "https://www.youtube.com/watch?v=cBBzoGMBz9k",
-     "por_hora": 742
-    },
-    {
-     "canal": "Jovem Pan News",
-     "titulo": "Moraes nega redução de pena de Bolsonaro pela Lei da Dosimetria; advogado comenta",
-     "url": "https://www.youtube.com/watch?v=xm640z1qpOw",
-     "por_hora": 625
-    },
-    {
-     "canal": "Band Jornalismo",
-     "titulo": "Moraes nega redução da pena de Jair Bolsonaro | Jornal da Noite",
-     "url": "https://www.youtube.com/watch?v=7wz036FFkvY",
-     "por_hora": 570
-    },
-    {
-     "canal": "Jovem Pan News",
-     "titulo": "O que diz a Lei da Dosimetria no caso de Jair Bolsonaro? Advogado explica",
-     "url": "https://www.youtube.com/watch?v=SQRumeiKkbg",
-     "por_hora": 445
-    },
-    {
-     "canal": "InfoMoney",
-     "titulo": "Moraes nega redução da pena de Bolsonaro pela Lei da Dosimetria | InfoMoney News",
-     "url": "https://www.youtube.com/watch?v=eJz6sWcYZjA",
-     "por_hora": 327
-    }
-   ]
-  },
-  {
-   "id": "c7310acf18",
-   "titulo": "Quem é Domingos Neto, novo ministro da Agricultura e Pecuária",
-   "url": "https://www.cnnbrasil.com.br/agro/quem-e-domingos-neto-novo-ministro-da-agricultura-e-pecuaria/",
-   "veiculo": "CNN Brasil",
-   "publicado": "2026-12-31T13:46:19+00:00",
-   "temas": [
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Quem+Domingos+Neto%2C+novo+ministro+Agricultura+Pecu%C3%A1ria",
-   "veiculos": 4,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Exame",
-     "titulo": "Quem é Domingos Neto, novo ministro da Agricultura do governo Lula",
-     "url": "https://exame.com/agro/quem-e-domingos-neto-novo-ministro-da-agricultura-do-governo-lula/"
-    },
-    {
-     "veiculo": "CNN Brasil",
-     "titulo": "Lula oficializa Domingos Neto para Ministério da Agricultura | CNN AGRO NEWS",
-     "url": "https://www.youtube.com/watch?v=_Abz6CoVzpg"
-    },
-    {
-     "veiculo": "Estadão",
-     "titulo": "Produtor rural e deputado, veja quem é Domingos Neto, futuro ministro da Agricultura",
-     "url": "https://www.estadao.com.br/economia/agronegocios/produtor-rural-e-deputado-veja-quem-e-domingos-neto-futuro-ministro-da-agricultura/"
-    },
-    {
-     "veiculo": "Jornal do Commercio",
-     "titulo": "Intervenção de Lula no BB expõe crise no agronegócio e desafia novo ministro da agricultura",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPc1dUanZFeXh4OXF6ZmMtMmRGclF5YzdtZllYLTZQbm5QY2JZem9WTlJTNHVjd1Nlcm5kY3g3OGVDTDY3M25EU05udmgxNFY3WmlHMDhTYk9SeUtLd0taMTVJalhUYnB4SnRsYkxRdEkwYlFHSDFYcUItYnpQQ1NvZVI5WWtGYUhwR0FmZ0R1djZ5MGtRd2F2U0E5QkVtUEc5VHhVUkROdkVMbEZ2UnlIY2w5ZUxZc29GR3BwYk5pRnI2Q1ZXMXBnU2hfSmFsZXVJTUlTbjhDOU8?oc=5"
-    }
-   ],
-   "score": 35.9,
-   "video_url": "https://www.youtube.com/watch?v=_Abz6CoVzpg",
-   "video_canal": "CNN Brasil",
-   "video_por_hora": 125,
-   "video_acima_mediana": 0.2,
-   "videos": [
-    {
-     "canal": "CNN Brasil",
-     "titulo": "Lula oficializa Domingos Neto para Ministério da Agricultura | CNN AGRO NEWS",
-     "url": "https://www.youtube.com/watch?v=_Abz6CoVzpg",
-     "por_hora": 125
-    }
-   ]
-  },
-  {
-   "id": "e36eb6ee8e",
-   "titulo": "LULA CRITICA TRUMP | JORNAL DA MANHÃ - 2ª EDIÇÃO - 31/12/2026",
-   "url": "https://www.youtube.com/watch?v=NJ3-DQx2zj8",
-   "veiculo": "Jovem Pan News",
-   "publicado": "2026-12-31T13:09:16+00:00",
-   "temas": [
-    "politica"
-   ],
-   "video": true,
-   "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=LULA+CRITICA+TRUMP+JORNAL+MANH%C3%83+EDI%C3%87%C3%83O+2026",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 35.6,
-   "video_url": "https://www.youtube.com/watch?v=NJ3-DQx2zj8",
-   "video_canal": "Jovem Pan News",
-   "video_por_hora": 57554,
-   "video_acima_mediana": 138.6,
-   "videos": [
-    {
-     "canal": "Jovem Pan News",
-     "titulo": "LULA CRITICA TRUMP | JORNAL DA MANHÃ - 2ª EDIÇÃO - 31/12/2026",
-     "url": "https://www.youtube.com/watch?v=NJ3-DQx2zj8",
-     "por_hora": 57554
-    }
-   ]
-  },
-  {
-   "id": "abf7c20e85",
-   "titulo": "Lula deve anunciar novos ministros do quarto mandato",
-   "url": "https://www.youtube.com/watch?v=03T5bK1mccQ",
-   "veiculo": "Record News",
-   "publicado": "2026-12-31T12:40:56+00:00",
-   "temas": [
-    "economia",
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Lula+deve+anunciar+novos+ministros+quarto+mandato",
-   "veiculos": 4,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Instagram",
-     "titulo": "Lula anuncia mais 21 ministros e conclui formação de governo sem Haddad, Marina e outros aliados. O presidente Lula (PT) anunciou nesta quarta-feira (30) mais 21 nomes e fechou a equipe do quarto mandato. Políticos como Fernando Haddad (PT), Marin",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrZWs2ZXNBeTZoZl9nMGxTSEMweDhpMjBoNmJhZktlWDVaNm5seXgteTl3RXhRYVN1MEtnMU9JckxtWURqSHotM2I0dGdFcmtaeUE?oc=5"
-    },
-    {
-     "veiculo": "Instagram",
-     "titulo": "O governo do presidente Lula (PT) anunciou mais 21 ministros, nesta quarta-feira (30), e concluiu a montagem de seu governo sem conseguir encaixar alguns de seus principais aliados no primeiro escalão. Políticos como Fernando Haddad (PT), Marina Silv",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DZVFKVzhCRE45WVRCTEw3V2QtN0hmejMwaW9TUHM2MzF0M2RWQ3ViaFBoNXkxeEZLMHRQeVREUk54TnlRSlN1MFIwSGUzbjlMcVE?oc=5"
-    },
-    {
-     "veiculo": "Rede Estação Democracia",
-     "titulo": "Lula anuncia todos os 41 ministros do seu quarto mandato. Conheça cada um deles",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aUG9ZSTIxUTRKbEltNkYwaWVHOEdVU21CQjAyT1BENm1RVnljTDktVGE3ZTJpVlV0Rkcwdi1fcldvdklUSXNTQjhWY0x2X25TUDFGd0s0dndMQm9Mei1HN05xVy01Z1dENjlVN3NzMUdQM2xENTBlaA?oc=5"
-    },
-    {
-     "veiculo": "GloboNews",
-     "titulo": "Presidente anuncia os últimos nomes da equipe ministerial",
-     "url": "https://www.youtube.com/watch?v=lpGcw5zinD0"
-    }
-   ],
-   "score": 35.6,
-   "video_url": "https://www.youtube.com/watch?v=lpGcw5zinD0",
-   "video_canal": "GloboNews",
-   "video_por_hora": 479,
-   "video_acima_mediana": 0.5,
-   "videos": [
-    {
-     "canal": "GloboNews",
-     "titulo": "Presidente anuncia os últimos nomes da equipe ministerial",
-     "url": "https://www.youtube.com/watch?v=lpGcw5zinD0",
-     "por_hora": 479
-    },
-    {
-     "canal": "Record News",
-     "titulo": "Lula deve anunciar novos ministros do quarto mandato",
-     "url": "https://www.youtube.com/watch?v=03T5bK1mccQ",
-     "por_hora": 290
-    }
-   ]
-  },
-  {
-   "id": "b447219042",
-   "titulo": "Petrobras prorroga até março limite de crédito à Braskem",
-   "url": "https://www.cnnbrasil.com.br/infra/petrobras-prorroga-ate-marco-limite-de-credito-a-braskem/",
-   "veiculo": "CNN Brasil",
-   "publicado": "2026-12-31T02:55:43+00:00",
-   "temas": [
-    "economia",
     "mercado"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Petrobras+prorroga+at%C3%A9+mar%C3%A7o+limite+cr%C3%A9dito+Braskem",
+   "busca_video": "https://www.youtube.com/results?search_query=CMN+reduz+juros+para+parte+fam%C3%ADlias+Minha+Casa%2C+Minha",
    "veiculos": 7,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Agora Litoral",
-     "titulo": "Petrobras estende crédito de R$ 2,35 bi para Braskem até 2027",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMDkzWU1jNW5qbGFMWmJOcEtoMTcxVWxJSFJvMUdpUG5qWURiVXE5Vk1LZDV0VnRlTFM0UWV0Z0JKZUpPYzJ2LXYwbjBWd0p0dkVOaHpGUk1rN3J5bFdXb3ozWmVYVXp3TE1xRW9Td2dzTW44LWM4OW9pQkJLM05DX1Btalp0SnVXb1pMZDZVT1VEbzNSaXppZzY4RnlScm03N3VOQ0VnUXFFQQ?oc=5"
+     "veiculo": "Agência Brasil",
+     "titulo": "CMN reduz juros para parte de famílias do Minha Casa, Minha Vida",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR0ZmV0VBSExJcVluY1ZLdzFnczY5MlVmc05tYWRLUTBoRGFJUGJlMTNvNzJndUtIZV9hbjl0SUhOaEF4Ml94Y0Z0RmVJUUREM1hzdjBGQlZaSUdBYmJJZXJTOGd1b29kRmRoemtlRkxWNTlNdjJPdEF0Nng2R2dFYmhhcW51Qk5zdkRrcGFOWDFRQmVHZW9qVl9rZ093Y2ROZ2Rmb3E1eUo3c0dyN1FkUlppR1RxT0VrMlpNcHd3?oc=5"
     },
     {
-     "veiculo": "CNN Brasil",
-     "titulo": "CMN define regras de crédito de até R$ 3 bi para empresas aéreas em 2027",
-     "url": "https://www.cnnbrasil.com.br/infra/cmn-define-regras-de-credito-de-ate-r-3-bi-para-empresas-aereas-em-2027/"
+     "veiculo": "Tribuna do Sertão",
+     "titulo": "CMN reduz juros para famílias do Minha Casa, Minha Vida",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUVVkRkFEMDR1a1RTYmpBZlM5N0RHS2o3OXMya1M3VGMweDhRZnRKUDZfd1dBLUdfMzRGYXVSaWJrLXJSb2RnQmtLQzBUUGhkLUtqTTkyV2tERFZEdjlKUDA1d0ZKQ1V3WVVsNlRuUEw3QXlPUUlsdThOQ2ZVSUJUTUJieGFfVHN2X01tMWt5a0xic3ZKME8tXzJKVUlqM0hGYmU5MDRZSGV1ZXY1TlBPTDVONFI?oc=5"
     },
     {
-     "veiculo": "SpaceMoney",
-     "titulo": "Petrobras prorroga crédito de R$ 2,35 bi à Braskem",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd0pSUVYtd1FqckZYYVJkWVlOd3hWLTRoYTZ6N1NNbHNFYV9UQ2EwNk1PVHJPZTBGOGlRNnV0MmVaUWZRWGprVjFUTFp5SHlBMHZMMmFWRmw4V3VYS3M4ZGROTDVfenhOS1NHY1NWTXc1M053ZFRMV1hrSHlUZVk0OE5GMnpObUVqemVGTHY1N29XUUNKRjRQRnJ5OGo?oc=5"
+     "veiculo": "Money Times",
+     "titulo": "CMN reduz juros para parte do Minha Casa, Minha Vida; confira a faixa contemplada",
+     "url": "https://www.moneytimes.com.br/conselho-monetario-reduz-juros-para-parte-do-minha-casa-minha-vida/"
     },
     {
-     "veiculo": "Investidor10",
-     "titulo": "Petrobras (PETR4) prorroga crédito de R$ 2,35 bi à Braskem até março de 2027",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYWlJNENNRnlWQWpyTVJwOHl2RHozNk1wLVgzcWtHQlg4Z3Y0ODJCYmtBanpLelRaaDJrcXBTU1NxTllPLTBMb1puajVzZUhuTnV1bE9mdy15aFZnMFNOaVlZNjJ0aTQ2Uzk2bVJPQ3hGLUZveTVGd0ZOODdYQzN3cHpObVFoV1FXOFNpRko0Tnh0c1c3NGhMZ1JENVpwTW90NDVGRUFua21pRldRd2daSWJHUVdYbHhfMmfSAb8BQVVfeXFMTjRyUElST1pJUS0yZFM0a2hkUkxOZzBXMU84RDhabS1xbFpDYmY2RmpIaGFxcXF5aG9YSG5oejZ0YlJuWmttS2RpSkV0N0o5cVJfWVpBQUlSN1Jwc0FoejZ2Z1NzcExrVnV6aXBLVncxTlc3cWtESXA5MUxnd3NHRVJsVF9CV3hCemtBY0c5bHlBbDdWaUQ2U0p5UUVNdERrNkZrVHBiUzFuQjZxckl1TDJnNlBPREFNSTJUODY3TDQ?oc=5"
+     "veiculo": "InfoMoney",
+     "titulo": "CMN reduz juros do Minha Casa, Minha Vida para famílias da Faixa 3",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObFpnN29EWFo2S1RyNVBTZjNXWXlzVTRhRkpubDlJcmljLUswOVBHeUxvRnRvZVowRlNhcGcxNVpBOHV1N0taYjdIVl8yVF9mblE4RkhIVDlWTEhlRjJBSW1EUGRxWXU5eVRkYUpSUUNGYUFHTFhEX3QxcHVyYmF5WU0wV1VybmZ5YlUydk8xcmxra0lNX0ZDVF9ObEtuTDdPeFlXS1hGa9IBrAFBVV95cUxNRGduMGNjSHJwS1ZCZ05ZY1VmWTVDSXBpeWIwOW1NX3lDUVFJQnFrb2xFdnJlS2ZhUF8zWEV6bHhQTklWQ2FrZzVXYzFKSURYM3BmYVl5T2dFSU9FNW5BUExhdXZ1N1pRazRPR2tYcjZzRjJWaDlwdEU1OW5EWFkzazRSY1JscFFrMDAzMXlwUndiQlRHOU94NWtmSDM2VGZJRTIwLUE5dldKU2Et?oc=5"
     }
    ],
-   "score": 35.3
+   "score": 33.3
   },
   {
-   "id": "7192e3a314",
-   "titulo": "Ibovespa fecha 2026 com alta de 4,33% e dólar encerra a R$ 5,73",
-   "url": "https://www.poder360.com.br/poder-economia/ibovespa-fecha-2026-com-alta-de-433-e-dolar-encerra-a-r-573/",
+   "id": "5122ce2d4c",
+   "titulo": "Lula diz que EUA inventaram mentira para justificar ataque a Cuba",
+   "url": "https://www.youtube.com/watch?v=AarDT4vlIi0",
    "veiculo": "Poder360",
+   "publicado": "2026-12-31T11:46:43+00:00",
+   "temas": [
+    "comportamento",
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=Lula+diz+que+EUA+inventaram+mentira+para+justificar+ataque",
+   "veiculos": 6,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "UOL",
+     "titulo": "Lula diz que Trump mente ao justificar ataque dos EUA a Havana: 'Cuba nunca pensou em invadir'",
+     "url": "https://www.youtube.com/watch?v=oha9g7MlMdw"
+    },
+    {
+     "veiculo": "Diário Carioca",
+     "titulo": "Lula acusa Trump de inventar justificativa para ataque a Cuba",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUk52dF8zM0ZLRzZ4OUFrbkY2RVdMbzNudzV4c0k3bGRUbC13OTJHLWZXLWp6TmdRd0Y4alN5b0FBR09ZbUhySnlJYWRlTW1mTEhoYkJEMWtHaUlZdV9hb21SeVA4aFpZOUxxY3dhMkVqX056T20yY0FzdXFwNjd6YUFjYmNiN2VPdjlXSlVNemQ1SnQ0b1FV?oc=5"
+    },
+    {
+     "veiculo": "Valor",
+     "titulo": "Lula afirma que EUA mentiram sobre motivo de ataque a Cuba e diz que ficou 'muito nervoso'",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/30/lula-afirma-que-eua-mentiram-sobre-motivo-de-ataque-a-cuba-e-diz-que-ficou-muito-nervoso.ghtml"
+    },
+    {
+     "veiculo": "Real News",
+     "titulo": "Janones reage a Nikolas após ataque dos EUA a Cuba",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11VTNRX1gweHFscmhoOU54bnpCNld1OWt0VENiZGhzYkJIS3A3YVNIQVpiWlV2QjhFMjU3YTVqUWVtaTFTeE9JczZaa2FFc3p5bEpxaGJPeDlGR2Q1dUpRaUc3RGd2eFFwcUtZM2ZjR0JZQnpE?oc=5"
+    }
+   ],
+   "score": 32.8,
+   "video_url": "https://www.youtube.com/watch?v=oha9g7MlMdw",
+   "video_canal": "UOL",
+   "video_por_hora": 1605,
+   "video_acima_mediana": 2.0,
+   "videos": [
+    {
+     "canal": "UOL",
+     "titulo": "Lula diz que Trump mente ao justificar ataque dos EUA a Havana: 'Cuba nunca pensou em invadir'",
+     "url": "https://www.youtube.com/watch?v=oha9g7MlMdw",
+     "por_hora": 1605
+    },
+    {
+     "canal": "Poder360",
+     "titulo": "Lula diz que EUA inventaram mentira para justificar ataque a Cuba",
+     "url": "https://www.youtube.com/watch?v=AarDT4vlIi0",
+     "por_hora": 71
+    }
+   ]
+  },
+  {
+   "id": "71233174d7",
+   "titulo": "Bolsa fecha 2026 com alta de 4,33% e dólar sobe 4,37%, a R$ 5,727",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-ultimo-pregao-do-ano-em-queda-com-mercado-a-espera-de-ata-do-fed.shtml",
+   "veiculo": "Folha",
    "publicado": "2026-12-31T12:59:50+00:00",
    "temas": [
     "economia",
@@ -766,8 +614,8 @@
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Ibovespa+fecha+2026+com+alta+4%2C33%25+d%C3%B3lar+encerra+5%2C73",
-   "veiculos": 52,
+   "busca_video": "https://www.youtube.com/results?search_query=Bolsa+fecha+2026+com+alta+4%2C33%25+d%C3%B3lar+sobe+4%2C37%25%2C",
+   "veiculos": 57,
    "rotina": true,
    "outras": [
     {
@@ -791,17 +639,17 @@
      "url": "https://www.youtube.com/watch?v=CGTftXfulyU"
     }
    ],
-   "score": 33.6,
+   "score": 32.7,
    "video_url": "https://www.youtube.com/watch?v=CGTftXfulyU",
    "video_canal": "CNN Brasil",
-   "video_por_hora": 98,
-   "video_acima_mediana": 0.2,
+   "video_por_hora": 84,
+   "video_acima_mediana": 0.1,
    "videos": [
     {
      "canal": "CNN Brasil",
      "titulo": "Ibovespa sobe 4,33% em 2026; dólar encerra ano em R$ 5,72, alta de 4,34% | CNN MERCADO",
      "url": "https://www.youtube.com/watch?v=CGTftXfulyU",
-     "por_hora": 98
+     "por_hora": 84
     }
    ]
   },
@@ -842,7 +690,7 @@
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaVlnODItTG0xVW9BRGlTMWp5M2pBdm9oRWxDbERPZGJ0eHFvOWtpbWZpdnA0MjdJMFVYektaa2NMTG5uQWp4MzVFcTJHcDZyU1VfMUtaUGhZVDJDZEJ4M3hxNlJEVWlTRjJhNDRlTTJUcy1yY3dwWEdrVUh3NURHMG5SbDB0RDZqUjVVSDBDYVBpNUlrWkQ3X0UwRGdSLU1Tc01YUkYxcG5SbTQyZTlDVUVEUm02OFHSAbwBQVVfeXFMT0J5Z05wMHZMRUNDT3YxQ3ZkR2daNTlEWVVaN2pKQXM5djNJNFM5djVLM1dUd2czTzFzSVI5SWRoem1VcjdUV0VIMG9hX3RhZXpSaW5DUkxxRUhGNHBDNFNnZldodEtkZEVhdV9mZDZNRUxsZDVJRTBySVRuTWJpRTBoR0NzTXhMczNieEVXeEVqeUF0RHM1YkRSTlh6Yzk2TllfcHlnbUI2Z29HWGhBWlRQYlF6dUFqSFB6MTE?oc=5"
     }
    ],
-   "score": 33.3
+   "score": 32.4
   },
   {
    "id": "9bff34b939",
@@ -881,74 +729,23 @@
      "url": "https://www.youtube.com/watch?v=-Ne1ypthUt0"
     }
    ],
-   "score": 32.7,
+   "score": 31.8,
    "video_url": "https://www.youtube.com/watch?v=Llw61mmacl4",
    "video_canal": "Band Jornalismo",
-   "video_por_hora": 1500,
-   "video_acima_mediana": 11.5,
+   "video_por_hora": 1333,
+   "video_acima_mediana": 11.4,
    "videos": [
     {
      "canal": "Band Jornalismo",
      "titulo": "Lula fecha lista de ministros do novo mandato; veja quem são | Jornal da Noite",
      "url": "https://www.youtube.com/watch?v=Llw61mmacl4",
-     "por_hora": 1500
+     "por_hora": 1333
     },
     {
      "canal": "Band Jornalismo",
      "titulo": "Mitre: A definição do novo governo Lula | Jornal da Noite",
      "url": "https://www.youtube.com/watch?v=-Ne1ypthUt0",
-     "por_hora": 71
-    }
-   ]
-  },
-  {
-   "id": "ecf57e1c6c",
-   "titulo": "Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua",
-   "veiculo": "Agência Brasil",
-   "publicado": "2026-12-31T13:45:00+00:00",
-   "temas": [
-    "economia",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=Brasil+alerta+que+tarifa+10%25+sobre+aeronaves+prejudica+EUA",
-   "veiculos": 6,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Tribuna do Sertão",
-     "titulo": "Aéreas dos EUA pedem que Trump mantenha isenção para aeronaves brasileiras",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMXVXSjFqMGFhVVF3SFNsYTJDcVhHR2N4aTV2N2U3QUg1UktqTzhrRkVtOFZoUVRNRXdMS2xaVFg5X0U1ZU1BNWxjYUtnMzlQQnE0NjhWeF9rVlJJeTdhX2RmcXB1QTdJVVhVV3YwNkxkc2tZMzh1cFFMZFkzeFVWSnF4WWtEV1g5SDRzM1VqU19icnROc0haa25mSTVWMlVLSnlKRFBCQ25QRVE4VzZGNkxwT2ZMWUZYQXJBdU5WZjlSUG9NQmxPM1EtbTFrTzQ?oc=5"
-    },
-    {
-     "veiculo": "Folha",
-     "titulo": "Aéreas dos EUA pedem a Trump que não imponha tarifa de 10% sobre aviões brasileiros",
-     "url": "https://www1.folha.uol.com.br/mercado/2026/12/aereas-dos-eua-pedem-a-trump-que-nao-imponha-tarifa-de-10-sobre-avioes-brasileiros.shtml"
-    },
-    {
-     "veiculo": "SBT News",
-     "titulo": "Embraer alerta EUA sobre impacto de tarifa de 10% em aviões brasileiros | #NewsPrimeiraEdição",
-     "url": "https://www.youtube.com/watch?v=eSOLknnqCNM"
-    },
-    {
-     "veiculo": "MEON",
-     "titulo": "Brasil diz aos EUA que tarifa de 10% sobre aviões da Embraer prejudica a própria economia americana",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMjJ3bXhqakYxQVRIblJ3U3NnZzBTNndfUGM1X2NrZ1FYNVpsRnlXRXRxdVg5cWtMSDRwbWRITEJaVWZ2bEVVTUhhQzlSS3FCcW9nUjBoc1NuX3JaU3V1UlMwd3A3MnRINk5rSnVEVFExdy1EYUlQZURMY0YxSXhmWVUzUjFXNGFVal9iQkJ0U0hRSjA0ZUJrWWxXcEU?oc=5"
-    }
-   ],
-   "score": 32.0,
-   "video_url": "https://www.youtube.com/watch?v=eSOLknnqCNM",
-   "video_canal": "SBT News",
-   "video_por_hora": 340,
-   "video_acima_mediana": 0.6,
-   "videos": [
-    {
-     "canal": "SBT News",
-     "titulo": "Embraer alerta EUA sobre impacto de tarifa de 10% em aviões brasileiros | #NewsPrimeiraEdição",
-     "url": "https://www.youtube.com/watch?v=eSOLknnqCNM",
-     "por_hora": 340
+     "por_hora": 66
     }
    ]
   },
@@ -957,7 +754,7 @@
    "titulo": "Brasil elimina 12,7 mil vagas com carteira em novembro, pior resultado desde 2020",
    "url": "https://www1.folha.uol.com.br/mercado/2026/12/brasil-elimina-127-mil-vagas-com-carteira-assinada-em-novembro-aponta-caged.shtml",
    "veiculo": "Folha",
-   "publicado": "2026-12-31T11:06:42.119868+00:00",
+   "publicado": "2026-12-31T11:06:41.352076+00:00",
    "temas": [
     "economia",
     "mercado",
@@ -980,53 +777,82 @@
      "url": "https://g1.globo.com/economia/noticia/2026/12/30/brasil-fecha-127-mil-empregos-formais-em-novembro-pior-resultado-para-o-mes-desde-2020.ghtml"
     }
    ],
-   "score": 32.0,
+   "score": 31.1,
    "video_url": "https://www.youtube.com/watch?v=WBN8Fh5xsHw",
    "video_canal": "Jovem Pan News",
-   "video_por_hora": 600,
-   "video_acima_mediana": 1.4,
+   "video_por_hora": 480,
+   "video_acima_mediana": 1.6,
    "videos": [
     {
      "canal": "Jovem Pan News",
      "titulo": "Brasil fecha mais de 12 mil vagas formais de emprego em novembro",
      "url": "https://www.youtube.com/watch?v=WBN8Fh5xsHw",
-     "por_hora": 600
+     "por_hora": 480
     }
    ]
   },
   {
-   "id": "843e5f9cc6",
-   "titulo": "Dívida pública federal sobre 1,82% em novembro e vai a R$ 9,67 tri",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-sobre-182-em-novembro-e-vai-r-967-tri",
-   "veiculo": "Agência Brasil",
-   "publicado": "2026-12-31T14:04:09+00:00",
+   "id": "44fe0c607e",
+   "titulo": "AO VIVO: DEFESA DE BOLSONARO RECORRERÁ DA DECISÃO DE MORAES | BASTIDORES CNN",
+   "url": "https://www.youtube.com/watch?v=woaJmLHMBOM",
+   "veiculo": "CNN Brasil",
+   "publicado": "2026-12-31T14:49:00+00:00",
    "temas": [
-    "economia",
-    "mercado"
+    "mercado",
+    "politica"
    ],
-   "video": false,
+   "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=D%C3%ADvida+p%C3%BAblica+federal+sobre+1%2C82%25+novembro+vai+9%2C67+tri",
-   "veiculos": 3,
-   "rotina": false,
+   "busca_video": "https://www.youtube.com/results?search_query=VIVO+DEFESA+BOLSONARO+RECORRER%C3%81+DECIS%C3%83O+MORAES+BASTIDORES+CNN",
+   "veiculos": 6,
+   "rotina": true,
    "outras": [
     {
-     "veiculo": "Hora do Povo",
-     "titulo": "Números do BC sobre dívida pública desmentem o próprio BC",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ29nY25YcDZFMTdHN3ZESlh1SGp6WjZPVjVsOW1ybzVnUXBPLW5ma19qZEhyaHRqNmtUNXBhQUFVc3VEcXlDNEdiVlRfLWx3azZ6ekhUdHgzS1NxN0paWERuY2FNenRTWkd4MUZMOXI0dUczVjlJN0NNNzFPZkZ0cVIzUUNHdXpEeFd3aQ?oc=5"
+     "veiculo": "Folha de S.Paulo",
+     "titulo": "Esquerda comemora decisão de Moraes de manter pena de Bolsonaro; Nikolas diz que insistirá na anistia",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdWFNZDRtQmRuem5ZcnhQaGIxSVpXWGFnbVRmdF81a3dGa0swNHVISDRfRjdzMExLMlZQdlFmVWVaUWN4Ml9odnIyNDRIc2NIeEh6Q0IxOHE2T2lZblRtVXFVS2RHRXRCN1E1dkc0ZkFnbWNKakYyYnFRdnRnSnB1ZElCWG5Kb3JDQlhfenZfbVJnbl9seUwzaTdHb0RkQ1pfNXdZZEg2SUtMUEU3dHRia0VwdTlsUTVxT19mcUZiYnNMZExxaGVaVDBOY1pqekI3VXdzMF82Smp1Nmx1WEFiZjVHUWk?oc=5"
     },
     {
-     "veiculo": "Hora do Povo",
-     "titulo": "Números do BC sobre dívida pública desmentem o próprio BC",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ29nY25YcDZFMTdHN3ZESlh1SGp6WjZPVjVsOW1ybzVnUXBPLW5ma19qZEhyaHRqNmtUNXBhQUFVc3VEcXlDNEdiVlRfLWx3azZ6ekhUdHgzS1NxN0paWERuY2FNenRTWkd4MUZMOXI0dUczVjlJN0NNNzFPZkZ0cVIzUUNHdXpEeFd3aQ?oc=5"
+     "veiculo": "CNN Brasil",
+     "titulo": "Defesa de Bolsonaro vai recorrer de decisão de Moraes de manter pena de ex-presidente | LIVE CNN",
+     "url": "https://www.youtube.com/watch?v=_5jE2IBEuSI"
     },
     {
      "veiculo": "Valor",
-     "titulo": "Dívida Pública Federal alcança R$ 9,674 trilhões em novembro, alta de 1,82% em relação a outubro",
-     "url": "https://valor.globo.com/financas/noticia/2026/12/30/divida-publica-federal-alcanca-r-9674-trilhoes-em-novembro-alta-de-182percent-em-relacao-a-outubro.ghtml"
+     "titulo": "Rogério Marinho critica decisão de Moraes sobre pena de Bolsonaro e cobra Senado por anistia",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/30/rogerio-marinho-critica-decisao-de-moraes-sobre-pena-de-bolsonaro-e-cobra-senado-por-anistia.ghtml"
+    },
+    {
+     "veiculo": "Área VIP",
+     "titulo": "Nikolas Ferreira critica decisão de Moraes sobre pena de Jair Bolsonaro e volta a defender anistia",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPU0NIdWk4WVBmdnZXOTBueUFLUVB5c2wyemUtbWFCV1Z2bmx0b2RMdzdvWmhPUlBnZGwza3htbER6YU9rT1pIbDh1Vm1iQU5vZERyUy0xT1RTdFRMd2x6SzE2aDdxcVZvc2tzYWFkYkVTaGowVkY3dDNiQzNla0poT3M4a2NxNl9CVDlzYnY3SlZhTFQ4MDU3SnJ2UGhvSHdHRFhTMmY2TFI2UUpnNTJPUmtvcHNlWndTdVFMZHdYMm9TODhtMEJ3SWFBcTRTZUJvQmJvOWxJRThHUTZy?oc=5"
     }
    ],
-   "score": 31.0
+   "score": 30.1,
+   "video_url": "https://www.youtube.com/watch?v=_5jE2IBEuSI",
+   "video_canal": "CNN Brasil",
+   "video_por_hora": 1647,
+   "video_acima_mediana": 2.6,
+   "videos": [
+    {
+     "canal": "CNN Brasil",
+     "titulo": "Defesa de Bolsonaro vai recorrer de decisão de Moraes de manter pena de ex-presidente | LIVE CNN",
+     "url": "https://www.youtube.com/watch?v=_5jE2IBEuSI",
+     "por_hora": 1647
+    },
+    {
+     "canal": "CNN Brasil",
+     "titulo": "AO VIVO: DEFESA DE BOLSONARO RECORRERÁ DA DECISÃO DE MORAES | BASTIDORES CNN",
+     "url": "https://www.youtube.com/watch?v=woaJmLHMBOM",
+     "por_hora": 681
+    },
+    {
+     "canal": "Record News",
+     "titulo": "Moraes nega pedido de Bolsonaro e mantém pena",
+     "url": "https://www.youtube.com/watch?v=2IqRlQksa8g",
+     "por_hora": 276
+    }
+   ]
   },
   {
    "id": "9d7d867a4b",
@@ -1064,7 +890,7 @@
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVHA4NFBiRGJIU2NzOXlvRDQwdFBMb0VEMGNtMzhIWVBUNzI1dXlLRG9naWc5dFJCY1lpYjlkaXRUa0lITndHOTA5clgzaFNFdWpjeHE5djNCVmIzbmg3b3pXREhJTmpOZlB6VDFycV80RURleDQtd0V4WWJMYVEtUFZVM3hoSVV5Wi1RSU5KZ0UtMnVPWnNQTzFKdWFYR05NajdmN21ELUZQaVRfblB5UkwxUDR6SWplQmRUb3dqRHdhRGV2Qm5F?oc=5"
     }
    ],
-   "score": 30.6
+   "score": 29.8
   },
   {
    "id": "2028f5b0d4",
@@ -1093,7 +919,7 @@
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPa2FSWGJFMW52TFdNdERsOGxETUhtUnE4VEhiWHVGNVBpUTdJdWlGT0drTFZncGo5OG52UGl6NUg2aWEtbC1EMXlvM2gzYnJWZE9YRVRRZVlRNXFmLWhyOHZyQlZ1SWtVSEVsbFY5SEF3dUFLWjBTRzktelJVOWdyandoRHFua1hHTHdrMVdhTk1CdW96OVpGTjNUSDdQMF9NUGVDZFZJRzBCZHBzdVQ5elJfZzZQdXVsVk9HNG4yTHZ3c2RRWjk2clBlYzYxdw?oc=5"
     }
    ],
-   "score": 30.5
+   "score": 29.7
   },
   {
    "id": "4937318c98",
@@ -1127,51 +953,80 @@
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR2ZWbnhjZUdlSzFIRW1JdWJxTXg5cVAya1pjUW5TMjRBTkZ6RFBOSDRrSTItTlR4R0w4d3dGUjg3Y1BIaXBYVUtwd1FzeTVlWjN5RkxsbG9pdVdNWjhVcHdMMURBRzZzNkd6dXVOMGtYVDRDZFVuT3RqS0VkZlY1aW1nT2U1MzkwaEs4NS03S2NfTXROWjl2SlJLc29POFJhYzJYYXduczNRa0xDaE15S09LOHPSAboBQVVfeXFMT0hkVEd0c0JMcVFCR3lqSXRZbWhQUGpvQTJTZGx3Zi12RXJNZUtQNVZkLWZCLU5GcUtXMDNqSW5OV2U0bG5KeXhSQndvbWE5SjJQRmZUU1VsVFF1azNZWVBXVTJpVjdDd1ZfRHpIY0RUdE9kYklxc1VmaTlZLW1iNDZleWJvZTFjUU5kYTFkMUpiV3pKcE1XV2hMME44SDI5YlE2WVptQ2k1ODF2SDBkSG5XVllVRzBvc2RB?oc=5"
     },
     {
-     "veiculo": "Perrengue Mato Grosso",
-     "titulo": "Balanço econômico de 2026: Bolsa de Valores enfrenta volatilidade, juros elevados e incertezas fiscais, enquanto exportações avançam",
-     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQRDA5LWd0a2dHN1JDMERUVHZHbUh6aGwxLTJuS1FES1V5VENkMTZEbEllWDA1Y0w5UzlJZVlaN2k4TUVQQnc2TUl4aFF1OWlRazZOcmJGSmtWbDRMcDFUMzZyYXBBVjZvNkE5NWMwUXVtR1NpVXlRUXplMU5KaWlnVGFhTGpNckpLUS1LSkJGMGdnR2g0RUZpM3FiRjBRdVFENW5NQ2U1b0w0N1RDZTNnRS1HMl9YbWNVUDFZdDhnWEFfbElfMkFEdXYtOTBxM3B4YVB6SEtBbjZfYzVuUm9fN05uWXNxNjB6dDRrQkJ0SzNrUDFsekxTSDE4MjJqWXMyc0xjZGF3?oc=5"
+     "veiculo": "Estadão",
+     "titulo": "Dólar e Bolsa viveram dois anos em um. Qual cenário deve prevalecer em 2027?",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR2ZWbnhjZUdlSzFIRW1JdWJxTXg5cVAya1pjUW5TMjRBTkZ6RFBOSDRrSTItTlR4R0w4d3dGUjg3Y1BIaXBYVUtwd1FzeTVlWjN5RkxsbG9pdVdNWjhVcHdMMURBRzZzNkd6dXVOMGtYVDRDZFVuT3RqS0VkZlY1aW1nT2U1MzkwaEs4NS03S2NfTXROWjl2SlJLc29POFJhYzJYYXduczNRa0xDaE15S09LOHPSAboBQVVfeXFMT0hkVEd0c0JMcVFCR3lqSXRZbWhQUGpvQTJTZGx3Zi12RXJNZUtQNVZkLWZCLU5GcUtXMDNqSW5OV2U0bG5KeXhSQndvbWE5SjJQRmZUU1VsVFF1azNZWVBXVTJpVjdDd1ZfRHpIY0RUdE9kYklxc1VmaTlZLW1iNDZleWJvZTFjUU5kYTFkMUpiV3pKcE1XV2hMME44SDI5YlE2WVptQ2k1ODF2SDBkSG5XVllVRzBvc2RB?oc=5"
     }
    ],
-   "score": 30.1
+   "score": 29.3
   },
   {
-   "id": "5a4f4b405e",
-   "titulo": "Imposto sobre combustíveis com forte aumento por um dia",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWFkxSUxVMFZ5dGlyajFjR0VJLXBpVDFSbDJtei12TkpnaDJzakNQQmdHMWU5SDV1NWp3MWpEVFk4TnFxUGcxbGtSb0VUY0FZRnVIQ3M4TzlZM0VHSG9pRzZwVU5hOFBLWWZNTUtTLVB2OGw1STl5YTEyMWMyd3llekpOZENxVnpEeUp3X0pzUTFMckJ3dUc2eDVKd1ZDdjJOMDVMaWtpSjNtT3R1X014Y1F1S1hYMm5RMHh6SmhabUFNckVlZnE3WDc3WThYOTZOSHZIZUlnelFGRHY1WFNyVlk2b3JDZXc0UlFCdlY1TQ?oc=5",
-   "veiculo": "Observador",
-   "publicado": "2026-12-31T12:00:45+00:00",
+   "id": "ecf57e1c6c",
+   "titulo": "Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua",
+   "veiculo": "Agência Brasil",
+   "publicado": "2026-12-31T13:45:00+00:00",
    "temas": [
     "economia",
     "politica"
    ],
    "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Imposto+sobre+combust%C3%ADveis+com+forte+aumento+por+dia",
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=Brasil+alerta+que+tarifa+10%25+sobre+aeronaves+prejudica+EUA",
    "veiculos": 5,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Razão Automóvel",
-     "titulo": "Governo sobe hoje o ISP para voltar a baixá-lo amanhã. Porquê?",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUFBfUm8tTnpEaEdfWmJLbXd5SHEwUmlYbW45QjhmUHJuZDZFQXFGOF85LXZnVDhuOTVoTXVXTXczYzZnZ0JSVU9kalFSYzZYSkgxUlVaQ2p6bE83WkhBUVRjalJCa0ZlV0hfLUoyQTY2Rk02ZGZhTmsyN2dFV3JJYnFJTm13NGI1YmwydGE0TGlVQQ?oc=5"
+     "veiculo": "UOL Economia",
+     "titulo": "A�reas dos EUA pedem que Trump n�o imponha tarifa de 10% sobre aeronaves brasileiras",
+     "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/31/aereas-dos-eua-pedem-que-trump-nao-imponha-tarifa-de-10-sobre-aeronaves-brasileiras.htm"
     },
     {
-     "veiculo": "A Bola",
-     "titulo": "Preço dos combustíveis sobe hoje e baixa amanhã: Governo aumenta ISP por um dia para contornar Parlamento",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZkVNb3g0V1NPckV2dW1FeE1SWXdrdGtlN0ZaT2NjaHN4cmlzQklsOUFoc01MZ1VFUllWTWRBV09YSDIxTW5uU0drMzVXUWsteHkzUF94aEZQQUdfQmx6c2xrR2xHQjRFVy1jTlF6WC1nT29MR3JkYVdVa1FTUkVTaXZzTXdoQlc4cktvM0R4TEVmQkI5Uzc0ZFptZ25DRU91UlAwMnZrc0xHVTN6cy1WM3RjcUJVN09oTE5NUE9rS3VfM3hCcFdmbGRQSkhZMlh3aWxDalFEVEtYNzJzM1dkLV8xSk10dkRhRmc?oc=5"
+     "veiculo": "Tribuna do Sertão",
+     "titulo": "Aéreas dos EUA pedem que Trump mantenha isenção para aeronaves brasileiras",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMXVXSjFqMGFhVVF3SFNsYTJDcVhHR2N4aTV2N2U3QUg1UktqTzhrRkVtOFZoUVRNRXdMS2xaVFg5X0U1ZU1BNWxjYUtnMzlQQnE0NjhWeF9rVlJJeTdhX2RmcXB1QTdJVVhVV3YwNkxkc2tZMzh1cFFMZFkzeFVWSnF4WWtEV1g5SDRzM1VqU19icnROc0haa25mSTVWMlVLSnlKRFBCQ25QRVE4VzZGNkxwT2ZMWUZYQXJBdU5WZjlSUG9NQmxPM1EtbTFrTzQ?oc=5"
     },
     {
-     "veiculo": "SAPO 24",
-     "titulo": "Preço dos combustíveis sobe hoje e baixa amanhã: Governo aumenta ISP por um dia para contornar Parlamento",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONkhheENrR3JZbGVHMnFfbDFvYVNrb3EwYzVuMGJxRGxVbEdLVTNCZ1hjT2JMTXlKZ0ZkSGRPekRGVE9oSXF3ZkdzcGo3MFozNWRrUG9xbW91QUd2RDViTEV0YlFNVlQ2OGI4Um1nY1M1MDRWMUpVRUc5dDlIYUx0YzF1Rjh4MXVlRS0xZTVjaWtXQ194Q1NkUTc1M3EyekNCT1JYc3hDdlExNWpoRE1ZV1E4NkJJMEJ6cU5DeXFLTmtDc0VEUTZWNWd4S1JwTmQ2MkNJbWJNVWJ4NDBRU1VYQUJoNXk3enc?oc=5"
+     "veiculo": "Folha",
+     "titulo": "Aéreas dos EUA pedem a Trump que não imponha tarifa de 10% sobre aviões brasileiros",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/aereas-dos-eua-pedem-a-trump-que-nao-imponha-tarifa-de-10-sobre-avioes-brasileiros.shtml"
     },
     {
-     "veiculo": "Expresso",
-     "titulo": "Governo sobe imposto sobre os combustíveis no último dia do ano para contornar o Orçamento",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObFh1X2d4WS02SWZLMm1RT0QzUDF4Mml2YTJtU2ZLQTVWdGR3T1JCWWJ6cno1QVNMYlBEZ0h6bnF5YWVwMUxjYWczNWRrQWVlNE9KZDNkV3ZEMnJ1R3FFNGQyejVGT0hoQnQzUFoxWHBCaUZER3ZMTTZ5cTQyQ3ZXOXlacmxSNlRQZ0s4VU1zMzRyck1CR0w5U3RxcUt0czR0cUlmTEMwY2NhUGtrRG1HUkk5bGhkWVNCMnlEMWJPaHVHSFRDZ0djZFFFazdsMl9QZ0Y2Ug?oc=5"
+     "veiculo": "TV Sim Brasil",
+     "titulo": "Tarifa de Trump sobre Embraer ameaça 12,7 mil empregos nos EUA",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaVFtMTV2ZDNWQzNIbllpX0V5SUNkTHl6MUo3VWhESUd6VzllbVNLZnNfUTNSbWo1cHdhRjV2MWZIUzhmemxmclJtWm5oTDU5bkFaWnhYSF8zYTJWc0pLM2NmTWtlZ20wY1hSMXVLc2kyenp4a3JnMm96NGVLVENfMk50eG5WWHdWNHF0c1ZVcTV0a0JRUVd4UHFva0dTVWdsNHZwUw?oc=5"
     }
    ],
-   "score": 29.1
+   "score": 28.0
+  },
+  {
+   "id": "843e5f9cc6",
+   "titulo": "Dívida pública federal sobre 1,82% em novembro e vai a R$ 9,67 tri",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-sobre-182-em-novembro-e-vai-r-967-tri",
+   "veiculo": "Agência Brasil",
+   "publicado": "2026-12-31T14:07:35+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=D%C3%ADvida+p%C3%BAblica+federal+sobre+1%2C82%25+novembro+vai+9%2C67+tri",
+   "veiculos": 2,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Hora do Povo",
+     "titulo": "Números do BC sobre dívida pública desmentem o próprio BC",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ29nY25YcDZFMTdHN3ZESlh1SGp6WjZPVjVsOW1ybzVnUXBPLW5ma19qZEhyaHRqNmtUNXBhQUFVc3VEcXlDNEdiVlRfLWx3azZ6ekhUdHgzS1NxN0paWERuY2FNenRTWkd4MUZMOXI0dUczVjlJN0NNNzFPZkZ0cVIzUUNHdXpEeFd3aQ?oc=5"
+    },
+    {
+     "veiculo": "Hora do Povo",
+     "titulo": "Números do BC sobre dívida pública desmentem o próprio BC",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ29nY25YcDZFMTdHN3ZESlh1SGp6WjZPVjVsOW1ybzVnUXBPLW5ma19qZEhyaHRqNmtUNXBhQUFVc3VEcXlDNEdiVlRfLWx3azZ6ekhUdHgzS1NxN0paWERuY2FNenRTWkd4MUZMOXI0dUczVjlJN0NNNzFPZkZ0cVIzUUNHdXpEeFd3aQ?oc=5"
+    }
+   ],
+   "score": 27.2
   },
   {
    "id": "c212654c76",
@@ -1209,221 +1064,100 @@
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUklzMHJRYTV2RC1HUEtJbFhpRmgySkFVcGdBVVQzeVR1WTN5U3V0elhkaFBzNzRaRWZza0t6RVFpVENUY2R6aGNNaEJzMFExejFlc1h3WjU0VTk5QWZTc1V0V2Fka0ctRDl6bjFCNnQ3U1NhNFdlWjNxREhuSFlaRGpsd1laWGNxekVncldJazM4ZFY2T1pxSVlWTDBZNjU0S0E?oc=5"
     }
    ],
-   "score": 27.9
-  },
-  {
-   "id": "68bdab391a",
-   "titulo": "Prêmio de mais de R$ 1 bi: veja prazos da Mega da Virada",
-   "url": "https://www.poder360.com.br/poder-brasil/premio-de-mais-de-r-1-bi-veja-prazos-da-mega-da-virada/",
-   "veiculo": "Poder360",
-   "publicado": "2026-12-31T12:32:10+00:00",
-   "temas": [
-    "comportamento",
-    "mercado"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Pr%C3%AAmio+mais+veja+prazos+Mega+Virada",
-   "veiculos": 5,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "CNN Brasil",
-     "titulo": "Mega da Virada 2026: sorteio de sexta-feira (1º) promete prêmio de R$ 1 bilhão | CNN NOVO DIA",
-     "url": "https://www.youtube.com/watch?v=ATp3W1tDXTc"
-    },
-    {
-     "veiculo": "Seu Dinheiro",
-     "titulo": "Mega da Virada 2026: hoje é último dia para apostar em prêmio bilionário; veja até que horas é possível jogar",
-     "url": "https://www.seudinheiro.com/2026/economia/mega-da-virada-esta-chegando-hora-ultimo-dia-para-apostar-rsgp/"
-    },
-    {
-     "veiculo": "CNN Brasil",
-     "titulo": "Mega da Virada 2026: sorteio de sexta-feira (1º) promete prêmio de R$ 1 bilhão",
-     "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/loterias/mega-da-virada-2026/"
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Mega da Virada 2026: prazo para apostas termina hoje; veja o horário",
-     "url": "https://g1.globo.com/loterias/noticia/2026/12/31/mega-da-virada-2026-prazo-para-apostas-termina-hoje-veja-o-horario.ghtml"
-    }
-   ],
-   "score": 27.7,
-   "video_url": "https://www.youtube.com/watch?v=ATp3W1tDXTc",
-   "video_canal": "CNN Brasil",
-   "video_por_hora": 858,
-   "video_acima_mediana": 1.5,
-   "videos": [
-    {
-     "canal": "CNN Brasil",
-     "titulo": "Mega da Virada 2026: sorteio de sexta-feira (1º) promete prêmio de R$ 1 bilhão | CNN NOVO DIA",
-     "url": "https://www.youtube.com/watch?v=ATp3W1tDXTc",
-     "por_hora": 858
-    }
-   ]
-  },
-  {
-   "id": "8c2cf73ca8",
-   "titulo": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda",
-   "url": "https://www.poder360.com.br/poder-economia/lci-e-lca-passam-a-pagar-ir-de-5-em-2027-veja-o-que-muda/",
-   "veiculo": "Poder360",
-   "publicado": "2026-12-31T12:21:57+00:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=LCI+LCA+passam+pagar+2027+veja+que+muda",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Agência Brasil",
-     "titulo": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda"
-    }
-   ],
-   "score": 27.3
-  },
-  {
-   "id": "50bff8aeb8",
-   "titulo": "Mercado vê 85% de chance de nova alta de juros do Fed em janeiro",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONkpaVld1SzFKYUVLbUZoYzlUX2tqVHJxWGU1SFZqc0FDRlViV3FCQ1lUdTBKbnFhTWFZMTVaYmxDSTlBWlJneFVMYnVuT0NKWVo4R1hDMTgtNVR1TjlSeUMyUlpVUl9JOHB6aGpkSXFJTUpXWFpPeUl6Rm5DWnZYdEJOUHFBR2JSVVdnbU9BemF6N2RabDdWR1hjaGlodkZvd0xrQdIBqgFBVV95cUxQemZpb0EzaUhET2hVOTBSVVVwc1pPSkJWeC1kR0diRUVvOUtJTGtmenAzMHV1QXBQdGhEMDN0SEdreGRHRElHZjFIQlB1aGFNNDFnLUFCdm9uR3ZTenJqQjhmdHNrMV94X0E4dzYtN05VTDJvUkg0M0lFcnFOYlhxUUU1c1B2dnBWZEdUT2kzWndJaTV2SkUwdk1FSlIxcjROYTM2WDV0RFF0Zw?oc=5",
-   "veiculo": "InfoMoney",
-   "publicado": "2026-12-30T21:41:15+00:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Mercado+85%25+chance+nova+alta+juros+Fed+janeiro",
-   "veiculos": 5,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Tribuna do Sertão",
-     "titulo": "CME: mercado mantém aposta de alta de juros pelo Fed em janeiro, com 85% de chance",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSUU3ZElCd2d5Tlh5MXJEMmVyWm1KNVhfdWh1UWFmdnFPT2xTQnU3Z2NzcEN6N2ZqeVVGUGctQ1A1WkV6azZudnJ3NFY3eHd0WjAxUm83UFdSdm5aWUtXN1RUQVdNRUU3RnI0cV81WTB6al9YbU00UEN4Y1YybHFXY2c1Skt0cGhUY0RkMlYtYWRzcnI2MzNTdWthdXRVOVN0ZklUTlFJSkVKZktyTGpyZXRhZTY3dUQ2TFphXzNNVi1OQ0xPeTRsVG5nLXBrNUprV1lLeVdB?oc=5"
-    },
-    {
-     "veiculo": "Tribuna do Agreste",
-     "titulo": "Investidores veem 85% de chance de alta dos juros pelo Fed em janeiro",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPLTV3QksxMFFHM0Izc1FBZ3o5NXJlLUdNSFE4NWpUN2Y3elUzdmpub0dPdXN4Y1dVenE5VjZraDZhMm5heDhWSFpueUh3SkZwNTVzeGdGbG90RTU2bmYxdFYxUlpERGlaRDJlZUpKN1VOWkktOFZpaDVNQlNjUEwxT2xmQzJ6eUJ4eXBidkxLSHpoRUdfbTcxNUVUOTZnSi1BT1BRRHJSLUhqY2oyaTRwa1dVeDJjcjVKYl9XTEFxZE55bkkxeUZtbA?oc=5"
-    },
-    {
-     "veiculo": "Metrópoles",
-     "titulo": "FED indica nova alta dos juros nos EUA e alega falta de combate à inflação",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVGtIbTlmaG9qaWU4UEJsY1A5cmUwdzduTWN3ZU0xc1hnS3FuLUFkWWFHSzlCZ3RON1BSbUUzUXdmSlpYdGJtMTlWVWpHRDlPRndwS3B3NEVhWE10YWZjUzJfbTlsMUlwUm41TS1CUDI2dm8zLWpNRk9WdTNHR0k3aHF1aVIwVlVEemZ3dV9yaER4RWc2S3lIVjBnajN4eFhkQ1FWME9waDlCN1k?oc=5"
-    },
-    {
-     "veiculo": "Portal do Holanda",
-     "titulo": "CME: Mercado mantém aposta de alta de juros em janeiro pelo Fed, com 85% de chance estimada",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQmlpSFlhTTdNbjk5RzVua2MzQlA0QVIxRW1hVG4xT28zb2tXdHFHdk1xRy0yZFZwdDg1czNiOFRYMkVrTVRGODFxenBUX3gtVnpnVldPQml4SXdYVVlNTmUyTWRRSTZMT2dGZ0FjbzRyMzJhZDQ5Y190Q21GNUc0VV9MdkU1by1KeFJ0ZUdKamRqV1paNVo5VVdWTU1XX3dka2t6T2dfbGZzY0FWN3lFVkhjNlllSGw2TVpKSjYySUN2VGJBcVVIclh0UTQ?oc=5"
-    }
-   ],
-   "score": 27.2
-  },
-  {
-   "id": "b181c1eaa5",
-   "titulo": "Real ganha fôlego e dólar recua no último pregão de 2026",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUXhjX0RIRlBMTWhYYmhEMzZJYUtBNUpjYUtjbG1pRzdFMlpzSFlRT1RGRjQzZ09XYmNqYnRBVHd2ckpGQWRoVXlJOGRRRE9vN1lIZE95aDExOTczX1JIcGp5VWFWMmotcjFjRjZEZTFRYUZaSGJPMExJX0JJa0tqMzF1MTAtQ2FWVGdFNkx1cGxIM05semtXNWRZMXVEV05EcldnZg?oc=5",
-   "veiculo": "Plantão Brasil",
-   "publicado": "2026-12-31T04:51:00+00:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Real+ganha+f%C3%B4lego+d%C3%B3lar+recua+%C3%BAltimo+preg%C3%A3o+2026",
-   "veiculos": 4,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Portal Barcelos na NET",
-     "titulo": "Combustíveis 2026:queda na gasolina e diesel e alta no etanol",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQVdMNTVZWWhLdFNCZXgyMFFHVXByYVVzM1Z1UU1DN1BkUk82WWhCS2k4bW5yVGo0bU1kRkNfYUtsTFlIdHAxSnV1YWdyREZ4NDlJbEpxVDFjSURjdW1yXzZvMnhGV3RvbmVJdVBZVTNFUEduMnVBeWlDbThNVXZLUjZrS1BkUTVwaFZFQVc1dFdhdGNZ?oc=5"
-    },
-    {
-     "veiculo": "Notícias Agrícolas",
-     "titulo": "Milho recua em Chicago com queda na produção americana de etanol e B3 encerra último pregão de 2026 em alta",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPNXNIMWdPYVcwdGlhS0hOTGpBeVpUNFktaG04M2luemVtRC1MM1N6OTVkaFowbktlejFzU3ZiYW42N1IzcjlZMVQzbzhLbDNmUWZBcFNreWdiYmY5NjJpOGRDLS1wQXE3QWZTa0ZoaldWVE5wLW9KWFpsajBkblRmaHFhS2puTEVPSlE4TjNabnp2aFBjTldKbktzeTRLTWdzZ3J3MmlOOGw2QXg2MEhqT3U4SFFRbjEyZ0VxVWpZQnh0SnhsVkRMdHBJa3FIY1ZUMS1sTEh3LTlVMTFha0NHOF9tTEdNdzFEZHNTdk94eGkyNTlFTlRGaVVnak9wcTNpZHfSAYcCQVVfeXFMUHZQMkZMejN3MGxOYUpvWDc2aDdXZ0JJTjBIV3RzR0FaRDdLWFlyLXo1c2c1ZUNWV2RvOGFWNjNfNzdsaHEySDVDcG9vZll4MjUtRk50em0wOXpPRjFxX2ZoRHRxQlkyUUx4YkRrWkJsRnRCZ0lVUTJNYmpuUW1ZUTVGTGgtMkdCSS1MYUJUcmpxV0R1RG1FMHBld3hoaFMyQVJIZnpaSmxRNmRPazRJYmsyU2RsempoOTFTdnNMdkJSWFpHNEJMZGt0cWJ4enFNS3EzYkdNNkFlTUViUXBrZ2twcjlaRHpZM2FobVlxdHUyeWhwV2NxUmdMdzRLSDF0ZGlqNXA0Z2c?oc=5"
-    },
-    {
-     "veiculo": "Portal do Agronegócio",
-     "titulo": "Dólar cai a R$ 5,62 no último pregão de 2026, com ata do Fed no radar",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeGJndWtaSmk1SHAxWWdUVzBzYkZUb2VTOFlmWFJPV1FtaHZUTDVKMk5wVTBGaWwxMUJNbFVnbXA2clQ2RHNPN2xIeFRqZ1ktVjc3WlFOb0Z6aXg4LUxVUGVSUS1oekxfUkdONi1SWkJIWUItX3lMZHRaU1g1UGhIOW9tYkdXNmkzX3NVRHBaWUl2OXNVWUdla0hWZTlaR2NKRkEyVTBiSGFRaFYyR1oyMTRCTHNlNDVIVlJEeEFmMUhDV0lXZXBnSEJEVm1qb040ZkZROVZONDFnNzQ?oc=5"
-    }
-   ],
    "score": 27.1
   },
   {
-   "id": "04d778d4b8",
-   "titulo": "CMN reduz juros para financiamento da faixa 3 do Minha Casa, Minha Vida",
-   "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/cmn-reduz-juros-para-financiamento-da-faixa-3-do-minha-casa-minha-vida/",
-   "veiculo": "CNN Brasil",
-   "publicado": "2026-12-31T11:27:16+00:00",
-   "temas": [
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=CMN+reduz+juros+para+financiamento+faixa+Minha+Casa%2C+Minha",
-   "veiculos": 5,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Jornal Pequeno",
-     "titulo": "Minha Casa Minha Vida terá juros menores para parte do público",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaUIzRVJjaVBUeUl5UGtMX25tRll3UThud0lEWmI4ZVJjekdtdV84SFVuZ21SelJWYS1fQW5TZk1LZkNoNEc2ZzJXaUlTd1lpZndGbFlVaTdFZWNEWi11OWxVcGhZdWhDbWdBSDk5cTgxLUNvaktlSWdwajI2TE9JNVZ5M0tjUW9mX19VdXNCY0cxNHp1X1Y4cjJSWDVOQmh4ZHF4dFFR?oc=5"
-    },
-    {
-     "veiculo": "CNN Brasil",
-     "titulo": "CMN reduz juros para financiamento da faixa 3 do Minha Casa, Minha Vida",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTGlQeUtrRzVCLUJDVGpMaTNRT1NZYVNKYWZ2eVR1WUxuRk02LUdBRFhMXzA5b3kxRERPZEVhMG1pLU9GTERLV1dlZEtZQ1ZWOGZ3N2V5ZjlBN0gxVUV3R01WUW9ka19CS21VZERXZHZvSUJ5dDUwYlViaTJIQlNRUklMcUd6bnNLelYyS1ZDNGhLNzhHcnNUUzBsMlVEVVVfd1gyQ2JPakZvakJZZUZnMEJNdnZnN0dzM1pJd2lEdzV5VV9UYy1hRjh4eGw?oc=5"
-    },
-    {
-     "veiculo": "Money Times",
-     "titulo": "CMN reduz juros para parte do Minha Casa, Minha Vida; confira a faixa contemplada",
-     "url": "https://www.moneytimes.com.br/conselho-monetario-reduz-juros-para-parte-do-minha-casa-minha-vida/"
-    },
-    {
-     "veiculo": "Valor",
-     "titulo": "CMN reduz juros do Fundo Social para parte das famílias da Faixa 3 do Minha Casa, Minha Vida",
-     "url": "https://valor.globo.com/brasil/noticia/2026/12/30/cmn-reduz-juros-do-fundo-social-para-parte-das-famlias-da-faixa-3-do-minha-casa-minha-vida.ghtml"
-    }
-   ],
-   "score": 26.9
-  },
-  {
-   "id": "50a5034d14",
-   "titulo": "Reação de Lula ao ser chamado de ‘nove dedos’ por Flávio volta a viralizar",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPb21ZTWNjc3d2T0hnMzM1eHBOcUs3N2lzaWRUQ244Y0NJalF6Q3NTTl9MRmJUR20tQjlWRUxmRVJJTktJenpfS2pYQ1QtUEhVd3lYTG5CTHpWWFRQejM2N1J4Ykx1ckNBTU9ySWtGNnNSUEV1RnFEUTRmNTRGV0lhLUNmVEdWTjdDeTBlclVmN1ZNbG5pTlpVZ1Y5R3ZVVjVPb1Q1bDJOWGNGWDRpVElYeThiVnZtY3ZoaTQ2b09RbktDUdIBxwFBVV95cUxNU2tkTzVsaWhWcWdKbXl5UU9aTG5WcTlOaXJOWFcxQ21RdDdSQVlaYTczMkZDSXp1R0FoeUJBMTRrRnRNVGIxU1lTN0RPdFhkai11MGlXYkM1TU5IXzg4ZVN2YXRVYlNCMjZFWXBSYnJOa3cyTC1HSlZKTW9kc3E2eFpsVlFJeWZtZVh1ZktQT0VMRjd5N2d2RC1UV2ZCdFRxZUtfWUpHbVJadzlzNHlsUndTUUdvZm5mMVgwY1B6RDV0QlhQRWs0?oc=5",
-   "veiculo": "Estado de Minas",
-   "publicado": "2026-12-31T13:28:00+00:00",
+   "id": "ee854ef83c",
+   "titulo": "MARINA SILVA REBATE LULA | QUEIMADAS EM SANTARÉM | MORNING SHOW - 31/12/2026",
+   "url": "https://www.youtube.com/watch?v=PnHIInyv8zw",
+   "veiculo": "Jovem Pan News",
+   "publicado": "2026-12-31T15:05:10+00:00",
    "temas": [
     "politica"
    ],
    "video": true,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=MARINA+SILVA+REBATE+LULA+QUEIMADAS+SANTAR%C3%89M+MORNING+SHOW+2026",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 26.5,
+   "video_url": "https://www.youtube.com/watch?v=PnHIInyv8zw",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 7295,
+   "video_acima_mediana": 24.9,
+   "videos": [
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "MARINA SILVA REBATE LULA | QUEIMADAS EM SANTARÉM | MORNING SHOW - 31/12/2026",
+     "url": "https://www.youtube.com/watch?v=PnHIInyv8zw",
+     "por_hora": 7295
+    }
+   ]
+  },
+  {
+   "id": "431ce698b7",
+   "titulo": "Pão de Açúcar faz acordo com a União e reduz débitos de R$ 10,2 bi para R$ 2,5 bi",
+   "url": "https://c-level.folha.uol.com.br/negocios/2026/12/pao-de-acucar-faz-acordo-com-a-uniao-e-reduz-debitos-de-r-102-bi-para-r-25-bi.shtml",
+   "veiculo": "Folha",
+   "publicado": "2026-12-31T00:24:52+00:00",
+   "temas": [
+    "economia",
+    "mercado",
+    "politica"
+   ],
+   "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Rea%C3%A7%C3%A3o+Lula+ser+chamado+nove+dedos+por+Fl%C3%A1vio+volta",
-   "veiculos": 2,
+   "busca_video": "https://www.youtube.com/results?search_query=P%C3%A3o+A%C3%A7%C3%BAcar+faz+acordo+com+Uni%C3%A3o+reduz+d%C3%A9bitos+10%2C2",
+   "veiculos": 4,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Plox",
-     "titulo": "Vídeo de Lula rebatendo Flávio Bolsonaro após ser chamado de ‘nove dedos’ volta a viralizar",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM0txN3NRQjBKSEktVlF3SzZ3d0VwZEdZY1RyZlh4aGdWT185QXFUdDNFRDdSYW0zU2NzRjBxTEttVzlyVm9lZzVtUFU1RlhmVHFLWWRmanc2aWpoN0VhdWtEZmtvSi16a09EUXhDRHZtSFo4OGFxZGxVMERfSkN2NGlyQ2FGSjRLcC1CUmJFTjRfOW5CNzBlU3B0S0s?oc=5"
+     "veiculo": "g1",
+     "titulo": "Grupo Pão de Açúcar fecha acordo com a União e reduz dívida de R$ 10,3 bilhões para R$ 2,47 bilhões",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/30/gpa-acordo-uniao.ghtml"
     },
     {
-     "veiculo": "Plox",
-     "titulo": "Vídeo de Lula rebatendo Flávio Bolsonaro após ser chamado de ‘nove dedos’ volta a viralizar",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM0txN3NRQjBKSEktVlF3SzZ3d0VwZEdZY1RyZlh4aGdWT185QXFUdDNFRDdSYW0zU2NzRjBxTEttVzlyVm9lZzVtUFU1RlhmVHFLWWRmanc2aWpoN0VhdWtEZmtvSi16a09EUXhDRHZtSFo4OGFxZGxVMERfSkN2NGlyQ2FGSjRLcC1CUmJFTjRfOW5CNzBlU3B0S0s?oc=5"
+     "veiculo": "Brazil Journal",
+     "titulo": "GPA fecha acordo que reduz dívida tributária de R$ 10 bi",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeDRkNnhpbWs4ejFSdjJLekRZUk9HWHJWTmxKT3R6cThyMWxXSHM1U0dHYmJWSTBUd2FDM0kyZm8xbUJHcnZMeUhldU1OaC1mcmZEU2hZc2s1ZjNxQnRwMWQ3UEdNTkRLam84ZUh1aFNpY1FkSk5UT2RheTd1N0trR3kzSW94V0Fz?oc=5"
+    },
+    {
+     "veiculo": "ativovirtual.com.br",
+     "titulo": "Fato relevante GPA (PCAR3): o acordo que reduz dívida tributária e mexe com o caixa",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGdvU1FnWkViMGV4OUxOblVieGJueTFpVS1TVWJFLXdCdWZ2ZGUzWlhqNHFIVEJfVEF6V1hwb01LYjF5dGpfb0NsNkhsQjBzbkZzLVJSaGQ2THkwT3MzUG1VVXVCbEdkYTBFcW1ERVUxczdUNDFOakNSdUhlaURmRUQzSFQ3T29pVGJsQ1BXaXJaLWtzNndQUFFMZnoyeGdkOGgwMnFnMnc4STNSMTZWbEhMWWNWdHFSNzUyUjJMVm1sSU5ocmc?oc=5"
     }
    ],
-   "score": 26.7
+   "score": 26.5
+  },
+  {
+   "id": "e36eb6ee8e",
+   "titulo": "LULA CRITICA TRUMP | JORNAL DA MANHÃ - 2ª EDIÇÃO - 31/12/2026",
+   "url": "https://www.youtube.com/watch?v=NJ3-DQx2zj8",
+   "veiculo": "Jovem Pan News",
+   "publicado": "2026-12-31T13:09:16+00:00",
+   "temas": [
+    "politica"
+   ],
+   "video": true,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=LULA+CRITICA+TRUMP+JORNAL+MANH%C3%83+EDI%C3%87%C3%83O+2026",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 26.2,
+   "video_url": "https://www.youtube.com/watch?v=NJ3-DQx2zj8",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 28655,
+   "video_acima_mediana": 97.7,
+   "videos": [
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "LULA CRITICA TRUMP | JORNAL DA MANHÃ - 2ª EDIÇÃO - 31/12/2026",
+     "url": "https://www.youtube.com/watch?v=NJ3-DQx2zj8",
+     "por_hora": 28655
+    }
+   ]
   },
   {
    "id": "c81a93d523",
@@ -1452,46 +1186,7 @@
      "url": "https://g1.globo.com/economia/noticia/2026/12/30/estatais-federais-acumulam-deficit-recorde-de-r-118-bilhoes-ate-novembro-mais-que-o-dobro-de-todo-ano-passado.ghtml"
     }
    ],
-   "score": 26.6
-  },
-  {
-   "id": "c48012700c",
-   "titulo": "Espera pela ata do Fed e liquidez fraca limitam fôlego do Ibovespa",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNb2lHTG9scnBSQzFPNkxCNWVlb2hFbmwwZ2x1QUoyMXhVYWpQQ21xbEdoeWppd01oVDNVMkdZeUc2ZUtPMnVqVEdrLU56OUJhUFVTR1JmTFNRRFRoOXhKeUhmVHFhZkV3dzllMmNHZUlsV1d2cUY5NVk3WXNrUS1NQWFZVDJfVnc4cDE1T0YyZFlVanp5TEozdUhLWHJidnlteEhfMHBUUlpkNTdwSTRUUGJPTXlQTjQwLXlicm9xZEJYOTc5R2FzZ0RXdnlmMnFr?oc=5",
-   "veiculo": "UOL Economia",
-   "publicado": "2026-12-31T02:57:00+00:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Espera+pela+ata+Fed+liquidez+fraca+limitam+f%C3%B4lego+Ibovespa",
-   "veiculos": 5,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Times Brasil | CNBC",
-     "titulo": "Espera pela ata do Fed e liquidez fraca limitam fôlego do Ibovespa",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV1NQUzdpSDVsMmoxdHVydmxBOFN4aGo3M1FsTDV4YkpSaHEtVktmajFmUmRRMUFnVUdaMWtOdzZBbVBxMzNpQ3lIcURhN043OGpHYVBOdTBIZ0VmWEZ5cXEzNkxYMjdMckJ1Y3dPcGRVUVVuak0xdlRtTk9zUTZ2bHRqVm8zc0JJT2hYVEZ3R0prRGhMcTB3YVpVM3IyVnQyM0E?oc=5"
-    },
-    {
-     "veiculo": "Jornal do Comércio",
-     "titulo": "Espera pela ata do Fed e liquidez fraca limitam fôlego do Ibovespa",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVFJvTzlKc21qSFcyUzVHVGc4SjhmMXdmc3ktTlZpdVBpbUtRLUZIb0ZnNFRkMkVrWnE5MUdoZ0VOYklvYnlCLVdlcFFsOGpyU2pVS21HZVNEblh3eEJ5ZVVkYk5fYmp1cUlFd184ZzlTc2JXMGFmOXpxTzMwWVdSMFlfNVdGTEM3VUZxQ0hGRm1JRzByc2RMVG1lbkFKTG9jQmxOaGp3WjJFS1g3WjV3azYwaVR6ZnVvMVpQN3RHVUk1YkFiNkUwcQ?oc=5"
-    },
-    {
-     "veiculo": "Tribuna do Sertão",
-     "titulo": "Espera pela ata do Fed e baixa liquidez limitam avanço do Ibovespa",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUlBmdG5ZZlhHSlJ0WmVnUjJHUUxReDd1NjdXaEd0RlZaaE1VLW1yaExucnJYZHVnQnlwc0Z4eGp2SG5XQ3N1U0JaOEhuWUcyV1RtRGYwT1JtYi0zeGthN2UyTlhNZE4zWHk1ZVlyZ25kSEpLTzdpTkdNa3AxY0sxcmhPTUNuQzdUTXdDV2haaWhGZmlNdG5xbVFYYzVReFo4dXctMDhacXlnVWtPeVdVcVNUVUdRRkhzUHl2eFpUTld5eGNj?oc=5"
-    },
-    {
-     "veiculo": "Tribuna do Sertão",
-     "titulo": "Espera pela ata do Fed e baixa liquidez limitam avanço do Ibovespa",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUlBmdG5ZZlhHSlJ0WmVnUjJHUUxReDd1NjdXaEd0RlZaaE1VLW1yaExucnJYZHVnQnlwc0Z4eGp2SG5XQ3N1U0JaOEhuWUcyV1RtRGYwT1JtYi0zeGthN2UyTlhNZE4zWHk1ZVlyZ25kSEpLTzdpTkdNa3AxY0sxcmhPTUNuQzdUTXdDV2haaWhGZmlNdG5xbVFYYzVReFo4dXctMDhacXlnVWtPeVdVcVNUVUdRRkhzUHl2eFpUTld5eGNj?oc=5"
-    }
-   ],
-   "score": 26.3
+   "score": 25.8
   },
   {
    "id": "554a8b55b6",
@@ -1510,87 +1205,276 @@
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 26.1,
+   "score": 25.2,
    "video_url": "https://www.youtube.com/watch?v=f3XVqNCNnFo",
    "video_canal": "SBT News",
-   "video_por_hora": 608,
-   "video_acima_mediana": 1.1,
+   "video_por_hora": 464,
+   "video_acima_mediana": 1.2,
    "videos": [
     {
      "canal": "SBT News",
      "titulo": "Combustíveis: fim de benefícios contra alta do petróleo pode elevar preços | #NewsPrimeiraEdição",
      "url": "https://www.youtube.com/watch?v=f3XVqNCNnFo",
-     "por_hora": 608
+     "por_hora": 464
     }
    ]
   },
   {
-   "id": "8d72832e36",
-   "titulo": "Petrobras recebe R$ 14,86 bi de programa de prevenção ao diesel",
-   "url": "https://www.cnnbrasil.com.br/infra/petrobras-recebe-r-1486-bi-de-programa-de-prevencao-ao-diesel/",
-   "veiculo": "CNN Brasil",
-   "publicado": "2026-12-31T00:00:53+00:00",
+   "id": "abf7c20e85",
+   "titulo": "Lula deve anunciar novos ministros do quarto mandato",
+   "url": "https://www.youtube.com/watch?v=03T5bK1mccQ",
+   "veiculo": "Record News",
+   "publicado": "2026-12-31T12:40:56+00:00",
+   "temas": [
+    "economia",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Lula+deve+anunciar+novos+ministros+quarto+mandato",
+   "veiculos": 2,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Instagram",
+     "titulo": "Lula anuncia mais 21 ministros e conclui formação de governo sem Haddad, Marina e outros aliados. O presidente Lula (PT) anunciou nesta quarta-feira (30) mais 21 nomes e fechou a equipe do quarto mandato. Políticos como Fernando Haddad (PT), Marin",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrZWs2ZXNBeTZoZl9nMGxTSEMweDhpMjBoNmJhZktlWDVaNm5seXgteTl3RXhRYVN1MEtnMU9JckxtWURqSHotM2I0dGdFcmtaeUE?oc=5"
+    },
+    {
+     "veiculo": "Instagram",
+     "titulo": "O governo do presidente Lula (PT) anunciou mais 21 ministros, nesta quarta-feira (30), e concluiu a montagem de seu governo sem conseguir encaixar alguns de seus principais aliados no primeiro escalão. Políticos como Fernando Haddad (PT), Marina Silv",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DZVFKVzhCRE45WVRCTEw3V2QtN0hmejMwaW9TUHM2MzF0M2RWQ3ViaFBoNXkxeEZLMHRQeVREUk54TnlRSlN1MFIwSGUzbjlMcVE?oc=5"
+    }
+   ],
+   "score": 24.7,
+   "video_url": "https://www.youtube.com/watch?v=03T5bK1mccQ",
+   "video_canal": "Record News",
+   "video_por_hora": 264,
+   "video_acima_mediana": 3.7,
+   "videos": [
+    {
+     "canal": "Record News",
+     "titulo": "Lula deve anunciar novos ministros do quarto mandato",
+     "url": "https://www.youtube.com/watch?v=03T5bK1mccQ",
+     "por_hora": 264
+    }
+   ]
+  },
+  {
+   "id": "4ae5bf5bc7",
+   "titulo": "Petrobras conclui compra no ring-fence de Argonauta",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVDgtT3pLb0cwR00zSlFuZUtsdXBJTGdoNGRhRldHYjM5amNQdEFQd0ZaaXdNbjFXcnF3YmNCRmoydldudDFBdE9JQ1Q4QWswVFZqanNhanBOTjRManJZSzl1b0VwOUR5WWRYS3Zzdm5Zd0YtS19sRE4tWXd6MkxTVkFnVDlpR0IwR29VRXJxdEk4QQ?oc=5",
+   "veiculo": "SpaceMoney",
+   "publicado": "2026-12-31T15:08:00+00:00",
    "temas": [
     "mercado"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Petrobras+recebe+14%2C86+programa+preven%C3%A7%C3%A3o+diesel",
-   "veiculos": 5,
+   "busca_video": "https://www.youtube.com/results?search_query=Petrobras+conclui+compra+ring+fence+Argonauta",
+   "veiculos": 4,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "UOL Economia",
-     "titulo": "Petrobras recebe R$ 14,8 bi de nova parcela de programa de subven��o ao diesel",
-     "url": "https://economia.uol.com.br/noticias/reuters/2026/12/30/petrobras-recebe-r1486-bi-de-programa-de-suvbvencao-ao-diesel.htm"
+     "veiculo": "SpaceMoney",
+     "titulo": "Petrobras conclui compra e fatia em Jubarte vai a 98,11%",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeTh1Q18xd2dsOXNZazIxYThYanQtYlRHN3owTE0zVjQ4Rmladmk4b3hPTW0xSlA3RzRSYjdZcjFfbFl3ZkhaRURSU3Ewbnc0dzRPZGJZZlFMdlFLT09OQUFrZ2xlLVVEblpmdG5kWkNfLTVKX05xc0VINHJjNWhPWF9xSkJCUQ?oc=5"
     },
     {
-     "veiculo": "InfoMoney",
-     "titulo": "Petrobras recebe R$ 14,86 bi em subvenção ao diesel",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV1dGTk5NeHpQNzlGaC1wdzgzTkVzVjdmZThpSm85MEp5b0c2YkUtUElpTlN3em12S1hKR2ZoYlhEdEh1STB1dFpTb1RSZTFoUkw0dFpzYnJUR3c5QjBwYl9lZk54amsyaUd2VnM0Q3NWcHZDUHUtczg5QTFoZ29Qdk01b1RmRkJ2UEVqZmk3SXBLZ9IBlwFBVV95cUxOaDJnNHJPN3Vnb2cwbVVNVUNGOHctaDNWUHRXV1Zwb3V3SVFZbHdLaVZlSjVwdlEweWZwSVJtcjd0Sk9GN3Yzb01mZFBSbVlKYlRJQmFacjNrc2ZuZmk1N0psdEhzNWtFTHY4UjVVVkdKN1l3UTFNYTNScGRoLTYwc0N6blNCM2p5SWZ1Mmpzdi1MdDBBZjhj?oc=5"
+     "veiculo": "Suno - Investimentos Inteligentes",
+     "titulo": "Petrobras (PETR4) conclui compra de área no pré-sal; veja quanto vai pagar",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU0FkY21LLVhsOEZUVEE3aXZJbjF1Tld5aEYzNGFUUFlPLW5Vamw0bWwtdER3NkNlTVZMY1I2eVFRczJvdkNpdWVoTGJwSW5CekdiLUV3OC1nVEgwQV82YkpUeFN0OXNKd29pRUN4aUhvSUcybEFTbzVSXzBZREoycWRwVDhFZ1HSAYwBQVVfeXFMTXI5U1l5Rm5SeUFONFROQkNGNnhReUtXOC1CVVg2WS12MXJhM3AycjY4bFFrT3czNjFONTg2RVhKUUpKaVBlWE9Za0hjalhMVTg4UE04Unlid0dwWVRTeFVUdGt5VjJ5VFFYQjhLRGlDdExRS2RIV1hUTTc0cWF4Q0ZReVNjZkFrT1BMcXI?oc=5"
     },
     {
-     "veiculo": "Visno Invest",
-     "titulo": "Petrobras (PETR4) recebe R$ 14,8 bi de subvenção ao diesel",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQamd1XzU0dTREaXBwT0taZ1hnWjRXNC1oMFdRVWZNa29DeEwwNWRoXzZzRTY5c3p0SWxtS2Y1M2lXNENRa05FZFRlaG03UWdON1ZfS1ZvSGxtV3E4bHk1M1BNUnVXaEJXQm5EbDkzamtoNEtPbV9GaTJtYlhteDdGYzV3VXVoTjdncUtCNmwyRUJiNnpia1BF?oc=5"
+     "veiculo": "Clube FII News",
+     "titulo": "Brava Energia conclui venda de participação na unitização de Jubarte para a Petrobras (BRAV3)",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQazA0RGZkR245WTY5aFdEOV9LaS1oeVRWQ1JIc0VBbGJ3SVh0SjE2eXZnYl9KZXZPLW9SZVAxeVczTGtNVmNvb3JpSXIwc1B5VllQY3JpVXNmZ0QxMWNyeExxVVdqUUNzaEJvV1Z4STFTZmd4Q1YyOXlVMnRqVGdsUi1yd1VLQ2RrMFdPYlBvd0lxSmtsaUh6LUpZYjEtODBsNUJzUw?oc=5"
     },
     {
-     "veiculo": "Portal do Holanda",
-     "titulo": "Petrobras recebe R$ 14,8 bi referentes a novas parcelas de programas de subvenção ao diesel",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORUJ1bUkzR0tRV1NpRVJwaTFIUkNocmVFQXBlV2lPRHRIUDNidjJVdzhkT0RPeEtuR0Q1ZW5MLVIwSTZYU1pEZFdxZlBnR1ZXY25FZzlDcV95eW5oYjBTUUpPN29BbXQtMURhc1lCVjBtSFNGTWlOVGZwMnF4bXloWXRBTXpVb3FJQ1g0NDB5dUlpZktqX2tGMkFQWlF2bzd1NWd0RmZDOEJ0WFBTQVA3Rk43Z3pzV2FtVmFRRTBMQm8zQ0xERFV5X1lJSnhSdw?oc=5"
+     "veiculo": "SpaceMoney",
+     "titulo": "Brava conclui venda de área à Petrobras por R$ 700 mi e US$ 150 mi",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdHd2NFdrUTBzaVdmZUZ1WVlwNDg0dm15RURCNnFmREhBOW9iN2NscWVtTVRuMm9OYi1JR2FWOUhCLW4waktha3RfMkt2SnNLQmdhcDczZVNRMUUySHBYRHVIZGhBOXQwZ19uSkJpcElVSWJ3RUROdDFITFFURkRNTkJBd0dVV3BiRDJ4b0ZiMjJhT2ZR?oc=5"
     }
    ],
-   "score": 25.1
+   "score": 24.6
   },
   {
-   "id": "173ea5cfc7",
-   "titulo": "Trump anuncia tarifa de importação de 15% sobre cobre refinado",
-   "url": "https://valor.globo.com/mundo/noticia/2026/12/31/trump-anuncia-tarifa-de-importao-de-15-pontos-percentuais-sobre-cobre-refinado.ghtml",
-   "veiculo": "Valor",
-   "publicado": "2026-12-31T13:46:17+00:00",
+   "id": "3b523a98eb",
+   "titulo": "PETR4 (Petrobras PN): cotação e dividendos",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wZzlmXzFvX0tDOTJwNFdrX2JLWktSTE90YVFkMFlJbktwSHdxUzB3TF9vaF9tMzRQQ0FMenhjX2xyUjFOY0Fsbm4xYmxSTmV2Z3I0SU9EYzVwNWl0NEpOOUxfOEtQdw?oc=5",
+   "veiculo": "www.ativovirtual.com.br",
+   "publicado": "2026-12-31T15:02:43+00:00",
    "temas": [
-    "economia",
-    "mercado",
-    "politica"
+    "mercado"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Trump+anuncia+tarifa+importa%C3%A7%C3%A3o+15%25+sobre+cobre+refinado",
+   "busca_video": "https://www.youtube.com/results?search_query=PETR4+Petrobras+cota%C3%A7%C3%A3o+dividendos",
+   "veiculos": 2,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "O Petróleo",
+     "titulo": "Petrobras (PETR4) fecha 2026 a R$ 41,80: o que esperar das ações e dos dividendos em 2027?",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWFk2OWNWMWxULThVb09ablFDLVowOVVuWUoyallzODY0b1ZsRFM4Y3lxcFdHTDNWRklRbk5fN1ZxOW4zNzByVnUybE1QWkZWV21JQ2JKekRqYjdpTmFHT3RXT2VjbGpUSHRKSU5nZElHWHRuQjgyT1NTQXUyU2N3cmJpTkxKQkdVbmktTThVb19FUFlQM2FhRnlLMnoyOWlQSExBQTRJck5xMXRqZU53?oc=5"
+    },
+    {
+     "veiculo": "O Petróleo",
+     "titulo": "Petrobras (PETR4) fecha 2026 a R$ 41,80: o que esperar das ações e dos dividendos em 2027?",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWFk2OWNWMWxULThVb09ablFDLVowOVVuWUoyallzODY0b1ZsRFM4Y3lxcFdHTDNWRklRbk5fN1ZxOW4zNzByVnUybE1QWkZWV21JQ2JKekRqYjdpTmFHT3RXT2VjbGpUSHRKSU5nZElHWHRuQjgyT1NTQXUyU2N3cmJpTkxKQkdVbmktTThVb19FUFlQM2FhRnlLMnoyOWlQSExBQTRJck5xMXRqZU53?oc=5"
+    },
+    {
+     "veiculo": "O Petróleo",
+     "titulo": "Marcopolo (POMO4): o que esperar das ações e dos dividendos em 2027",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZHRxeHRlbHlPNm1yYWdDSEE1YW1EVzY5bVJ0OUlGTkVQZldXU0NETkNNZVNXVmtCbkdJNzlPbS16b3RabEE2TDRDZzdzdUlLNERxSlJWaDJON2FqVUw4OTduOWtxZERpQk1BelctM3ptMmxHLUxWYWd2RURQa3dleHJQaXdkQjJuU1N5U2d5T2lGVk9x?oc=5"
+    }
+   ],
+   "score": 24.6
+  },
+  {
+   "id": "df7316a82e",
+   "titulo": "Dólar avança no último pregão do ano e sobe 4,39% contra o real em 2026",
+   "url": "https://valor.globo.com/financas/noticia/2026/12/30/dolar-avanca-no-ultimo-pregao-do-ano-e-sobe-439percent-contra-o-real-em-2026.ghtml",
+   "veiculo": "Valor",
+   "publicado": "2026-12-31T14:51:59+00:00",
+   "temas": [
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=D%C3%B3lar+avan%C3%A7a+%C3%BAltimo+preg%C3%A3o+ano+sobe+4%2C39%25+contra+real",
+   "veiculos": 6,
+   "rotina": true,
+   "outras": [
+    {
+     "veiculo": "Prensa Mercosur",
+     "titulo": "Ibovespa fecha último pregão de 2026 estável e dólar sobe a R$ 5,73",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNUthRzJKYmxvRGszOGF6VUMxVmc0TFlzbVNLWldkTURRUTlKbVEyTmVIelhEUjM3bTctZU0wYlNQMERnV2FBYVBjMHUxNzAwMEtfMHRJMkNsdlFLNHctM1JCNV9vVlZWUGl1dmZKTU5ZWkdQWlJLd2d3OGE5YkhqS0IwTExfOGpmbXhWbHR4Z3NzQjRPZHFEWlZHSlJfMWk2dldTeWRYTQ?oc=5"
+    },
+    {
+     "veiculo": "Jornal O Sul",
+     "titulo": "Dólar fecha a R$ 5,72 e Bolsa cai 0,07% no último pregão de 2026",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUnlRY0J2UFVQR1V1ZzM5TmdTSFVNS3VMMnRpd3JyNTV4V1AxNERseHZaTzN6UU5JMDlCbnFPS0c2VjNjZlpCQUxuajV3SlhRMjdNdUY3TFBZbjlJZjlZTGEwM1pIS09WcWxBTkUwTElNSUd2UXJKLUlidWZldTdsWlM5NG1UN0VLU2dJMXJB0gGTAUFVX3lxTE5XcEZwTE9Fd2pMUkZ1VmJzMGxmN01aUUhRTkFyUUplbDZDLXdYd1dTUWR0RV9XQ0V4OVlWRDhfQ1ZZVGRmR0IwSWM1aEF6MWtMeW9BYno3akhaU1U5WllKdjY5WThGZlp1ZFFROHRRclpFTnB1Z2lCN3ZmWWljZ2FmOHM2REhDaFFqZi1NZW9iNzJaVQ?oc=5"
+    },
+    {
+     "veiculo": "Valor",
+     "titulo": "Ibovespa termina último pregão do ano estável e registra pior variação anual desde 2024",
+     "url": "https://valor.globo.com/financas/noticia/2026/12/30/ibovespa-termina-ultimo-pregao-do-ano-estavel-e-registra-pior-variacao-anual-desde-2024.ghtml"
+    },
+    {
+     "veiculo": "Valor Econômico",
+     "titulo": "Ibovespa termina último pregão do ano estável e registra pior variação anual desde 2024",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcVJfYlg1TjM2enBxeG00V3Y0M21Pa00zcUFBZGRPaHdlSEZhQzN2YWpFRmQ5VnhCblV2WU5MZVA3d1ptN1BQR3UwV0ZuNVRyTGFROTdDUTVJTVp1ak5taFJKZ25EWjdQZC1yTUdyeFJSaHg0c1ZVNFhjR1RqcTBlbmc2WE0wdkpINm03b3Q3UEJKTVh2VHZQMXlqNks5SFFyX25tYU5UVExNa2Q4UFVvOTl5VS1LZ3BIMlJmczIyd2Y5ck9iYXdEdkpmRy00SFR6T3lHa0Y5d2xQbVZIWkHSAewBQVVfeXFMT1lKTGRkT0NwNEZOTUczd0lIbWdPYWdSVUE5Z3pFVGFmaVlENkFXVG95aVZ3QllLSmt2MV9GRUtBd3RZdDBCXzlsS1JNcjhtSUNtZG5jZFNodjlsc2FVUjlqeHJqdFJPNFowR2tmNzgwMFYzTklPT0lmX1ZmTW8wMUtucXBqU3AwbzdpeXUyTUpLYkRER1ZmNmFIR3dZSWdKZjhwLTRqWW9odkt2UXhOYVJ6UUk5Vm9ScWFhY2VtbUxlck1IMTMwVk5xcVp5OEFUVF9WQkpGVFhoRTdrNnBFYTVtWW00Sk16UmdHVDk?oc=5"
+    }
+   ],
+   "score": 24.5
+  },
+  {
+   "id": "15915d9cc1",
+   "titulo": "Lula terá 10 mulheres entre os 41 ministros do governo federal | #NewsManhã",
+   "url": "https://www.youtube.com/watch?v=lRiB4cQHz9Y",
+   "veiculo": "SBT News",
+   "publicado": "2026-12-31T14:19:20+00:00",
+   "temas": [
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Lula+ter%C3%A1+mulheres+entre+ministros+governo+federal+NewsManh%C3%A3",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 24.4,
+   "video_url": "https://www.youtube.com/watch?v=lRiB4cQHz9Y",
+   "video_canal": "SBT News",
+   "video_por_hora": 290,
+   "video_acima_mediana": 0.8,
+   "videos": [
+    {
+     "canal": "SBT News",
+     "titulo": "Lula terá 10 mulheres entre os 41 ministros do governo federal | #NewsManhã",
+     "url": "https://www.youtube.com/watch?v=lRiB4cQHz9Y",
+     "por_hora": 290
+    }
+   ]
+  },
+  {
+   "id": "dab5b3b8c6",
+   "titulo": "Gasolina em janeiro de 2027: imposto federal volta menor",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQThGSVBKOW5QUHpXNzVKTjBsNXRaU0dWcURYelNXQXNNQmE5ZFdRVldPc0ZDa0NsLU85VmZNcFdVODdXZlpWWlhrZjNNeEw1ZHZvZGdqUGhhVUwtOTFBb2FyZEdoQXZfZGJjcWhNbVFMWU0xSEFpaGxMRE9PQnVrNjFJbw?oc=5",
+   "veiculo": "Imprensa 24h",
+   "publicado": "2026-12-31T14:31:02+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Gasolina+janeiro+2027+imposto+federal+volta+menor",
+   "veiculos": 2,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Agora RN",
+     "titulo": "Gasolina pode subir em 1º de janeiro com a volta de R$ 0,10 por litro de imposto federal",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CSWx5LWcwdTVXX3d4dk1MRG94S0JJUzg2aFlBc3ZoT0R4Y1JQeXJWVTlVakEwZWVpZFd0bzk1dG4wSlRFVDVyd2RVTGVGX3RCOVR4QUxKblZVV1dpVnVQdXBXaFFGVkF1MnlQVkhMZHo3S2pLbHc?oc=5"
+    }
+   ],
+   "score": 24.3
+  },
+  {
+   "id": "487b378c5a",
+   "titulo": "Trump impõe tarifa de 15% sobre importações de cobre refinado",
+   "url": "https://www.moneytimes.com.br/trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado/",
+   "veiculo": "Money Times",
+   "publicado": "2026-12-31T14:21:11+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Trump+imp%C3%B5e+tarifa+15%25+sobre+importa%C3%A7%C3%B5es+cobre+refinado",
    "veiculos": 3,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Metrópoles",
-     "titulo": "2027: Trump impõe tarifa de 15% sobre importações de cobre refinado",
-     "url": "https://www.metropoles.com/mundo/2027-trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado"
+     "veiculo": "Economic News Brasil",
+     "titulo": "Trump aplica tarifa cobre refinado importado de 15% em meio à alta das vendas brasileiras",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1aDZXYWJ5ZnUxRFZ0VFhZbE9LbGpmejdfSVBHX0h5WXBIaWF6VFphNnBwT3g0aFlXNUxxQmRMeWN0Q18zY05KbXlVOHVyZ1FURW1VTkxITnB2N05ldTE4QnQ1clNMemJsUm1XdFNsYlhOVHphenpMb3E4SXQ?oc=5"
     },
     {
-     "veiculo": "Exame",
-     "titulo": "Trump anuncia tarifa de 15% sobre as importações de cobre; preço dispara 12%",
-     "url": "https://exame.com/mundo/trump-anuncia-tarifa-de-15-sobre-as-importacoes-de-cobre-preco-dispara-12/"
+     "veiculo": "Valor",
+     "titulo": "Trump anuncia tarifa de importação de 15% sobre cobre refinado",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/31/trump-anuncia-tarifa-de-importao-de-15-pontos-percentuais-sobre-cobre-refinado.ghtml"
     }
    ],
-   "score": 24.9
+   "score": 24.3
+  },
+  {
+   "id": "07ec6bdede",
+   "titulo": "Brasil Alerta EUA: Tarifa de 10% em Aeronaves Prejudicará a Economia Americana e Empregos",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNemwwMzFHdFRsMUwwaGNGUUJ6c1RubXFaWVNoY2JWZF9kUFZGUEY5MU1qM0VpVTU4WHJHeWV4UmUyTHZTZldtQkxSM0t5Q1o5Zi10bW5EamNUSGQ2OXdlSzRwQlo1YXhYNkVMeWEyYVozVGJIZWNMUXphRUlUSzZySmtDb1hveUFJRXpDTTY5YmR1M01jMGRkMmhOZEtKZUlkckJzeUt2RG1FUnFERk9SQVJDTnJmX3NFMHJrYU1VV3VPUnkxejFYcg?oc=5",
+   "veiculo": "Colatina em Ação",
+   "publicado": "2026-12-31T12:39:32+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=Brasil+Alerta+EUA+Tarifa+10%25+Aeronaves+Prejudicar%C3%A1+Economia+Americana",
+   "veiculos": 2,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "MEON",
+     "titulo": "Brasil diz aos EUA que tarifa de 10% sobre aviões da Embraer prejudica a própria economia americana",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMjJ3bXhqakYxQVRIblJ3U3NnZzBTNndfUGM1X2NrZ1FYNVpsRnlXRXRxdVg5cWtMSDRwbWRITEJaVWZ2bEVVTUhhQzlSS3FCcW9nUjBoc1NuX3JaU3V1UlMwd3A3MnRINk5rSnVEVFExdy1EYUlQZURMY0YxSXhmWVUzUjFXNGFVal9iQkJ0U0hRSjA0ZUJrWWxXcEU?oc=5"
+    }
+   ],
+   "score": 23.6
   },
   {
    "id": "9f740277f7",
@@ -1613,37 +1497,106 @@
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPajZKUmgtcTE3S01TVF9SdnNncWlUQy0xUzI5SUxaSFJPVXpQR3lXalhmVG5kbFhSRkpnMmVtS280VnVrYXhnWXZwYmZMT2hXMXJUaXZOSTJfbGJhTmxFYjZra1pDTjNzRjFfcnZnMkNXRGM3bVJLN04xUHZhQlVqYXV1Z3pLMHhJWVRYMUlfek1aQmFKQTA0S0pOb1BZWG9mN0J6bXZPZ3gzam1aRWFZZEZTUXNVRUtEbVVNVUJQZGlaYlQ5V2d6Nm4xSmJiWE5fcjZkeFE5V29JalE?oc=5"
     }
    ],
-   "score": 24.4
+   "score": 23.6
   },
   {
-   "id": "a6bc8b9129",
-   "titulo": "Poupança ficou para trás em 2026: veja quanto renderam R$ 10 mil na renda fixa",
-   "url": "https://www.infomoney.com.br/onde-investir/poupanca-ficou-para-tras-em-2026-veja-quanto-renderam-r-10-mil-na-renda-fixa/",
-   "veiculo": "InfoMoney",
-   "publicado": "2026-12-31T14:00:00+00:00",
+   "id": "189adf3683",
+   "titulo": "Ex-diretor da PRF condenado pelo 8 de janeiro tem aposentadoria cassada",
+   "url": "https://www.youtube.com/watch?v=vAYgXRIBc_Y",
+   "veiculo": "Record News",
+   "publicado": "2026-12-31T01:06:41.352076+00:00",
    "temas": [
     "comportamento",
-    "economia",
-    "mercado"
+    "politica"
    ],
-   "video": false,
+   "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Poupan%C3%A7a+ficou+para+tr%C3%A1s+2026+veja+quanto+renderam+mil",
-   "veiculos": 1,
+   "busca_video": "https://www.youtube.com/results?search_query=diretor+PRF+condenado+pelo+janeiro+tem+aposentadoria+cassada",
+   "veiculos": 4,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "InfoMoney",
-     "titulo": "Poupança ficou para trás em 2026: veja quanto renderam R$ 10 mil na renda fixa",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTUYxOThhakR3MGdoNGZGcDMtUkIzVndZOGoyVHREaFFESlZaZC1iRVB6THNTdVRKRFNIWFZmakRFZFRpMnc5TUZDUVl4ejREOHVyZk91ZFZkTnU2ajhmOW5sZFNjcVMyUnpjQWlWUzg3MS1CWURwY2lXcjRUR3lHV19yazRkaVJkeDlKRlFEcERJcGVicG44QzF6QkE1dnJQVENEa241dEJBYk4zY3BuZHpNR3VTYXpKRm9wZtIBwgFBVV95cUxNNEdJdEpObjY2bG1DOXczVjcxQVZ5aVh6enhqSEdsRzdMaXphcG9iZktHN1FYWXhyVVBnX0dFSDJkbDY0V05JMmJqUWU5MHV2d1VHQW1tNG1PajgwOFU1ajlIMnBfNDdPZzNJUnVjMmtONmNzb0lNQThOWHlpU2JFaXVnek9RRWFUX2VLUHpJVnA2Y1Jwa0VyRURpV0VmZ1F5czNxRVloRkFhTVBtWUYyWWZqVVg1clVQMGp6WF91bVAxdw?oc=5"
+     "veiculo": "Jovem Pan News",
+     "titulo": "Ex-diretor da PRF Silvinei Vasques tem aposentadoria cassada pelo governo após condenação",
+     "url": "https://www.youtube.com/watch?v=kKZjNyYNX60"
     },
     {
-     "veiculo": "InfoMoney",
-     "titulo": "Poupança ficou para trás em 2026: veja quanto renderam R$ 10 mil na renda fixa",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTUYxOThhakR3MGdoNGZGcDMtUkIzVndZOGoyVHREaFFESlZaZC1iRVB6THNTdVRKRFNIWFZmakRFZFRpMnc5TUZDUVl4ejREOHVyZk91ZFZkTnU2ajhmOW5sZFNjcVMyUnpjQWlWUzg3MS1CWURwY2lXcjRUR3lHV19yazRkaVJkeDlKRlFEcERJcGVicG44QzF6QkE1dnJQVENEa241dEJBYk4zY3BuZHpNR3VTYXpKRm9wZtIBwgFBVV95cUxNNEdJdEpObjY2bG1DOXczVjcxQVZ5aVh6enhqSEdsRzdMaXphcG9iZktHN1FYWXhyVVBnX0dFSDJkbDY0V05JMmJqUWU5MHV2d1VHQW1tNG1PajgwOFU1ajlIMnBfNDdPZzNJUnVjMmtONmNzb0lNQThOWHlpU2JFaXVnek9RRWFUX2VLUHpJVnA2Y1Jwa0VyRURpV0VmZ1F5czNxRVloRkFhTVBtWUYyWWZqVVg1clVQMGp6WF91bVAxdw?oc=5"
+     "veiculo": "BOM DIA SOROCABA",
+     "titulo": "Governo cassa aposentadoria de Silvinei Vasques, condenado pelo STF",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYmJHQWRpaFhfOHREcnlQbWRzeTFBX3ltY1hSdURhY3g3T1h0NDhNSE4wTV95NTVMdnZ1ODZ3S2ItbGk0TEV1bmFmUjZUa01DTTVyTjVhbU4tUlBWdVItWjRlWTRHSEIwRFVfN1NiZlplOUhxZjJRQmpWNEJfUDZMak1ndDc3XzZpd2NXN0JzSFZWdi1IM2NkMDNVMTdTTExyMXpBYzV1OWx0TFl1WU5ZNA?oc=5"
+    },
+    {
+     "veiculo": "Blog do Elvis",
+     "titulo": "Governo cassa aposentadoria de Silvinei Vasques, condenado pelo STF",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdlNhT1UtNktYa0htR0tFUFIyQno1MFRJVDVlUnhQRGVzT2ZwMjJ4RFE0VENaN3VUeVBWODNUbm1uMDRNX243VmtqMnhRUnVxanRqWkZBLW5MNll0TjZ3SWJSVTU3UzhmSGE4bmtuNjZOVEhucHZpYUd6Ulo2R1I2LVRZVXBuS0hVUlV2MWM1eUZ0NUFWNndQeVdFY1d3SkxiYlhjVUd1VmlsRFk?oc=5"
     }
    ],
-   "score": 24.0
+   "score": 23.5,
+   "video_url": "https://www.youtube.com/watch?v=vAYgXRIBc_Y",
+   "video_canal": "Record News",
+   "video_por_hora": 1905,
+   "video_acima_mediana": 27.0,
+   "videos": [
+    {
+     "canal": "Record News",
+     "titulo": "Ex-diretor da PRF condenado pelo 8 de janeiro tem aposentadoria cassada",
+     "url": "https://www.youtube.com/watch?v=vAYgXRIBc_Y",
+     "por_hora": 1905
+    },
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Ex-diretor da PRF Silvinei Vasques tem aposentadoria cassada pelo governo após condenação",
+     "url": "https://www.youtube.com/watch?v=kKZjNyYNX60",
+     "por_hora": 413
+    }
+   ]
+  },
+  {
+   "id": "4f7b26b372",
+   "titulo": "Lula deixa Marina no escuro e fala sobre cansaço é mal recebida | BASTIDORES CNN",
+   "url": "https://www.youtube.com/watch?v=RY25_Czi6aQ",
+   "veiculo": "CNN Brasil",
+   "publicado": "2026-12-31T15:37:54+00:00",
+   "temas": [
+    "economia",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=Lula+deixa+Marina+escuro+fala+sobre+cansa%C3%A7o+mal+recebida",
+   "veiculos": 3,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Jovem Pan News",
+     "titulo": "Marina Silva contesta declaração de Lula sobre cansaço no ministério",
+     "url": "https://www.youtube.com/watch?v=U313fShSakc"
+    },
+    {
+     "veiculo": "Mais Goiás",
+     "titulo": "Lula fecha ministério com 41 pastas e deixa Haddad, Marina Silva e Tebet de fora; veja lista",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaHBjVVh2bnlKX3ktdU56YW1heGUzN3RTNEZQR2NwcEMyejkwQnJ2YmVzRElEZXNvOTM1ckNRVUlkSkNBRlc2THR1ZDJGVEtkVjdhT0VBTmNyNjJWeDhIRzJVSTlnZmZjYkZiUzZsN3l3WGdsZi1VUmtyYWZtaDh5ZHJZVGdaVlctSVdiX0kyQkJyUWZkZ3JPNDI2SjkxRlgydk55OTJQejNHOHJTVVpkTE1NTkZIUWV4b2MwcDVmLW5yc0lQeTNtbQ?oc=5"
+    }
+   ],
+   "score": 23.1,
+   "video_url": "https://www.youtube.com/watch?v=U313fShSakc",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 828,
+   "video_acima_mediana": 2.8,
+   "videos": [
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Marina Silva contesta declaração de Lula sobre cansaço no ministério",
+     "url": "https://www.youtube.com/watch?v=U313fShSakc",
+     "por_hora": 828
+    },
+    {
+     "canal": "CNN Brasil",
+     "titulo": "Lula deixa Marina no escuro e fala sobre cansaço é mal recebida | BASTIDORES CNN",
+     "url": "https://www.youtube.com/watch?v=RY25_Czi6aQ",
+     "por_hora": 686
+    }
+   ]
   },
   {
    "id": "34e10e8d11",
@@ -1660,183 +1613,67 @@
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 23.9,
+   "score": 23.0,
    "video_url": "https://www.youtube.com/watch?v=Uu8tmE9sbhU",
    "video_canal": "Lula",
-   "video_por_hora": 37171,
-   "video_acima_mediana": 206.9,
+   "video_por_hora": 32798,
+   "video_acima_mediana": 123.9,
    "videos": [
     {
      "canal": "Lula",
      "titulo": "Presidente Lula e Janones falam com o Exército",
      "url": "https://www.youtube.com/watch?v=Uu8tmE9sbhU",
-     "por_hora": 37171
+     "por_hora": 32798
     }
    ]
   },
   {
-   "id": "06a0814eae",
-   "titulo": "Ipea projeta PIB de 1,1% e inflação de 5,3% para 2027",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5udGVSTGo4SV92UTY5Z1RfTnAzbjMxY1VnbzdXampHQWtoYmljcjFnVTFMUGhnZC11ZkxSY1luc0dHWWVON1J1djAySi1MUm5FVVFFTlMwU1FNWnJwXzJkSHB6Z0QtT1pDRkM0aDJreDFIWEl4VlE?oc=5",
-   "veiculo": "Imprensa 24h",
-   "publicado": "2026-12-31T10:00:00+00:00",
+   "id": "b226ac3701",
+   "titulo": "Combustíveis: último dia do ano traz fortes aumentos nos preços",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZFhBcjBNS21KeWx1NU40V0JfdzkyQkJDend2ZVR1d3JydXZieVdkVDlYSkN5ajhrSjBzWXB4NGkxWTR4bWVCNFB3b21SNmQ1Vk1aeE9pOWFXY2JfRElTVjlxRGVycm51X0prOXZMRUJQeEI0RXl4aGNSWDFKbkp2Y1hRTDByQ1FnS05RUkM3MjVmYTVpUENsbG9ZNHp6WU1FRnQtMnVGRQ?oc=5",
+   "veiculo": "Jornal Económico",
+   "publicado": "2026-12-31T13:05:00+00:00",
    "temas": [
-    "economia"
+    "economia",
+    "politica"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Ipea+projeta+PIB+1%2C1%25+infla%C3%A7%C3%A3o+5%2C3%25+para+2027",
+   "busca_video": "https://www.youtube.com/results?search_query=Combust%C3%ADveis+%C3%BAltimo+dia+ano+traz+fortes+aumentos+nos+pre%C3%A7os",
    "veiculos": 3,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "BM&C",
-     "titulo": "Estagflação: PIB de 0,6% e inflação de 5,38% em 2027 elevam os risco",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc0IxYk9JVEJublg5SUFOM19BcG9wRS1SNXpnb1JVdFNoVzNzY1dmRUNULUIzUkE3OXQ5dXVXRTVndjAyS1dHRDVxdjNwc2JQR2RObzRPaTY3cDZtVWZnSVpkN2lIRGl0QTB2SWlMSEl1YW5uanlTcktiYWYwY0wtX21aNzBmZw?oc=5"
+     "veiculo": "Vietnam.vn",
+     "titulo": "A partir das 0h do dia 1º de janeiro de 2027, os preços da gasolina e do diesel aumentarão entre 1.760 e 2.152 VND por litro.",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdU81NHdEYWt3TERpZy1SX0VTWmpoMi1uLVZpekw4cEExSXQ5SUtZZ3E5WEpDczZvSVhQWHg4bjE3UFZ1bnVHUElRZkJqckFQLWY0Rmx1ZEROUHU1WjRSV1dOZFZBbHBpVWF0M1NZREw5WDB6bkZvS2lBNnl5ZlhuZlg5bzZveG8xbS0xMnhZQ0JKR2ZD?oc=5"
     },
     {
-     "veiculo": "Jornal O Sul",
-     "titulo": "Banco Central traça cenário indigesto para 2027, com mais inflação e menos PIB",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLVhHNkZEUWNRanlPU2FTcFctVjlkWVlZR1phZnJGN2IyVkhPZFUyVW16WmpPTGVVLTZwSW95Q0FTTHdkMVN4TnNoR3AwM1d1UzROT3kwTnJlY1RVUHdHOEhDVkpfQ09aWEw1LTlnWlhKREsyRTVYUENfZG11V3gyMDBKTE94XzU2QV9iQVdwT3FrS3NWMG5GejV4Vm1wbFJUTnk5ONIBqgFBVV95cUxQeHJCOTNnVUpXY28wWVU2aE01aEJlQ3p2Rk5wZjJZYmIxLUNhU1RfV0E4UkFGRUs3VGdFbHE5VEcxYWtnbk9yempKX3lDNDljLXBneEEwSDNNMnNBUkxjZ1VGVGNpQlpNLWtqQ05IQmsycjVIeU1WSTkzQlhvOVBaWmFZMzJsWUtxU1ZSRlI1Wk03bUdrWWt2eWp1akxaVV9hdno1SXVrTGR6Zw?oc=5"
+     "veiculo": "Vietnam.vn",
+     "titulo": "Os preços da gasolina aumentarão em quase 2.000 VND por litro a partir do início da manhã de amanhã.",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUVVReXpjYzZvSGVSbGVYVzRqenlsVkd3Y3hBdURmd0tPXzVaMGp5Z3oydkRqdEt3aklXd1lFRWZ5VVg3WTJGc2x1d240MFphc1lQSWZ0cEhoT0ctQ3piZG1tWlJ6TzdnTDFfWlFqSjdiXzNEc3dpUFptMXg0SjllVG9PWU14WHpiOWVR?oc=5"
+    },
+    {
+     "veiculo": "Vietnam.vn",
+     "titulo": "Os preços da gasolina subiram, enquanto os do diesel caíram drasticamente em 845 VND por litro.",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ieF84REFhd2otd2tadHlQY2tHaGJHeWpoa21pdFU4Z1JXRVUyalFDNkxxWDhVWHhLbWZ4dTFMaE42WFlobTI3X0I2OUNoRDZUUHJQY0d1RlVmQ25QV2hGZEw0eUhWcW5NcDJUNVJ5by1XbEpLUF9aMDVGbDN3QQ?oc=5"
+    },
+    {
+     "veiculo": "Vietnam.vn",
+     "titulo": "Os preços da gasolina sobem e os do diesel caem no último dia do ano.",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaQ3h6b1RUMGp1NExsMm1VYmZJVWdHV2RkbHR4a3Fsd05PNkxKNVAwYzlpaXVxQWJkVDhyT3lQZHFBODNxVVpiZ0k3dWpsR3VIb3IwZVBYSDhaaGVweF9mWi1nUlhiRll0UFRxUTdfQQ?oc=5"
     }
    ],
-   "score": 23.3
+   "score": 22.7
   }
  ],
  "falas_e_videos": [
-  {
-   "id": "82c6708c37",
-   "titulo": "Lula fica irritado com divulgação de lista de ministros",
-   "url": "https://www.youtube.com/watch?v=isrs6hGcx-4",
-   "veiculo": "Poder360",
-   "publicado": "2026-12-31T13:03:03+00:00",
-   "temas": [
-    "economia",
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Lula+fica+irritado+com+divulgac+lista+ministros",
-   "veiculos": 19,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Ric.com.br",
-     "titulo": "Lula anuncia 21 novos ministros e deixa de fora Haddad, Marina e Tebet; veja lista completa",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNUo2ZFRfUHZqRTktcXN6a05hc293ampYNUprZzRyU1RWd0pzajY3RDhCNHFNWHAxRFBLOHNERFhVMHN4WGEwNGFGRHZqZmFvclZzdnJzQnk3RnVlMUpsZUNVWmExUnhRS3RkM1dVNUZpRWFhbWpnRUJ6RkU5dVpTaHl1UEZyMjVsakZkVm41QW96ZW9qRTZXQ213MkFNbGFldW5LMnRPT2RwdkFfZ0diY1h1UkVSeTliVUE?oc=5"
-    },
-    {
-     "veiculo": "TopElegance",
-     "titulo": "Lula completa ministério com 21 nomes e deixa Haddad, Marina e Tebet de fora",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSWMyY0p5cXhZUElNaENYZ05PelVvUERHLW9JRzU2V1VGYU51NVRNZWlZdXlweENBV1dSbVA1VVhMN1FyRFljdUJGbTU4SHY2djJhQkh6eEdsWDdNblZvZHJnTm91ZDhLa0hhV3BQdTQwbVhGMGhTQzd6cDBfbGJHMWlCdVJiMGpZeHl1UGQ1akU5WG5SQXRfM0UzQ3U5MWh3Vm94N2tlM21qWnlSdEdXOUlFX2RyUQ?oc=5"
-    },
-    {
-     "veiculo": "UOL",
-     "titulo": "Lula anuncia Rafael Fonteles na pasta da Educação e outros 20 ministros; veja lista",
-     "url": "https://www.youtube.com/watch?v=oecn6rqaj24"
-    },
-    {
-     "veiculo": "NCNews",
-     "titulo": "Lula anuncia 21 ministros e completa governo; veja os 41 nomes",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlVmEyQW9xSFFPUm8zblJScHE5WVlYanNqaWtMWWlpb2NOY0NIX2pGMkZWZmhuSlg1dVczNG5POHpnZ2N0a2ZNOVFabjBkWUk5akxRelZuVVB2a0ZUMTA3VXlKQ19MOVR0SzhWdVFudDFxWHBLTUE?oc=5"
-    }
-   ],
-   "score": 47.9,
-   "video_url": "https://www.youtube.com/watch?v=oecn6rqaj24",
-   "video_canal": "UOL",
-   "video_por_hora": 860,
-   "video_acima_mediana": 0.6,
-   "videos": [
-    {
-     "canal": "UOL",
-     "titulo": "Lula anuncia Rafael Fonteles na pasta da Educação e outros 20 ministros; veja lista",
-     "url": "https://www.youtube.com/watch?v=oecn6rqaj24",
-     "por_hora": 860
-    },
-    {
-     "canal": "Record News",
-     "titulo": "Lula anuncia mais 21 nomes para os ministérios do futuro governo",
-     "url": "https://www.youtube.com/watch?v=X6_cLq9jkz0",
-     "por_hora": 354
-    },
-    {
-     "canal": "SBT News",
-     "titulo": "Lula anuncia novos ministros e prepara Esplanada com 41 ministérios para 2027 | #SBTBrasil",
-     "url": "https://www.youtube.com/watch?v=qZUSJLKjyl0",
-     "por_hora": 338
-    },
-    {
-     "canal": "Poder360",
-     "titulo": "Lula fica irritado com divulgação de lista de ministros",
-     "url": "https://www.youtube.com/watch?v=isrs6hGcx-4",
-     "por_hora": 278
-    }
-   ]
-  },
-  {
-   "id": "6472d60da2",
-   "titulo": "Moraes rejeita pedido de Jair Bolsonaro e mantém pena do ex-presidente em 27 anos e 3 meses",
-   "url": "https://valor.globo.com/politica/noticia/2026/12/30/stf-moraes-mantm-pena-de-jair-bolsonaro.ghtml",
-   "veiculo": "Valor",
-   "publicado": "2026-12-31T14:01:42.119868+00:00",
-   "temas": [
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Moraes+rejeita+pedido+Jair+Bolsonaro+mant%C3%A9m+pena+presidente+anos",
-   "veiculos": 6,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "CNN Brasil",
-     "titulo": "Defesa de Bolsonaro vai recorrer de decisão de Moraes de manter pena de ex-presidente | LIVE CNN",
-     "url": "https://www.youtube.com/watch?v=_5jE2IBEuSI"
-    },
-    {
-     "veiculo": "O Antagonista",
-     "titulo": "Moraes \"desrespeita\" Congresso ao manter pena de Bolsonaro, diz Moro",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcHdNWllWVXpCYzc0VEtfeExnTlpIY3FXcDMzejQ5ZXVpTzJlQ3NJRHhtbFRnVzFORnp0dVU3RmNfX08xQWtnRUZGMkhCLUJfeGwtN1hSMzY2ZWFBRnVtbXlNcTFlbE4xQy1nY2ZOdzhrbFA2bnpmNC1TcUZXbkpCdHluZEhhX1I5YjJhTFJZVU5fREUyalpwMHVYTkppUmVEelZ3?oc=5"
-    },
-    {
-     "veiculo": "Record News",
-     "titulo": "Moraes nega pedido de Bolsonaro e mantém pena",
-     "url": "https://www.youtube.com/watch?v=2IqRlQksa8g"
-    },
-    {
-     "veiculo": "Amazonas1",
-     "titulo": "Lei da Dosimetria não reduz pena de Bolsonaro, decide Moraes",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbWdRZHF3d284RFpPX1Z5WThhRVUwdDQxUkFJd1dkZ18yM2RGR0c2Z1cxcVNSNWZJVUt3Z0IxalVXSEpnaE93clFNYXdJR0RXb283M2NoZV9ybzhTdzJ2RlJCWEtmVEdVTE1vMFRINjFVWE9Zb05NbDFYel9OTzFOcGVoTGptdWRYcGpVYnF3?oc=5"
-    }
-   ],
-   "score": 46.1,
-   "video_url": "https://www.youtube.com/watch?v=2IqRlQksa8g",
-   "video_canal": "Record News",
-   "video_por_hora": 305,
-   "video_acima_mediana": 3.8,
-   "videos": [
-    {
-     "canal": "Record News",
-     "titulo": "Moraes nega pedido de Bolsonaro e mantém pena",
-     "url": "https://www.youtube.com/watch?v=2IqRlQksa8g",
-     "por_hora": 305
-    },
-    {
-     "canal": "CNN Brasil",
-     "titulo": "Defesa de Bolsonaro vai recorrer de decisão de Moraes de manter pena de ex-presidente | LIVE CNN",
-     "url": "https://www.youtube.com/watch?v=_5jE2IBEuSI",
-     "por_hora": 248
-    }
-   ]
-  },
   {
    "id": "0f1f21d9c6",
    "titulo": "Lula diz que Marina Silva “está cansada de ser ministra”",
    "url": "https://www.youtube.com/watch?v=K4efwjVw-y8",
    "veiculo": "Poder360",
-   "publicado": "2026-12-31T12:37:11+00:00",
+   "publicado": "2026-12-31T15:55:00+00:00",
    "temas": [
     "politica"
    ],
@@ -1846,6 +1683,11 @@
    "veiculos": 7,
    "rotina": false,
    "outras": [
+    {
+     "veiculo": "InfoMoney",
+     "titulo": "Marina rebate Lula: ‘Concordar que estou cansada seria concordar que cansei de viver’",
+     "url": "https://www.infomoney.com.br/politica/marina-rebate-lula-concordar-que-estou-cansada-seria-concordar-que-cansei-de-viver/"
+    },
     {
      "veiculo": "BBC News Brasil",
      "titulo": "'Concordar que estou cansada seria concordar que estou cansada de viver', diz Marina após ser preterida por Lula",
@@ -1860,126 +1702,102 @@
      "veiculo": "SBT News",
      "titulo": "Marina Silva rebate Lula e nega estar cansada da causa ambiental | #NewsNoite",
      "url": "https://www.youtube.com/watch?v=tTSZCiByacc"
-    },
-    {
-     "veiculo": "Valor",
-     "titulo": "Em resposta a Lula, Marina diz que 'se cansar da causa é se cansar de viver'",
-     "url": "https://valor.globo.com/politica/noticia/2026/12/30/em-resposta-a-lula-marina-diz-que-se-cansar-da-causa-se-cansar-de-viver.ghtml"
     }
    ],
-   "score": 45.6,
+   "score": 46.0,
    "video_url": "https://www.youtube.com/watch?v=IZnsKOL5tos",
    "video_canal": "UOL",
-   "video_por_hora": 5642,
-   "video_acima_mediana": 3.7,
+   "video_por_hora": 5167,
+   "video_acima_mediana": 6.5,
    "videos": [
     {
      "canal": "UOL",
      "titulo": "Marina Silva está 'cansada' de ser ministra, diz Lula: 'Ela apanha muito'",
      "url": "https://www.youtube.com/watch?v=IZnsKOL5tos",
-     "por_hora": 5642
+     "por_hora": 5167
     },
     {
      "canal": "GloboNews",
      "titulo": "Marina rebate Lulae diz que não está cansada de ser ministra",
      "url": "https://www.youtube.com/watch?v=6HLnEB8Mt00",
-     "por_hora": 3405
+     "por_hora": 3290
     },
     {
      "canal": "UOL",
      "titulo": "Lula diz que Marina Silva está cansada de ser ministra; petista anuncia Jorge Viana no Meio Ambiente",
      "url": "https://www.youtube.com/watch?v=VrOfW8PHYiA",
-     "por_hora": 2372
+     "por_hora": 2313
     },
     {
      "canal": "SBT News",
      "titulo": "Marina Silva rebate Lula e nega estar cansada da causa ambiental | #NewsNoite",
      "url": "https://www.youtube.com/watch?v=tTSZCiByacc",
-     "por_hora": 1273
+     "por_hora": 1154
     },
     {
      "canal": "Poder360",
      "titulo": "Lula diz que Marina Silva “está cansada de ser ministra”",
      "url": "https://www.youtube.com/watch?v=K4efwjVw-y8",
-     "por_hora": 393
-    },
-    {
-     "canal": "GloboNews",
-     "titulo": "Jorge Viana foi anunciado por Lula para assumir o Ministério do Meio Ambiente",
-     "url": "https://www.youtube.com/watch?v=LCsLUScbNKo",
-     "por_hora": 390
+     "por_hora": 199
     }
    ]
   },
   {
-   "id": "5122ce2d4c",
-   "titulo": "Lula diz que EUA inventaram mentira para justificar ataque a Cuba",
-   "url": "https://www.youtube.com/watch?v=AarDT4vlIi0",
-   "veiculo": "Poder360",
-   "publicado": "2026-12-31T11:46:43+00:00",
+   "id": "c7310acf18",
+   "titulo": "Quem é Domingos Neto, novo ministro da Agricultura e Pecuária",
+   "url": "https://www.cnnbrasil.com.br/agro/quem-e-domingos-neto-novo-ministro-da-agricultura-e-pecuaria/",
+   "veiculo": "CNN Brasil",
+   "publicado": "2026-12-31T15:48:00+00:00",
    "temas": [
-    "comportamento",
     "mercado",
     "politica"
    ],
    "video": true,
-   "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=Lula+diz+que+EUA+inventaram+mentira+para+justificar+ataque",
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Quem+Domingos+Neto%2C+novo+ministro+Agricultura+Pecu%C3%A1ria",
    "veiculos": 7,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "UOL",
-     "titulo": "Lula diz que Trump mente ao justificar ataque dos EUA a Havana: 'Cuba nunca pensou em invadir'",
-     "url": "https://www.youtube.com/watch?v=oha9g7MlMdw"
+     "veiculo": "InfoMoney",
+     "titulo": "Produtor rural e deputado, veja quem é Domingos Neto, futuro ministro da Agricultura",
+     "url": "https://www.infomoney.com.br/politica/produtor-rural-e-deputado-veja-quem-e-domingos-neto-futuro-ministro-da-agricultura/"
     },
     {
-     "veiculo": "Diário Carioca",
-     "titulo": "Lula acusa Trump de inventar justificativa para ataque a Cuba",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUk52dF8zM0ZLRzZ4OUFrbkY2RVdMbzNudzV4c0k3bGRUbC13OTJHLWZXLWp6TmdRd0Y4alN5b0FBR09ZbUhySnlJYWRlTW1mTEhoYkJEMWtHaUlZdV9hb21SeVA4aFpZOUxxY3dhMkVqX056T20yY0FzdXFwNjd6YUFjYmNiN2VPdjlXSlVNemQ1SnQ0b1FV?oc=5"
+     "veiculo": "Exame",
+     "titulo": "Quem é Domingos Neto, novo ministro da Agricultura do governo Lula",
+     "url": "https://exame.com/agro/quem-e-domingos-neto-novo-ministro-da-agricultura-do-governo-lula/"
     },
     {
-     "veiculo": "UOL",
-     "titulo": "Lula diz que EUA mentem sobre drones cubanos: 'Cuba nunca pensou em invadir Miami'",
-     "url": "https://www.youtube.com/watch?v=eCS2Ejeu938"
+     "veiculo": "Agora Litoral",
+     "titulo": "Jorge Viana é o novo ministro do Meio Ambiente do governo Lula",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVThZbWpMbnRIUDdwWEUzVk9QeDhubDNNX3lIUXZBd0RzdThDOG5FZm5FTnY0Qnhia1VBREU0SGpKNXdCUllYVDhFbktveGVUcUFfbExwb3ktSWhSS3ZuY0NEN3dWM3VhOVQzRnFFUXRiamdyTEhhMVpiSVYwWUVTSXRGUFdMXzFzLXZtazZmbFpIdDhkamFQbWVsUWxhMkFEYmhDNHd5akR5TnhLdmFaWQ?oc=5"
     },
     {
-     "veiculo": "Valor",
-     "titulo": "Lula afirma que EUA mentiram sobre motivo de ataque a Cuba e diz que ficou 'muito nervoso'",
-     "url": "https://valor.globo.com/politica/noticia/2026/12/30/lula-afirma-que-eua-mentiram-sobre-motivo-de-ataque-a-cuba-e-diz-que-ficou-muito-nervoso.ghtml"
+     "veiculo": "GloboNews",
+     "titulo": "Jorge Viana foi anunciado por Lula para assumir o Ministério do Meio Ambiente",
+     "url": "https://www.youtube.com/watch?v=LCsLUScbNKo"
     }
    ],
-   "score": 37.2,
-   "video_url": "https://www.youtube.com/watch?v=eCS2Ejeu938",
-   "video_canal": "UOL",
-   "video_por_hora": 2997,
-   "video_acima_mediana": 2.0,
+   "score": 45.0,
+   "video_url": "https://www.youtube.com/watch?v=LCsLUScbNKo",
+   "video_canal": "GloboNews",
+   "video_por_hora": 361,
+   "video_acima_mediana": 1.0,
    "videos": [
     {
-     "canal": "UOL",
-     "titulo": "Lula diz que EUA mentem sobre drones cubanos: 'Cuba nunca pensou em invadir Miami'",
-     "url": "https://www.youtube.com/watch?v=eCS2Ejeu938",
-     "por_hora": 2997
-    },
-    {
-     "canal": "UOL",
-     "titulo": "Lula diz que Trump mente ao justificar ataque dos EUA a Havana: 'Cuba nunca pensou em invadir'",
-     "url": "https://www.youtube.com/watch?v=oha9g7MlMdw",
-     "por_hora": 2484
-    },
-    {
-     "canal": "Poder360",
-     "titulo": "Lula diz que EUA inventaram mentira para justificar ataque a Cuba",
-     "url": "https://www.youtube.com/watch?v=AarDT4vlIi0",
-     "por_hora": 78
+     "canal": "GloboNews",
+     "titulo": "Jorge Viana foi anunciado por Lula para assumir o Ministério do Meio Ambiente",
+     "url": "https://www.youtube.com/watch?v=LCsLUScbNKo",
+     "por_hora": 361
     }
    ]
   },
   {
-   "id": "a4e7ee4529",
-   "titulo": "Análise: Moraes nega reduzir penas de Bolsonaro | WW",
-   "url": "https://www.youtube.com/watch?v=cBBzoGMBz9k",
-   "veiculo": "CNN Brasil",
+   "id": "d9bcb4a601",
+   "titulo": "Moraes nega redução da pena de Bolsonaro pela Lei da Dosimetria | InfoMoney News",
+   "url": "https://www.youtube.com/watch?v=eJz6sWcYZjA",
+   "veiculo": "InfoMoney",
    "publicado": "2026-12-31T11:52:24+00:00",
    "temas": [
     "mercado",
@@ -1987,7 +1805,7 @@
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=An%C3%A1lise+Moraes+nega+reduzir+penas+Bolsonaro",
+   "busca_video": "https://www.youtube.com/results?search_query=Moraes+nega+redu%C3%A7%C3%A3o+pena+Bolsonaro+pela+Lei+Dosimetria+InfoMoney",
    "veiculos": 8,
    "rotina": false,
    "outras": [
@@ -2012,136 +1830,56 @@
      "url": "https://www.youtube.com/watch?v=p0sItlQ3LFk"
     }
    ],
-   "score": 36.5,
-   "video_url": "https://www.youtube.com/watch?v=p0sItlQ3LFk",
-   "video_canal": "Jovem Pan News",
-   "video_por_hora": 1077,
-   "video_acima_mediana": 2.6,
+   "score": 43.3,
+   "video_url": "https://www.youtube.com/watch?v=1pU2hlDblOw",
+   "video_canal": "UOL",
+   "video_por_hora": 10100,
+   "video_acima_mediana": 12.8,
    "videos": [
+    {
+     "canal": "UOL",
+     "titulo": "Lei da Dosimetria não alcançou seu principal destinatário até o momento: Jair Bolsonaro | Dani Lima",
+     "url": "https://www.youtube.com/watch?v=1pU2hlDblOw",
+     "por_hora": 10100
+    },
+    {
+     "canal": "UOL",
+     "titulo": "Moraes nega redução de pena de Bolsonaro e mantém prisão de 27 anos pela trama golpista",
+     "url": "https://www.youtube.com/watch?v=dCrKn2cWbrY",
+     "por_hora": 5800
+    },
     {
      "canal": "Jovem Pan News",
      "titulo": "Professor da UFF avalia decisão de Moraes que rejeitou redução de pena de Bolsonaro",
      "url": "https://www.youtube.com/watch?v=p0sItlQ3LFk",
-     "por_hora": 1077
-    },
-    {
-     "canal": "CNN Brasil",
-     "titulo": "Análise: Moraes nega reduzir penas de Bolsonaro | WW",
-     "url": "https://www.youtube.com/watch?v=cBBzoGMBz9k",
-     "por_hora": 742
-    },
-    {
-     "canal": "Jovem Pan News",
-     "titulo": "Moraes nega redução de pena de Bolsonaro pela Lei da Dosimetria; advogado comenta",
-     "url": "https://www.youtube.com/watch?v=xm640z1qpOw",
-     "por_hora": 625
+     "por_hora": 1000
     },
     {
      "canal": "Band Jornalismo",
      "titulo": "Moraes nega redução da pena de Jair Bolsonaro | Jornal da Noite",
      "url": "https://www.youtube.com/watch?v=7wz036FFkvY",
-     "por_hora": 570
+     "por_hora": 500
     },
     {
      "canal": "Jovem Pan News",
-     "titulo": "O que diz a Lei da Dosimetria no caso de Jair Bolsonaro? Advogado explica",
-     "url": "https://www.youtube.com/watch?v=SQRumeiKkbg",
-     "por_hora": 445
+     "titulo": "Moraes nega redução de pena de Bolsonaro pela Lei da Dosimetria; advogado comenta",
+     "url": "https://www.youtube.com/watch?v=xm640z1qpOw",
+     "por_hora": 453
     },
     {
      "canal": "InfoMoney",
      "titulo": "Moraes nega redução da pena de Bolsonaro pela Lei da Dosimetria | InfoMoney News",
      "url": "https://www.youtube.com/watch?v=eJz6sWcYZjA",
-     "por_hora": 327
+     "por_hora": 295
     }
    ]
   },
   {
-   "id": "c7310acf18",
-   "titulo": "Quem é Domingos Neto, novo ministro da Agricultura e Pecuária",
-   "url": "https://www.cnnbrasil.com.br/agro/quem-e-domingos-neto-novo-ministro-da-agricultura-e-pecuaria/",
-   "veiculo": "CNN Brasil",
-   "publicado": "2026-12-31T13:46:19+00:00",
-   "temas": [
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Quem+Domingos+Neto%2C+novo+ministro+Agricultura+Pecu%C3%A1ria",
-   "veiculos": 4,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Exame",
-     "titulo": "Quem é Domingos Neto, novo ministro da Agricultura do governo Lula",
-     "url": "https://exame.com/agro/quem-e-domingos-neto-novo-ministro-da-agricultura-do-governo-lula/"
-    },
-    {
-     "veiculo": "CNN Brasil",
-     "titulo": "Lula oficializa Domingos Neto para Ministério da Agricultura | CNN AGRO NEWS",
-     "url": "https://www.youtube.com/watch?v=_Abz6CoVzpg"
-    },
-    {
-     "veiculo": "Estadão",
-     "titulo": "Produtor rural e deputado, veja quem é Domingos Neto, futuro ministro da Agricultura",
-     "url": "https://www.estadao.com.br/economia/agronegocios/produtor-rural-e-deputado-veja-quem-e-domingos-neto-futuro-ministro-da-agricultura/"
-    },
-    {
-     "veiculo": "Jornal do Commercio",
-     "titulo": "Intervenção de Lula no BB expõe crise no agronegócio e desafia novo ministro da agricultura",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPc1dUanZFeXh4OXF6ZmMtMmRGclF5YzdtZllYLTZQbm5QY2JZem9WTlJTNHVjd1Nlcm5kY3g3OGVDTDY3M25EU05udmgxNFY3WmlHMDhTYk9SeUtLd0taMTVJalhUYnB4SnRsYkxRdEkwYlFHSDFYcUItYnpQQ1NvZVI5WWtGYUhwR0FmZ0R1djZ5MGtRd2F2U0E5QkVtUEc5VHhVUkROdkVMbEZ2UnlIY2w5ZUxZc29GR3BwYk5pRnI2Q1ZXMXBnU2hfSmFsZXVJTUlTbjhDOU8?oc=5"
-    }
-   ],
-   "score": 35.9,
-   "video_url": "https://www.youtube.com/watch?v=_Abz6CoVzpg",
-   "video_canal": "CNN Brasil",
-   "video_por_hora": 125,
-   "video_acima_mediana": 0.2,
-   "videos": [
-    {
-     "canal": "CNN Brasil",
-     "titulo": "Lula oficializa Domingos Neto para Ministério da Agricultura | CNN AGRO NEWS",
-     "url": "https://www.youtube.com/watch?v=_Abz6CoVzpg",
-     "por_hora": 125
-    }
-   ]
-  },
-  {
-   "id": "e36eb6ee8e",
-   "titulo": "LULA CRITICA TRUMP | JORNAL DA MANHÃ - 2ª EDIÇÃO - 31/12/2026",
-   "url": "https://www.youtube.com/watch?v=NJ3-DQx2zj8",
-   "veiculo": "Jovem Pan News",
-   "publicado": "2026-12-31T13:09:16+00:00",
-   "temas": [
-    "politica"
-   ],
-   "video": true,
-   "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=LULA+CRITICA+TRUMP+JORNAL+MANH%C3%83+EDI%C3%87%C3%83O+2026",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 35.6,
-   "video_url": "https://www.youtube.com/watch?v=NJ3-DQx2zj8",
-   "video_canal": "Jovem Pan News",
-   "video_por_hora": 57554,
-   "video_acima_mediana": 138.6,
-   "videos": [
-    {
-     "canal": "Jovem Pan News",
-     "titulo": "LULA CRITICA TRUMP | JORNAL DA MANHÃ - 2ª EDIÇÃO - 31/12/2026",
-     "url": "https://www.youtube.com/watch?v=NJ3-DQx2zj8",
-     "por_hora": 57554
-    }
-   ]
-  },
-  {
-   "id": "abf7c20e85",
-   "titulo": "Lula deve anunciar novos ministros do quarto mandato",
-   "url": "https://www.youtube.com/watch?v=03T5bK1mccQ",
-   "veiculo": "Record News",
-   "publicado": "2026-12-31T12:40:56+00:00",
+   "id": "82c6708c37",
+   "titulo": "Lula fica irritado com divulgação de lista de ministros",
+   "url": "https://www.youtube.com/watch?v=isrs6hGcx-4",
+   "veiculo": "Poder360",
+   "publicado": "2026-12-31T13:03:03+00:00",
    "temas": [
     "economia",
     "mercado",
@@ -2149,48 +1887,124 @@
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Lula+deve+anunciar+novos+ministros+quarto+mandato",
-   "veiculos": 4,
+   "busca_video": "https://www.youtube.com/results?search_query=Lula+fica+irritado+com+divulgac+lista+ministros",
+   "veiculos": 18,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Instagram",
-     "titulo": "Lula anuncia mais 21 ministros e conclui formação de governo sem Haddad, Marina e outros aliados. O presidente Lula (PT) anunciou nesta quarta-feira (30) mais 21 nomes e fechou a equipe do quarto mandato. Políticos como Fernando Haddad (PT), Marin",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrZWs2ZXNBeTZoZl9nMGxTSEMweDhpMjBoNmJhZktlWDVaNm5seXgteTl3RXhRYVN1MEtnMU9JckxtWURqSHotM2I0dGdFcmtaeUE?oc=5"
+     "veiculo": "Ric.com.br",
+     "titulo": "Lula anuncia 21 novos ministros e deixa de fora Haddad, Marina e Tebet; veja lista completa",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNUo2ZFRfUHZqRTktcXN6a05hc293ampYNUprZzRyU1RWd0pzajY3RDhCNHFNWHAxRFBLOHNERFhVMHN4WGEwNGFGRHZqZmFvclZzdnJzQnk3RnVlMUpsZUNVWmExUnhRS3RkM1dVNUZpRWFhbWpnRUJ6RkU5dVpTaHl1UEZyMjVsakZkVm41QW96ZW9qRTZXQ213MkFNbGFldW5LMnRPT2RwdkFfZ0diY1h1UkVSeTliVUE?oc=5"
     },
     {
-     "veiculo": "Instagram",
-     "titulo": "O governo do presidente Lula (PT) anunciou mais 21 ministros, nesta quarta-feira (30), e concluiu a montagem de seu governo sem conseguir encaixar alguns de seus principais aliados no primeiro escalão. Políticos como Fernando Haddad (PT), Marina Silv",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DZVFKVzhCRE45WVRCTEw3V2QtN0hmejMwaW9TUHM2MzF0M2RWQ3ViaFBoNXkxeEZLMHRQeVREUk54TnlRSlN1MFIwSGUzbjlMcVE?oc=5"
+     "veiculo": "TopElegance",
+     "titulo": "Lula completa ministério com 21 nomes e deixa Haddad, Marina e Tebet de fora",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSWMyY0p5cXhZUElNaENYZ05PelVvUERHLW9JRzU2V1VGYU51NVRNZWlZdXlweENBV1dSbVA1VVhMN1FyRFljdUJGbTU4SHY2djJhQkh6eEdsWDdNblZvZHJnTm91ZDhLa0hhV3BQdTQwbVhGMGhTQzd6cDBfbGJHMWlCdVJiMGpZeHl1UGQ1akU5WG5SQXRfM0UzQ3U5MWh3Vm94N2tlM21qWnlSdEdXOUlFX2RyUQ?oc=5"
     },
     {
-     "veiculo": "Rede Estação Democracia",
-     "titulo": "Lula anuncia todos os 41 ministros do seu quarto mandato. Conheça cada um deles",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aUG9ZSTIxUTRKbEltNkYwaWVHOEdVU21CQjAyT1BENm1RVnljTDktVGE3ZTJpVlV0Rkcwdi1fcldvdklUSXNTQjhWY0x2X25TUDFGd0s0dndMQm9Mei1HN05xVy01Z1dENjlVN3NzMUdQM2xENTBlaA?oc=5"
+     "veiculo": "UOL",
+     "titulo": "Lula anuncia Rafael Fonteles na pasta da Educação e outros 20 ministros; veja lista",
+     "url": "https://www.youtube.com/watch?v=oecn6rqaj24"
     },
     {
-     "veiculo": "GloboNews",
-     "titulo": "Presidente anuncia os últimos nomes da equipe ministerial",
-     "url": "https://www.youtube.com/watch?v=lpGcw5zinD0"
+     "veiculo": "NCNews",
+     "titulo": "Lula anuncia 21 ministros e completa governo; veja os 41 nomes",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlVmEyQW9xSFFPUm8zblJScHE5WVlYanNqaWtMWWlpb2NOY0NIX2pGMkZWZmhuSlg1dVczNG5POHpnZ2N0a2ZNOVFabjBkWUk5akxRelZuVVB2a0ZUMTA3VXlKQ19MOVR0SzhWdVFudDFxWHBLTUE?oc=5"
     }
    ],
-   "score": 35.6,
-   "video_url": "https://www.youtube.com/watch?v=lpGcw5zinD0",
-   "video_canal": "GloboNews",
-   "video_por_hora": 479,
-   "video_acima_mediana": 0.5,
+   "score": 39.1,
+   "video_url": "https://www.youtube.com/watch?v=oecn6rqaj24",
+   "video_canal": "UOL",
+   "video_por_hora": 832,
+   "video_acima_mediana": 1.1,
    "videos": [
     {
+     "canal": "UOL",
+     "titulo": "Lula anuncia Rafael Fonteles na pasta da Educação e outros 20 ministros; veja lista",
+     "url": "https://www.youtube.com/watch?v=oecn6rqaj24",
+     "por_hora": 832
+    },
+    {
      "canal": "GloboNews",
-     "titulo": "Presidente anuncia os últimos nomes da equipe ministerial",
-     "url": "https://www.youtube.com/watch?v=lpGcw5zinD0",
-     "por_hora": 479
+     "titulo": "Lula troca comando do Banco do Brasil e define novos nomes para ministérios",
+     "url": "https://www.youtube.com/watch?v=yuAhCUX8V98",
+     "por_hora": 542
     },
     {
      "canal": "Record News",
-     "titulo": "Lula deve anunciar novos ministros do quarto mandato",
-     "url": "https://www.youtube.com/watch?v=03T5bK1mccQ",
-     "por_hora": 290
+     "titulo": "Lula anuncia mais 21 nomes para os ministérios do futuro governo",
+     "url": "https://www.youtube.com/watch?v=X6_cLq9jkz0",
+     "por_hora": 307
+    },
+    {
+     "canal": "SBT News",
+     "titulo": "Lula anuncia novos ministros e prepara Esplanada com 41 ministérios para 2027 | #SBTBrasil",
+     "url": "https://www.youtube.com/watch?v=qZUSJLKjyl0",
+     "por_hora": 300
+    },
+    {
+     "canal": "Poder360",
+     "titulo": "Lula fica irritado com divulgação de lista de ministros",
+     "url": "https://www.youtube.com/watch?v=isrs6hGcx-4",
+     "por_hora": 261
+    }
+   ]
+  },
+  {
+   "id": "5122ce2d4c",
+   "titulo": "Lula diz que EUA inventaram mentira para justificar ataque a Cuba",
+   "url": "https://www.youtube.com/watch?v=AarDT4vlIi0",
+   "veiculo": "Poder360",
+   "publicado": "2026-12-31T11:46:43+00:00",
+   "temas": [
+    "comportamento",
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=Lula+diz+que+EUA+inventaram+mentira+para+justificar+ataque",
+   "veiculos": 6,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "UOL",
+     "titulo": "Lula diz que Trump mente ao justificar ataque dos EUA a Havana: 'Cuba nunca pensou em invadir'",
+     "url": "https://www.youtube.com/watch?v=oha9g7MlMdw"
+    },
+    {
+     "veiculo": "Diário Carioca",
+     "titulo": "Lula acusa Trump de inventar justificativa para ataque a Cuba",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUk52dF8zM0ZLRzZ4OUFrbkY2RVdMbzNudzV4c0k3bGRUbC13OTJHLWZXLWp6TmdRd0Y4alN5b0FBR09ZbUhySnlJYWRlTW1mTEhoYkJEMWtHaUlZdV9hb21SeVA4aFpZOUxxY3dhMkVqX056T20yY0FzdXFwNjd6YUFjYmNiN2VPdjlXSlVNemQ1SnQ0b1FV?oc=5"
+    },
+    {
+     "veiculo": "Valor",
+     "titulo": "Lula afirma que EUA mentiram sobre motivo de ataque a Cuba e diz que ficou 'muito nervoso'",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/30/lula-afirma-que-eua-mentiram-sobre-motivo-de-ataque-a-cuba-e-diz-que-ficou-muito-nervoso.ghtml"
+    },
+    {
+     "veiculo": "Real News",
+     "titulo": "Janones reage a Nikolas após ataque dos EUA a Cuba",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11VTNRX1gweHFscmhoOU54bnpCNld1OWt0VENiZGhzYkJIS3A3YVNIQVpiWlV2QjhFMjU3YTVqUWVtaTFTeE9JczZaa2FFc3p5bEpxaGJPeDlGR2Q1dUpRaUc3RGd2eFFwcUtZM2ZjR0JZQnpE?oc=5"
+    }
+   ],
+   "score": 32.8,
+   "video_url": "https://www.youtube.com/watch?v=oha9g7MlMdw",
+   "video_canal": "UOL",
+   "video_por_hora": 1605,
+   "video_acima_mediana": 2.0,
+   "videos": [
+    {
+     "canal": "UOL",
+     "titulo": "Lula diz que Trump mente ao justificar ataque dos EUA a Havana: 'Cuba nunca pensou em invadir'",
+     "url": "https://www.youtube.com/watch?v=oha9g7MlMdw",
+     "por_hora": 1605
+    },
+    {
+     "canal": "Poder360",
+     "titulo": "Lula diz que EUA inventaram mentira para justificar ataque a Cuba",
+     "url": "https://www.youtube.com/watch?v=AarDT4vlIi0",
+     "por_hora": 71
     }
    ]
   },
@@ -2231,74 +2045,23 @@
      "url": "https://www.youtube.com/watch?v=-Ne1ypthUt0"
     }
    ],
-   "score": 32.7,
+   "score": 31.8,
    "video_url": "https://www.youtube.com/watch?v=Llw61mmacl4",
    "video_canal": "Band Jornalismo",
-   "video_por_hora": 1500,
-   "video_acima_mediana": 11.5,
+   "video_por_hora": 1333,
+   "video_acima_mediana": 11.4,
    "videos": [
     {
      "canal": "Band Jornalismo",
      "titulo": "Lula fecha lista de ministros do novo mandato; veja quem são | Jornal da Noite",
      "url": "https://www.youtube.com/watch?v=Llw61mmacl4",
-     "por_hora": 1500
+     "por_hora": 1333
     },
     {
      "canal": "Band Jornalismo",
      "titulo": "Mitre: A definição do novo governo Lula | Jornal da Noite",
      "url": "https://www.youtube.com/watch?v=-Ne1ypthUt0",
-     "por_hora": 71
-    }
-   ]
-  },
-  {
-   "id": "ecf57e1c6c",
-   "titulo": "Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua",
-   "veiculo": "Agência Brasil",
-   "publicado": "2026-12-31T13:45:00+00:00",
-   "temas": [
-    "economia",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=Brasil+alerta+que+tarifa+10%25+sobre+aeronaves+prejudica+EUA",
-   "veiculos": 6,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Tribuna do Sertão",
-     "titulo": "Aéreas dos EUA pedem que Trump mantenha isenção para aeronaves brasileiras",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMXVXSjFqMGFhVVF3SFNsYTJDcVhHR2N4aTV2N2U3QUg1UktqTzhrRkVtOFZoUVRNRXdMS2xaVFg5X0U1ZU1BNWxjYUtnMzlQQnE0NjhWeF9rVlJJeTdhX2RmcXB1QTdJVVhVV3YwNkxkc2tZMzh1cFFMZFkzeFVWSnF4WWtEV1g5SDRzM1VqU19icnROc0haa25mSTVWMlVLSnlKRFBCQ25QRVE4VzZGNkxwT2ZMWUZYQXJBdU5WZjlSUG9NQmxPM1EtbTFrTzQ?oc=5"
-    },
-    {
-     "veiculo": "Folha",
-     "titulo": "Aéreas dos EUA pedem a Trump que não imponha tarifa de 10% sobre aviões brasileiros",
-     "url": "https://www1.folha.uol.com.br/mercado/2026/12/aereas-dos-eua-pedem-a-trump-que-nao-imponha-tarifa-de-10-sobre-avioes-brasileiros.shtml"
-    },
-    {
-     "veiculo": "SBT News",
-     "titulo": "Embraer alerta EUA sobre impacto de tarifa de 10% em aviões brasileiros | #NewsPrimeiraEdição",
-     "url": "https://www.youtube.com/watch?v=eSOLknnqCNM"
-    },
-    {
-     "veiculo": "MEON",
-     "titulo": "Brasil diz aos EUA que tarifa de 10% sobre aviões da Embraer prejudica a própria economia americana",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMjJ3bXhqakYxQVRIblJ3U3NnZzBTNndfUGM1X2NrZ1FYNVpsRnlXRXRxdVg5cWtMSDRwbWRITEJaVWZ2bEVVTUhhQzlSS3FCcW9nUjBoc1NuX3JaU3V1UlMwd3A3MnRINk5rSnVEVFExdy1EYUlQZURMY0YxSXhmWVUzUjFXNGFVal9iQkJ0U0hRSjA0ZUJrWWxXcEU?oc=5"
-    }
-   ],
-   "score": 32.0,
-   "video_url": "https://www.youtube.com/watch?v=eSOLknnqCNM",
-   "video_canal": "SBT News",
-   "video_por_hora": 340,
-   "video_acima_mediana": 0.6,
-   "videos": [
-    {
-     "canal": "SBT News",
-     "titulo": "Embraer alerta EUA sobre impacto de tarifa de 10% em aviões brasileiros | #NewsPrimeiraEdição",
-     "url": "https://www.youtube.com/watch?v=eSOLknnqCNM",
-     "por_hora": 340
+     "por_hora": 66
     }
    ]
   },
@@ -2307,7 +2070,7 @@
    "titulo": "Brasil elimina 12,7 mil vagas com carteira em novembro, pior resultado desde 2020",
    "url": "https://www1.folha.uol.com.br/mercado/2026/12/brasil-elimina-127-mil-vagas-com-carteira-assinada-em-novembro-aponta-caged.shtml",
    "veiculo": "Folha",
-   "publicado": "2026-12-31T11:06:42.119868+00:00",
+   "publicado": "2026-12-31T11:06:41.352076+00:00",
    "temas": [
     "economia",
     "mercado",
@@ -2330,105 +2093,238 @@
      "url": "https://g1.globo.com/economia/noticia/2026/12/30/brasil-fecha-127-mil-empregos-formais-em-novembro-pior-resultado-para-o-mes-desde-2020.ghtml"
     }
    ],
-   "score": 32.0,
+   "score": 31.1,
    "video_url": "https://www.youtube.com/watch?v=WBN8Fh5xsHw",
    "video_canal": "Jovem Pan News",
-   "video_por_hora": 600,
-   "video_acima_mediana": 1.4,
+   "video_por_hora": 480,
+   "video_acima_mediana": 1.6,
    "videos": [
     {
      "canal": "Jovem Pan News",
      "titulo": "Brasil fecha mais de 12 mil vagas formais de emprego em novembro",
      "url": "https://www.youtube.com/watch?v=WBN8Fh5xsHw",
-     "por_hora": 600
+     "por_hora": 480
     }
    ]
   },
   {
-   "id": "68bdab391a",
-   "titulo": "Prêmio de mais de R$ 1 bi: veja prazos da Mega da Virada",
-   "url": "https://www.poder360.com.br/poder-brasil/premio-de-mais-de-r-1-bi-veja-prazos-da-mega-da-virada/",
-   "veiculo": "Poder360",
-   "publicado": "2026-12-31T12:32:10+00:00",
+   "id": "ee854ef83c",
+   "titulo": "MARINA SILVA REBATE LULA | QUEIMADAS EM SANTARÉM | MORNING SHOW - 31/12/2026",
+   "url": "https://www.youtube.com/watch?v=PnHIInyv8zw",
+   "veiculo": "Jovem Pan News",
+   "publicado": "2026-12-31T15:05:10+00:00",
    "temas": [
-    "comportamento",
-    "mercado"
+    "politica"
+   ],
+   "video": true,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=MARINA+SILVA+REBATE+LULA+QUEIMADAS+SANTAR%C3%89M+MORNING+SHOW+2026",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 26.5,
+   "video_url": "https://www.youtube.com/watch?v=PnHIInyv8zw",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 7295,
+   "video_acima_mediana": 24.9,
+   "videos": [
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "MARINA SILVA REBATE LULA | QUEIMADAS EM SANTARÉM | MORNING SHOW - 31/12/2026",
+     "url": "https://www.youtube.com/watch?v=PnHIInyv8zw",
+     "por_hora": 7295
+    }
+   ]
+  },
+  {
+   "id": "e36eb6ee8e",
+   "titulo": "LULA CRITICA TRUMP | JORNAL DA MANHÃ - 2ª EDIÇÃO - 31/12/2026",
+   "url": "https://www.youtube.com/watch?v=NJ3-DQx2zj8",
+   "veiculo": "Jovem Pan News",
+   "publicado": "2026-12-31T13:09:16+00:00",
+   "temas": [
+    "politica"
+   ],
+   "video": true,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=LULA+CRITICA+TRUMP+JORNAL+MANH%C3%83+EDI%C3%87%C3%83O+2026",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 26.2,
+   "video_url": "https://www.youtube.com/watch?v=NJ3-DQx2zj8",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 28655,
+   "video_acima_mediana": 97.7,
+   "videos": [
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "LULA CRITICA TRUMP | JORNAL DA MANHÃ - 2ª EDIÇÃO - 31/12/2026",
+     "url": "https://www.youtube.com/watch?v=NJ3-DQx2zj8",
+     "por_hora": 28655
+    }
+   ]
+  },
+  {
+   "id": "554a8b55b6",
+   "titulo": "Combustíveis: fim de benefícios contra alta do petróleo pode elevar preços | #NewsPrimeiraEdição",
+   "url": "https://www.youtube.com/watch?v=f3XVqNCNnFo",
+   "veiculo": "SBT News",
+   "publicado": "2026-12-31T11:22:12+00:00",
+   "temas": [
+    "economia",
+    "mercado",
+    "politica"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Pr%C3%AAmio+mais+veja+prazos+Mega+Virada",
-   "veiculos": 5,
+   "busca_video": "https://www.youtube.com/results?search_query=Combust%C3%ADveis+fim+benef%C3%ADcios+contra+alta+petr%C3%B3leo+pode+elevar+pre%C3%A7os",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 25.2,
+   "video_url": "https://www.youtube.com/watch?v=f3XVqNCNnFo",
+   "video_canal": "SBT News",
+   "video_por_hora": 464,
+   "video_acima_mediana": 1.2,
+   "videos": [
+    {
+     "canal": "SBT News",
+     "titulo": "Combustíveis: fim de benefícios contra alta do petróleo pode elevar preços | #NewsPrimeiraEdição",
+     "url": "https://www.youtube.com/watch?v=f3XVqNCNnFo",
+     "por_hora": 464
+    }
+   ]
+  },
+  {
+   "id": "abf7c20e85",
+   "titulo": "Lula deve anunciar novos ministros do quarto mandato",
+   "url": "https://www.youtube.com/watch?v=03T5bK1mccQ",
+   "veiculo": "Record News",
+   "publicado": "2026-12-31T12:40:56+00:00",
+   "temas": [
+    "economia",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Lula+deve+anunciar+novos+ministros+quarto+mandato",
+   "veiculos": 2,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "CNN Brasil",
-     "titulo": "Mega da Virada 2026: sorteio de sexta-feira (1º) promete prêmio de R$ 1 bilhão | CNN NOVO DIA",
-     "url": "https://www.youtube.com/watch?v=ATp3W1tDXTc"
+     "veiculo": "Instagram",
+     "titulo": "Lula anuncia mais 21 ministros e conclui formação de governo sem Haddad, Marina e outros aliados. O presidente Lula (PT) anunciou nesta quarta-feira (30) mais 21 nomes e fechou a equipe do quarto mandato. Políticos como Fernando Haddad (PT), Marin",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrZWs2ZXNBeTZoZl9nMGxTSEMweDhpMjBoNmJhZktlWDVaNm5seXgteTl3RXhRYVN1MEtnMU9JckxtWURqSHotM2I0dGdFcmtaeUE?oc=5"
     },
     {
-     "veiculo": "Seu Dinheiro",
-     "titulo": "Mega da Virada 2026: hoje é último dia para apostar em prêmio bilionário; veja até que horas é possível jogar",
-     "url": "https://www.seudinheiro.com/2026/economia/mega-da-virada-esta-chegando-hora-ultimo-dia-para-apostar-rsgp/"
-    },
-    {
-     "veiculo": "CNN Brasil",
-     "titulo": "Mega da Virada 2026: sorteio de sexta-feira (1º) promete prêmio de R$ 1 bilhão",
-     "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/loterias/mega-da-virada-2026/"
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Mega da Virada 2026: prazo para apostas termina hoje; veja o horário",
-     "url": "https://g1.globo.com/loterias/noticia/2026/12/31/mega-da-virada-2026-prazo-para-apostas-termina-hoje-veja-o-horario.ghtml"
+     "veiculo": "Instagram",
+     "titulo": "O governo do presidente Lula (PT) anunciou mais 21 ministros, nesta quarta-feira (30), e concluiu a montagem de seu governo sem conseguir encaixar alguns de seus principais aliados no primeiro escalão. Políticos como Fernando Haddad (PT), Marina Silv",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DZVFKVzhCRE45WVRCTEw3V2QtN0hmejMwaW9TUHM2MzF0M2RWQ3ViaFBoNXkxeEZLMHRQeVREUk54TnlRSlN1MFIwSGUzbjlMcVE?oc=5"
     }
    ],
-   "score": 27.7,
-   "video_url": "https://www.youtube.com/watch?v=ATp3W1tDXTc",
-   "video_canal": "CNN Brasil",
-   "video_por_hora": 858,
-   "video_acima_mediana": 1.5,
+   "score": 24.7,
+   "video_url": "https://www.youtube.com/watch?v=03T5bK1mccQ",
+   "video_canal": "Record News",
+   "video_por_hora": 264,
+   "video_acima_mediana": 3.7,
    "videos": [
     {
-     "canal": "CNN Brasil",
-     "titulo": "Mega da Virada 2026: sorteio de sexta-feira (1º) promete prêmio de R$ 1 bilhão | CNN NOVO DIA",
-     "url": "https://www.youtube.com/watch?v=ATp3W1tDXTc",
-     "por_hora": 858
+     "canal": "Record News",
+     "titulo": "Lula deve anunciar novos ministros do quarto mandato",
+     "url": "https://www.youtube.com/watch?v=03T5bK1mccQ",
+     "por_hora": 264
+    }
+   ]
+  },
+  {
+   "id": "15915d9cc1",
+   "titulo": "Lula terá 10 mulheres entre os 41 ministros do governo federal | #NewsManhã",
+   "url": "https://www.youtube.com/watch?v=lRiB4cQHz9Y",
+   "veiculo": "SBT News",
+   "publicado": "2026-12-31T14:19:20+00:00",
+   "temas": [
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Lula+ter%C3%A1+mulheres+entre+ministros+governo+federal+NewsManh%C3%A3",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 24.4,
+   "video_url": "https://www.youtube.com/watch?v=lRiB4cQHz9Y",
+   "video_canal": "SBT News",
+   "video_por_hora": 290,
+   "video_acima_mediana": 0.8,
+   "videos": [
+    {
+     "canal": "SBT News",
+     "titulo": "Lula terá 10 mulheres entre os 41 ministros do governo federal | #NewsManhã",
+     "url": "https://www.youtube.com/watch?v=lRiB4cQHz9Y",
+     "por_hora": 290
     }
    ]
   }
  ],
  "youtube": [
   {
-   "titulo": "LULA CRITICA TRUMP | JORNAL DA MANHÃ - 2ª EDIÇÃO - 31/12/2026",
-   "url": "https://www.youtube.com/watch?v=NJ3-DQx2zj8",
-   "canal": "Jovem Pan News",
-   "publicado": "2026-12-31T13:09:16+00:00",
-   "views": 55094,
-   "por_hora": 57554,
-   "acima_mediana": 138.6,
-   "temas": [
-    "politica"
-   ]
-  },
-  {
    "titulo": "Presidente Lula e Janones falam com o Exército",
    "url": "https://www.youtube.com/watch?v=Uu8tmE9sbhU",
    "canal": "Lula",
    "publicado": "2026-12-30T23:25:42+00:00",
-   "views": 545798,
-   "por_hora": 37171,
-   "acima_mediana": 206.9,
+   "views": 547167,
+   "por_hora": 32798,
+   "acima_mediana": 123.9,
    "temas": [
     "politica"
    ]
   },
   {
-   "titulo": "Netanyahu se recusa a deixar residência oficial, e novo premiê de Israel se abriga em hotel",
-   "url": "https://www.youtube.com/watch?v=IbEozC-dKxo",
+   "titulo": "LULA CRITICA TRUMP | JORNAL DA MANHÃ - 2ª EDIÇÃO - 31/12/2026",
+   "url": "https://www.youtube.com/watch?v=NJ3-DQx2zj8",
+   "canal": "Jovem Pan News",
+   "publicado": "2026-12-31T13:09:16+00:00",
+   "views": 84734,
+   "por_hora": 28655,
+   "acima_mediana": 97.7,
+   "temas": [
+    "politica"
+   ]
+  },
+  {
+   "titulo": "Lei da Dosimetria não alcançou seu principal destinatário até o momento: Jair Bolsonaro | Dani Lima",
+   "url": "https://www.youtube.com/watch?v=1pU2hlDblOw",
    "canal": "UOL",
-   "publicado": "2026-12-31T12:09:53+00:00",
-   "views": 11861,
-   "por_hora": 6092,
-   "acima_mediana": 4.0,
+   "publicado": "2026-12-30T20:06:41.352076+00:00",
+   "views": 202000,
+   "por_hora": 10100,
+   "acima_mediana": 12.8,
+   "temas": [
+    "politica"
+   ]
+  },
+  {
+   "titulo": "MARINA SILVA REBATE LULA | QUEIMADAS EM SANTARÉM | MORNING SHOW - 31/12/2026",
+   "url": "https://www.youtube.com/watch?v=PnHIInyv8zw",
+   "canal": "Jovem Pan News",
+   "publicado": "2026-12-31T15:05:10+00:00",
+   "views": 7480,
+   "por_hora": 7295,
+   "acima_mediana": 24.9,
+   "temas": [
+    "politica"
+   ]
+  },
+  {
+   "titulo": "Moraes nega redução de pena de Bolsonaro e mantém prisão de 27 anos pela trama golpista",
+   "url": "https://www.youtube.com/watch?v=dCrKn2cWbrY",
+   "canal": "UOL",
+   "publicado": "2026-12-30T20:06:41.352076+00:00",
+   "views": 116000,
+   "por_hora": 5800,
+   "acima_mediana": 7.3,
    "temas": [
     "politica"
    ]
@@ -2438,24 +2334,35 @@
    "url": "https://www.youtube.com/watch?v=IZnsKOL5tos",
    "canal": "UOL",
    "publicado": "2026-12-31T01:09:15+00:00",
-   "views": 73105,
-   "por_hora": 5642,
-   "acima_mediana": 3.7,
+   "views": 77286,
+   "por_hora": 5167,
+   "acima_mediana": 6.5,
    "temas": [
     "politica"
    ]
   },
   {
-   "titulo": "Quatro personagens enviados ao sacrifício na eleição em SP ficaram sem espaço no governo | Dani Lima",
-   "url": "https://www.youtube.com/watch?v=Wp_YxqJ8hy8",
+   "titulo": "Netanyahu se recusa a deixar residência oficial, e novo premiê de Israel se abriga em hotel",
+   "url": "https://www.youtube.com/watch?v=IbEozC-dKxo",
    "canal": "UOL",
-   "publicado": "2026-12-30T21:28:08+00:00",
-   "views": 75413,
-   "por_hora": 4531,
-   "acima_mediana": 3.0,
+   "publicado": "2026-12-31T12:09:53+00:00",
+   "views": 17602,
+   "por_hora": 4460,
+   "acima_mediana": 5.6,
    "temas": [
-    "economia",
     "politica"
+   ]
+  },
+  {
+   "titulo": "NEWS MANHÃ | 31/12/2026",
+   "url": "https://www.youtube.com/watch?v=2XLLghRp_nk",
+   "canal": "SBT News",
+   "publicado": "2026-12-31T14:08:27+00:00",
+   "views": 6837,
+   "por_hora": 3469,
+   "acima_mediana": 9.1,
+   "temas": [
+    "mercado"
    ]
   },
   {
@@ -2463,33 +2370,9 @@
    "url": "https://www.youtube.com/watch?v=6HLnEB8Mt00",
    "canal": "GloboNews",
    "publicado": "2026-12-31T03:24:52+00:00",
-   "views": 36422,
-   "por_hora": 3405,
-   "acima_mediana": 3.5,
-   "temas": [
-    "politica"
-   ]
-  },
-  {
-   "titulo": "EUA emitem novos alertas de segurança sobre Cuba | CNN NOVO DIA",
-   "url": "https://www.youtube.com/watch?v=Igt-nvwEKfo",
-   "canal": "CNN Brasil",
-   "publicado": "2026-12-31T11:54:50+00:00",
-   "views": 7343,
-   "por_hora": 3341,
-   "acima_mediana": 5.7,
-   "temas": [
-    "politica"
-   ]
-  },
-  {
-   "titulo": "Lula diz que EUA mentem sobre drones cubanos: 'Cuba nunca pensou em invadir Miami'",
-   "url": "https://www.youtube.com/watch?v=eCS2Ejeu938",
-   "canal": "UOL",
-   "publicado": "2026-12-31T00:19:53+00:00",
-   "views": 41297,
-   "por_hora": 2997,
-   "acima_mediana": 2.0,
+   "views": 41774,
+   "por_hora": 3290,
+   "acima_mediana": 9.1,
    "temas": [
     "politica"
    ]
@@ -2499,9 +2382,9 @@
    "url": "https://www.youtube.com/watch?v=mAxBjIH2nns",
    "canal": "Poder360",
    "publicado": "2026-12-30T23:35:59+00:00",
-   "views": 32742,
-   "por_hora": 2256,
-   "acima_mediana": 16.4,
+   "views": 34341,
+   "por_hora": 2080,
+   "acima_mediana": 16.6,
    "temas": [
     "politica"
    ]
@@ -2510,22 +2393,35 @@
    "titulo": "Ex-diretor da PRF condenado pelo 8 de janeiro tem aposentadoria cassada",
    "url": "https://www.youtube.com/watch?v=vAYgXRIBc_Y",
    "canal": "Record News",
-   "publicado": "2026-12-30T19:06:42.119868+00:00",
+   "publicado": "2026-12-30T19:06:41.352076+00:00",
    "views": 40000,
-   "por_hora": 2105,
-   "acima_mediana": 26.3,
+   "por_hora": 1905,
+   "acima_mediana": 27.0,
    "temas": [
     "comportamento"
+   ]
+  },
+  {
+   "titulo": "Defesa de Bolsonaro vai recorrer de decisão de Moraes de manter pena de ex-presidente | LIVE CNN",
+   "url": "https://www.youtube.com/watch?v=_5jE2IBEuSI",
+   "canal": "CNN Brasil",
+   "publicado": "2026-12-31T14:00:49+00:00",
+   "views": 3455,
+   "por_hora": 1647,
+   "acima_mediana": 2.6,
+   "temas": [
+    "mercado",
+    "politica"
    ]
   },
   {
    "titulo": "Lula fecha lista de ministros do novo mandato; veja quem são | Jornal da Noite",
    "url": "https://www.youtube.com/watch?v=Llw61mmacl4",
    "canal": "Band Jornalismo",
-   "publicado": "2026-12-31T04:06:42.119868+00:00",
-   "views": 15000,
-   "por_hora": 1500,
-   "acima_mediana": 11.5,
+   "publicado": "2026-12-31T04:06:41.352076+00:00",
+   "views": 16000,
+   "por_hora": 1333,
+   "acima_mediana": 11.4,
    "temas": [
     "politica"
    ]
@@ -2534,10 +2430,10 @@
    "titulo": "Dosimetria: Revisão criminal vira “plano A” de Bolsonaro no STF | CNN NOVO DIA",
    "url": "https://www.youtube.com/watch?v=NRFpZWxAljg",
    "canal": "CNN Brasil",
-   "publicado": "2026-12-31T10:06:42.119868+00:00",
-   "views": 5900,
-   "por_hora": 1475,
-   "acima_mediana": 2.5,
+   "publicado": "2026-12-31T10:06:41.352076+00:00",
+   "views": 7800,
+   "por_hora": 1300,
+   "acima_mediana": 2.1,
    "temas": [
     "politica"
    ]
@@ -2546,36 +2442,12 @@
    "titulo": "São Paulo chega a 37,4°C e atinge novo recorde com massa de ar quente no mês de dezembro",
    "url": "https://www.youtube.com/watch?v=HQHtCIBhHfU",
    "canal": "Jovem Pan News",
-   "publicado": "2026-12-31T01:06:42.119868+00:00",
+   "publicado": "2026-12-31T01:06:41.352076+00:00",
    "views": 18000,
-   "por_hora": 1385,
-   "acima_mediana": 3.3,
+   "por_hora": 1200,
+   "acima_mediana": 4.1,
    "temas": [
     "mercado"
-   ]
-  },
-  {
-   "titulo": "Marina Silva contesta declaração de Lula sobre cansaço no ministério",
-   "url": "https://www.youtube.com/watch?v=U313fShSakc",
-   "canal": "Jovem Pan News",
-   "publicado": "2026-12-31T11:45:19+00:00",
-   "views": 3061,
-   "por_hora": 1299,
-   "acima_mediana": 3.1,
-   "temas": [
-    "politica"
-   ]
-  },
-  {
-   "titulo": "Marina Silva rebate Lula e nega estar cansada da causa ambiental | #NewsNoite",
-   "url": "https://www.youtube.com/watch?v=tTSZCiByacc",
-   "canal": "SBT News",
-   "publicado": "2026-12-31T03:06:42.119868+00:00",
-   "views": 14000,
-   "por_hora": 1273,
-   "acima_mediana": 2.4,
-   "temas": [
-    "politica"
    ]
   }
  ],
@@ -2586,163 +2458,160 @@
    "url": "https://www.youtube.com/watch?v=NJ3-DQx2zj8",
    "video_url": "https://www.youtube.com/watch?v=NJ3-DQx2zj8",
    "canal": "Jovem Pan News",
-   "views_h": 57554,
-   "acima_mediana": 138.6,
+   "views_h": 28655,
+   "acima_mediana": 97.7,
    "publicado": "2026-12-31T10:09-03:00",
    "veiculos": [],
    "qtd_veiculos": 0,
    "temas": [
     "politica"
    ],
-   "forca": 44,
-   "porque": "vídeo do Jovem Pan News com 57.554 views/h (138.6x o normal do canal); nenhum veículo deu ainda"
+   "forca": 38.3,
+   "porque": "vídeo do Jovem Pan News com 28.655 views/h (97.7x o normal do canal); nenhum veículo deu ainda"
   },
   {
    "tipo": "pauta",
-   "titulo": "Reação de Lula ao ser chamado de ‘nove dedos’ por Flávio volta a viralizar",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPb21ZTWNjc3d2T0hnMzM1eHBOcUs3N2lzaWRUQ244Y0NJalF6Q3NTTl9MRmJUR20tQjlWRUxmRVJJTktJenpfS2pYQ1QtUEhVd3lYTG5CTHpWWFRQejM2N1J4Ykx1ckNBTU9ySWtGNnNSUEV1RnFEUTRmNTRGV0lhLUNmVEdWTjdDeTBlclVmN1ZNbG5pTlpVZ1Y5R3ZVVjVPb1Q1bDJOWGNGWDRpVElYeThiVnZtY3ZoaTQ2b09RbktDUdIBxwFBVV95cUxNU2tkTzVsaWhWcWdKbXl5UU9aTG5WcTlOaXJOWFcxQ21RdDdSQVlaYTczMkZDSXp1R0FoeUJBMTRrRnRNVGIxU1lTN0RPdFhkai11MGlXYkM1TU5IXzg4ZVN2YXRVYlNCMjZFWXBSYnJOa3cyTC1HSlZKTW9kc3E2eFpsVlFJeWZtZVh1ZktQT0VMRjd5N2d2RC1UV2ZCdFRxZUtfWUpHbVJadzlzNHlsUndTUUdvZm5mMVgwY1B6RDV0QlhQRWs0?oc=5",
+   "titulo": "Audi aumenta investimento em marketing em 30,8% e soma 16 milhões de visualizações com ações de F1",
+   "url": "https://valor.globo.com/empresas/marketing/noticia/2026/12/31/audi-aumenta-investimento-em-marketing-em-308percent-e-soma-16-milhoes-de-visualizacoes-com-acoes-de-f1.ghtml",
    "veiculos": [
-    "Estado de Minas",
-    "Plox"
-   ],
-   "qtd_veiculos": 2,
-   "primeira_vez": "2026-12-31T10:17-03:00",
-   "temas": [
-    "politica"
-   ],
-   "forca": 32.7,
-   "porque": "só 2 veículos (Estado de Minas, Plox); apareceu às 10h17"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "Poupança ficou para trás em 2026: veja quanto renderam R$ 10 mil na renda fixa",
-   "url": "https://www.infomoney.com.br/onde-investir/poupanca-ficou-para-tras-em-2026-veja-quanto-renderam-r-10-mil-na-renda-fixa/",
-   "veiculos": [
-    "InfoMoney"
+    "Valor"
    ],
    "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-31T11:00-03:00",
+   "primeira_vez": "2026-12-31T12:58-03:00",
+   "temas": [
+    "mercado"
+   ],
+   "forca": 29.9,
+   "porque": "só 1 veículo (Valor); apareceu às 12h58"
+  },
+  {
+   "tipo": "pauta",
+   "titulo": "Bitcoin encara juros altos e recorde no Tesouro dos EUA",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeW9NcE9UejFyWGxCUC1jdDdZX29xaGFnNktJTzdWUzVsdTZoN0M4Vko2aW03VTNvbzc3Qkd0UVdoMGxSSHRwbnNVbHVTS0Z4c211b0g2SnRnUDFXTUpVbUxTWXVSSWliOEJOMEZRV3V5NUR6bmx0eXlmVGJWd3NyQ2gxTmNMc0luQ3NaWFUyb1pmYmliWVJFUjBsTEt0SnFfelE?oc=5",
+   "veiculos": [
+    "SpaceMoney"
+   ],
+   "qtd_veiculos": 1,
+   "primeira_vez": "2026-12-31T12:37-03:00",
+   "temas": [
+    "mercado"
+   ],
+   "forca": 29.8,
+   "porque": "só 1 veículo (SpaceMoney); apareceu às 12h37"
+  },
+  {
+   "tipo": "pauta",
+   "titulo": "Com dívida ativa de até R$ 15 bilhões, Goiânia mira R$ 700 milhões na Bolsa de Valores para Previdência e obras",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQOEc0SVI5ay1ta0JWcXVKVk43LTBDamhBSkJNVGR2ajFUYW4yOWQ3LTR5U3BFcmpvUEdxaVZqY1pTck1PSWNwaUFQQm9qMWlkYWxZaENkUDlBNTYzTVVBN1pFUlNoOGFaYy1manktMzBVeXAzZlNjYzdXY05OUjdLSzR1YlN5QTlxN0hDbmM0MkhkZjBYZnNqdWpPQnNzc2JDNnpYcUVGMFQyZ2Jhd2JUWW5sNDdkblM0SUdBZnpUY3VSM2J5Z081bmJsNDgwa210UkNScXY0cko4N2JjRnAwX3VsQUU5ZG9ERS1ZT2NuRXJGNzl5bDF3?oc=5",
+   "veiculos": [
+    "Jornal Opção"
+   ],
+   "qtd_veiculos": 1,
+   "primeira_vez": "2026-12-31T12:58-03:00",
    "temas": [
     "comportamento",
     "economia",
     "mercado"
    ],
-   "forca": 32.0,
-   "porque": "só 1 veículo (InfoMoney); apareceu às 11h00"
+   "forca": 28.9,
+   "porque": "só 1 veículo (Jornal Opção); apareceu às 12h58"
   },
   {
    "tipo": "pauta",
-   "titulo": "Novo ministro da Justiça escolhe seu número 2 na pasta",
-   "url": "https://www.metropoles.com/colunas/gustavo-zucchi/novo-ministro-da-justica-escolhe-seu-numero-2-na-pasta",
+   "titulo": "Como a redução da Selic pode redefinir a estrutura do mercado imobiliário",
+   "url": "https://exame.com/bussola/como-a-reducao-da-selic-pode-redefinir-a-estrutura-do-mercado-imobiliario/",
    "veiculos": [
-    "CNN Brasil",
-    "Metrópoles"
-   ],
-   "qtd_veiculos": 2,
-   "primeira_vez": "2026-12-31T10:10-03:00",
-   "temas": [
-    "politica"
-   ],
-   "forca": 27.8,
-   "porque": "só 2 veículos (CNN Brasil, Metrópoles); apareceu às 10h10"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "Ministros do STF veem disputa ainda acirrada à presidência do Senado",
-   "url": "https://www.cnnbrasil.com.br/politica/stf-ve-disputa-ainda-acirrada-a-presidencia-do-senado/",
-   "veiculos": [
-    "CNN Brasil"
+    "Exame"
    ],
    "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-31T10:22-03:00",
+   "primeira_vez": "2026-12-31T13:00-03:00",
+   "temas": [
+    "mercado"
+   ],
+   "forca": 27.0,
+   "porque": "só 1 veículo (Exame); apareceu às 13h00"
+  },
+  {
+   "tipo": "pauta",
+   "titulo": "Fachin defende ética e integridade no Judiciário em mensagem de fim de ano",
+   "url": "https://www.metropoles.com/colunas/manoela-alcantara/fachin-defende-etica-e-integridade-no-judiciario-em-mensagem-de-fim-de-ano",
+   "veiculos": [
+    "Metrópoles",
+    "Valor"
+   ],
+   "qtd_veiculos": 2,
+   "primeira_vez": "2026-12-31T12:05-03:00",
    "temas": [
     "mercado",
     "politica"
    ],
-   "forca": 27.1,
-   "porque": "só 1 veículo (CNN Brasil); apareceu às 10h22"
+   "forca": 26.9,
+   "porque": "só 2 veículos (Metrópoles, Valor); apareceu às 12h05"
+  },
+  {
+   "tipo": "video",
+   "titulo": "NEWS MANHÃ | 31/12/2026",
+   "url": "https://www.youtube.com/watch?v=2XLLghRp_nk",
+   "video_url": "https://www.youtube.com/watch?v=2XLLghRp_nk",
+   "canal": "SBT News",
+   "views_h": 3469,
+   "acima_mediana": 9.1,
+   "publicado": "2026-12-31T11:08-03:00",
+   "veiculos": [],
+   "qtd_veiculos": 0,
+   "temas": [
+    "mercado"
+   ],
+   "forca": 25.7,
+   "porque": "vídeo do SBT News com 3.469 views/h (9.1x o normal do canal); nenhum veículo deu ainda"
   },
   {
    "tipo": "pauta",
-   "titulo": "Em discurso de Ano Novo, Xi diz que China atingiu meta econômica com expansão do PIB prevista em 4,6%",
-   "url": "https://valor.globo.com/mundo/noticia/2026/12/31/em-discurso-de-ano-novo-xi-diz-que-china-atingiu-meta-economica-com-expansao-do-pib-prevista-em-46percent.ghtml",
+   "titulo": "Murilo Galdino: ‘meta é transformar vocação do Brasil para pesca em desenvolvimento’",
+   "url": "https://www.infomoney.com.br/politica/murilo-galdino-meta-e-transformar-vocacao-do-brasil-para-pesca-em-desenvolvimento/",
    "veiculos": [
-    "Valor"
+    "InfoMoney"
    ],
    "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-31T11:01-03:00",
+   "primeira_vez": "2026-12-31T13:06-03:00",
    "temas": [
-    "economia"
+    "politica"
    ],
-   "forca": 27.0,
-   "porque": "só 1 veículo (Valor); apareceu às 11h01"
+   "forca": 24.0,
+   "porque": "só 1 veículo (InfoMoney); apareceu às 13h06"
   },
   {
    "tipo": "pauta",
-   "titulo": "SP destina a menor parcela do orçamento de 2027 para a Secretaria da Mulher",
-   "url": "https://www.metropoles.com/sao-paulo/sp-destina-a-menor-parcela-do-orcamento-de-2027-para-a-secretaria-da-mulher",
+   "titulo": "Ministros do Esporte e de pasta do Bolsa Família dão largada à transição",
+   "url": "https://www.metropoles.com/colunas/milena-teixeira/ministros-do-esporte-e-de-pasta-do-bolsa-familia-dao-largada-a-transicao",
    "veiculos": [
     "Metrópoles"
    ],
    "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-31T10:53-03:00",
+   "primeira_vez": "2026-12-31T12:31-03:00",
    "temas": [
-    "economia",
+    "mercado",
     "politica"
    ],
-   "forca": 25.9,
-   "porque": "só 1 veículo (Metrópoles); apareceu às 10h53"
+   "forca": 22.8,
+   "porque": "só 1 veículo (Metrópoles); apareceu às 12h31"
   },
   {
    "tipo": "pauta",
-   "titulo": "Reajuste da inflação do IPTU para 2027 pode chegar a 4,63% na região",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT3RnNUVjUTctRkR6dGxHLTR1QW5nSGpuOVdjdEZDNGRId28ycWtRY0o2VWRlM0hQcHRoZVBId21ERVAtTDNueEYwRGJKQk54bG5KYWZtVFRVVlpGbXRtMGFIODNTTFk2VWFvYzFqSk84UDFTYkhPZTBDQTYzN3ZwbEx6eWZHTmlncW5QUWFNVERFZkZFVjdGMmk4T0MyeGpGQkRJNXRmOER5bUFhVFVoZTF2cHVDRTFnT2ZzU1NlaHc?oc=5",
+   "titulo": "Sem citar Marina, Janones diz que “ninguém deve nada a ninguém”",
+   "url": "https://www.poder360.com.br/poder-governo/sem-citar-marina-janones-diz-que-ninguem-deve-nada-a-ninguem/",
    "veiculos": [
-    "Diário de Suzano"
+    "Poder360"
    ],
    "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-31T11:00-03:00",
+   "primeira_vez": "2026-12-31T12:47-03:00",
    "temas": [
-    "economia"
+    "politica"
    ],
-   "forca": 24.0,
-   "porque": "só 1 veículo (Diário de Suzano); apareceu às 11h00"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "Bolsas da Europa têm sinal misto; Stoxx 600 registra quarta alta anual consecutiva",
-   "url": "https://valor.globo.com/financas/noticia/2026/12/31/bolsas-da-europa-tem-sinal-misto-stoxx-600-registra-quarta-alta-anual-consecutiva.ghtml",
-   "veiculos": [
-    "Valor"
-   ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-31T10:46-03:00",
-   "temas": [
-    "mercado"
-   ],
-   "forca": 23.9,
-   "porque": "só 1 veículo (Valor); apareceu às 10h46"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "Juro em dólar pode encerrar 2026 acima de 5% pela primeira vez em 25 anos",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYWx1aGtMc1d2T0JIVUZqcktHN1c3djdWQzByM0pxNmFMVURKTi1Ja1E1Q1hINGllR1VpNzhHRjlYTFNOMW5pbzZ1aTFCdGlVSU54eGN3U01qRVBLTFliMUI2aWRYX19GWU01cDN6SU5lUE9vNzJBbU5sUHBFdk9CazVuQUhMYkNsbzBsUE9hZFBKcU1MV0VWbWJWU0FqNGFSRnJoTUdJS19YX3pIREdncGZkQdIBuAFBVV95cUxPN25VSGtQRWZlMGtPOWI0bnNWelM5SzZYOElCRmRYQkcwcmYtUkplLUd6alQwbU9ZZWowaDJkVkYwN2VYbC1mTDZZNVJYdU9qQVhoaXJYVGI0dlRXOXBPeVN4R3dfdEMwZGpDQ0dtaWQxb0NGcENyMXg1aXZkU3BGUWdRWngzOTI4NThJeHZiX1hkRzA4bXNLNm16QmtkeHBvWG1xRnBHSDNvV3ByVmVydS1mX1JRZzV6?oc=5",
-   "veiculos": [
-    "InvestNews"
-   ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2026-12-31T10:23-03:00",
-   "temas": [
-    "mercado"
-   ],
-   "forca": 23.7,
-   "porque": "só 1 veículo (InvestNews); apareceu às 10h23"
+   "forca": 21.9,
+   "porque": "só 1 veículo (Poder360); apareceu às 12h47"
   }
  ],
- "fontes_ok": 61,
- "falhas": [
-  "Google Notícias: HTTPError",
-  "Google Notícias: HTTPError",
-  "Google Notícias: HTTPError"
- ]
+ "fontes_ok": 64,
+ "falhas": []
 }
