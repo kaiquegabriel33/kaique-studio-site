@@ -1,40 +1,41 @@
 {
- "atualizado": "2027-01-01T11:06-03:00",
+ "atualizado": "2027-01-01T13:06-03:00",
  "em_alta": [
   {
-   "termo": "bahia",
-   "trafego": "100+",
+   "termo": "poder360",
+   "trafego": "1000+",
    "temas": [
-    "mercado"
+    "mercado",
+    "politica"
    ],
    "video": false,
    "noticias": [
     {
-     "titulo": "Salvador espera receber 53 mil turistas no Réveillon",
-     "url": "https://g1.globo.com/ba/bahia/videos-batv/video/salvador-espera-receber-53-mil-turistas-no-reveillon-15371271.ghtml",
-     "veiculo": "G1"
+     "titulo": "Receio de 'boiada' e melhor relação com Congresso: entenda as reações à decisão de Lula de deixar Marina fora do governo",
+     "url": "https://oglobo.globo.com/politica/noticia/2027/01/01/receio-de-boiada-e-melhor-relacao-com-congresso-entenda-as-reacoes-a-decisao-de-lula-de-deixar-marina-fora-do-governo.ghtml",
+     "veiculo": "O GLOBO"
     },
     {
-     "titulo": "Iniciativa promove acolhimento a turistas durante alta temporada na Bahia",
-     "url": "https://www.bahianoticias.com.br/noticia/325271-iniciativa-promove-acolhimento-a-turistas-durante-alta-temporada-na-bahia",
-     "veiculo": "Bahia Notícias"
+     "titulo": "Opinião - Vinicius Torres Freire: Quanto vale para Lula a cabeça de Marina Silva?",
+     "url": "https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/quanto-vale-para-lula-a-cabeca-de-marina-silva.shtml",
+     "veiculo": "Folha de S.Paulo"
     },
     {
-     "titulo": "Indicadores apontam a Bahia na liderança do turismo no Brasil",
-     "url": "https://blogbraga.com.br/indicadores-apontam-a-bahia-na-lideranca-do-turismo-no-brasil/",
-     "veiculo": "Blog Braga"
+     "titulo": "O aceno feito por novo ministro do Meio Ambiente a Marina Silva nas redes sociais",
+     "url": "https://veja.abril.com.br/politica/o-aceno-feito-por-novo-ministro-do-meio-ambiente-a-marina-silva-nas-redes-sociais/",
+     "veiculo": "VEJA"
     }
    ],
-   "publicado": "2027-01-01T05:50:00-08:00"
+   "publicado": "2027-01-01T07:50:00-08:00"
   }
  ],
  "pautas": [
   {
-   "id": "f5df464561",
-   "titulo": "Salário mínimo de R$ 1.743 entra em vigor nesta 6ª feira",
-   "url": "https://www.poder360.com.br/poder-economia/salario-minimo-de-r-1-743-entra-em-vigor-nesta-6a-feira/",
-   "veiculo": "Poder360",
-   "publicado": "2027-01-01T11:56:41+00:00",
+   "id": "f029fb2ece",
+   "titulo": "Salário mínimo de R$ 1.743 passa a valer nesta sexta",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta",
+   "veiculo": "Agência Brasil",
+   "publicado": "2027-01-01T15:27:20+00:00",
    "temas": [
     "comportamento",
     "economia",
@@ -43,10 +44,15 @@
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Sal%C3%A1rio+m%C3%ADnimo+1.743+entra+vigor+nesta+feira",
+   "busca_video": "https://www.youtube.com/results?search_query=Sal%C3%A1rio+m%C3%ADnimo+1.743+passa+valer+nesta+sexta",
    "veiculos": 6,
    "rotina": false,
    "outras": [
+    {
+     "veiculo": "Valor",
+     "titulo": "Salário mínimo de R$ 1.743 passa a valer a partir desta sexta-feira",
+     "url": "https://valor.globo.com/brasil/noticia/2027/01/01/salario-minimo-de-r-1743-passa-a-valer-a-partir-desta-sexta-feira.ghtml"
+    },
     {
      "veiculo": "CNN Brasil",
      "titulo": "Novo salário mínimo de R$ 1.743 passa a valer nesta sexta-feira (1°) | CNN NOVO DIA",
@@ -61,110 +67,27 @@
      "veiculo": "Folha",
      "titulo": "Salário mínimo sobe para R$ 1.743 nesta sexta (1º) e muda aposentadorias do INSS",
      "url": "https://www1.folha.uol.com.br/mercado/2027/01/salario-minimo-sobe-para-r-1743-nesta-sexta-1o-e-muda-aposentadorias-do-inss.shtml"
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Salário mínimo de R$ 1.743 passa a valer: o que muda no INSS, PIS/Pasep e outros benefícios",
-     "url": "https://g1.globo.com/economia/noticia/2027/01/01/salario-minimo-o-que-muda.ghtml"
     }
    ],
-   "score": 42.0,
+   "score": 44.2,
    "video_url": "https://www.youtube.com/watch?v=IhNZ55vkYzI",
    "video_canal": "SBT News",
-   "video_por_hora": 2218,
-   "video_acima_mediana": 4.1,
+   "video_por_hora": 6078,
+   "video_acima_mediana": 10.7,
    "videos": [
     {
      "canal": "SBT News",
      "titulo": "Novos salário-mínimo e licença-paternidade entram em vigor nesta sexta (1) | #NewsPrimeiraEdição",
      "url": "https://www.youtube.com/watch?v=IhNZ55vkYzI",
-     "por_hora": 2218
+     "por_hora": 6078
     },
     {
      "canal": "CNN Brasil",
      "titulo": "Novo salário mínimo de R$ 1.743 passa a valer nesta sexta-feira (1°) | CNN NOVO DIA",
      "url": "https://www.youtube.com/watch?v=KbbuKFdnmcI",
-     "por_hora": 1782
+     "por_hora": 5589
     }
    ]
-  },
-  {
-   "id": "35cdc92d86",
-   "titulo": "Dólar fecha 2026 em alta",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTEFXbjFZdWVQckFkRUNLMEdqZkFEcm9ZY09hSTBST1h0clZJNEdkaXJLNmNaVkxBWFZPcWlTSHVRUnItWWpaclQ2cmJuUHl5dVpjd0hTdkgzaGdjYjVPWHYzS0FkU1ZiNVd4anNIM0xyMWtQbGdDTDNpWGJLcm5DbVJ2U2PSAZMBQVVfeXFMTk1BN2RrY2Ywa0g5aEhtT0JrakZrY3Brdkt5T3hNS2gzODhPYWctRjZFNmtqb0dGUkVxdUY5WlR4TjNMY3NYdDg0djJNbXgyWlFjcXRKM0tCSkF2REUzM3V1QXVXcHJtR2VQeldiWUt1elRVRTU3Y1pVZF9ydEo3dXRJdWEyM0VCRjFzb28xbmhVRGV3?oc=5",
-   "veiculo": "G1",
-   "publicado": "2027-01-01T13:33:00+00:00",
-   "temas": [
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=D%C3%B3lar+fecha+2026+alta",
-   "veiculos": 9,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "Ibovespa em alta não garante ganho ao investidor em 2026",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSXUwYlRLSXdWbHR6R19MOV9SLVkwR2lvRFVDY251ZHZTWnd1eTFKS0laMEZfX2FoM2ZSUkt5a1ktYng0VzlGYkdiU2FrSjRHS3RBazBaQlc2SUJhV3JsQlJOaVpJTTFGUmVHM0g0MGpDYWRYLWVQNnZQcTc5bzNJdHBqMkZMdW8yXzRtODdaSmM?oc=5"
-    },
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "Ibovespa em alta não garante ganho ao investidor em 2026",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSXUwYlRLSXdWbHR6R19MOV9SLVkwR2lvRFVDY251ZHZTWnd1eTFKS0laMEZfX2FoM2ZSUkt5a1ktYng0VzlGYkdiU2FrSjRHS3RBazBaQlc2SUJhV3JsQlJOaVpJTTFGUmVHM0g0MGpDYWRYLWVQNnZQcTc5bzNJdHBqMkZMdW8yXzRtODdaSmM?oc=5"
-    },
-    {
-     "veiculo": "Monitor do Mercado",
-     "titulo": "OPINIÃO: 2026 mostrou que Bolsa em alta não significa dinheiro no bolso do investidor",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOend3SnBuVGEzbzZVX0ZVZFFBRkVyT2tQdzlNb3A5Y05HeFBTcUdCZ0QxZm1yLUNNZWxFUDBUM3pwdDNSMXJLV2RIY212Yk9xS2RMZUgwMklLc2RXVzBQYTR6bHhSOHFISExaQmVuRnhBc2NsNTZvX2dvY1NfbUIxdzdvenNVSjNQaVQ0SERVSEdvYm9oc0Y0dkh0TVU0ejd4MTlqY29UTlBnRllxLXlDOXlwaFV5NTRjaE5OdHFhX1N4NGRoTU9GLTlraEU5NkpPcU9TenRFSVZZaHBKTnVHeXpwcnB0Zw?oc=5"
-    },
-    {
-     "veiculo": "Monitor do Mercado",
-     "titulo": "OPINIÃO: 2026 mostrou que Bolsa em alta não significa dinheiro no bolso do investidor",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOend3SnBuVGEzbzZVX0ZVZFFBRkVyT2tQdzlNb3A5Y05HeFBTcUdCZ0QxZm1yLUNNZWxFUDBUM3pwdDNSMXJLV2RIY212Yk9xS2RMZUgwMklLc2RXVzBQYTR6bHhSOHFISExaQmVuRnhBc2NsNTZvX2dvY1NfbUIxdzdvenNVSjNQaVQ0SERVSEdvYm9oc0Y0dkh0TVU0ejd4MTlqY29UTlBnRllxLXlDOXlwaFV5NTRjaE5OdHFhX1N4NGRoTU9GLTlraEU5NkpPcU9TenRFSVZZaHBKTnVHeXpwcnB0Zw?oc=5"
-    }
-   ],
-   "score": 39.8
-  },
-  {
-   "id": "90fbb169e7",
-   "titulo": "CDI rende 13,98% e Ibovespa sobe 4,33% em 2026",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZVYteDZRMUZpazh2TXV6N1dRZmJhVktKN1MyeERtTnRWd3MyOFB5WmJwZmRWVXNHRm5kZG5McGV0Y2NKOEFQMXhJSkQ2ME9aU1NzcnJtUjg0V1AtNWxYcnUzMDdfN3hLdVkzN0lCYmJXWWFBNWw5NEM2aEVBczlpLXNncGJVcHVwUjhnNndMTQ?oc=5",
-   "veiculo": "SpaceMoney",
-   "publicado": "2027-01-01T13:12:00+00:00",
-   "temas": [
-    "comportamento",
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=CDI+rende+13%2C98%25+Ibovespa+sobe+4%2C33%25+2026",
-   "veiculos": 6,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "BNT - Boca no Trombone",
-     "titulo": "CDI lidera em 2026, enquanto bitcoin tem o pior desempenho",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUDgzLXYwTnF3bXc3RVpFV2tySmI2UXZHdmJfbDBZYUdnOHkwdnoybEV4OXl0X1RhTmFiaG9xWm1tT1BTUUowenNlTDlGXzZhUVBjWnFiYmNRSHNyZ1hJbFVYcXljczBMd3B2d3pvdW9xaU9mRlIydDFuczFlblNIR0UtVkZTblRS?oc=5"
-    },
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "CDI lidera em 2026 com 12,72% e supera poupança e Ibovespa",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FelZKajJQYi1Cb09qdDB0cDA0V1B5c2N5OWw4eFJnNUh2NWh0WXp0M1pQbDN0Q2RrNUZnbzJZV3hHTGRSWFQzR3VjSHpTQjRGeEVzR3hpT1NjUDlVVUJxdGFUQWZNT1BEdS0wUlVmcVNpV0M3eG5MWjFQaGY?oc=5"
-    },
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "CDI lidera em 2026 com 12,72% e supera poupança e Ibovespa",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FelZKajJQYi1Cb09qdDB0cDA0V1B5c2N5OWw4eFJnNUh2NWh0WXp0M1pQbDN0Q2RrNUZnbzJZV3hHTGRSWFQzR3VjSHpTQjRGeEVzR3hpT1NjUDlVVUJxdGFUQWZNT1BEdS0wUlVmcVNpV0M3eG5MWjFQaGY?oc=5"
-    },
-    {
-     "veiculo": "Revista Empreende",
-     "titulo": "Poupança bate a Bolsa em 2026 e CDI lidera ranking de investimentos com 13,92%",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQzRKb1dUcHlyb28xWV9FS2s5SzZZcVY1YzIwbHZQdlNxTllpX0xBMzFoMXdfRkQ2a1BzQnMxZWRzV2NJRGxYWTVIX2hjNjB5a2hBRjgySGxZdU94S0ppclpPRHJnQl94Vy1vbEt4V2VyeTl4QUVSaFZSTjNsQnNBZkRRbzBHU0Z0VFZxU0FISEo5NGdnbUFXc3Y2SFVSWXBBYXVDcVd1X1RuNGptanc?oc=5"
-    }
-   ],
-   "score": 38.6
   },
   {
    "id": "22dd3c320e",
@@ -204,23 +127,23 @@
      "url": "https://www.youtube.com/watch?v=3zrDyp3eUHw"
     }
    ],
-   "score": 38.2,
+   "score": 37.5,
    "video_url": "https://www.youtube.com/watch?v=Q9SUicPSAmk",
    "video_canal": "Jovem Pan News",
-   "video_por_hora": 1511,
-   "video_acima_mediana": 3.6,
+   "video_por_hora": 1879,
+   "video_acima_mediana": 3.8,
    "videos": [
     {
      "canal": "Jovem Pan News",
      "titulo": "China ameaça retaliar após Trump sancionar lei contra veículos chineses",
      "url": "https://www.youtube.com/watch?v=Q9SUicPSAmk",
-     "por_hora": 1511
+     "por_hora": 1879
     },
     {
      "canal": "InfoMoney",
      "titulo": "Trump sanciona lei que proíbe veículos chineses nos EUA por 15 anos | InfoMoney News",
      "url": "https://www.youtube.com/watch?v=3zrDyp3eUHw",
-     "por_hora": 131
+     "por_hora": 129
     }
    ]
   },
@@ -229,40 +152,160 @@
    "titulo": "Governo federal prorroga desoneração da gasolina até 31 de janeiro",
    "url": "https://valor.globo.com/brasil/noticia/2026/12/31/governo-federal-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro.ghtml",
    "veiculo": "Valor",
-   "publicado": "2027-01-01T12:10:24+00:00",
+   "publicado": "2027-01-01T10:06:27.585625+00:00",
    "temas": [
     "economia",
     "mercado",
     "politica"
    ],
-   "video": false,
+   "video": true,
    "declaracao": false,
    "busca_video": "https://www.youtube.com/results?search_query=Governo+federal+prorroga+desonera%C3%A7%C3%A3o+gasolina+at%C3%A9+janeiro",
-   "veiculos": 16,
+   "veiculos": 7,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Notícia Exata",
-     "titulo": "Gasolina terá desconto menor por litro após prorrogação de benefício fiscal até janeiro",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQU9jYVBSOVpyTjhyNkpscC10bVptdDN1VlJQUE5wUC1MODhOM2hJdXBZdFU1STFESDV3QkFIUEhOVjdtaTVaWVNfM1N5VkJMZjNuZHRySVZhcHR0VUZDNTVSZlpoQmVHdFhFUjR5Nzl3cGhXUUJscmtpYVBjVXlJT09iR0tXR0dFc1pGYzN0eGhnR2IwQ0M5V1lSTkJVOXI3eXNESUd4RXFFSUY2Wkp4Q084S3hfZ1dFalNtNlpSNlI5TUk?oc=5"
+     "veiculo": "Jovem Pan News",
+     "titulo": "Governo prorroga desoneração da gasolina e do etanol",
+     "url": "https://www.youtube.com/watch?v=oxx0r2qnKa0"
     },
     {
-     "veiculo": "Portal MPA",
-     "titulo": "Desoneração da gasolina vai até 31/1, mas desconto fica menor",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLXVEVlhfSlFMU01ZdnI3U3ZZLXVET2l5NnhGSkl0WXBTaE0zNkVFa3Y1dWlZVUp2NzJUb2w0X28wbm56eXRLaUJyVDNFWkpKdEF4aEFaWHROLUUwd3RVNUQ3S1dEajhuYkRrYy1zU3VyOWdhWmM0MEFjd2JSZWNGWmhJelI4RWZF?oc=5"
+     "veiculo": "SBT News",
+     "titulo": "Governo Federal prorroga desoneração da gasolina, mas reduz desconto nos impostos | #SBTBrasil",
+     "url": "https://www.youtube.com/watch?v=3bTPaCRoy7E"
     },
     {
-     "veiculo": "TV Sim Brasil",
-     "titulo": "Por que a gasolina fica mais cara em janeiro, mesmo com desoneração",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORkFZWE9iUGU5ZmRabUI5WHM2R0h6RGdOWVZnc25PaEhUZXRpUkFjTHN2S1dZQjNTZHpCOVB0TmtFQW1xcmpkbmZRSm1OZ0tIS0t4dmhjM2wzQ0cxWWVxVkFPU2tXZFk4VTE3R280ZWxQMVdoY3JySVV1dlEwOEo2bkN3aFJhM0ZWZjhESWgzb0wzWENfdmJYNHB1bllfXzVCcE9aRkZzX25MLUpfLWFvZlZIUQ?oc=5"
+     "veiculo": "Band Jornalismo",
+     "titulo": "Governo Lula reduz desoneração da gasolina e pressiona preços | Jornal da Band",
+     "url": "https://www.youtube.com/watch?v=xktlKtSy-CQ"
     },
     {
-     "veiculo": "ND Mais",
-     "titulo": "Gasolina fica mais barata em SC no fim de 2026, mas mudanças nos impostos podem pesar no bolso dos motoristas a partir de janeiro",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOSWNlUmpCLWEtLTB2bFN1T0xHVHV1cHc3ZHNhWjBxNkJLTklUQXJZYm1fQlRTdmNySDBvbjEtLUdTUFdPcEE0cmt4dXVOc1dBeEhVME9laTBVSWxHaTNXYVZXWWVRTlp6YzFCVmNkNl9ReHB6a0FfcjE0cXdGYnE0VTMycHBQMk5jRlRSa1pUc25aRVdXM0x4U2VTMmY5S3NDSERFMzlCUHc2cWRYNUV0ZlIxdjZDOU5ZZjFHRXpHWnRzUElQR2YtdFVIa1JfdzU3d19rVEphSFhobDgxZTJ3SVRkMXg3SEZibVJ6UHRlcDAtdw?oc=5"
+     "veiculo": "Estadão",
+     "titulo": "Governo prorroga desoneração da gasolina até 31 de janeiro, mas reduz desconto em R$ 0,10",
+     "url": "https://www.estadao.com.br/economia/desconto-por-litro-da-gasolina-cai-r-010-em-janeiro/"
     }
    ],
-   "score": 38.2
+   "score": 36.7,
+   "video_url": "https://www.youtube.com/watch?v=oxx0r2qnKa0",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 483,
+   "video_acima_mediana": 1.0,
+   "videos": [
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Governo prorroga desoneração da gasolina e do etanol",
+     "url": "https://www.youtube.com/watch?v=oxx0r2qnKa0",
+     "por_hora": 483
+    },
+    {
+     "canal": "SBT News",
+     "titulo": "Governo Federal prorroga desoneração da gasolina, mas reduz desconto nos impostos | #SBTBrasil",
+     "url": "https://www.youtube.com/watch?v=3bTPaCRoy7E",
+     "por_hora": 406
+    },
+    {
+     "canal": "Band Jornalismo",
+     "titulo": "Governo Lula reduz desoneração da gasolina e pressiona preços | Jornal da Band",
+     "url": "https://www.youtube.com/watch?v=xktlKtSy-CQ",
+     "por_hora": 244
+    }
+   ]
+  },
+  {
+   "id": "ff76ebc162",
+   "titulo": "Fux propõe limitar decisões individuais no STF e extinguir Turmas",
+   "url": "https://www.poder360.com.br/poder-justica/fux-propoe-limitar-decisoes-individuais-no-stf-e-extinguir-turmas/",
+   "veiculo": "Poder360",
+   "publicado": "2027-01-01T15:50:54+00:00",
+   "temas": [
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Fux+prop%C3%B5e+limitar+decis%C3%B5es+individuais+STF+extinguir+Turmas",
+   "veiculos": 5,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Valor",
+     "titulo": "Fux propõe acabar com Turmas no STF e submeter todas decisões ao plenário",
+     "url": "https://valor.globo.com/politica/noticia/2027/01/01/fux-prope-acabar-com-turmas-no-stf-e-submeter-todas-decises-ao-plenrio.ghtml"
+    },
+    {
+     "veiculo": "Metrópoles",
+     "titulo": "Fux propõe extinguir Turmas do STF e restringir decisões monocráticas",
+     "url": "https://www.metropoles.com/brasil/fux-propoe-extinguir-turmas-do-stf-e-restringir-decisoes-monocraticas"
+    },
+    {
+     "veiculo": "Jovem Pan News",
+     "titulo": "Fux propõe extinguir Turmas e mudar regras de votação no STF",
+     "url": "https://www.youtube.com/watch?v=v8Qp5QaNKNw"
+    },
+    {
+     "veiculo": "GloboNews",
+     "titulo": "Fux propõe fim das Turmase limitação de decisões individuais no STF",
+     "url": "https://www.youtube.com/watch?v=CUJMUDHMUoU"
+    }
+   ],
+   "score": 35.6,
+   "video_url": "https://www.youtube.com/watch?v=v8Qp5QaNKNw",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 6800,
+   "video_acima_mediana": 13.6,
+   "videos": [
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Fux propõe extinguir Turmas e mudar regras de votação no STF",
+     "url": "https://www.youtube.com/watch?v=v8Qp5QaNKNw",
+     "por_hora": 6800
+    },
+    {
+     "canal": "GloboNews",
+     "titulo": "Fux propõe fim das Turmase limitação de decisões individuais no STF",
+     "url": "https://www.youtube.com/watch?v=CUJMUDHMUoU",
+     "por_hora": 4529
+    }
+   ]
+  },
+  {
+   "id": "9c1c87b143",
+   "titulo": "Confira os números da Mega da Virada de 2026",
+   "url": "https://www.moneytimes.com.br/confira-numeros-mega-da-virada-sorteio-rsgp/",
+   "veiculo": "Money Times",
+   "publicado": "2027-01-01T15:52:04+00:00",
+   "temas": [
+    "comportamento",
+    "mercado"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Confira+n%C3%BAmeros+Mega+Virada+2026",
+   "veiculos": 6,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "InfoMoney",
+     "titulo": "Mega da Virada 2026 teve mais de 139 mil apostas ganhadoras; veja quantas por faixa",
+     "url": "https://www.infomoney.com.br/consumo/mega-da-virada-2026-teve-mais-de-139-mil-apostas-ganhadoras-veja-quantas/"
+    },
+    {
+     "veiculo": "InfoMoney",
+     "titulo": "Mega da Virada 2026: sete apostas dividem prêmio",
+     "url": "https://www.infomoney.com.br/consumo/mega-da-virada-2026-sete-apostas-dividem-premio/"
+    },
+    {
+     "veiculo": "Exame",
+     "titulo": "Mega da Virada 2026: de onde são as apostas vencedoras do prêmio de R$ 905 milhões",
+     "url": "https://exame.com/invest/minhas-financas/mega-da-virada-2026-de-onde-sao-as-apostas-vencedoras-do-premio-de-r-905-milhoes/"
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Mega da Virada 2026: confira os números sorteados; sete apostas ganharam",
+     "url": "https://g1.globo.com/loterias/mega-sena/noticia/2027/01/01/mega-da-virada-2026-resultado.ghtml"
+    }
+   ],
+   "score": 32.9
   },
   {
    "id": "611b32ff6e",
@@ -278,7 +321,7 @@
    "video": true,
    "declaracao": false,
    "busca_video": "https://www.youtube.com/results?search_query=Come%C3%A7am+valer+novas+regras+para+licen%C3%A7a+paternidade.+Entenda",
-   "veiculos": 5,
+   "veiculos": 4,
    "rotina": false,
    "outras": [
     {
@@ -302,93 +345,150 @@
      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/01/aposentadoria-entenda-como-calcular.ghtml"
     }
    ],
-   "score": 35.3,
+   "score": 32.4,
    "video_url": "https://www.youtube.com/watch?v=uzgZnCM-qUc",
    "video_canal": "Jovem Pan News",
-   "video_por_hora": 1962,
-   "video_acima_mediana": 4.6,
+   "video_por_hora": 4195,
+   "video_acima_mediana": 8.4,
    "videos": [
     {
      "canal": "Jovem Pan News",
      "titulo": "Novas regras para aposentadoria começam a valer em 2027",
      "url": "https://www.youtube.com/watch?v=uzgZnCM-qUc",
-     "por_hora": 1962
+     "por_hora": 4195
     }
    ]
   },
   {
-   "id": "ec1fac1b55",
-   "titulo": "Nikolas reclama da pena de Bolsonaro não ser reduzida e pede anistia ampla",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVBSemZ2QVlseDIzVk5WamhrTkZIT1RJX2RWWGtyOHo4bUhuQ1ZVc3hhZEp2aXMyZDZDSFRuN3BpYTh5NFB5c215TUxOUVduMHAzQm55RXZ1RnJoX0NRQ0QzeVR2dV9wSlZaUWxpVG9jY0M4aTZHSVplSGM2VjZwYlFFaFhqcmFVQ3phQkp4V0x6ZUVYbUM5LTAwc2xhdm9QMmJVM2NLV3hwajd4aDVPMXBPdUw?oc=5",
+   "id": "ab2fa926af",
+   "titulo": "Saiba de onde são os ganhadores da Mega da Virada",
+   "url": "https://www.metropoles.com/brasil/saiba-de-onde-sao-os-ganhadores-da-mega-da-virada",
    "veiculo": "Metrópoles",
-   "publicado": "2027-01-01T11:55:00+00:00",
+   "publicado": "2027-01-01T15:36:59+00:00",
    "temas": [
     "comportamento",
-    "politica"
+    "mercado"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Nikolas+reclama+pena+Bolsonaro+n%C3%A3o+ser+reduzida+pede+anistia",
-   "veiculos": 12,
+   "busca_video": "https://www.youtube.com/results?search_query=Saiba+onde+s%C3%A3o+ganhadores+Mega+Virada",
+   "veiculos": 4,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Notícias ao Minuto Brasil",
-     "titulo": "Esquerda comemora decisão de Moraes de manter pena de Bolsonaro",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQLXZtS185SVU0UnZkdDllUVdsTE9FMFBMaXMzSlFqajBsbkY1N195SWNtMlYybG83Y19tekdjN2owd09JNHV3U3FzbVFhN2xOVF9scV9LWXUzcjg2cjF3ZV85VTcyT0ZrRWo4bnNaVE5FVHhGcWdXUU5lOUltX1l2V0hOd3ZDZmpMM2NzdlNmUmRDRGdjVFBOSFc5UmxjaXQ5NHBRMm0wQVhvMHREYjkzTHliMm4tMFAzQ2szdi0tYWtTdi1UcFVEQjBDbWJ0c3FybjhMU05LbnQwNE1adUJqRkVNdmdZUDVMdkRZRkVaQ0FjZnBn?oc=5"
+     "veiculo": "Money Times",
+     "titulo": "Uma aposta simples e 6 bolões com quase 300 ganhadores dividem prêmio de R$ 905 milhões da Mega da Virada de 2026",
+     "url": "https://www.moneytimes.com.br/mega-da-virada-2026-rateio-ganhadores-rsgp/"
     },
     {
-     "veiculo": "O Cafezinho",
-     "titulo": "Nikolas defende anistia ampla após Moraes manter pena de Bolsonaro",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONkdRS01VNmhMUFRWVUtNUm9vN2V6TEQ4UlFWdWxiZXVwY2I1Tzk4WDJOTWVpUWtqZHZhWVQyNHlUZ0pFTnpxVDhzMDFGX0p5ZmthaVhwR1BUYW0xMjdNT2Y3TGp1VGJROU5MODAwRWtPbWY2WTkyNEJoNW9TYTcxT3hFOTM5SkJBMkt2VVVGYnItQ3pVRXRPTm1vYTMzZ1dnbjlhOUYxU0jSAa4BQVVfeXFMTzJ6TGxHcTMyNUh6bGthYXBwUTc4VWhaSjBhYnNSMEN1eHpmeUEzbXU2QUpYdXJvVldCSFkzNDlQWTAwUmhOT1FSQXBzT3pPcHZWeTFZbTVkSld0Szc1NVAwU1VYSUFHdENQQTkzbEV2T3ZMNW5kLUpFbF85Z0hCWmw1YUFENk05THhDZXpLcWV4Q2xHU3lKUUYzby1xYjNJd0VST0I0WGUtNm9ydF93?oc=5"
+     "veiculo": "InfoMoney",
+     "titulo": "Mega da Virada 2026: como sacar o prêmio da quina ou da quadra",
+     "url": "https://www.infomoney.com.br/consumo/mega-da-virada-2026-como-sacar-o-premio-da-quina-ou-da-quadra/"
     },
     {
-     "veiculo": "Vero Notícias",
-     "titulo": "Nikolas Ferreira critica manutenção da pena de Bolsonaro e defende anistia ampla",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ1N4QWxYWXA2cVhvS2k0aUdET25ldGphajlFOXpBdnNhNENKZmhlUFBIR3gzUDlWSTN4cWVCWXJTYV9WWkgtYkVoZUZMTTBvaXdiRmdBTnBfSzNMODdlY0NDbXNJMVEyNFpLeEwtUGN0bXZVazVvSkpJRi1BRUFMM0wtV0dCdURuY2JleFg5SFRYR1V3Z2dvMzFXdEYzUWJYMC0wWURBLUFwWlZoWnlQckEzT1hyUQ?oc=5"
-    },
-    {
-     "veiculo": "Agora RN",
-     "titulo": "Oposição pressiona por impeachment de Moraes após ministro manter pena de 27 anos de Bolsonaro",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kWnMyZVBOajBBVF81MVN4aVAxdXdsd1JROUlRT0phVWJFYzVwcFlwanQyTkozdE9CczA2aDdEYUhmeGZ1X2F2aVVhNGhWS296cW9heUVRYjFJSm8tUk41S0dRQTVNaGtJN2Z4S1oxeG9ORHFh?oc=5"
+     "veiculo": "Exame",
+     "titulo": "Renda fixa, ações ou imóveis? Como investir o prêmio de R$ 1 bilhão da Mega da Virada",
+     "url": "https://exame.com/invest/minhas-financas/renda-fixa-acoes-ou-imoveis-como-investir-o-premio-de-r-1-bilhao-da-mega-da-virada/"
     }
    ],
-   "score": 35.1
+   "score": 30.8
   },
   {
-   "id": "0bb7bcaa11",
-   "titulo": "Quanto vale para Lula a cabeça de Marina Silva?",
-   "url": "https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/quanto-vale-para-lula-a-cabeca-de-marina-silva.shtml",
-   "veiculo": "Folha",
-   "publicado": "2027-01-01T13:37:47+00:00",
+   "id": "033728bf6c",
+   "titulo": "Vorcaro tem alta e voltará para a Papudinha após internação em Brasília",
+   "url": "https://valor.globo.com/financas/noticia/2026/12/31/vorcaro-tem-alta-e-voltar-para-a-papudinha-aps-internao-em-braslia.ghtml",
+   "veiculo": "Valor",
+   "publicado": "2027-01-01T12:39:25+00:00",
+   "temas": [
+    "mercado"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Vorcaro+tem+alta+voltar%C3%A1+para+Papudinha+ap%C3%B3s+interna%C3%A7%C3%A3o+Bras%C3%ADlia",
+   "veiculos": 7,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Jovem Pan News",
+     "titulo": "Daniel Vorcaro recebe alta médica e volta à Papudinha",
+     "url": "https://www.youtube.com/watch?v=X_etiAiVwFE"
+    },
+    {
+     "veiculo": "Money Times",
+     "titulo": "Vorcaro recebe alta e volta à Papudinha após dois dias internado com dores abdominais",
+     "url": "https://www.moneytimes.com.br/vorcaro-tem-alta-e-deixa-hospital-em-brasilia-apos-dois-dias-internado-com-dores-abdominais-mazv/"
+    },
+    {
+     "veiculo": "SBT News",
+     "titulo": "Daniel Vorcaro recebe alta hospitalar e volta à Papudinha | #JornaldoSBTNews",
+     "url": "https://www.youtube.com/watch?v=P4tnBswZeNk"
+    },
+    {
+     "veiculo": "UOL",
+     "titulo": "Vorcaro recebe alta e volta à prisão após ser internado com dor abdominal",
+     "url": "https://www.youtube.com/watch?v=u5BGRRccYZQ"
+    }
+   ],
+   "score": 29.9,
+   "video_url": "https://www.youtube.com/watch?v=X_etiAiVwFE",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 952,
+   "video_acima_mediana": 1.9,
+   "videos": [
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Daniel Vorcaro recebe alta médica e volta à Papudinha",
+     "url": "https://www.youtube.com/watch?v=X_etiAiVwFE",
+     "por_hora": 952
+    },
+    {
+     "canal": "SBT News",
+     "titulo": "Daniel Vorcaro recebe alta hospitalar e volta à Papudinha | #JornaldoSBTNews",
+     "url": "https://www.youtube.com/watch?v=P4tnBswZeNk",
+     "por_hora": 388
+    },
+    {
+     "canal": "UOL",
+     "titulo": "Vorcaro recebe alta e volta à prisão após ser internado com dor abdominal",
+     "url": "https://www.youtube.com/watch?v=u5BGRRccYZQ",
+     "por_hora": 372
+    },
+    {
+     "canal": "Record News",
+     "titulo": "Vorcaro recebe alta de hospital após internação e Brasília e volta para a Papudinha",
+     "url": "https://www.youtube.com/watch?v=YSNHomrSLog",
+     "por_hora": 156
+    }
+   ]
+  },
+  {
+   "id": "1111e69ea7",
+   "titulo": "Petrobras anuncia queda de 20,9% no preço do QAV para distribuidoras",
+   "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/petrobras-anuncia-queda-de-209-no-preco-do-qav-para-distribuidoras/",
+   "veiculo": "CNN Brasil",
+   "publicado": "2027-01-01T15:15:15+00:00",
    "temas": [
     "economia",
-    "mercado",
-    "politica"
+    "mercado"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Quanto+vale+para+Lula+cabe%C3%A7a+Marina+Silva",
+   "busca_video": "https://www.youtube.com/results?search_query=Petrobras+anuncia+queda+20%2C9%25+pre%C3%A7o+QAV+para+distribuidoras",
    "veiculos": 3,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Ric.com.br",
-     "titulo": "Lula enfrenta reação negativa de petistas após tirar Marina Silva do governo",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQak84bWI2V25XNEJ4aExNbDhTc3RXWU1zR3NQUTY2ZmtlRHlpWm4wZGU2UGg0dlk1YW10OFhIeHpKT0xfUVlkOFh6MGt5eTY2UFAxb2VDTjJaVzl0dDVYby1xSXU2a29nNXZUbUx2NVNhWThnSHJ4QzVzZDdNei1IdGRzcHQzTkxXZGZuZWxlMjRNQzNoS3N5cF9B?oc=5"
+     "veiculo": "Money Times",
+     "titulo": "Petrobras anuncia redução de 20,9% no preço do QAV para distribuidoras",
+     "url": "https://www.moneytimes.com.br/petrobras-anuncia-queda-de-209-no-preco-do-qav-para-distribuidoras-mazv/"
     },
     {
-     "veiculo": "Paranaíba Mais",
-     "titulo": "Sem Haddad e Marina Silva, veja a lista completa dos 41 ministros do Lula 4",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbTRhSFpMaWZwSzBZeG5wY2VZSF9KZmhRSUJLVHFiVlNiUV9pcWJFMGp5OElQc2Q0LXU1Snk1ZWxhOU02MndYdEJjSENia3RDR3d2LVJ4elJTWkxSdjFpb0pBZF83TlZnYjZ5SzVEVXU0TDBGUDJHQy1PUjd1VG93T0k3bDMwV0MzMmRQNE5ic1FHRmV2T3g1T2xBcmlNcHhOZTNScXZabWhxdkc3b1JZMUE1WQ?oc=5"
-    },
-    {
-     "veiculo": "Ric.com.br",
-     "titulo": "Lula: sem ministério, Marina Silva terá espaço internacional para representar o Brasil",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLXJzQW5nY2dSd0NMVFhJcUd1SEJOanBabV8xcE1GTTlZZnBpTERORldvdTZKSzZ2NkMxaDJxaVlUbFkwelhvN1ZFaU41RDVYUXNwazdGUmFmRTRuVXlQcjc5NERpczJHaUFuRXU0d3I2ZGwxUmtWNHZRMW4za3FCc3BpZnZiRGZHMDNyS2dyU1RDajVKU0dMZEdjR1RoLTZjSDdaWXNQaGNQNUhGMTQxNkhybw?oc=5"
+     "veiculo": "Estadão",
+     "titulo": "Petrobras anuncia redução do preço do querosene de aviação a partir desta sexta-feira",
+     "url": "https://www.estadao.com.br/economia/negocios/petrobras-reducao-preco-querosene-de-aviacao/"
     }
    ],
-   "score": 31.8
+   "score": 27.6
   },
   {
    "id": "2b47cdca8f",
@@ -403,7 +503,7 @@
    "video": true,
    "declaracao": false,
    "busca_video": "https://www.youtube.com/results?search_query=LCI%2C+LCA%2C+CRI+CRA+passam+ter+cobran%C3%A7a+partir+hoje",
-   "veiculos": 3,
+   "veiculos": 2,
    "rotina": false,
    "outras": [
     {
@@ -412,403 +512,151 @@
      "url": "https://www.youtube.com/watch?v=tTfVTap3jlo"
     },
     {
-     "veiculo": "SpaceMoney",
-     "titulo": "LCI e LCA novas pagam 5% de IR a partir de 1º de janeiro",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdkloMGVLc2ZDVGdaTVJjUjhOblhMd3dZMGtCQUZzeXowSkdxNGEyZzR5UnNDYnZSWUlVR0F6dXRKbl80c01yaTdkS3JsRXdkcWRyZERTVXZ1bUc5dHVqcnpXMFRKQUVyVkFVbzZyajVLZ01PYk5NRWtBYmp3bVctN3E5UnlHdkhRTnNReVRQbk5QamhtRGVxaWo0WC0?oc=5"
-    },
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "LCI e LCA novas pagam 5% de IR a partir de 1º de janeiro",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdkloMGVLc2ZDVGdaTVJjUjhOblhMd3dZMGtCQUZzeXowSkdxNGEyZzR5UnNDYnZSWUlVR0F6dXRKbl80c01yaTdkS3JsRXdkcWRyZERTVXZ1bUc5dHVqcnpXMFRKQUVyVkFVbzZyajVLZ01PYk5NRWtBYmp3bVctN3E5UnlHdkhRTnNReVRQbk5QamhtRGVxaWo0WC0?oc=5"
-    },
-    {
      "veiculo": "UOL Economia",
      "titulo": "LCI e LCA pagam IR a partir desta sexta (1�); veja o que muda nos pap�is",
      "url": "https://economia.uol.com.br/noticias/redacao/2027/01/01/lci-e-lca-terao-imposto-de-5-em-2027-veja-quem-segue-isento.ghtm"
     }
    ],
-   "score": 30.6,
+   "score": 27.3,
    "video_url": "https://www.youtube.com/watch?v=tTfVTap3jlo",
    "video_canal": "CNN Brasil",
-   "video_por_hora": 416,
-   "video_acima_mediana": 0.7,
+   "video_por_hora": 1614,
+   "video_acima_mediana": 1.5,
    "videos": [
     {
      "canal": "CNN Brasil",
      "titulo": "LCI, LCA, CRI e CRA passam a ter cobrança de 5% de IR a partir desta sexta (1°) | CNN MERCADO",
      "url": "https://www.youtube.com/watch?v=tTfVTap3jlo",
-     "por_hora": 416
+     "por_hora": 1614
     }
    ]
   },
   {
-   "id": "628189cccb",
-   "titulo": "Salário-paternidade pode ser pedido a partir desta sexta; entenda",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-paternidade-pode-ser-pedido-partir-desta-sexta-entenda",
-   "veiculo": "Agência Brasil",
-   "publicado": "2027-01-01T10:00:00-03:00",
+   "id": "db17efb9eb",
+   "titulo": "Mega da Virada: aposta de R$ 6 leva R$ 129 milhões; veja o gasto de cada ganhador",
+   "url": "https://www.infomoney.com.br/consumo/mega-da-virada-aposta-de-r-6-leva-r-129-milhoes-veja-o-gasto-de-cada-ganhador/",
+   "veiculo": "InfoMoney",
+   "publicado": "2027-01-01T15:23:51+00:00",
    "temas": [
     "comportamento",
     "economia",
     "mercado"
    ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Sal%C3%A1rio+paternidade+pode+ser+pedido+partir+desta+sexta+entenda",
-   "veiculos": 3,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Bahia Econômica",
-     "titulo": "INVESTIMENTOS TERÃO COBRANÇA DE 5% A PARTIR DESTA SEXTA; ENTENDA",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd2NJN2MtNTExTldQanRhNVYwR2p2SUlXQlJQNHRDc1hNeU0xTE5iSHVSQkQ2ZktFdjl5V21iRklWWGxIOUdUdGNVV21sV2Nfelo4VGplREsxckNiVzZ5clV3cWNpd1NWV0JHQnZva1BKOUpaNWZnU2Y3MEdnSEpnenlzdkIzYUJFVnBQV2FRNkZSYzdaRHdRd3lMYW5JT2NyaGpYS0NlRFBYbjJUdFVubEVKSEkzZw?oc=5"
-    },
-    {
-     "veiculo": "Folha",
-     "titulo": "LCIs e LCAs passam a pagar IR de 5% a partir desta sexta-feira (1º); entenda o que muda",
-     "url": "https://www1.folha.uol.com.br/mercado/2027/01/lcis-e-lcas-passam-a-pagar-ir-de-5-a-partir-desta-sexta-feira-1o-entenda-o-que-muda.shtml"
-    }
-   ],
-   "score": 30.5
-  },
-  {
-   "id": "e30b512873",
-   "titulo": "Assista aqui ao sorteio da Mega da Virada de 2026",
-   "url": "https://www.moneytimes.com.br/assista-aqui-ao-sorteio-mega-da-virada-rsgp/",
-   "veiculo": "Money Times",
-   "publicado": "2027-01-01T14:04:04+00:00",
-   "temas": [
-    "comportamento",
-    "mercado"
-   ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Assista+aqui+sorteio+Mega+Virada+2026",
-   "veiculos": 5,
+   "busca_video": "https://www.youtube.com/results?search_query=Mega+Virada+aposta+leva+129+milh%C3%B5es+veja+gasto+cada",
+   "veiculos": 2,
    "rotina": false,
    "outras": [
-    {
-     "veiculo": "InfoMoney",
-     "titulo": "Mega da Virada: começa o sorteio da premiação bilionária; assista",
-     "url": "https://www.infomoney.com.br/consumo/sorteio-mega-da-virada-2026-onde-assistir/"
-    },
-    {
-     "veiculo": "Money Times",
-     "titulo": "Mega da Virada 2026: prazo para apostas individuais termina, mas ainda dá tempo de disputar prêmio bilionário; veja como",
-     "url": "https://www.moneytimes.com.br/mega-da-virada-2026-prazo-para-apostas-individuais-termina-mas-ainda-tempo-disputar-premio-bilionario-rsgp/"
-    },
-    {
-     "veiculo": "Seu Dinheiro",
-     "titulo": "Mega da Virada 2026: prazo para apostas individuais termina, mas ainda há um jeito de disputar o prêmio de R$ 1 bilhão",
-     "url": "https://www.seudinheiro.com/2027/economia/mega-da-virada-2026-prazo-para-apostas-individuais-termina-mas-ainda-ha-um-jeito-de-disputar-premio-rsgp/"
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Mega da Virada 2026: prazo para apostas regulares já acabou; bolões vão até as 9h",
-     "url": "https://g1.globo.com/loterias/noticia/2026/12/31/mega-da-virada-2026-prazo-para-apostas-regulares-ja-acabou-boloes-vao-ate-as-9h-de-sexta.ghtml"
-    }
-   ],
-   "score": 30.0
-  },
-  {
-   "id": "033728bf6c",
-   "titulo": "Vorcaro tem alta e voltará para a Papudinha após internação em Brasília",
-   "url": "https://valor.globo.com/financas/noticia/2026/12/31/vorcaro-tem-alta-e-voltar-para-a-papudinha-aps-internao-em-braslia.ghtml",
-   "veiculo": "Valor",
-   "publicado": "2027-01-01T12:39:25+00:00",
-   "temas": [
-    "mercado"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Vorcaro+tem+alta+voltar%C3%A1+para+Papudinha+ap%C3%B3s+interna%C3%A7%C3%A3o+Bras%C3%ADlia",
-   "veiculos": 6,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Jovem Pan News",
-     "titulo": "Daniel Vorcaro recebe alta médica e volta à Papudinha",
-     "url": "https://www.youtube.com/watch?v=X_etiAiVwFE"
-    },
-    {
-     "veiculo": "Money Times",
-     "titulo": "Vorcaro recebe alta e volta à Papudinha após dois dias internado com dores abdominais",
-     "url": "https://www.moneytimes.com.br/vorcaro-tem-alta-e-deixa-hospital-em-brasilia-apos-dois-dias-internado-com-dores-abdominais-mazv/"
-    },
-    {
-     "veiculo": "Record News",
-     "titulo": "Vorcaro recebe alta de hospital após internação e Brasília e volta para a Papudinha",
-     "url": "https://www.youtube.com/watch?v=YSNHomrSLog"
-    },
     {
      "veiculo": "UOL",
-     "titulo": "Vorcaro recebe alta e volta à prisão após ser internado com dor abdominal",
-     "url": "https://www.youtube.com/watch?v=u5BGRRccYZQ"
+     "titulo": "Mega da Virada: sete apostas levam R$ 129 milhões cada;  veja os números",
+     "url": "https://www.youtube.com/watch?v=GBiSm6qqdk0"
     }
    ],
-   "score": 27.6,
-   "video_url": "https://www.youtube.com/watch?v=u5BGRRccYZQ",
+   "score": 27.0,
+   "video_url": "https://www.youtube.com/watch?v=GBiSm6qqdk0",
    "video_canal": "UOL",
-   "video_por_hora": 394,
-   "video_acima_mediana": 0.5,
+   "video_por_hora": 5620,
+   "video_acima_mediana": 7.1,
    "videos": [
     {
      "canal": "UOL",
-     "titulo": "Vorcaro recebe alta e volta à prisão após ser internado com dor abdominal",
-     "url": "https://www.youtube.com/watch?v=u5BGRRccYZQ",
-     "por_hora": 394
-    },
-    {
-     "canal": "Jovem Pan News",
-     "titulo": "Daniel Vorcaro recebe alta médica e volta à Papudinha",
-     "url": "https://www.youtube.com/watch?v=X_etiAiVwFE",
-     "por_hora": 248
-    },
-    {
-     "canal": "Record News",
-     "titulo": "Vorcaro recebe alta de hospital após internação e Brasília e volta para a Papudinha",
-     "url": "https://www.youtube.com/watch?v=YSNHomrSLog",
-     "por_hora": 150
+     "titulo": "Mega da Virada: sete apostas levam R$ 129 milhões cada;  veja os números",
+     "url": "https://www.youtube.com/watch?v=GBiSm6qqdk0",
+     "por_hora": 5620
     }
    ]
   },
   {
-   "id": "3b523a98eb",
-   "titulo": "PETR4 (Petrobras PN): cotação e dividendos",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wZzlmXzFvX0tDOTJwNFdrX2JLWktSTE90YVFkMFlJbktwSHdxUzB3TF9vaF9tMzRQQ0FMenhjX2xyUjFOY0Fsbm4xYmxSTmV2Z3I0SU9EYzVwNWl0NEpOOUxfOEtQdw?oc=5",
-   "veiculo": "www.ativovirtual.com.br",
-   "publicado": "2027-01-01T13:00:20+00:00",
-   "temas": [
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=PETR4+Petrobras+cota%C3%A7%C3%A3o+dividendos",
-   "veiculos": 3,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Acionista.com.br",
-     "titulo": "Petrobras (PETR4) abre os cofres e aprova R$ 15,6 bilhões em dividendos!",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONGN4SFJaQm5BUlRxQXJtVExqTTdaa0Q5WndSWVVmM0lJUG9yd0pUTWNvWU15Z1doNm16clJxT093T1FFX2JnSGZqby1zTVJ0eGlieTZRVkh0M0d2aF94T01pX1hYS3dpaXZnNHNkb25ZRlZhMlU1Rm1ZV3R5WXFTM21B?oc=5"
-    },
-    {
-     "veiculo": "O Petróleo",
-     "titulo": "Petrobras (PETR4) fecha 2026 a R$ 41,80: o que esperar das ações e dos dividendos em 2027?",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWFk2OWNWMWxULThVb09ablFDLVowOVVuWUoyallzODY0b1ZsRFM4Y3lxcFdHTDNWRklRbk5fN1ZxOW4zNzByVnUybE1QWkZWV21JQ2JKekRqYjdpTmFHT3RXT2VjbGpUSHRKSU5nZElHWHRuQjgyT1NTQXUyU2N3cmJpTkxKQkdVbmktTThVb19FUFlQM2FhRnlLMnoyOWlQSExBQTRJck5xMXRqZU53?oc=5"
-    }
-   ],
-   "score": 27.5
-  },
-  {
-   "id": "a9e895aaae",
-   "titulo": "Novo salário mínimo, jornada menor e reforma tributária: o que muda na economia em 2027",
-   "url": "https://exame.com/brasil/novo-salario-minimo-jornada-menor-e-reforma-tributaria-o-que-muda-em-2027/",
-   "veiculo": "Exame",
-   "publicado": "2027-01-01T12:00:13+00:00",
-   "temas": [
-    "comportamento",
-    "economia",
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Novo+sal%C3%A1rio+m%C3%ADnimo%2C+jornada+menor+reforma+tribut%C3%A1ria+que+muda",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Jovem Pan News",
-     "titulo": "O que muda na Reforma da Previdência em 2027? Advogado explica",
-     "url": "https://www.youtube.com/watch?v=ep0EOfaP0RA"
-    },
-    {
-     "veiculo": "Jovem Pan News",
-     "titulo": "O que muda na Reforma da Previdência em 2027? Advogado explica",
-     "url": "https://www.youtube.com/watch?v=phpJfU8pZXo"
-    }
-   ],
-   "score": 26.4,
-   "video_url": "https://www.youtube.com/watch?v=ep0EOfaP0RA",
-   "video_canal": "Jovem Pan News",
-   "video_por_hora": 775,
-   "video_acima_mediana": 1.8,
-   "videos": [
-    {
-     "canal": "Jovem Pan News",
-     "titulo": "O que muda na Reforma da Previdência em 2027? Advogado explica",
-     "url": "https://www.youtube.com/watch?v=ep0EOfaP0RA",
-     "por_hora": 775
-    },
-    {
-     "canal": "Jovem Pan News",
-     "titulo": "O que muda na Reforma da Previdência em 2027? Advogado explica",
-     "url": "https://www.youtube.com/watch?v=phpJfU8pZXo",
-     "por_hora": 437
-    }
-   ]
-  },
-  {
-   "id": "9f7a31c695",
-   "titulo": "Congresso aprova Orçamento 2027 com mínimo de R$ 1.743",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNU2hGaXRydWVDM1BYSVo0aDl5S2tLX0dxZmZ4M1Zpb1BMT3RnX2FIXzA1TVZ1YmctOEp0YU1DT29vcjNEX1J3RFZhVm1Ncjl6ckZEcjRfMnBoN19SM25hZW4wODZZaFg4T1A5cTVUNkZJSWxkQ2h3UHgwWlpNQ1BmaWNGSWlpcGxHR1BkZkR6aw?oc=5",
-   "veiculo": "Diário do Estado",
-   "publicado": "2027-01-01T09:24:17+00:00",
+   "id": "54b27630da",
+   "titulo": "Lula sanciona diretrizes do Orçamento de 2027; meta é superávit de R$ 73 bi",
+   "url": "https://www.metropoles.com/brasil/lula-sanciona-diretrizes-do-orcamento-de-2027-meta-e-superavit-de-r-73-bi",
+   "veiculo": "Metrópoles",
+   "publicado": "2027-01-01T15:52:58+00:00",
    "temas": [
     "economia",
-    "mercado",
     "politica"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Congresso+aprova+Or%C3%A7amento+2027+com+m%C3%ADnimo+1.743",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Mix Vale",
-     "titulo": "Congresso aprova Orçamento com salário mínimo de R$ 1.743 em 2027",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONFQ1OHVKdlJPUmIzVWFyVnJrTGEybW1UYk5LYWxKdlpId2lTaVZtTVJmdnR1U2M1NEoyMlRDeE5SVVFKZUpjcVRpb1VZU044X3oxaHZBN3FHMTJtWDhkbHBJQWl3UHVYelVMcmkwT2NISVRmcWVVMWxXcllzQXN0N3cxVmlXcE1qN2JjczVmcTVhWFZ3ZkwyTWpBNlk5RUx2MEZ0eHhB?oc=5"
-    }
-   ],
-   "score": 25.0
-  },
-  {
-   "id": "094af5615b",
-   "titulo": "Pacote fiscal começa a valer: corte de benefícios no IR dobra para 20% hoje; veja a conta do lucro presumido",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLYmowM0ZLQTNrWFp2U3R6Njg0VzV2VG9Yd08zd19vUUUtcnBsX0otME5YZmNORHZUTDBtZl9rZnhqR2UyRTF0ZU13bjMtRkZIZF9qT1R3Yzk3U1ZBQU8xajQyNHVITkZ0S0t5d0hJbUF3WEFwV3o1N1VUczBuUQ?oc=5",
-   "veiculo": "melhorinvestimento.net",
-   "publicado": "2027-01-01T13:49:31+00:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Pacote+fiscal+come%C3%A7a+valer+corte+benef%C3%ADcios+dobra+para+20%25",
+   "busca_video": "https://www.youtube.com/results?search_query=Lula+sanciona+diretrizes+Or%C3%A7amento+2027+meta+super%C3%A1vit",
    "veiculos": 1,
    "rotina": false,
    "outras": [],
    "score": 24.9
   },
   {
-   "id": "447e752f1a",
-   "titulo": "Ibovespa vira para queda no último pregão de 2026 e perde os 168 mil pontos; dólar sobe a R$ 5,73",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbWRpcHpKSGJIUWM0UmY3NEhfMEs1UlRRRExrTzZsVTRBU0NKRE14MVEwWEV3YlRhTUxVZjNwdTh5bk9pU2hwMWdLTVZ0MG9FZkZLaFN1dnkyMWt1ZmRPY1hmTHlIenExd2N5WkdXWTNKazBBNEdoSU43WFVOS0liaW5HeG5tV1kxR1pWRmN1M2ZyQXIwV2llQVUyc2VTMWlHRU9ENWFpZklUNW9NcjhvbGJ1ZjRQbDVYSFF5LXF0bVlLTHN4VW45UDJOdDA5YjJCektMY3o4VU11OXM?oc=5",
-   "veiculo": "Estadão",
-   "publicado": "2027-01-01T12:33:19+00:00",
+   "id": "dc4728ee86",
+   "titulo": "Trump diz acreditar que família Castro vai deixar Cuba após ofensiva dos EUA | CNN NOVO DIA",
+   "url": "https://www.youtube.com/watch?v=EP3b3DRnuDc",
+   "veiculo": "CNN Brasil",
+   "publicado": "2027-01-01T12:42:59+00:00",
    "temas": [
-    "mercado"
+    "politica"
    ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Ibovespa+vira+para+queda+%C3%BAltimo+preg%C3%A3o+2026+perde+168",
-   "veiculos": 6,
-   "rotina": true,
-   "outras": [
+   "video": true,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=Trump+diz+acreditar+que+fam%C3%ADlia+Castro+vai+deixar+Cuba",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 24.9,
+   "video_url": "https://www.youtube.com/watch?v=EP3b3DRnuDc",
+   "video_canal": "CNN Brasil",
+   "video_por_hora": 25889,
+   "video_acima_mediana": 23.5,
+   "videos": [
     {
-     "veiculo": "boca.com.br",
-     "titulo": "Cotação do dólar: moeda fecha a R$ 5,73 no último pregão de 2026",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZzJRMU9mUDV2NG82elpMMnpiUXZnY19RUmR0ekNaVFlTUkRjQXk2VjBUc3Mtb1BGbUlhRGVCYVF1WVFKRjNFbmhHQXhSSnc1aENnTnRfbDNORm5tQXZqZW9IVkxXZjBTYmt6UUFLM0d4MW9sSFRBRWY1eUJaWWc4Tk80M3k?oc=5"
-    },
-    {
-     "veiculo": "O Rebate",
-     "titulo": "Dólar e Ibovespa: moeda fecha 2026 a R$ 5,727 e Bolsa sobe 4,33% no ano",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wdjRtc3pjem1sR18xYVNRbzV3eEd3ZDdCOV9zQUJnWUl4Yk90dmNRMVBTOUtSYnp6NFZlZHNGNGwta2dEOURIemJabEJjQ1I3M3h1S01LNVpfM0xPc2tXeXdRYkYtUmJmakhnam5DVWZCQm040gF0QVVfeXFMTjB2NG1zemN6bWxHXzFhU1FvNXd4R3dkN0I5X3NBQmdZSXhiT3R2Y1ExUFM5S1Jieno0VmVkc0Y0bC1rZ0Q5REh6YlpsQmNDUjczeHVLTUs1Wl8zTE9za1d5d1FiRi1SYmZqSGdqbkNVZkJCbTg?oc=5"
-    },
-    {
-     "veiculo": "O Rebate",
-     "titulo": "Dólar e Ibovespa: moeda fecha 2026 a R$ 5,727 e Bolsa sobe 4,33% no ano",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wdjRtc3pjem1sR18xYVNRbzV3eEd3ZDdCOV9zQUJnWUl4Yk90dmNRMVBTOUtSYnp6NFZlZHNGNGwta2dEOURIemJabEJjQ1I3M3h1S01LNVpfM0xPc2tXeXdRYkYtUmJmakhnam5DVWZCQm040gF0QVVfeXFMTjB2NG1zemN6bWxHXzFhU1FvNXd4R3dkN0I5X3NBQmdZSXhiT3R2Y1ExUFM5S1Jieno0VmVkc0Y0bC1rZ0Q5REh6YlpsQmNDUjczeHVLTUs1Wl8zTE9za1d5d1FiRi1SYmZqSGdqbkNVZkJCbTg?oc=5"
-    },
-    {
-     "veiculo": "O Rebate",
-     "titulo": "Dólar e Ibovespa: moeda fecha 2026 a R$ 5,727 e Bolsa sobe 4,33% no ano",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wdjRtc3pjem1sR18xYVNRbzV3eEd3ZDdCOV9zQUJnWUl4Yk90dmNRMVBTOUtSYnp6NFZlZHNGNGwta2dEOURIemJabEJjQ1I3M3h1S01LNVpfM0xPc2tXeXdRYkYtUmJmakhnam5DVWZCQm040gF0QVVfeXFMTjB2NG1zemN6bWxHXzFhU1FvNXd4R3dkN0I5X3NBQmdZSXhiT3R2Y1ExUFM5S1Jieno0VmVkc0Y0bC1rZ0Q5REh6YlpsQmNDUjczeHVLTUs1Wl8zTE9za1d5d1FiRi1SYmZqSGdqbkNVZkJCbTg?oc=5"
+     "canal": "CNN Brasil",
+     "titulo": "Trump diz acreditar que família Castro vai deixar Cuba após ofensiva dos EUA | CNN NOVO DIA",
+     "url": "https://www.youtube.com/watch?v=EP3b3DRnuDc",
+     "por_hora": 25889
     }
-   ],
-   "score": 24.4
+   ]
   },
   {
-   "id": "871d73453d",
-   "titulo": "Vale e Petrobras iniciam 2027 com recomendações de compra",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTUdzUnJfd09DMk5HSGFpaUNfbmppMHMwV3czWWY0SU1PeVlqdWd2bDNiTk1EVzNLYUh6TzJobHpqQktNTUc5bjB0Q2x4OEY5dHpsY0VuUHpjRDRuaXhiM19xbnBPbXZDLVZPdUpvUWh1TjZQY09PQ0h1WFMtR0N5SFowVWdZcXZYTXBNZQ?oc=5",
-   "veiculo": "SpaceMoney",
-   "publicado": "2027-01-01T11:42:00+00:00",
+   "id": "ca499e3340",
+   "titulo": "Pacote fiscal: veja mudanças que começam a valer nesta sexta-feira",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-veja-mudancas-que-comecam-valer-nesta-sexta-feira",
+   "veiculo": "Agência Brasil",
+   "publicado": "2027-01-01T15:30:00+00:00",
    "temas": [
+    "economia",
     "mercado",
     "politica"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Vale+Petrobras+iniciam+2027+com+recomenda%C3%A7%C3%B5es+compra",
-   "veiculos": 3,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "Vale e Petrobras iniciam 2027 com recomendações de compra",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTUdzUnJfd09DMk5HSGFpaUNfbmppMHMwV3czWWY0SU1PeVlqdWd2bDNiTk1EVzNLYUh6TzJobHpqQktNTUc5bjB0Q2x4OEY5dHpsY0VuUHpjRDRuaXhiM19xbnBPbXZDLVZPdUpvUWh1TjZQY09PQ0h1WFMtR0N5SFowVWdZcXZYTXBNZQ?oc=5"
-    },
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "Vale e Petrobras iniciam 2027 com recomendações de compra",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTUdzUnJfd09DMk5HSGFpaUNfbmppMHMwV3czWWY0SU1PeVlqdWd2bDNiTk1EVzNLYUh6TzJobHpqQktNTUc5bjB0Q2x4OEY5dHpsY0VuUHpjRDRuaXhiM19xbnBPbXZDLVZPdUpvUWh1TjZQY09PQ0h1WFMtR0N5SFowVWdZcXZYTXBNZQ?oc=5"
-    },
-    {
-     "veiculo": "BPMoney",
-     "titulo": "O que esperar das ações de Vale (VALE3) e Petrobras (PETR4) em 2027?",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTW9MSWJMVVFnSEVyakxfWFJMcVozSzdhU1FTMm8tVFVsUzVzOEZzV202QkhoQmp3ellTb3ZkeTRETWNFYWtNQTVBQ0RXc0o2NFVUYUFBTWxZVWJNNGZDNG8tcFRuZUJyOGNPWnpHNVZGMUMtSUxUVVlTQ1NHWG1XMTBTTVNna1c5YThjMFUwNmQ5enBIQXNGSmxMc1o?oc=5"
-    },
-    {
-     "veiculo": "BPMoney",
-     "titulo": "O que esperar das ações de Vale (VALE3) e Petrobras (PETR4) em 2027?",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTW9MSWJMVVFnSEVyakxfWFJMcVozSzdhU1FTMm8tVFVsUzVzOEZzV202QkhoQmp3ellTb3ZkeTRETWNFYWtNQTVBQ0RXc0o2NFVUYUFBTWxZVWJNNGZDNG8tcFRuZUJyOGNPWnpHNVZGMUMtSUxUVVlTQ1NHWG1XMTBTTVNna1c5YThjMFUwNmQ5enBIQXNGSmxMc1o?oc=5"
-    }
-   ],
-   "score": 24.0
-  },
-  {
-   "id": "c358e3d243",
-   "titulo": "Réveillon de Copacabana reúne 2,6 milhões de pessoas | CNN NOVO DIA",
-   "url": "https://www.youtube.com/watch?v=0rYaE2r3sT8",
-   "veiculo": "CNN Brasil",
-   "publicado": "2027-01-01T11:31:43+00:00",
-   "temas": [
-    "economia"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=R%C3%A9veillon+Copacabana+re%C3%BAne+2%2C6+milh%C3%B5es+pessoas+CNN+NOVO+DIA",
+   "busca_video": "https://www.youtube.com/results?search_query=Pacote+fiscal+veja+mudan%C3%A7as+que+come%C3%A7am+valer+nesta+sexta",
    "veiculos": 2,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "UOL",
-     "titulo": "Réveillon de Copacabana reúne 2,6 milhões de pessoas e celebra chegada de 2027; veja vídeo",
-     "url": "https://www.youtube.com/watch?v=SZCKTBanZFs"
+     "veiculo": "Seu Dinheiro",
+     "titulo": "O que muda com o pacote fiscal? Veja as medidas que começam a valer nesta sexta-feira (1)",
+     "url": "https://www.seudinheiro.com/2027/economia/o-que-muda-com-o-pacote-fiscal-veja-as-medidas-que-comecam-a-valer-nesta-sexta-feira-1-davs/"
     }
    ],
-   "score": 23.4,
-   "video_url": "https://www.youtube.com/watch?v=SZCKTBanZFs",
-   "video_canal": "UOL",
-   "video_por_hora": 3631,
-   "video_acima_mediana": 4.4,
-   "videos": [
-    {
-     "canal": "UOL",
-     "titulo": "Réveillon de Copacabana reúne 2,6 milhões de pessoas e celebra chegada de 2027; veja vídeo",
-     "url": "https://www.youtube.com/watch?v=SZCKTBanZFs",
-     "por_hora": 3631
-    },
-    {
-     "canal": "CNN Brasil",
-     "titulo": "Réveillon de Copacabana reúne 2,6 milhões de pessoas | CNN NOVO DIA",
-     "url": "https://www.youtube.com/watch?v=0rYaE2r3sT8",
-     "por_hora": 1610
-    }
-   ]
+   "score": 23.7
+  },
+  {
+   "id": "0767022f7d",
+   "titulo": "LCIs e LCAs passam a pagar IR de 5% a partir desta sexta-feira (1º); entenda o que muda",
+   "url": "https://www1.folha.uol.com.br/mercado/2027/01/lcis-e-lcas-passam-a-pagar-ir-de-5-a-partir-desta-sexta-feira-1o-entenda-o-que-muda.shtml",
+   "veiculo": "Folha",
+   "publicado": "2027-01-01T08:00:00-03:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=LCIs+LCAs+passam+pagar+partir+desta+sexta+feira+entenda",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 22.9
   },
   {
    "id": "e90ecc87be",
@@ -827,48 +675,17 @@
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 23.3,
+   "score": 22.5,
    "video_url": "https://www.youtube.com/watch?v=3dBaXIa45hc",
    "video_canal": "InfoMoney",
-   "video_por_hora": 2,
-   "video_acima_mediana": 0.0,
+   "video_por_hora": 65,
+   "video_acima_mediana": 1.6,
    "videos": [
     {
      "canal": "InfoMoney",
      "titulo": "Imposto na Renda Fixa: Vale a pena antecipar investimentos em títulos isentos? | Onde Investir",
      "url": "https://www.youtube.com/watch?v=3dBaXIa45hc",
-     "por_hora": 2
-    }
-   ]
-  },
-  {
-   "id": "e79a9ee9c7",
-   "titulo": "Fiscalização de propriedades: nova regra para crédito rural é adiada | Agro Band",
-   "url": "https://www.youtube.com/watch?v=RoTP0C93IJI",
-   "veiculo": "Band Jornalismo",
-   "publicado": "2027-01-01T12:09:04+00:00",
-   "temas": [
-    "economia",
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Fiscaliza%C3%A7%C3%A3o+propriedades+nova+regra+para+cr%C3%A9dito+rural+adiada+Agro",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 23.2,
-   "video_url": "https://www.youtube.com/watch?v=RoTP0C93IJI",
-   "video_canal": "Band Jornalismo",
-   "video_por_hora": 86,
-   "video_acima_mediana": 0.4,
-   "videos": [
-    {
-     "canal": "Band Jornalismo",
-     "titulo": "Fiscalização de propriedades: nova regra para crédito rural é adiada | Agro Band",
-     "url": "https://www.youtube.com/watch?v=RoTP0C93IJI",
-     "por_hora": 86
+     "por_hora": 65
     }
    ]
   },
@@ -894,243 +711,90 @@
      "url": "https://www.seudinheiro.com/2027/economia/salario-minimo-de-2027-veja-novo-valor-e-quanto-o-trabalhador-passa-a-receber-por-dia-e-por-hora-mlem/"
     }
    ],
-   "score": 23.2
+   "score": 22.4
   },
   {
-   "id": "cb280dabec",
-   "titulo": "Nikolas Ferreira anuncia que 3º filho será menino e se chamará Apollo",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTVZGVDNmZWNpalQwN1YwanM1QlJOelNlUGZCcFBROW15SkhTbS1tLV9HVDAzSHR6NVl4SUFtTjhkbUJOWDZUeTRfMlJNV2NoNDV3dFF4ZVY1djRBOU51VjY4MDMzWVpDSFA4ZFBhN000UlRiOGJGVWtxV0owZ3pOdE9vdEVDVHdEYlB3ZlM2SldhczRtdjRxbEZDUVdWdjVQc1RGR21tbjY0aGJlek1z?oc=5",
-   "veiculo": "Poder360",
-   "publicado": "2026-12-31T21:31:00+00:00",
+   "id": "c3986d89a1",
+   "titulo": "NEWS MANHÃ | 01/01/2027",
+   "url": "https://www.youtube.com/watch?v=SeWiiV6Lp2c",
+   "veiculo": "SBT News",
+   "publicado": "2027-01-01T14:04:45+00:00",
    "temas": [
-    "politica"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Nikolas+Ferreira+anuncia+que+filho+ser%C3%A1+menino+chamar%C3%A1+Apollo",
-   "veiculos": 7,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Notícias Tudo Aqui",
-     "titulo": "Nikolas Ferreira e Lívia Orletti anunciam sexo do 3º filho",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQM1VMVk5lOTA4LVpaYnFNU05CTHo2cGl0UjB2MlM3WFEzMFUtT2lIX0VyUEN5d01rT1ozM1dlY2tyeURKclFVdS05eUVnQlhuVWJzSWRDQzF6bW1RaV95Z25jd3VieE9ZMHpNeWFWekhCc0NyN3NSd0U3eTF5YVlHS3JmN3BFSi1PSU1XM0RtaTZsdWRfVzdiWThkRGlGRk4zZHFEU0ZicWhtYW9XTzU4YXgxZ1cxWG9WZEZ5N0ZUR25vcGJiUFlfMm1wSW11NnA5S3VV?oc=5"
-    },
-    {
-     "veiculo": "Plox",
-     "titulo": "Nikolas Ferreira e Lívia Orletti anunciam que terceiro filho será um menino",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVVQ1R19JWVVkal9SN2JJUFdQdDlqaU53Y3ZCRlZmRG40YkRSME1hUDRYRVA2SGdmcTVYdnRuQ3NPTHk3cWhFN25JSlJHSmhQN2dvNUdyaXhPOVVlNXBCZVZzZWx2X0Q3dUdYTV9JbHY0LXRDOFNRQmExc01tYWNpLU5PVllzOXZQTm9DaHRzU1pYbVptUVc3Snhzc0VLWUE?oc=5"
-    },
-    {
-     "veiculo": "Plox",
-     "titulo": "Nikolas Ferreira e Lívia Orletti anunciam que terceiro filho será um menino",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVVQ1R19JWVVkal9SN2JJUFdQdDlqaU53Y3ZCRlZmRG40YkRSME1hUDRYRVA2SGdmcTVYdnRuQ3NPTHk3cWhFN25JSlJHSmhQN2dvNUdyaXhPOVVlNXBCZVZzZWx2X0Q3dUdYTV9JbHY0LXRDOFNRQmExc01tYWNpLU5PVllzOXZQTm9DaHRzU1pYbVptUVc3Snhzc0VLWUE?oc=5"
-    },
-    {
-     "veiculo": "Aliados Brasil",
-     "titulo": "Nikolas Ferreira e Lívia Orletti anunciam sexo do 3º filho",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWmJ5ZWpnV1hYbGNpV1V0N3ZOUlRyZnJRLWluSFlVZ1dXUlRCcTB3c0NaaDMwRTVUbHpiSC01UmVVdEpjNF9EcER5OUQ4N0hhcnZabWdyRWNNX1M2SldaMHdHcmstdnBQSGxzbV9FQUpZa0ZDTkV6VU41bkptX3NyVDMtcHlGWk5qSnpDT3RoMEc1VXRKSzktOEhOeHU0U3hhOGFJRXgtRFQ?oc=5"
-    }
-   ],
-   "score": 23.1
-  },
-  {
-   "id": "7539e747e2",
-   "titulo": "IPTU e IPVA: veja quando vale a pena pagar à vista ou parcelar",
-   "url": "https://www.youtube.com/watch?v=dfh5nveod_I",
-   "veiculo": "Band Jornalismo",
-   "publicado": "2027-01-01T08:01:03+00:00",
-   "temas": [
-    "economia",
-    "mercado",
-    "politica"
+    "mercado"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=IPTU+IPVA+veja+quando+vale+pena+pagar+vista+parcelar",
+   "busca_video": "https://www.youtube.com/results?search_query=NEWS+MANH%C3%83+2027",
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 22.8,
-   "video_url": "https://www.youtube.com/watch?v=dfh5nveod_I",
-   "video_canal": "Band Jornalismo",
-   "video_por_hora": 737,
-   "video_acima_mediana": 3.6,
+   "score": 21.9,
+   "video_url": "https://www.youtube.com/watch?v=SeWiiV6Lp2c",
+   "video_canal": "SBT News",
+   "video_por_hora": 14347,
+   "video_acima_mediana": 25.3,
    "videos": [
     {
-     "canal": "Band Jornalismo",
-     "titulo": "IPTU e IPVA: veja quando vale a pena pagar à vista ou parcelar",
-     "url": "https://www.youtube.com/watch?v=dfh5nveod_I",
-     "por_hora": 737
+     "canal": "SBT News",
+     "titulo": "NEWS MANHÃ | 01/01/2027",
+     "url": "https://www.youtube.com/watch?v=SeWiiV6Lp2c",
+     "por_hora": 14347
     }
    ]
   },
   {
-   "id": "921127b978",
-   "titulo": "Ouro encerra 2026 com perdas de 17%, pior desempenho desde 2013",
-   "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/31/ouro-fecha-dia-em-alta-mas-encerra-2026-como-o-pior-ano-desde-2013.htm",
-   "veiculo": "UOL Economia",
-   "publicado": "2026-12-31T23:54:16+00:00",
+   "id": "173ea5cfc7",
+   "titulo": "Trump anuncia tarifa de importação de 15% sobre cobre refinado",
+   "url": "https://valor.globo.com/mundo/noticia/2026/12/31/trump-anuncia-tarifa-de-importao-de-15-pontos-percentuais-sobre-cobre-refinado.ghtml",
+   "veiculo": "Valor",
+   "publicado": "2027-01-01T14:23:13+00:00",
    "temas": [
     "economia",
     "mercado"
    ],
-   "video": false,
+   "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Ouro+encerra+2026+com+perdas+17%25%2C+pior+desempenho+desde",
-   "veiculos": 8,
-   "rotina": true,
-   "outras": [
-    {
-     "veiculo": "Guia do Investidor",
-     "titulo": "Ouro perde 17% em 2026 e tem pior ano desde 2013",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUDY4WXF0QjNWMEQwNHo0MzVQcUdTYWYyQS1YZE5MR1MtWWJubWNWdTBac2toeEgtOHlsS29LQWRyV0xXYlpSMGZ2cmhnNTZKYzlGZkhTdFpXbnBtY2p0b1E3OEFraHE3MHdNTkhaN21KVXhKVVRuYU1KYW9JRE5yRXFuMEdTdw?oc=5"
-    },
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "Ouro cai 17,14% em 2026, pior ano desde 2013",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWEo4LUhNNkFjQTcxN3hBeFJOdEJvOV8xYmk4NkdQb0czLVItNWZMU2d1MElmdVJCNWRPd3ZuS2R0QzNfY2UzVWIzMUdBa2kzMHUyLUxJcDc2dkZXV3ZFQjFiSnFXLTQ0WEJEaU9ZWkU1SHltVjd6RFU4dGxCX0dCTkZveUJ4bzhIc0Qw?oc=5"
-    },
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "Ouro cai 17,14% em 2026, pior ano desde 2013",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWEo4LUhNNkFjQTcxN3hBeFJOdEJvOV8xYmk4NkdQb0czLVItNWZMU2d1MElmdVJCNWRPd3ZuS2R0QzNfY2UzVWIzMUdBa2kzMHUyLUxJcDc2dkZXV3ZFQjFiSnFXLTQ0WEJEaU9ZWkU1SHltVjd6RFU4dGxCX0dCTkZveUJ4bzhIc0Qw?oc=5"
-    },
-    {
-     "veiculo": "ativovirtual.com.br",
-     "titulo": "Ouro sobe 1,78% e fecha 2026 com o pior resultado desde 2013",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPamhDbkR1Q3dJdjZCekFTY1VySTBEQXlaSHlmdE5SaHlTUTI0MklCVmwyd21PVEFQZ2VqaGhobWM1NlJiQTU5THFpVmVFQ2x3bDUwaF93dDZZOFRlNXEzTmhscHZtM1hPd3NSTHRIa1ZBdmlweWZYejAzU0RvR3k2bzhrZnBWS1dQQWxubmw2MUd2RjlfVDZUclNWUlc5YmphZTlzY3BTbUI?oc=5"
-    }
-   ],
-   "score": 22.1
-  },
-  {
-   "id": "00fc6e7b51",
-   "titulo": "Bitcoin perde mais de 42% em 2026 e juros elevados fortalecem os investimentos conservadores",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdkVPVERxZmctSnZGZm9ocXg0UTBPVjZiR2hPMnVKRkFmMzJENWJXeFF2Z01XQmk1RDlRcmJ0RnpxVkZjNGk4a2dHNnY1Q3FUTFp1eXptN1E3bXZaTjF6V0x6cng5S01MWXE4Nzh4bHA3S0QtQkdXQlJlbjI5WTJmMVhBMWVpZHBIRXozSk9UWUlZN3RZdWRScWRPU1lkcy14Zlg5cTczY3dEWFV4cVZkQXNrV1IxajJKLVBxQnNLdnRJdFA4b2NNZzl3?oc=5",
-   "veiculo": "Bahia sem Fronteiras",
-   "publicado": "2027-01-01T13:58:00+00:00",
-   "temas": [
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Bitcoin+perde+mais+42%25+2026+juros+elevados+fortalecem+investimentos",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 21.9
-  },
-  {
-   "id": "dab5b3b8c6",
-   "titulo": "Gasolina em janeiro de 2027: imposto federal volta menor",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQThGSVBKOW5QUHpXNzVKTjBsNXRaU0dWcURYelNXQXNNQmE5ZFdRVldPc0ZDa0NsLU85VmZNcFdVODdXZlpWWlhrZjNNeEw1ZHZvZGdqUGhhVUwtOTFBb2FyZEdoQXZfZGJjcWhNbVFMWU0xSEFpaGxMRE9PQnVrNjFJbw?oc=5",
-   "veiculo": "Imprensa 24h",
-   "publicado": "2027-01-01T06:36:14+00:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Gasolina+janeiro+2027+imposto+federal+volta+menor",
-   "veiculos": 3,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Demócrata",
-     "titulo": "A ladeira de janeiro de 2027: a luz poderia custar 43% a mais e o preço da gasolina perde parte do seu desconto",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNXdPSjhJQ2s1NEtvTTRUMW1nS0N2RkhUZk9UU1RUYUdhTVpPcWNyNnFDQ3BxUkFDeEFRQ3RLdk45YUtiV1NIUzlhSXgwbDVFRlRHTG8zRjVWSXV1Y0VPUXpidTFJcWt5MHZFX0FEWmpQYVNpcFE0V19hbFNuSUZpdXh0SmVzbGxYWmtlT2gxckN6Ymc3aTJNS2pjZ2pmU290Q3hYbVlxM2tkemVQYkFRZUQ4WmtsdWMtcjFkUU5wX2QwWHNOTTdEU3k0MjdYeGRwOTVodjJ5QWJFRFpXblAtc9IB5gFBVV95cUxNcjhuMEllTU5DSXJFRHZYWDcxZ3NKYXNPekZXVFJURldSYnhKYlplUzlDTjcxZnJDZzI2Q09hVGZhajlWbjZmX1UxaFcweVI0bmg4V3RDOXo0ZjBwOHJBWnhyYlVHdFc2LXU3QWhVb256NUlnZ2FRbk1KeW4wdnVrU3Q5U1JyNTR2aURITk1zRWNWZ1cwTUdMeDNFQXNMWFlqeTN4SktZd1dZRnVjVEs3ZngyVXNaQlAxTmRnZ0NhWjFaN293NnJHVnJsWHNjSk9HOWJmOHFMS0lpalVDZXFyYXBUSFhkdw?oc=5"
-    },
-    {
-     "veiculo": "Portal Maratimba",
-     "titulo": "Gasolina em janeiro de 2027: desconto cai para R$ 0,79 e imposto volta em parte",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMl9OaGw1QjlRdWEyMlM2QXVvQkVpZXJTbzNZWG9fdG5HZUsxV0JnbDlhb0k2WndwdVVjZVpKdmFReHZ5dUNCRHNMZ1hGbHJzRy0tRHdWOUc5YnNhTl83djVJN3hzQnpYbG5CRHFrMVRPcmVOOG1SUlI5SWRBSVBBdXBOSzB6QQ?oc=5"
-    }
-   ],
-   "score": 21.9
-  },
-  {
-   "id": "afd1aa7392",
-   "titulo": "Petrobras anuncia redução do preço do querosene de aviação a partir desta sexta-feira",
-   "url": "https://www.estadao.com.br/economia/negocios/petrobras-reducao-preco-querosene-de-aviacao/",
-   "veiculo": "Estadão",
-   "publicado": "2027-01-01T13:30:58+00:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Petrobras+anuncia+redu%C3%A7%C3%A3o+pre%C3%A7o+querosene+avia%C3%A7%C3%A3o+partir+desta+sexta",
+   "busca_video": "https://www.youtube.com/results?search_query=Trump+anuncia+tarifa+importa%C3%A7%C3%A3o+15%25+sobre+cobre+refinado",
    "veiculos": 2,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Portal do Holanda",
-     "titulo": "Petrobras reduz em 20,9% preço médio do Querosene de Aviação a partir de hoje",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWkViMDBrdk14cjBzOTlMbUkxT3YwOHdqMzdJUXBrYXlyNVNCM043QlRfcWhvRFlNMVluM3poQ2ZPckVkTUhtTWhyLWtoZjViUTdsMURNUWtNdVlTLTRDYXJQWkx2LVVTc3R5eTY1UlZDeHkwcEp6S3J2MnN0WGFsOTQxbXNjQTBEQTg1eG1zN2RGUzNzNWZIRWhQd19XclZjWng4bHN2MDBVSDhGMWltNm0tRko1ZmZPeGl3?oc=5"
+     "veiculo": "UOL",
+     "titulo": "Trump anuncia tarifa de 15% sobre importação de cobre e preço do metal dispara; veja vídeo",
+     "url": "https://www.youtube.com/watch?v=_1TQ_6wloi4"
     }
    ],
-   "score": 21.8
-  },
-  {
-   "id": "921d6b3115",
-   "titulo": "Prazo para exigência de biometria em benefícios sociais é ampliado",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-exigencia-de-biometria-em-beneficios-sociais-e-ampliado",
-   "veiculo": "Agência Brasil",
-   "publicado": "2027-01-01T11:13:03+00:00",
-   "temas": [
-    "comportamento",
-    "mercado",
-    "politica"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Prazo+para+exig%C3%AAncia+biometria+benef%C3%ADcios+sociais+ampliado",
-   "veiculos": 3,
-   "rotina": false,
-   "outras": [
+   "score": 21.6,
+   "video_url": "https://www.youtube.com/watch?v=_1TQ_6wloi4",
+   "video_canal": "UOL",
+   "video_por_hora": 752,
+   "video_acima_mediana": 1.0,
+   "videos": [
     {
-     "veiculo": "bra1.com.br",
-     "titulo": "Benefícios sociais: governo dá mais tempo para exigir biometria",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSE9UeFV0bkYyeXZibXM5MDAwYm9IdEVZN2JENUR6UE1WTmo2emF1Mmg3RS1zMHExdmZUZWJlOG9zX1hkVFRiVFVXd1ZhczNLZnVrWTVqRFc3NnBmSXdLcWRQc1pIMlZWUEgxcWxsWDlQU0M0eGxkVk1BUXU4V0FmWEFVZjRnQ3ktZ21uY1MtNm8tMERrdHV4ZTlzckFPV0tuQnFDSUFXX0s?oc=5"
-    },
-    {
-     "veiculo": "Diário Político",
-     "titulo": "Governo prorroga prazo para exigência de biometria em benefícios sociais",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMUExWjBBUWlyb1BOM3UwcGp6UEJoekZQblhZNUwwYlVKTXpTYlFBVnFSQ1RsY0wtS0tHQW00STF1d0NIQWFDZjh3QTZWcHF2bFo4RTExMVpHc3MyNkxFSFMzbzJIWGctSVdpbXFKZDdUSHpHeXFsWGlfRkp5bHR3VDNhZlByQnJwd2RhbTlxVUIwTUZmUXVNV1U1RWNvTUVYYUlkRXRNX0FlRHdD?oc=5"
+     "canal": "UOL",
+     "titulo": "Trump anuncia tarifa de 15% sobre importação de cobre e preço do metal dispara; veja vídeo",
+     "url": "https://www.youtube.com/watch?v=_1TQ_6wloi4",
+     "por_hora": 752
     }
-   ],
-   "score": 21.8
+   ]
   },
   {
-   "id": "8f5f10245b",
-   "titulo": "Mercado de opções pode ser desafiador, mas oferece potencial de retornos expressivos; veja como buscar ganhos",
-   "url": "https://www.seudinheiro.com/2027/bolsa-dolar/mercado-de-opcoes-pode-ser-desafiador-mas-oferece-potencial-de-retornos-expressivos-veja-como-buscar-ganhos-lbrdbb128/",
-   "veiculo": "Seu Dinheiro",
-   "publicado": "2027-01-01T13:00:00+00:00",
+   "id": "fbe5ba109e",
+   "titulo": "Petrobras reduz preços médios do querosene de aviação em 20,9% a partir desta sexta",
+   "url": "https://valor.globo.com/brasil/noticia/2027/01/01/petrobras-reduz-precos-medios-do-querosene-de-aviacao-em-209percent-a-partir-desta-sexta.ghtml",
+   "veiculo": "Valor",
+   "publicado": "2027-01-01T14:22:45+00:00",
    "temas": [
+    "economia",
     "mercado"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Mercado+op%C3%A7%C3%B5es+pode+ser+desafiador%2C+mas+oferece+potencial+retornos",
+   "busca_video": "https://www.youtube.com/results?search_query=Petrobras+reduz+pre%C3%A7os+m%C3%A9dios+querosene+avia%C3%A7%C3%A3o+20%2C9%25+partir+desta",
    "veiculos": 1,
    "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Seu Dinheiro",
-     "titulo": "Mercado de opções pode ser desafiador, mas oferece potencial de retornos expressivos; veja como buscar ganhos",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQUzAzZ09YQlFYQnBWcXlUUHhhZ2FZT1RzVlQwTUxROWNNRzBsd1RCV2llcUlaT2F5NzlEYVNyX0l6YnRKX2pJMjhiZWNhRjlIUVNNc0tMY1NveUdIYjNwVTBMZWNQVWdZaWp4V2QzdDJWU2EwUTM4TXQ2MV9oeDROaG9fWWpyTnlKelgyV3A5Ym9rQ19vemNmcHJSLUNqMHhhV1dRS3NQYVU1R1plWWVJUUhicUdCcEpxM0RUUW80TFRsU1d1bGxCdWdfZWRnWnhYZ25od1RscWNtX0EzSFg3a0plQmRPbHhTcEZwU3Ywd3BfQ19FNGc?oc=5"
-    },
-    {
-     "veiculo": "Seu Dinheiro",
-     "titulo": "Mercado de opções pode ser desafiador, mas oferece potencial de retornos expressivos; veja como buscar ganhos",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQUzAzZ09YQlFYQnBWcXlUUHhhZ2FZT1RzVlQwTUxROWNNRzBsd1RCV2llcUlaT2F5NzlEYVNyX0l6YnRKX2pJMjhiZWNhRjlIUVNNc0tMY1NveUdIYjNwVTBMZWNQVWdZaWp4V2QzdDJWU2EwUTM4TXQ2MV9oeDROaG9fWWpyTnlKelgyV3A5Ym9rQ19vemNmcHJSLUNqMHhhV1dRS3NQYVU1R1plWWVJUUhicUdCcEpxM0RUUW80TFRsU1d1bGxCdWdfZWRnWnhYZ25od1RscWNtX0EzSFg3a0plQmRPbHhTcEZwU3Ywd3BfQ19FNGc?oc=5"
-    }
-   ],
-   "score": 21.5
+   "outras": [],
+   "score": 21.3
   },
   {
    "id": "13873834e2",
@@ -1153,67 +817,65 @@
      "url": "https://www.youtube.com/watch?v=fMzCro9-JXQ"
     }
    ],
-   "score": 21.5,
+   "score": 20.8,
    "video_url": "https://www.youtube.com/watch?v=fMzCro9-JXQ",
    "video_canal": "Jovem Pan News",
-   "video_por_hora": 2344,
-   "video_acima_mediana": 5.5,
+   "video_por_hora": 2813,
+   "video_acima_mediana": 5.6,
    "videos": [
     {
      "canal": "Jovem Pan News",
      "titulo": "Trump é pressionado a desistir de tarifa sobre aviões da Embraer",
      "url": "https://www.youtube.com/watch?v=fMzCro9-JXQ",
-     "por_hora": 2344
+     "por_hora": 2813
     }
    ]
   },
   {
-   "id": "249d29ad84",
-   "titulo": "Gasolina pode ficar mais cara com redução de desconto nos impostos federais",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS2h5MzJzdVU4Rk1GLXh4STdOR3Q3ZkxYdW16TDVwMUttX01UdnpmNkVSOGVWWkhyTEVlNEk5Wnhpd0NBNnNjMmdIZVV5Vld1UzJ0c29tMWJ4amV2Zk1ucjNnazdpTS1HTHVUWGIzdC1EYkl1N1lkMUw4UUtiU0tOMnE3aHU4NFo2alUxV0NXYVE4SzRMWjlEM1BKc2pWbks4azRZ?oc=5",
-   "veiculo": "MZ Notícia",
-   "publicado": "2027-01-01T12:45:01+00:00",
+   "id": "8f5f10245b",
+   "titulo": "Mercado de opções pode ser desafiador, mas oferece potencial de retornos expressivos; veja como buscar ganhos",
+   "url": "https://www.seudinheiro.com/2027/bolsa-dolar/mercado-de-opcoes-pode-ser-desafiador-mas-oferece-potencial-de-retornos-expressivos-veja-como-buscar-ganhos-lbrdbb128/",
+   "veiculo": "Seu Dinheiro",
+   "publicado": "2027-01-01T13:00:00+00:00",
    "temas": [
-    "economia",
     "mercado"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Gasolina+pode+ficar+mais+cara+com+redu%C3%A7%C3%A3o+desconto+nos",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "diariodenoticias.com.br",
-     "titulo": "Gasolina perde parte do desconto de impostos a partir de hoje; veja o que pode mudar no preço",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ29KbmUzcTFMRlgtYk1zRmd5Vy1jNERUa2JxYlVKZFhXTllNYzZwU25CWXRUOXQ0a3ZPVEhfQ1VEcm1LODVrcGJfTkw0V1lLLU5OdEdKWTBscERoekxHUDl5cC1SaXFrWG0tR1VoeEdKY0hTa3o1Y0ZpU0piYV82U0VIY2gyeFp0YkZwTEhn?oc=5"
-    }
-   ],
-   "score": 21.4
-  },
-  {
-   "id": "af9c663688",
-   "titulo": "Brasil fecha o ano com recorde de 15,3 mil empresas em recuperação e falência e R$ 250 bi em dívidas",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdGZ5U25TRmIyNUttUmhqQ25iSW52NGQ2bFktdklmeWFuNmU1bFdvVVg0bHVkMUtOSWV2ZDFQYzM1UlFZOVBBM2p0eURxU0lUZDlvSWRpSUI1TEl4bHc0a1ZlODVMZERoVC1tbThjSWVxUlpROERjdWszcldINFpycGszUlZIazd1RXR3VERWLUdHYkluOVBRWWkxOGE1WUltMW53VmZiaXhhNHd5QUt6U1Uwb01nNGNFWE9EdW5wOGhqMzEyZWxuSHAxZ1AxRVJwNXd5bTJ2WW8?oc=5",
-   "veiculo": "Blog do Roberto Gonçalves",
-   "publicado": "2027-01-01T12:44:22+00:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Brasil+fecha+ano+com+recorde+15%2C3+mil+empresas+recupera%C3%A7%C3%A3o",
+   "busca_video": "https://www.youtube.com/results?search_query=Mercado+op%C3%A7%C3%B5es+pode+ser+desafiador%2C+mas+oferece+potencial+retornos",
    "veiculos": 1,
    "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Blog do Roberto Gonçalves",
-     "titulo": "Brasil fecha o ano com recorde de 15,3 mil empresas em recuperação e falência e R$ 250 bi em dívidas",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdGZ5U25TRmIyNUttUmhqQ25iSW52NGQ2bFktdklmeWFuNmU1bFdvVVg0bHVkMUtOSWV2ZDFQYzM1UlFZOVBBM2p0eURxU0lUZDlvSWRpSUI1TEl4bHc0a1ZlODVMZERoVC1tbThjSWVxUlpROERjdWszcldINFpycGszUlZIazd1RXR3VERWLUdHYkluOVBRWWkxOGE1WUltMW53VmZiaXhhNHd5QUt6U1Uwb01nNGNFWE9EdW5wOGhqMzEyZWxuSHAxZ1AxRVJwNXd5bTJ2WW8?oc=5"
-    }
+   "outras": [],
+   "score": 20.7
+  },
+  {
+   "id": "0dd767fb32",
+   "titulo": "Réveillon de Copacabana reúne 2,6 milhões de pessoas e celebra chegada de 2027; veja vídeo",
+   "url": "https://www.youtube.com/watch?v=SZCKTBanZFs",
+   "veiculo": "UOL",
+   "publicado": "2027-01-01T11:31:43+00:00",
+   "temas": [
+    "economia"
    ],
-   "score": 21.4
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=R%C3%A9veillon+Copacabana+re%C3%BAne+2%2C6+milh%C3%B5es+pessoas+celebra+chegada+2027",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 20.7,
+   "video_url": "https://www.youtube.com/watch?v=SZCKTBanZFs",
+   "video_canal": "UOL",
+   "video_por_hora": 6613,
+   "video_acima_mediana": 8.4,
+   "videos": [
+    {
+     "canal": "UOL",
+     "titulo": "Réveillon de Copacabana reúne 2,6 milhões de pessoas e celebra chegada de 2027; veja vídeo",
+     "url": "https://www.youtube.com/watch?v=SZCKTBanZFs",
+     "por_hora": 6613
+    }
+   ]
   },
   {
    "id": "f4b9ea0a92",
@@ -1236,104 +898,179 @@
      "url": "https://www.moneytimes.com.br/indices-de-acoes-caem-pelo-quarto-dia-em-wall-street-e-encerram-ano-com-menores-ganhos-desde-2022-mazv/"
     }
    ],
-   "score": 21.0
+   "score": 20.2
   },
   {
-   "id": "76a53d3769",
-   "titulo": "Governo de S�o Paulo sanciona or�amento de R$ 411,2 bilh�es para 2027",
-   "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/31/governo-de-sao-paulo-sanciona-orcamento-de-r-4112-bilhoes-para-2027.htm",
-   "veiculo": "UOL Economia",
-   "publicado": "2026-12-31T21:18:00+00:00",
-   "temas": [
-    "economia",
-    "mercado",
-    "politica"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Governo+Paulo+sanciona+amento+411%2C2+bilh+para+2027",
-   "veiculos": 4,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "São Paulo sanciona orçamento de R$ 411,2 bilhões para 2027",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYkNwc0hRckpTRWNxcFVKYkFseDlJODBCSUNHMlM2UTNDU2dCNGhIYXdicGRKRVNWbnZtTFdIQnhMS1lVVUZhRFVmUFJIeHBZbjBfMGpNSkYwNjk4SDcxbmVzM3lCbTJ5eE1pVzdhc2ViM19ibmtBYW85dkVvNlpOemFVYXFDenBxTTNNd0NfaTc?oc=5"
-    },
-    {
-     "veiculo": "Portal Manaus Alerta",
-     "titulo": "Saúde e educação terão orçamento recorde de R$ 496,3 bilhões em 2027",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORi1jZEJLVFZNWEtURk8wWVZBRlhtTTVUaWMxSzhZX3A0YUNna2xYd042NEhEMVo0ODNkRWpRQUl5YlBIOXVQbU1zRllVekV5bFVSVHY5bHN4RWlpTmVqd0FNWnNwZll1LVUyaVRfallIQ3Rrd1ZSeml5YzZSYVI0TEtDcFdKcGpNNjZtT0o5RV9OajVFckpZRXpFTXBMUTlPWEV3?oc=5"
-    },
-    {
-     "veiculo": "G1",
-     "titulo": "Governo de MG sanciona teto de gastos para 2027",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWkR1QnBfVXRtclpoYm5sUnU2VWs2eGVYbG1NemZKY3RXUDA1cnhyT3hiX2VQSml5SnRmU0YzdFlaQklSbnlDZmlvTDVXSTMySjFWSEh4WjE4cWlFQTk2MjU3Q3k4UVUwYThKdXZvU3J6UlJxb1NiZ2x0eUgyN3NrYTRVU1kxb0dTTk4tY2VBV1BzU0hlbk10TVJ4aWdweF9YNkVGMmM0eGU3dXd0bGMzV0lUOFd6SXpIS1NQN2UwZnpJLURYSXdvbWtyb2JDUG5NdkhEMtIB4wFBVV95cUxNZTNDWFQ0Wm00ZkhCZHBwUGVfT1NESkRtUld5aDZnUHdUUmYxcGlyY1dmblBob3h2aXoxVnFkaVhMRGJkVnNWeE0xZkNhTFlranUtd2l5cm4zbVlIbU55REQ4WEZRSV9nMkxKenEwNEszQmMwQVJYbzJUT3ZCNGxOT0hfQVRuLTB5WXpEa0Zkd2UwMWFKd18zRG1Zc2kxLTRtUUpoYXNRMlhhc2tHY3RydkJPOXFuNUs5ZGZ0NDk5RndQTDByVlBXNE50QlQxX1FYRXZMRllnRndXOVpWVDlkMVVjbw?oc=5"
-    }
-   ],
-   "score": 21.0
-  },
-  {
-   "id": "03a2c09e0f",
-   "titulo": "Fux propõe extinguir Turmas e mudar regras de votação no STF",
-   "url": "https://www.youtube.com/watch?v=v8Qp5QaNKNw",
-   "veiculo": "Jovem Pan News",
-   "publicado": "2027-01-01T10:11:49+00:00",
+   "id": "5470389789",
+   "titulo": "Por que Lula e os governadores não tomarão posse em 1º de janeiro | #NewsManhã",
+   "url": "https://www.youtube.com/watch?v=Bzj0IadONBc",
+   "veiculo": "SBT News",
+   "publicado": "2027-01-01T15:16:33+00:00",
    "temas": [
     "mercado",
     "politica"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Fux+prop%C3%B5e+extinguir+Turmas+mudar+regras+vota%C3%A7%C3%A3o+STF",
+   "busca_video": "https://www.youtube.com/results?search_query=Por+que+Lula+governadores+n%C3%A3o+tomar%C3%A3o+posse+janeiro+NewsManh%C3%A3",
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 20.8,
-   "video_url": "https://www.youtube.com/watch?v=v8Qp5QaNKNw",
-   "video_canal": "Jovem Pan News",
-   "video_por_hora": 3698,
-   "video_acima_mediana": 8.7,
+   "score": 18.9,
+   "video_url": "https://www.youtube.com/watch?v=Bzj0IadONBc",
+   "video_canal": "SBT News",
+   "video_por_hora": 530,
+   "video_acima_mediana": 0.9,
    "videos": [
     {
-     "canal": "Jovem Pan News",
-     "titulo": "Fux propõe extinguir Turmas e mudar regras de votação no STF",
-     "url": "https://www.youtube.com/watch?v=v8Qp5QaNKNw",
-     "por_hora": 3698
+     "canal": "SBT News",
+     "titulo": "Por que Lula e os governadores não tomarão posse em 1º de janeiro | #NewsManhã",
+     "url": "https://www.youtube.com/watch?v=Bzj0IadONBc",
+     "por_hora": 530
     }
    ]
   },
   {
-   "id": "f4718fbc33",
-   "titulo": "Salário mínimo, aposentadoria, MEI e investimentos: O que muda a partir de 1º de janeiro de 2027",
-   "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/salario-minimo-aposentadoria-mei-e-investimentos-o-que-muda-a-partir-de-1o-de-janeiro-de-2027/",
-   "veiculo": "CNN Brasil",
-   "publicado": "2027-01-01T13:30:29+00:00",
+   "id": "254f6693df",
+   "titulo": "Partido Novo foi o que menos votou com Lula 3 na Câmara",
+   "url": "https://www.metropoles.com/colunas/andreza-matais/partido-novo-foi-o-que-menos-votou-com-lula-3-na-camara",
+   "veiculo": "Metrópoles",
+   "publicado": "2027-01-01T15:30:31+00:00",
    "temas": [
-    "comportamento",
+    "politica"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Partido+Novo+foi+que+menos+votou+com+Lula+C%C3%A2mara",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 18.8
+  },
+  {
+   "id": "f2ee0080a4",
+   "titulo": "Não ganhou na Mega da Virada? Veja quanto teria se investisse a aposta desde 2009",
+   "url": "https://www.infomoney.com.br/onde-investir/nao-ganhou-na-mega-da-virada-veja-quanto-teria-se-investisse-a-aposta-desde-2009/",
+   "veiculo": "InfoMoney",
+   "publicado": "2027-01-01T15:20:14+00:00",
+   "temas": [
     "economia",
     "mercado"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Sal%C3%A1rio+m%C3%ADnimo%2C+aposentadoria%2C+MEI+investimentos+que+muda+partir+janeiro",
+   "busca_video": "https://www.youtube.com/results?search_query=N%C3%A3o+ganhou+Mega+Virada+Veja+quanto+teria+investisse+aposta",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 18.7
+  },
+  {
+   "id": "328249b019",
+   "titulo": "Estudo aponta revolução de 1959, e não embargo, como principal causa da queda do PIB de Cuba",
+   "url": "https://www1.folha.uol.com.br/mercado/2027/01/estudo-aponta-revolucao-de-1959-e-nao-embargo-como-principal-causa-da-queda-do-pib-de-cuba.shtml",
+   "veiculo": "Folha",
+   "publicado": "2027-01-01T12:00:00-03:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Estudo+aponta+revolu%C3%A7%C3%A3o+1959%2C+n%C3%A3o+embargo%2C+como+principal+causa",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 18.5
+  },
+  {
+   "id": "5776841087",
+   "titulo": "Aneel marca fiscalização presencial no Rio de Janeiro após quedas de energia",
+   "url": "https://valor.globo.com/brasil/noticia/2027/01/01/aneel-marca-fiscalizao-presencial-no-rio-de-janeiro-aps-quedas-de-energia.ghtml",
+   "veiculo": "Valor",
+   "publicado": "2027-01-01T13:37:36+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Aneel+marca+fiscaliza%C3%A7%C3%A3o+presencial+Rio+Janeiro+ap%C3%B3s+quedas+energia",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 18.0
+  },
+  {
+   "id": "892ae748c3",
+   "titulo": "Sete apostas dividem prêmio de R$ 905 milhões da Mega da Virada",
+   "url": "https://www.metropoles.com/brasil/sete-apostas-dividem-premio-de-r-905-milhoes-da-mega-da-virada",
+   "veiculo": "Metrópoles",
+   "publicado": "2027-01-01T12:44:03-03:00",
+   "temas": [
+    "comportamento"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Sete+apostas+dividem+pr%C3%AAmio+905+milh%C3%B5es+Mega+Virada",
    "veiculos": 2,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "PE Notícias",
-     "titulo": "Novo salário mínimo, MEI e licença-paternidade maior: o que muda a partir de hoje",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPenozbTdncXUwNnVTdk1PVWRkZy1NNUVrTDFSYUpQcGNPVWpXN0JyWV9KTkljTnRfSGRzSWhrYTZBTm14WkNJRWdxRzQ4dElSTHdza3hlZ0MxV2tYR3o0aERKSWRId2hjRDBGR1lPUFlLekVBSEpSMWJ3T3phVFB6OWFWQ3ozQnhVaTEtS0FsaHNxZjZDVXBLRUVZOFlvcGphS3N3U1VZNEc3NGFhRWJucA?oc=5"
+     "veiculo": "Exame",
+     "titulo": "'Rei do Bolão' que organizou R$ 60 milhões em apostas ganha Mega da Virada e divide R$ 130 milhões",
+     "url": "https://exame.com/negocios/rei-do-bolao-que-organizou-r-60-milhoes-em-apostas-ganha-mega-da-virada-e-divide-r-130-milhoes/"
     }
    ],
-   "score": 20.7
+   "score": 17.8
   },
   {
-   "id": "ca499e3340",
-   "titulo": "Pacote fiscal: veja mudanças que começam a valer nesta sexta-feira",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-veja-mudancas-que-comecam-valer-nesta-sexta-feira",
-   "veiculo": "Agência Brasil",
-   "publicado": "2027-01-01T09:31:00-03:00",
+   "id": "8dc1b53c8e",
+   "titulo": "Bolsa Família 2027: Veja calendário completo de pagamentos e datas para janeiro",
+   "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/bolsa-familia-2027-veja-calendario-completo-de-pagamentos-e-datas-para-janeiro/",
+   "veiculo": "CNN Brasil",
+   "publicado": "2027-01-01T12:41:33+00:00",
+   "temas": [
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Bolsa+Fam%C3%ADlia+2027+Veja+calend%C3%A1rio+completo+pagamentos+datas+para",
+   "veiculos": 2,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "g1",
+     "titulo": "Bolsa Família 2027: veja as datas de pagamento de janeiro e o calendário completo",
+     "url": "https://g1.globo.com/economia/noticia/2027/01/01/bolsa-familia-2027-veja-as-datas-de-pagamento.ghtml"
+    }
+   ],
+   "score": 17.6
+  },
+  {
+   "id": "b3150b80b2",
+   "titulo": "Petróleo disparou mais de 40% em 2026, impulsionado pela guerra no Oriente Médio",
+   "url": "https://www1.folha.uol.com.br/mercado/2027/01/petroleo-disparou-mais-de-40-em-2026-impulsionado-pela-guerra-no-oriente-medio.shtml",
+   "veiculo": "Folha",
+   "publicado": "2027-01-01T09:33:00-03:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Petr%C3%B3leo+disparou+mais+40%25+2026%2C+impulsionado+pela+guerra+Oriente",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 17.5
+  },
+  {
+   "id": "161df8f488",
+   "titulo": "Trabuco é peça chave para valorização do real em 2027, dizem gigantes gestoras globais",
+   "url": "https://valor.globo.com/financas/intraday/post/2027/01/trabuco-e-peca-chave-para-valorizacao-do-real-em-2027-dizem-gigantes-gestoras-globais.ghtml",
+   "veiculo": "Valor",
+   "publicado": "2027-01-01T10:00:00+00:00",
    "temas": [
     "economia",
     "mercado",
@@ -1341,35 +1078,172 @@
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Pacote+fiscal+veja+mudan%C3%A7as+que+come%C3%A7am+valer+nesta+sexta",
+   "busca_video": "https://www.youtube.com/results?search_query=Trabuco+pe%C3%A7a+chave+para+valoriza%C3%A7%C3%A3o+real+2027%2C+dizem+gigantes",
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 20.3
+   "score": 17.5
   },
   {
-   "id": "9217aacd57",
-   "titulo": "Bolsa Família prorroga prazo para acompanhamento de saúde até 21 de janeiro",
-   "url": "https://www.metropoles.com/distrito-federal/bolsa-familia-prorroga-prazo-para-acompanhamento-de-saude-ate-21-de-janeiro",
-   "veiculo": "Metrópoles",
-   "publicado": "2027-01-01T12:30:41+00:00",
+   "id": "68413a8e51",
+   "titulo": "EUA x Irã: Trump diz que não há ação iminente contra o país | CNN NOVO DIA",
+   "url": "https://www.youtube.com/watch?v=eYOuyI88PcA",
+   "veiculo": "CNN Brasil",
+   "publicado": "2027-01-01T11:06:27.585625+00:00",
    "temas": [
-    "mercado",
-    "politica"
+    "mercado"
+   ],
+   "video": true,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=EUA+Ir%C3%A3+Trump+diz+que+n%C3%A3o+a%C3%A7%C3%A3o+iminente+contra",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 17.4,
+   "video_url": "https://www.youtube.com/watch?v=eYOuyI88PcA",
+   "video_canal": "CNN Brasil",
+   "video_por_hora": 6200,
+   "video_acima_mediana": 5.6,
+   "videos": [
+    {
+     "canal": "CNN Brasil",
+     "titulo": "EUA x Irã: Trump diz que não há ação iminente contra o país | CNN NOVO DIA",
+     "url": "https://www.youtube.com/watch?v=eYOuyI88PcA",
+     "por_hora": 6200
+    }
+   ]
+  },
+  {
+   "id": "85fe56d910",
+   "titulo": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
+   "url": "https://www.moneytimes.com.br/dividas-do-mei-serao-perdoadas-automaticamente-a-partir-desta-sexta-mazv/",
+   "veiculo": "Money Times",
+   "publicado": "2027-01-01T14:00:00+00:00",
+   "temas": [
+    "comportamento",
+    "economia"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Bolsa+Fam%C3%ADlia+prorroga+prazo+para+acompanhamento+sa%C3%BAde+at%C3%A9+janeiro",
+   "busca_video": "https://www.youtube.com/results?search_query=D%C3%ADvidas+MEI+ser%C3%A3o+perdoadas+automaticamente+partir+desta+sexta",
    "veiculos": 2,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Valor",
-     "titulo": "Bolsa Família e BPC: governo prorroga até junho de 2027 prazo para cadastro de biometria",
-     "url": "https://valor.globo.com/brasil/noticia/2026/12/31/bolsa-famlia-e-bpc-governo-prorroga-at-junho-de-2027-prazo-para-cadastro-de-biometria.ghtml"
+     "veiculo": "Agência Brasil",
+     "titulo": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta"
     }
    ],
-   "score": 20.3
+   "score": 17.1
+  },
+  {
+   "id": "05be61295f",
+   "titulo": "Ramuth sanciona orçamento recorde de R$ 411,2 bilhões para São Paulo",
+   "url": "https://www.youtube.com/watch?v=zIQY-Hi5hDs",
+   "veiculo": "Jovem Pan News",
+   "publicado": "2027-01-01T11:18:06+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Ramuth+sanciona+or%C3%A7amento+recorde+411%2C2+bilh%C3%B5es+para+S%C3%A3o+Paulo",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 17.1,
+   "video_url": "https://www.youtube.com/watch?v=zIQY-Hi5hDs",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 262,
+   "video_acima_mediana": 0.5,
+   "videos": [
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Ramuth sanciona orçamento recorde de R$ 411,2 bilhões para São Paulo",
+     "url": "https://www.youtube.com/watch?v=zIQY-Hi5hDs",
+     "por_hora": 262
+    }
+   ]
+  },
+  {
+   "id": "39fe9f46fc",
+   "titulo": "Grandes economias devem resistir ao impacto da IA sobre os empregos em 2027, aponta pesquisa do Financial Times",
+   "url": "https://c-level.folha.uol.com.br/ia/2027/01/grandes-economias-devem-resistir-ao-impacto-da-ia-sobre-os-empregos-em-2027-aponta-pesquisa-do-financial-times.shtml",
+   "veiculo": "Folha",
+   "publicado": "2027-01-01T10:30:00-03:00",
+   "temas": [
+    "economia",
+    "politica"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Grandes+economias+devem+resistir+impacto+sobre+empregos+2027%2C+aponta",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 16.9
+  },
+  {
+   "id": "e521e758ea",
+   "titulo": "Jovens priorizam independência financeira; economista explica como poupar | #NewsPrimeiraEdição",
+   "url": "https://www.youtube.com/watch?v=ZSTd1Jwg46E",
+   "veiculo": "SBT News",
+   "publicado": "2027-01-01T10:32:38+00:00",
+   "temas": [
+    "comportamento",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Jovens+priorizam+independ%C3%AAncia+financeira+economista+explica+como+poupar+NewsPrimeiraEdi%C3%A7%C3%A3o",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 16.8,
+   "video_url": "https://www.youtube.com/watch?v=ZSTd1Jwg46E",
+   "video_canal": "SBT News",
+   "video_por_hora": 353,
+   "video_acima_mediana": 0.6,
+   "videos": [
+    {
+     "canal": "SBT News",
+     "titulo": "Jovens priorizam independência financeira; economista explica como poupar | #NewsPrimeiraEdição",
+     "url": "https://www.youtube.com/watch?v=ZSTd1Jwg46E",
+     "por_hora": 353
+    }
+   ]
+  },
+  {
+   "id": "4b7ad265dd",
+   "titulo": "Em mensagem de final de ano, Fachin diz que país precisa de “choque republicano” | LIVE CNN",
+   "url": "https://www.youtube.com/watch?v=CJAFV8Qu1So",
+   "veiculo": "CNN Brasil",
+   "publicado": "2027-01-01T14:54:20+00:00",
+   "temas": [
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=mensagem+final+ano%2C+Fachin+diz+que+pa%C3%ADs+precisa+choque",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 16.7,
+   "video_url": "https://www.youtube.com/watch?v=CJAFV8Qu1So",
+   "video_canal": "CNN Brasil",
+   "video_por_hora": 601,
+   "video_acima_mediana": 0.5,
+   "videos": [
+    {
+     "canal": "CNN Brasil",
+     "titulo": "Em mensagem de final de ano, Fachin diz que país precisa de “choque republicano” | LIVE CNN",
+     "url": "https://www.youtube.com/watch?v=CJAFV8Qu1So",
+     "por_hora": 601
+    }
+   ]
   },
   {
    "id": "9ee1d838ec",
@@ -1383,35 +1257,19 @@
    "video": false,
    "declaracao": false,
    "busca_video": "https://www.youtube.com/results?search_query=Quem+ganhou+CDI+2026+Veja+melhores+piores+investimentos+renda",
-   "veiculos": 2,
+   "veiculos": 1,
    "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Seu Dinheiro",
-     "titulo": "Quem ganhou do CDI em 2026? Veja os melhores e piores investimentos de renda fixa no ano",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNlI0NGJzY2o1MFI0bzlieWdDbkdLNm5NcHhWSVMwOGdsX25leEUyMWE5OG9ZWVZybllMYTNtSDlReFdFLWNldkwxaTFpZkZYTUg2MDlCLTg3SmwyS01sOGFBUWFKUE10NzJWcW1JQm1ib1pPc3ZrMjZEMlNFd2d5bi1EVDY3MFY4RUtmQ3lEbUNsTkZuaGZsWklGZldoNWJvRG9rRGRDOG1GcUN1NnRvYm1YQWJyRml6NVdXZXhZaw?oc=5"
-    },
-    {
-     "veiculo": "Poder360",
-     "titulo": "Renda fixa lidera investimentos em 2026 e bitcoin fica em último",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaHV1NEo4OXl1cTN3VE50UlpUa0kxbG4xQkttak1CQWpWVDZUVXAtNnk4RTlaWG5pVFJ1c1RwRC0yZVZ4RU1VNWlTeVdiRnJ4TnFldVdscTN3d25BaEc2NTU4U2I0dXdPcktTQWZCS1p6X0Q1RU1ZUU5WSXlyMF85M0hlY0dueUZMblVXaTFZQlJpZElhelg4aEd2VUxjQ0pqNF9aXy1HdlJRdmpF?oc=5"
-    },
-    {
-     "veiculo": "Poder360",
-     "titulo": "Renda fixa lidera investimentos em 2026 e bitcoin fica em último",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaHV1NEo4OXl1cTN3VE50UlpUa0kxbG4xQkttak1CQWpWVDZUVXAtNnk4RTlaWG5pVFJ1c1RwRC0yZVZ4RU1VNWlTeVdiRnJ4TnFldVdscTN3d25BaEc2NTU4U2I0dXdPcktTQWZCS1p6X0Q1RU1ZUU5WSXlyMF85M0hlY0dueUZMblVXaTFZQlJpZElhelg4aEd2VUxjQ0pqNF9aXy1HdlJRdmpF?oc=5"
-    }
-   ],
-   "score": 20.3
+   "outras": [],
+   "score": 16.5
   }
  ],
  "falas_e_videos": [
   {
-   "id": "f5df464561",
-   "titulo": "Salário mínimo de R$ 1.743 entra em vigor nesta 6ª feira",
-   "url": "https://www.poder360.com.br/poder-economia/salario-minimo-de-r-1-743-entra-em-vigor-nesta-6a-feira/",
-   "veiculo": "Poder360",
-   "publicado": "2027-01-01T11:56:41+00:00",
+   "id": "f029fb2ece",
+   "titulo": "Salário mínimo de R$ 1.743 passa a valer nesta sexta",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta",
+   "veiculo": "Agência Brasil",
+   "publicado": "2027-01-01T15:27:20+00:00",
    "temas": [
     "comportamento",
     "economia",
@@ -1420,10 +1278,15 @@
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Sal%C3%A1rio+m%C3%ADnimo+1.743+entra+vigor+nesta+feira",
+   "busca_video": "https://www.youtube.com/results?search_query=Sal%C3%A1rio+m%C3%ADnimo+1.743+passa+valer+nesta+sexta",
    "veiculos": 6,
    "rotina": false,
    "outras": [
+    {
+     "veiculo": "Valor",
+     "titulo": "Salário mínimo de R$ 1.743 passa a valer a partir desta sexta-feira",
+     "url": "https://valor.globo.com/brasil/noticia/2027/01/01/salario-minimo-de-r-1743-passa-a-valer-a-partir-desta-sexta-feira.ghtml"
+    },
     {
      "veiculo": "CNN Brasil",
      "titulo": "Novo salário mínimo de R$ 1.743 passa a valer nesta sexta-feira (1°) | CNN NOVO DIA",
@@ -1438,30 +1301,25 @@
      "veiculo": "Folha",
      "titulo": "Salário mínimo sobe para R$ 1.743 nesta sexta (1º) e muda aposentadorias do INSS",
      "url": "https://www1.folha.uol.com.br/mercado/2027/01/salario-minimo-sobe-para-r-1743-nesta-sexta-1o-e-muda-aposentadorias-do-inss.shtml"
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Salário mínimo de R$ 1.743 passa a valer: o que muda no INSS, PIS/Pasep e outros benefícios",
-     "url": "https://g1.globo.com/economia/noticia/2027/01/01/salario-minimo-o-que-muda.ghtml"
     }
    ],
-   "score": 42.0,
+   "score": 44.2,
    "video_url": "https://www.youtube.com/watch?v=IhNZ55vkYzI",
    "video_canal": "SBT News",
-   "video_por_hora": 2218,
-   "video_acima_mediana": 4.1,
+   "video_por_hora": 6078,
+   "video_acima_mediana": 10.7,
    "videos": [
     {
      "canal": "SBT News",
      "titulo": "Novos salário-mínimo e licença-paternidade entram em vigor nesta sexta (1) | #NewsPrimeiraEdição",
      "url": "https://www.youtube.com/watch?v=IhNZ55vkYzI",
-     "por_hora": 2218
+     "por_hora": 6078
     },
     {
      "canal": "CNN Brasil",
      "titulo": "Novo salário mínimo de R$ 1.743 passa a valer nesta sexta-feira (1°) | CNN NOVO DIA",
      "url": "https://www.youtube.com/watch?v=KbbuKFdnmcI",
-     "por_hora": 1782
+     "por_hora": 5589
     }
    ]
   },
@@ -1503,25 +1361,185 @@
      "url": "https://www.youtube.com/watch?v=3zrDyp3eUHw"
     }
    ],
-   "score": 38.2,
+   "score": 37.5,
    "video_url": "https://www.youtube.com/watch?v=Q9SUicPSAmk",
    "video_canal": "Jovem Pan News",
-   "video_por_hora": 1511,
-   "video_acima_mediana": 3.6,
+   "video_por_hora": 1879,
+   "video_acima_mediana": 3.8,
    "videos": [
     {
      "canal": "Jovem Pan News",
      "titulo": "China ameaça retaliar após Trump sancionar lei contra veículos chineses",
      "url": "https://www.youtube.com/watch?v=Q9SUicPSAmk",
-     "por_hora": 1511
+     "por_hora": 1879
     },
     {
      "canal": "InfoMoney",
      "titulo": "Trump sanciona lei que proíbe veículos chineses nos EUA por 15 anos | InfoMoney News",
      "url": "https://www.youtube.com/watch?v=3zrDyp3eUHw",
-     "por_hora": 131
+     "por_hora": 129
     }
    ]
+  },
+  {
+   "id": "38a78686d9",
+   "titulo": "Governo federal prorroga desoneração da gasolina até 31 de janeiro",
+   "url": "https://valor.globo.com/brasil/noticia/2026/12/31/governo-federal-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro.ghtml",
+   "veiculo": "Valor",
+   "publicado": "2027-01-01T10:06:27.585625+00:00",
+   "temas": [
+    "economia",
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Governo+federal+prorroga+desonera%C3%A7%C3%A3o+gasolina+at%C3%A9+janeiro",
+   "veiculos": 7,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Jovem Pan News",
+     "titulo": "Governo prorroga desoneração da gasolina e do etanol",
+     "url": "https://www.youtube.com/watch?v=oxx0r2qnKa0"
+    },
+    {
+     "veiculo": "SBT News",
+     "titulo": "Governo Federal prorroga desoneração da gasolina, mas reduz desconto nos impostos | #SBTBrasil",
+     "url": "https://www.youtube.com/watch?v=3bTPaCRoy7E"
+    },
+    {
+     "veiculo": "Band Jornalismo",
+     "titulo": "Governo Lula reduz desoneração da gasolina e pressiona preços | Jornal da Band",
+     "url": "https://www.youtube.com/watch?v=xktlKtSy-CQ"
+    },
+    {
+     "veiculo": "Estadão",
+     "titulo": "Governo prorroga desoneração da gasolina até 31 de janeiro, mas reduz desconto em R$ 0,10",
+     "url": "https://www.estadao.com.br/economia/desconto-por-litro-da-gasolina-cai-r-010-em-janeiro/"
+    }
+   ],
+   "score": 36.7,
+   "video_url": "https://www.youtube.com/watch?v=oxx0r2qnKa0",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 483,
+   "video_acima_mediana": 1.0,
+   "videos": [
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Governo prorroga desoneração da gasolina e do etanol",
+     "url": "https://www.youtube.com/watch?v=oxx0r2qnKa0",
+     "por_hora": 483
+    },
+    {
+     "canal": "SBT News",
+     "titulo": "Governo Federal prorroga desoneração da gasolina, mas reduz desconto nos impostos | #SBTBrasil",
+     "url": "https://www.youtube.com/watch?v=3bTPaCRoy7E",
+     "por_hora": 406
+    },
+    {
+     "canal": "Band Jornalismo",
+     "titulo": "Governo Lula reduz desoneração da gasolina e pressiona preços | Jornal da Band",
+     "url": "https://www.youtube.com/watch?v=xktlKtSy-CQ",
+     "por_hora": 244
+    }
+   ]
+  },
+  {
+   "id": "ff76ebc162",
+   "titulo": "Fux propõe limitar decisões individuais no STF e extinguir Turmas",
+   "url": "https://www.poder360.com.br/poder-justica/fux-propoe-limitar-decisoes-individuais-no-stf-e-extinguir-turmas/",
+   "veiculo": "Poder360",
+   "publicado": "2027-01-01T15:50:54+00:00",
+   "temas": [
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Fux+prop%C3%B5e+limitar+decis%C3%B5es+individuais+STF+extinguir+Turmas",
+   "veiculos": 5,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Valor",
+     "titulo": "Fux propõe acabar com Turmas no STF e submeter todas decisões ao plenário",
+     "url": "https://valor.globo.com/politica/noticia/2027/01/01/fux-prope-acabar-com-turmas-no-stf-e-submeter-todas-decises-ao-plenrio.ghtml"
+    },
+    {
+     "veiculo": "Metrópoles",
+     "titulo": "Fux propõe extinguir Turmas do STF e restringir decisões monocráticas",
+     "url": "https://www.metropoles.com/brasil/fux-propoe-extinguir-turmas-do-stf-e-restringir-decisoes-monocraticas"
+    },
+    {
+     "veiculo": "Jovem Pan News",
+     "titulo": "Fux propõe extinguir Turmas e mudar regras de votação no STF",
+     "url": "https://www.youtube.com/watch?v=v8Qp5QaNKNw"
+    },
+    {
+     "veiculo": "GloboNews",
+     "titulo": "Fux propõe fim das Turmase limitação de decisões individuais no STF",
+     "url": "https://www.youtube.com/watch?v=CUJMUDHMUoU"
+    }
+   ],
+   "score": 35.6,
+   "video_url": "https://www.youtube.com/watch?v=v8Qp5QaNKNw",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 6800,
+   "video_acima_mediana": 13.6,
+   "videos": [
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Fux propõe extinguir Turmas e mudar regras de votação no STF",
+     "url": "https://www.youtube.com/watch?v=v8Qp5QaNKNw",
+     "por_hora": 6800
+    },
+    {
+     "canal": "GloboNews",
+     "titulo": "Fux propõe fim das Turmase limitação de decisões individuais no STF",
+     "url": "https://www.youtube.com/watch?v=CUJMUDHMUoU",
+     "por_hora": 4529
+    }
+   ]
+  },
+  {
+   "id": "9c1c87b143",
+   "titulo": "Confira os números da Mega da Virada de 2026",
+   "url": "https://www.moneytimes.com.br/confira-numeros-mega-da-virada-sorteio-rsgp/",
+   "veiculo": "Money Times",
+   "publicado": "2027-01-01T15:52:04+00:00",
+   "temas": [
+    "comportamento",
+    "mercado"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Confira+n%C3%BAmeros+Mega+Virada+2026",
+   "veiculos": 6,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "InfoMoney",
+     "titulo": "Mega da Virada 2026 teve mais de 139 mil apostas ganhadoras; veja quantas por faixa",
+     "url": "https://www.infomoney.com.br/consumo/mega-da-virada-2026-teve-mais-de-139-mil-apostas-ganhadoras-veja-quantas/"
+    },
+    {
+     "veiculo": "InfoMoney",
+     "titulo": "Mega da Virada 2026: sete apostas dividem prêmio",
+     "url": "https://www.infomoney.com.br/consumo/mega-da-virada-2026-sete-apostas-dividem-premio/"
+    },
+    {
+     "veiculo": "Exame",
+     "titulo": "Mega da Virada 2026: de onde são as apostas vencedoras do prêmio de R$ 905 milhões",
+     "url": "https://exame.com/invest/minhas-financas/mega-da-virada-2026-de-onde-sao-as-apostas-vencedoras-do-premio-de-r-905-milhoes/"
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Mega da Virada 2026: confira os números sorteados; sete apostas ganharam",
+     "url": "https://g1.globo.com/loterias/mega-sena/noticia/2027/01/01/mega-da-virada-2026-resultado.ghtml"
+    }
+   ],
+   "score": 32.9
   },
   {
    "id": "611b32ff6e",
@@ -1537,7 +1555,7 @@
    "video": true,
    "declaracao": false,
    "busca_video": "https://www.youtube.com/results?search_query=Come%C3%A7am+valer+novas+regras+para+licen%C3%A7a+paternidade.+Entenda",
-   "veiculos": 5,
+   "veiculos": 4,
    "rotina": false,
    "outras": [
     {
@@ -1561,17 +1579,85 @@
      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/01/aposentadoria-entenda-como-calcular.ghtml"
     }
    ],
-   "score": 35.3,
+   "score": 32.4,
    "video_url": "https://www.youtube.com/watch?v=uzgZnCM-qUc",
    "video_canal": "Jovem Pan News",
-   "video_por_hora": 1962,
-   "video_acima_mediana": 4.6,
+   "video_por_hora": 4195,
+   "video_acima_mediana": 8.4,
    "videos": [
     {
      "canal": "Jovem Pan News",
      "titulo": "Novas regras para aposentadoria começam a valer em 2027",
      "url": "https://www.youtube.com/watch?v=uzgZnCM-qUc",
-     "por_hora": 1962
+     "por_hora": 4195
+    }
+   ]
+  },
+  {
+   "id": "033728bf6c",
+   "titulo": "Vorcaro tem alta e voltará para a Papudinha após internação em Brasília",
+   "url": "https://valor.globo.com/financas/noticia/2026/12/31/vorcaro-tem-alta-e-voltar-para-a-papudinha-aps-internao-em-braslia.ghtml",
+   "veiculo": "Valor",
+   "publicado": "2027-01-01T12:39:25+00:00",
+   "temas": [
+    "mercado"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Vorcaro+tem+alta+voltar%C3%A1+para+Papudinha+ap%C3%B3s+interna%C3%A7%C3%A3o+Bras%C3%ADlia",
+   "veiculos": 7,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Jovem Pan News",
+     "titulo": "Daniel Vorcaro recebe alta médica e volta à Papudinha",
+     "url": "https://www.youtube.com/watch?v=X_etiAiVwFE"
+    },
+    {
+     "veiculo": "Money Times",
+     "titulo": "Vorcaro recebe alta e volta à Papudinha após dois dias internado com dores abdominais",
+     "url": "https://www.moneytimes.com.br/vorcaro-tem-alta-e-deixa-hospital-em-brasilia-apos-dois-dias-internado-com-dores-abdominais-mazv/"
+    },
+    {
+     "veiculo": "SBT News",
+     "titulo": "Daniel Vorcaro recebe alta hospitalar e volta à Papudinha | #JornaldoSBTNews",
+     "url": "https://www.youtube.com/watch?v=P4tnBswZeNk"
+    },
+    {
+     "veiculo": "UOL",
+     "titulo": "Vorcaro recebe alta e volta à prisão após ser internado com dor abdominal",
+     "url": "https://www.youtube.com/watch?v=u5BGRRccYZQ"
+    }
+   ],
+   "score": 29.9,
+   "video_url": "https://www.youtube.com/watch?v=X_etiAiVwFE",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 952,
+   "video_acima_mediana": 1.9,
+   "videos": [
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Daniel Vorcaro recebe alta médica e volta à Papudinha",
+     "url": "https://www.youtube.com/watch?v=X_etiAiVwFE",
+     "por_hora": 952
+    },
+    {
+     "canal": "SBT News",
+     "titulo": "Daniel Vorcaro recebe alta hospitalar e volta à Papudinha | #JornaldoSBTNews",
+     "url": "https://www.youtube.com/watch?v=P4tnBswZeNk",
+     "por_hora": 388
+    },
+    {
+     "canal": "UOL",
+     "titulo": "Vorcaro recebe alta e volta à prisão após ser internado com dor abdominal",
+     "url": "https://www.youtube.com/watch?v=u5BGRRccYZQ",
+     "por_hora": 372
+    },
+    {
+     "canal": "Record News",
+     "titulo": "Vorcaro recebe alta de hospital após internação e Brasília e volta para a Papudinha",
+     "url": "https://www.youtube.com/watch?v=YSNHomrSLog",
+     "por_hora": 156
     }
    ]
   },
@@ -1588,7 +1674,7 @@
    "video": true,
    "declaracao": false,
    "busca_video": "https://www.youtube.com/results?search_query=LCI%2C+LCA%2C+CRI+CRA+passam+ter+cobran%C3%A7a+partir+hoje",
-   "veiculos": 3,
+   "veiculos": 2,
    "rotina": false,
    "outras": [
     {
@@ -1597,223 +1683,88 @@
      "url": "https://www.youtube.com/watch?v=tTfVTap3jlo"
     },
     {
-     "veiculo": "SpaceMoney",
-     "titulo": "LCI e LCA novas pagam 5% de IR a partir de 1º de janeiro",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdkloMGVLc2ZDVGdaTVJjUjhOblhMd3dZMGtCQUZzeXowSkdxNGEyZzR5UnNDYnZSWUlVR0F6dXRKbl80c01yaTdkS3JsRXdkcWRyZERTVXZ1bUc5dHVqcnpXMFRKQUVyVkFVbzZyajVLZ01PYk5NRWtBYmp3bVctN3E5UnlHdkhRTnNReVRQbk5QamhtRGVxaWo0WC0?oc=5"
-    },
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "LCI e LCA novas pagam 5% de IR a partir de 1º de janeiro",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdkloMGVLc2ZDVGdaTVJjUjhOblhMd3dZMGtCQUZzeXowSkdxNGEyZzR5UnNDYnZSWUlVR0F6dXRKbl80c01yaTdkS3JsRXdkcWRyZERTVXZ1bUc5dHVqcnpXMFRKQUVyVkFVbzZyajVLZ01PYk5NRWtBYmp3bVctN3E5UnlHdkhRTnNReVRQbk5QamhtRGVxaWo0WC0?oc=5"
-    },
-    {
      "veiculo": "UOL Economia",
      "titulo": "LCI e LCA pagam IR a partir desta sexta (1�); veja o que muda nos pap�is",
      "url": "https://economia.uol.com.br/noticias/redacao/2027/01/01/lci-e-lca-terao-imposto-de-5-em-2027-veja-quem-segue-isento.ghtm"
     }
    ],
-   "score": 30.6,
+   "score": 27.3,
    "video_url": "https://www.youtube.com/watch?v=tTfVTap3jlo",
    "video_canal": "CNN Brasil",
-   "video_por_hora": 416,
-   "video_acima_mediana": 0.7,
+   "video_por_hora": 1614,
+   "video_acima_mediana": 1.5,
    "videos": [
     {
      "canal": "CNN Brasil",
      "titulo": "LCI, LCA, CRI e CRA passam a ter cobrança de 5% de IR a partir desta sexta (1°) | CNN MERCADO",
      "url": "https://www.youtube.com/watch?v=tTfVTap3jlo",
-     "por_hora": 416
+     "por_hora": 1614
     }
    ]
   },
   {
-   "id": "e30b512873",
-   "titulo": "Assista aqui ao sorteio da Mega da Virada de 2026",
-   "url": "https://www.moneytimes.com.br/assista-aqui-ao-sorteio-mega-da-virada-rsgp/",
-   "veiculo": "Money Times",
-   "publicado": "2027-01-01T14:04:04+00:00",
-   "temas": [
-    "comportamento",
-    "mercado"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Assista+aqui+sorteio+Mega+Virada+2026",
-   "veiculos": 5,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "InfoMoney",
-     "titulo": "Mega da Virada: começa o sorteio da premiação bilionária; assista",
-     "url": "https://www.infomoney.com.br/consumo/sorteio-mega-da-virada-2026-onde-assistir/"
-    },
-    {
-     "veiculo": "Money Times",
-     "titulo": "Mega da Virada 2026: prazo para apostas individuais termina, mas ainda dá tempo de disputar prêmio bilionário; veja como",
-     "url": "https://www.moneytimes.com.br/mega-da-virada-2026-prazo-para-apostas-individuais-termina-mas-ainda-tempo-disputar-premio-bilionario-rsgp/"
-    },
-    {
-     "veiculo": "Seu Dinheiro",
-     "titulo": "Mega da Virada 2026: prazo para apostas individuais termina, mas ainda há um jeito de disputar o prêmio de R$ 1 bilhão",
-     "url": "https://www.seudinheiro.com/2027/economia/mega-da-virada-2026-prazo-para-apostas-individuais-termina-mas-ainda-ha-um-jeito-de-disputar-premio-rsgp/"
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Mega da Virada 2026: prazo para apostas regulares já acabou; bolões vão até as 9h",
-     "url": "https://g1.globo.com/loterias/noticia/2026/12/31/mega-da-virada-2026-prazo-para-apostas-regulares-ja-acabou-boloes-vao-ate-as-9h-de-sexta.ghtml"
-    }
-   ],
-   "score": 30.0
-  },
-  {
-   "id": "033728bf6c",
-   "titulo": "Vorcaro tem alta e voltará para a Papudinha após internação em Brasília",
-   "url": "https://valor.globo.com/financas/noticia/2026/12/31/vorcaro-tem-alta-e-voltar-para-a-papudinha-aps-internao-em-braslia.ghtml",
-   "veiculo": "Valor",
-   "publicado": "2027-01-01T12:39:25+00:00",
-   "temas": [
-    "mercado"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Vorcaro+tem+alta+voltar%C3%A1+para+Papudinha+ap%C3%B3s+interna%C3%A7%C3%A3o+Bras%C3%ADlia",
-   "veiculos": 6,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Jovem Pan News",
-     "titulo": "Daniel Vorcaro recebe alta médica e volta à Papudinha",
-     "url": "https://www.youtube.com/watch?v=X_etiAiVwFE"
-    },
-    {
-     "veiculo": "Money Times",
-     "titulo": "Vorcaro recebe alta e volta à Papudinha após dois dias internado com dores abdominais",
-     "url": "https://www.moneytimes.com.br/vorcaro-tem-alta-e-deixa-hospital-em-brasilia-apos-dois-dias-internado-com-dores-abdominais-mazv/"
-    },
-    {
-     "veiculo": "Record News",
-     "titulo": "Vorcaro recebe alta de hospital após internação e Brasília e volta para a Papudinha",
-     "url": "https://www.youtube.com/watch?v=YSNHomrSLog"
-    },
-    {
-     "veiculo": "UOL",
-     "titulo": "Vorcaro recebe alta e volta à prisão após ser internado com dor abdominal",
-     "url": "https://www.youtube.com/watch?v=u5BGRRccYZQ"
-    }
-   ],
-   "score": 27.6,
-   "video_url": "https://www.youtube.com/watch?v=u5BGRRccYZQ",
-   "video_canal": "UOL",
-   "video_por_hora": 394,
-   "video_acima_mediana": 0.5,
-   "videos": [
-    {
-     "canal": "UOL",
-     "titulo": "Vorcaro recebe alta e volta à prisão após ser internado com dor abdominal",
-     "url": "https://www.youtube.com/watch?v=u5BGRRccYZQ",
-     "por_hora": 394
-    },
-    {
-     "canal": "Jovem Pan News",
-     "titulo": "Daniel Vorcaro recebe alta médica e volta à Papudinha",
-     "url": "https://www.youtube.com/watch?v=X_etiAiVwFE",
-     "por_hora": 248
-    },
-    {
-     "canal": "Record News",
-     "titulo": "Vorcaro recebe alta de hospital após internação e Brasília e volta para a Papudinha",
-     "url": "https://www.youtube.com/watch?v=YSNHomrSLog",
-     "por_hora": 150
-    }
-   ]
-  },
-  {
-   "id": "a9e895aaae",
-   "titulo": "Novo salário mínimo, jornada menor e reforma tributária: o que muda na economia em 2027",
-   "url": "https://exame.com/brasil/novo-salario-minimo-jornada-menor-e-reforma-tributaria-o-que-muda-em-2027/",
-   "veiculo": "Exame",
-   "publicado": "2027-01-01T12:00:13+00:00",
+   "id": "db17efb9eb",
+   "titulo": "Mega da Virada: aposta de R$ 6 leva R$ 129 milhões; veja o gasto de cada ganhador",
+   "url": "https://www.infomoney.com.br/consumo/mega-da-virada-aposta-de-r-6-leva-r-129-milhoes-veja-o-gasto-de-cada-ganhador/",
+   "veiculo": "InfoMoney",
+   "publicado": "2027-01-01T15:23:51+00:00",
    "temas": [
     "comportamento",
     "economia",
-    "mercado",
-    "politica"
+    "mercado"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Novo+sal%C3%A1rio+m%C3%ADnimo%2C+jornada+menor+reforma+tribut%C3%A1ria+que+muda",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Jovem Pan News",
-     "titulo": "O que muda na Reforma da Previdência em 2027? Advogado explica",
-     "url": "https://www.youtube.com/watch?v=ep0EOfaP0RA"
-    },
-    {
-     "veiculo": "Jovem Pan News",
-     "titulo": "O que muda na Reforma da Previdência em 2027? Advogado explica",
-     "url": "https://www.youtube.com/watch?v=phpJfU8pZXo"
-    }
-   ],
-   "score": 26.4,
-   "video_url": "https://www.youtube.com/watch?v=ep0EOfaP0RA",
-   "video_canal": "Jovem Pan News",
-   "video_por_hora": 775,
-   "video_acima_mediana": 1.8,
-   "videos": [
-    {
-     "canal": "Jovem Pan News",
-     "titulo": "O que muda na Reforma da Previdência em 2027? Advogado explica",
-     "url": "https://www.youtube.com/watch?v=ep0EOfaP0RA",
-     "por_hora": 775
-    },
-    {
-     "canal": "Jovem Pan News",
-     "titulo": "O que muda na Reforma da Previdência em 2027? Advogado explica",
-     "url": "https://www.youtube.com/watch?v=phpJfU8pZXo",
-     "por_hora": 437
-    }
-   ]
-  },
-  {
-   "id": "c358e3d243",
-   "titulo": "Réveillon de Copacabana reúne 2,6 milhões de pessoas | CNN NOVO DIA",
-   "url": "https://www.youtube.com/watch?v=0rYaE2r3sT8",
-   "veiculo": "CNN Brasil",
-   "publicado": "2027-01-01T11:31:43+00:00",
-   "temas": [
-    "economia"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=R%C3%A9veillon+Copacabana+re%C3%BAne+2%2C6+milh%C3%B5es+pessoas+CNN+NOVO+DIA",
+   "busca_video": "https://www.youtube.com/results?search_query=Mega+Virada+aposta+leva+129+milh%C3%B5es+veja+gasto+cada",
    "veiculos": 2,
    "rotina": false,
    "outras": [
     {
      "veiculo": "UOL",
-     "titulo": "Réveillon de Copacabana reúne 2,6 milhões de pessoas e celebra chegada de 2027; veja vídeo",
-     "url": "https://www.youtube.com/watch?v=SZCKTBanZFs"
+     "titulo": "Mega da Virada: sete apostas levam R$ 129 milhões cada;  veja os números",
+     "url": "https://www.youtube.com/watch?v=GBiSm6qqdk0"
     }
    ],
-   "score": 23.4,
-   "video_url": "https://www.youtube.com/watch?v=SZCKTBanZFs",
+   "score": 27.0,
+   "video_url": "https://www.youtube.com/watch?v=GBiSm6qqdk0",
    "video_canal": "UOL",
-   "video_por_hora": 3631,
-   "video_acima_mediana": 4.4,
+   "video_por_hora": 5620,
+   "video_acima_mediana": 7.1,
    "videos": [
     {
      "canal": "UOL",
-     "titulo": "Réveillon de Copacabana reúne 2,6 milhões de pessoas e celebra chegada de 2027; veja vídeo",
-     "url": "https://www.youtube.com/watch?v=SZCKTBanZFs",
-     "por_hora": 3631
-    },
+     "titulo": "Mega da Virada: sete apostas levam R$ 129 milhões cada;  veja os números",
+     "url": "https://www.youtube.com/watch?v=GBiSm6qqdk0",
+     "por_hora": 5620
+    }
+   ]
+  },
+  {
+   "id": "dc4728ee86",
+   "titulo": "Trump diz acreditar que família Castro vai deixar Cuba após ofensiva dos EUA | CNN NOVO DIA",
+   "url": "https://www.youtube.com/watch?v=EP3b3DRnuDc",
+   "veiculo": "CNN Brasil",
+   "publicado": "2027-01-01T12:42:59+00:00",
+   "temas": [
+    "politica"
+   ],
+   "video": true,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=Trump+diz+acreditar+que+fam%C3%ADlia+Castro+vai+deixar+Cuba",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 24.9,
+   "video_url": "https://www.youtube.com/watch?v=EP3b3DRnuDc",
+   "video_canal": "CNN Brasil",
+   "video_por_hora": 25889,
+   "video_acima_mediana": 23.5,
+   "videos": [
     {
      "canal": "CNN Brasil",
-     "titulo": "Réveillon de Copacabana reúne 2,6 milhões de pessoas | CNN NOVO DIA",
-     "url": "https://www.youtube.com/watch?v=0rYaE2r3sT8",
-     "por_hora": 1610
+     "titulo": "Trump diz acreditar que família Castro vai deixar Cuba após ofensiva dos EUA | CNN NOVO DIA",
+     "url": "https://www.youtube.com/watch?v=EP3b3DRnuDc",
+     "por_hora": 25889
     }
    ]
   },
@@ -1834,114 +1785,46 @@
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 23.3,
+   "score": 22.5,
    "video_url": "https://www.youtube.com/watch?v=3dBaXIa45hc",
    "video_canal": "InfoMoney",
-   "video_por_hora": 2,
-   "video_acima_mediana": 0.0,
+   "video_por_hora": 65,
+   "video_acima_mediana": 1.6,
    "videos": [
     {
      "canal": "InfoMoney",
      "titulo": "Imposto na Renda Fixa: Vale a pena antecipar investimentos em títulos isentos? | Onde Investir",
      "url": "https://www.youtube.com/watch?v=3dBaXIa45hc",
-     "por_hora": 2
+     "por_hora": 65
     }
    ]
   },
   {
-   "id": "e79a9ee9c7",
-   "titulo": "Fiscalização de propriedades: nova regra para crédito rural é adiada | Agro Band",
-   "url": "https://www.youtube.com/watch?v=RoTP0C93IJI",
-   "veiculo": "Band Jornalismo",
-   "publicado": "2027-01-01T12:09:04+00:00",
+   "id": "c3986d89a1",
+   "titulo": "NEWS MANHÃ | 01/01/2027",
+   "url": "https://www.youtube.com/watch?v=SeWiiV6Lp2c",
+   "veiculo": "SBT News",
+   "publicado": "2027-01-01T14:04:45+00:00",
    "temas": [
-    "economia",
-    "mercado",
-    "politica"
+    "mercado"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Fiscaliza%C3%A7%C3%A3o+propriedades+nova+regra+para+cr%C3%A9dito+rural+adiada+Agro",
+   "busca_video": "https://www.youtube.com/results?search_query=NEWS+MANH%C3%83+2027",
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 23.2,
-   "video_url": "https://www.youtube.com/watch?v=RoTP0C93IJI",
-   "video_canal": "Band Jornalismo",
-   "video_por_hora": 86,
-   "video_acima_mediana": 0.4,
+   "score": 21.9,
+   "video_url": "https://www.youtube.com/watch?v=SeWiiV6Lp2c",
+   "video_canal": "SBT News",
+   "video_por_hora": 14347,
+   "video_acima_mediana": 25.3,
    "videos": [
     {
-     "canal": "Band Jornalismo",
-     "titulo": "Fiscalização de propriedades: nova regra para crédito rural é adiada | Agro Band",
-     "url": "https://www.youtube.com/watch?v=RoTP0C93IJI",
-     "por_hora": 86
-    }
-   ]
-  },
-  {
-   "id": "7539e747e2",
-   "titulo": "IPTU e IPVA: veja quando vale a pena pagar à vista ou parcelar",
-   "url": "https://www.youtube.com/watch?v=dfh5nveod_I",
-   "veiculo": "Band Jornalismo",
-   "publicado": "2027-01-01T08:01:03+00:00",
-   "temas": [
-    "economia",
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=IPTU+IPVA+veja+quando+vale+pena+pagar+vista+parcelar",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 22.8,
-   "video_url": "https://www.youtube.com/watch?v=dfh5nveod_I",
-   "video_canal": "Band Jornalismo",
-   "video_por_hora": 737,
-   "video_acima_mediana": 3.6,
-   "videos": [
-    {
-     "canal": "Band Jornalismo",
-     "titulo": "IPTU e IPVA: veja quando vale a pena pagar à vista ou parcelar",
-     "url": "https://www.youtube.com/watch?v=dfh5nveod_I",
-     "por_hora": 737
-    }
-   ]
-  },
-  {
-   "id": "13873834e2",
-   "titulo": "Aéreas dos EUA pedem a Trump que não imponha tarifa de 10% sobre aviões brasileiros",
-   "url": "https://www1.folha.uol.com.br/mercado/2026/12/aereas-dos-eua-pedem-a-trump-que-nao-imponha-tarifa-de-10-sobre-avioes-brasileiros.shtml",
-   "veiculo": "Folha",
-   "publicado": "2027-01-01T10:35:11+00:00",
-   "temas": [
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=A%C3%A9reas+dos+EUA+pedem+Trump+que+n%C3%A3o+imponha+tarifa",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Jovem Pan News",
-     "titulo": "Trump é pressionado a desistir de tarifa sobre aviões da Embraer",
-     "url": "https://www.youtube.com/watch?v=fMzCro9-JXQ"
-    }
-   ],
-   "score": 21.5,
-   "video_url": "https://www.youtube.com/watch?v=fMzCro9-JXQ",
-   "video_canal": "Jovem Pan News",
-   "video_por_hora": 2344,
-   "video_acima_mediana": 5.5,
-   "videos": [
-    {
-     "canal": "Jovem Pan News",
-     "titulo": "Trump é pressionado a desistir de tarifa sobre aviões da Embraer",
-     "url": "https://www.youtube.com/watch?v=fMzCro9-JXQ",
-     "por_hora": 2344
+     "canal": "SBT News",
+     "titulo": "NEWS MANHÃ | 01/01/2027",
+     "url": "https://www.youtube.com/watch?v=SeWiiV6Lp2c",
+     "por_hora": 14347
     }
    ]
   }
@@ -1952,60 +1835,34 @@
    "url": "https://www.youtube.com/watch?v=EP3b3DRnuDc",
    "canal": "CNN Brasil",
    "publicado": "2027-01-01T12:42:59+00:00",
-   "views": 15056,
-   "por_hora": 10788,
-   "acima_mediana": 19.2,
+   "views": 87798,
+   "por_hora": 25889,
+   "acima_mediana": 23.5,
    "temas": [
     "politica"
    ]
   },
   {
-   "titulo": "EUA x Irã: Trump diz que não há ação iminente contra o país | CNN NOVO DIA",
-   "url": "https://www.youtube.com/watch?v=eYOuyI88PcA",
-   "canal": "CNN Brasil",
-   "publicado": "2027-01-01T10:36:38+00:00",
-   "views": 22823,
-   "por_hora": 6518,
-   "acima_mediana": 11.6,
+   "titulo": "NEWS MANHÃ | 01/01/2027",
+   "url": "https://www.youtube.com/watch?v=SeWiiV6Lp2c",
+   "canal": "SBT News",
+   "publicado": "2027-01-01T14:04:45+00:00",
+   "views": 29103,
+   "por_hora": 14347,
+   "acima_mediana": 25.3,
    "temas": [
     "mercado"
-   ]
-  },
-  {
-   "titulo": "EUA x Cuba: governo cubano solta líder opositor, mas ONG afirma que ele segue em prisão domiciliar",
-   "url": "https://www.youtube.com/watch?v=XnkOeKI5zB0",
-   "canal": "UOL",
-   "publicado": "2026-12-31T17:06:43.420912+00:00",
-   "views": 125000,
-   "por_hora": 5952,
-   "acima_mediana": 7.2,
-   "temas": [
-    "politica"
-   ]
-  },
-  {
-   "titulo": "Fux propõe fim das Turmase limitação de decisões individuais no STF",
-   "url": "https://www.youtube.com/watch?v=CUJMUDHMUoU",
-   "canal": "GloboNews",
-   "publicado": "2027-01-01T01:43:19+00:00",
-   "views": 46801,
-   "por_hora": 3777,
-   "acima_mediana": 4.4,
-   "temas": [
-    "mercado",
-    "politica"
    ]
   },
   {
    "titulo": "Fux propõe extinguir Turmas e mudar regras de votação no STF",
    "url": "https://www.youtube.com/watch?v=v8Qp5QaNKNw",
    "canal": "Jovem Pan News",
-   "publicado": "2027-01-01T10:11:49+00:00",
-   "views": 14477,
-   "por_hora": 3698,
-   "acima_mediana": 8.7,
+   "publicado": "2027-01-01T11:06:27.585625+00:00",
+   "views": 34000,
+   "por_hora": 6800,
+   "acima_mediana": 13.6,
    "temas": [
-    "mercado",
     "politica"
    ]
   },
@@ -2014,47 +1871,23 @@
    "url": "https://www.youtube.com/watch?v=SZCKTBanZFs",
    "canal": "UOL",
    "publicado": "2027-01-01T11:31:43+00:00",
-   "views": 9380,
-   "por_hora": 3631,
-   "acima_mediana": 4.4,
+   "views": 30279,
+   "por_hora": 6613,
+   "acima_mediana": 8.4,
    "temas": [
     "economia"
    ]
   },
   {
-   "titulo": "LULA, VENCEU O BOLETO! CADÊ O FIM DA FOME?",
-   "url": "https://www.youtube.com/watch?v=qu6Qiyd_zuY",
-   "canal": "Flávio Bolsonaro",
-   "publicado": "2027-01-01T01:14:44+00:00",
-   "views": 36100,
-   "por_hora": 2806,
+   "titulo": "EUA x Irã: Trump diz que não há ação iminente contra o país | CNN NOVO DIA",
+   "url": "https://www.youtube.com/watch?v=eYOuyI88PcA",
+   "canal": "CNN Brasil",
+   "publicado": "2027-01-01T11:06:27.585625+00:00",
+   "views": 31000,
+   "por_hora": 6200,
    "acima_mediana": 5.6,
    "temas": [
-    "politica"
-   ]
-  },
-  {
-   "titulo": "NEWS NOITE | 31/12/2026",
-   "url": "https://www.youtube.com/watch?v=Cd08tLxg_K8",
-   "canal": "SBT News",
-   "publicado": "2027-01-01T01:04:48+00:00",
-   "views": 30543,
-   "por_hora": 2344,
-   "acima_mediana": 4.3,
-   "temas": [
-    "economia"
-   ]
-  },
-  {
-   "titulo": "Trump é pressionado a desistir de tarifa sobre aviões da Embraer",
-   "url": "https://www.youtube.com/watch?v=fMzCro9-JXQ",
-   "canal": "Jovem Pan News",
-   "publicado": "2027-01-01T10:35:11+00:00",
-   "views": 8265,
-   "por_hora": 2344,
-   "acima_mediana": 5.5,
-   "temas": [
-    "politica"
+    "mercado"
    ]
   },
   {
@@ -2062,35 +1895,63 @@
    "url": "https://www.youtube.com/watch?v=IhNZ55vkYzI",
    "canal": "SBT News",
    "publicado": "2027-01-01T09:59:14+00:00",
-   "views": 9149,
-   "por_hora": 2218,
-   "acima_mediana": 4.1,
+   "views": 37199,
+   "por_hora": 6078,
+   "acima_mediana": 10.7,
    "temas": [
     "economia",
     "comportamento"
    ]
   },
   {
-   "titulo": "AO VIVO:  LULA INICIA 4º MANDATO COM DESAFIOS PARA GOVERNAR | LIVE CNN",
-   "url": "https://www.youtube.com/watch?v=Trl5zdha9bs",
-   "canal": "CNN Brasil",
-   "publicado": "2026-12-31T18:06:41+00:00",
-   "views": 41411,
-   "por_hora": 2070,
-   "acima_mediana": 3.7,
+   "titulo": "EUA x Cuba: governo cubano solta líder opositor, mas ONG afirma que ele segue em prisão domiciliar",
+   "url": "https://www.youtube.com/watch?v=XnkOeKI5zB0",
+   "canal": "UOL",
+   "publicado": "2026-12-31T17:06:27.585625+00:00",
+   "views": 134000,
+   "por_hora": 5826,
+   "acima_mediana": 7.4,
    "temas": [
     "politica"
    ]
   },
   {
-   "titulo": "Centrão percebeu que será mais competitivo com o governo Lula; bolsonarismo virou inimigo | Borges",
-   "url": "https://www.youtube.com/watch?v=Z7FY-2AgGGU",
+   "titulo": "Mega da Virada: sete apostas levam R$ 129 milhões cada;  veja os números",
+   "url": "https://www.youtube.com/watch?v=GBiSm6qqdk0",
    "canal": "UOL",
-   "publicado": "2026-12-31T21:06:43.420912+00:00",
-   "views": 35000,
-   "por_hora": 2059,
-   "acima_mediana": 2.5,
+   "publicado": "2027-01-01T15:19:44+00:00",
+   "views": 4377,
+   "por_hora": 5620,
+   "acima_mediana": 7.1,
    "temas": [
+    "mercado",
+    "comportamento"
+   ]
+  },
+  {
+   "titulo": "Novo salário mínimo de R$ 1.743 passa a valer nesta sexta-feira (1°) | CNN NOVO DIA",
+   "url": "https://www.youtube.com/watch?v=KbbuKFdnmcI",
+   "canal": "CNN Brasil",
+   "publicado": "2027-01-01T11:50:50+00:00",
+   "views": 23812,
+   "por_hora": 5589,
+   "acima_mediana": 5.1,
+   "temas": [
+    "mercado",
+    "economia",
+    "comportamento"
+   ]
+  },
+  {
+   "titulo": "Fux propõe fim das Turmase limitação de decisões individuais no STF",
+   "url": "https://www.youtube.com/watch?v=CUJMUDHMUoU",
+   "canal": "GloboNews",
+   "publicado": "2027-01-01T01:43:19+00:00",
+   "views": 65154,
+   "por_hora": 4529,
+   "acima_mediana": 5.3,
+   "temas": [
+    "mercado",
     "politica"
    ]
   },
@@ -2099,22 +1960,46 @@
    "url": "https://www.youtube.com/watch?v=uzgZnCM-qUc",
    "canal": "Jovem Pan News",
    "publicado": "2027-01-01T10:55:03+00:00",
-   "views": 6268,
-   "por_hora": 1962,
-   "acima_mediana": 4.6,
+   "views": 21774,
+   "por_hora": 4195,
+   "acima_mediana": 8.4,
    "temas": [
     "mercado",
     "comportamento"
    ]
   },
   {
-   "titulo": "Lula diz que 'lambeção de botas a Trump é desnecessária' e relembra reunião da cúpula do G20",
-   "url": "https://www.youtube.com/watch?v=H5GFHi9bSp4",
+   "titulo": "LULA, VENCEU O BOLETO! CADÊ O FIM DA FOME?",
+   "url": "https://www.youtube.com/watch?v=qu6Qiyd_zuY",
+   "canal": "Flávio Bolsonaro",
+   "publicado": "2027-01-01T01:14:44+00:00",
+   "views": 43928,
+   "por_hora": 2956,
+   "acima_mediana": 5.9,
+   "temas": [
+    "politica"
+   ]
+  },
+  {
+   "titulo": "Trump é pressionado a desistir de tarifa sobre aviões da Embraer",
+   "url": "https://www.youtube.com/watch?v=fMzCro9-JXQ",
+   "canal": "Jovem Pan News",
+   "publicado": "2027-01-01T10:35:11+00:00",
+   "views": 15529,
+   "por_hora": 2813,
+   "acima_mediana": 5.6,
+   "temas": [
+    "politica"
+   ]
+  },
+  {
+   "titulo": "Centrão percebeu que será mais competitivo com o governo Lula; bolsonarismo virou inimigo | Borges",
+   "url": "https://www.youtube.com/watch?v=Z7FY-2AgGGU",
    "canal": "UOL",
-   "publicado": "2026-12-31T18:06:43.420912+00:00",
-   "views": 37000,
-   "por_hora": 1850,
-   "acima_mediana": 2.2,
+   "publicado": "2026-12-31T21:06:27.585625+00:00",
+   "views": 46000,
+   "por_hora": 2421,
+   "acima_mediana": 3.1,
    "temas": [
     "politica"
    ]
@@ -2124,9 +2009,9 @@
    "url": "https://www.youtube.com/watch?v=pUKsvyliCg0",
    "canal": "Poder360",
    "publicado": "2026-12-31T21:19:47+00:00",
-   "views": 30622,
-   "por_hora": 1825,
-   "acima_mediana": 12.6,
+   "views": 37963,
+   "por_hora": 2022,
+   "acima_mediana": 14.4,
    "temas": [
     "politica"
    ]
@@ -2135,161 +2020,198 @@
  "faro": [
   {
    "tipo": "pauta",
-   "titulo": "Pacote fiscal começa a valer: corte de benefícios no IR dobra para 20% hoje; veja a conta do lucro presumido",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLYmowM0ZLQTNrWFp2U3R6Njg0VzV2VG9Yd08zd19vUUUtcnBsX0otME5YZmNORHZUTDBtZl9rZnhqR2UyRTF0ZU13bjMtRkZIZF9qT1R3Yzk3U1ZBQU8xajQyNHVITkZ0S0t5d0hJbUF3WEFwV3o1N1VUczBuUQ?oc=5",
+   "titulo": "Fux propõe limitar decisões individuais no STF e extinguir Turmas",
+   "url": "https://www.poder360.com.br/poder-justica/fux-propoe-limitar-decisoes-individuais-no-stf-e-extinguir-turmas/",
    "veiculos": [
-    "melhorinvestimento.net"
-   ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2027-01-01T10:49-03:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "forca": 32.9,
-   "porque": "só 1 veículo (melhorinvestimento.net); apareceu às 10h49"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "Bitcoin perde mais de 42% em 2026 e juros elevados fortalecem os investimentos conservadores",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdkVPVERxZmctSnZGZm9ocXg0UTBPVjZiR2hPMnVKRkFmMzJENWJXeFF2Z01XQmk1RDlRcmJ0RnpxVkZjNGk4a2dHNnY1Q3FUTFp1eXptN1E3bXZaTjF6V0x6cng5S01MWXE4Nzh4bHA3S0QtQkdXQlJlbjI5WTJmMVhBMWVpZHBIRXozSk9UWUlZN3RZdWRScWRPU1lkcy14Zlg5cTczY3dEWFV4cVZkQXNrV1IxajJKLVBxQnNLdnRJdFA4b2NNZzl3?oc=5",
-   "veiculos": [
-    "Bahia sem Fronteiras"
-   ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2027-01-01T10:58-03:00",
-   "temas": [
-    "mercado"
-   ],
-   "forca": 29.9,
-   "porque": "só 1 veículo (Bahia sem Fronteiras); apareceu às 10h58"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "Aneel marca fiscalização presencial no Rio de Janeiro após quedas de energia",
-   "url": "https://valor.globo.com/brasil/noticia/2027/01/01/aneel-marca-fiscalizao-presencial-no-rio-de-janeiro-aps-quedas-de-energia.ghtml",
-   "veiculos": [
+    "Metrópoles",
+    "Poder360",
     "Valor"
    ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2027-01-01T10:37-03:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "forca": 26.8,
-   "porque": "só 1 veículo (Valor); apareceu às 10h37"
-  },
-  {
-   "tipo": "video",
-   "titulo": "Fux propõe extinguir Turmas e mudar regras de votação no STF",
-   "url": "https://www.youtube.com/watch?v=v8Qp5QaNKNw",
-   "video_url": "https://www.youtube.com/watch?v=v8Qp5QaNKNw",
-   "canal": "Jovem Pan News",
-   "views_h": 3698,
-   "acima_mediana": 8.7,
-   "publicado": "2027-01-01T07:11-03:00",
-   "veiculos": [],
-   "qtd_veiculos": 0,
+   "qtd_veiculos": 3,
+   "primeira_vez": "2027-01-01T12:28-03:00",
    "temas": [
     "mercado",
     "politica"
    ],
-   "forca": 25.8,
-   "porque": "vídeo do Jovem Pan News com 3.698 views/h (8.7x o normal do canal); nenhum veículo deu ainda"
+   "forca": 39.6,
+   "porque": "só 3 veículos (Metrópoles, Poder360, Valor); apareceu às 12h28"
   },
   {
    "tipo": "pauta",
-   "titulo": "Grandes economias devem resistir ao impacto da IA sobre os empregos em 2027, aponta pesquisa do Financial Times",
-   "url": "https://c-level.folha.uol.com.br/ia/2027/01/grandes-economias-devem-resistir-ao-impacto-da-ia-sobre-os-empregos-em-2027-aponta-pesquisa-do-financial-times.shtml",
-   "veiculos": [
-    "Folha"
-   ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2027-01-01T10:30-03:00",
-   "temas": [
-    "economia",
-    "politica"
-   ],
-   "forca": 25.7,
-   "porque": "só 1 veículo (Folha); apareceu às 10h30"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "S&P 500 em 2026 sobe 6,13%; veja quanto rendeu em reais para o brasileiro",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wNjFHTEFHWlE5WmNpS2p6SFhIOFVlTkZ2Z2t3WHJVRkNkQy1SWFdhbDR6ZmZReVF4dHo1eEl1dEwxTXpkMGJ3N1RldDEtLVBkQ1VnbUhYUGExczhsYnVwWFVFNjI2cmR1dHdKZU5udk9JVjd6M1BsR0pJcw?oc=5",
-   "veiculos": [
-    "melhorinvestimento.net"
-   ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2027-01-01T11:04-03:00",
-   "temas": [
-    "mercado"
-   ],
-   "forca": 24.0,
-   "porque": "só 1 veículo (melhorinvestimento.net); apareceu às 11h04"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "Vale a pena financiar imóvel em 2027? Veja simulações de entrada, parcela e renda",
-   "url": "https://exame.com/mercado-imobiliario/vale-a-pena-financiar-imovel-em-2027-veja-simulacoes-de-entrada-parcela-e-renda/",
-   "veiculos": [
-    "Exame"
-   ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2027-01-01T11:00-03:00",
-   "temas": [
-    "mercado"
-   ],
-   "forca": 24.0,
-   "porque": "só 1 veículo (Exame); apareceu às 11h00"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "Calor no Brasil: altas temperaturas e desidratação aumentam o risco de AVC",
-   "url": "https://www.metropoles.com/saude/calor-no-brasil-altas-temperaturas-e-desidratacao-aumentam-o-risco-de-avc",
-   "veiculos": [
-    "Metrópoles"
-   ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2027-01-01T11:00-03:00",
-   "temas": [
-    "mercado"
-   ],
-   "forca": 24.0,
-   "porque": "só 1 veículo (Metrópoles); apareceu às 11h00"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "SP tem alta de homicídios em novembro em meio a corpos desovados; roubos caem",
-   "url": "https://www.infomoney.com.br/brasil/sp-tem-alta-de-homicidios-em-novembro-em-meio-a-corpos-desovados-roubos-caem/",
+   "titulo": "Mega da Virada: aposta de R$ 6 leva R$ 129 milhões; veja o gasto de cada ganhador",
+   "url": "https://www.infomoney.com.br/consumo/mega-da-virada-aposta-de-r-6-leva-r-129-milhoes-veja-o-gasto-de-cada-ganhador/",
    "veiculos": [
     "InfoMoney"
    ],
    "qtd_veiculos": 1,
-   "primeira_vez": "2027-01-01T10:55-03:00",
+   "primeira_vez": "2027-01-01T12:23-03:00",
    "temas": [
+    "comportamento",
+    "economia",
     "mercado"
    ],
-   "forca": 23.9,
-   "porque": "só 1 veículo (InfoMoney); apareceu às 10h55"
+   "forca": 35.0,
+   "porque": "só 1 veículo (InfoMoney); apareceu às 12h23"
   },
   {
    "tipo": "pauta",
-   "titulo": "2027 será um ano melhor na opinião de 58% e pior para 21%, diz Datafolha",
-   "url": "https://valor.globo.com/politica/noticia/2027/01/01/2027-sera-um-ano-melhor-na-opiniao-de-58percent-e-pior-para-21percent-diz-datafolha.ghtml",
+   "titulo": "Lula sanciona diretrizes do Orçamento de 2027; meta é superávit de R$ 73 bi",
+   "url": "https://www.metropoles.com/brasil/lula-sanciona-diretrizes-do-orcamento-de-2027-meta-e-superavit-de-r-73-bi",
    "veiculos": [
-    "Valor"
+    "Metrópoles"
    ],
    "qtd_veiculos": 1,
-   "primeira_vez": "2027-01-01T11:00-03:00",
+   "primeira_vez": "2027-01-01T12:52-03:00",
+   "temas": [
+    "economia",
+    "politica"
+   ],
+   "forca": 32.9,
+   "porque": "só 1 veículo (Metrópoles); apareceu às 12h52"
+  },
+  {
+   "tipo": "pauta",
+   "titulo": "Petrobras anuncia queda de 20,9% no preço do QAV para distribuidoras",
+   "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/petrobras-anuncia-queda-de-209-no-preco-do-qav-para-distribuidoras/",
+   "veiculos": [
+    "CNN Brasil",
+    "Estadão",
+    "Money Times"
+   ],
+   "qtd_veiculos": 3,
+   "primeira_vez": "2027-01-01T10:30-03:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "forca": 31.6,
+   "porque": "só 3 veículos (CNN Brasil, Estadão, Money Times); apareceu às 10h30"
+  },
+  {
+   "tipo": "video",
+   "titulo": "NEWS MANHÃ | 01/01/2027",
+   "url": "https://www.youtube.com/watch?v=SeWiiV6Lp2c",
+   "video_url": "https://www.youtube.com/watch?v=SeWiiV6Lp2c",
+   "canal": "SBT News",
+   "views_h": 14347,
+   "acima_mediana": 25.3,
+   "publicado": "2027-01-01T11:04-03:00",
+   "veiculos": [],
+   "qtd_veiculos": 0,
+   "temas": [
+    "mercado"
+   ],
+   "forca": 31.2,
+   "porque": "vídeo do SBT News com 14.347 views/h (25.3x o normal do canal); nenhum veículo deu ainda"
+  },
+  {
+   "tipo": "pauta",
+   "titulo": "Partido Novo foi o que menos votou com Lula 3 na Câmara",
+   "url": "https://www.metropoles.com/colunas/andreza-matais/partido-novo-foi-o-que-menos-votou-com-lula-3-na-camara",
+   "veiculos": [
+    "Metrópoles"
+   ],
+   "qtd_veiculos": 1,
+   "primeira_vez": "2027-01-01T12:30-03:00",
    "temas": [
     "politica"
    ],
-   "forca": 23.0,
-   "porque": "só 1 veículo (Valor); apareceu às 11h00"
+   "forca": 26.8,
+   "porque": "só 1 veículo (Metrópoles); apareceu às 12h30"
+  },
+  {
+   "tipo": "pauta",
+   "titulo": "Não ganhou na Mega da Virada? Veja quanto teria se investisse a aposta desde 2009",
+   "url": "https://www.infomoney.com.br/onde-investir/nao-ganhou-na-mega-da-virada-veja-quanto-teria-se-investisse-a-aposta-desde-2009/",
+   "veiculos": [
+    "InfoMoney"
+   ],
+   "qtd_veiculos": 1,
+   "primeira_vez": "2027-01-01T12:20-03:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "forca": 26.7,
+   "porque": "só 1 veículo (InfoMoney); apareceu às 12h20"
+  },
+  {
+   "tipo": "pauta",
+   "titulo": "Os erros que podem fazer o ganhador de R$ 1 bilhão da Mega da Virada ficar pobre",
+   "url": "https://exame.com/invest/minhas-financas/os-erros-que-podem-fazer-o-ganhador-de-r-1-bilhao-da-mega-da-virada-ficar-pobre/",
+   "veiculos": [
+    "Exame"
+   ],
+   "qtd_veiculos": 1,
+   "primeira_vez": "2027-01-01T13:00-03:00",
+   "temas": [
+    "economia"
+   ],
+   "forca": 24.0,
+   "porque": "só 1 veículo (Exame); apareceu às 13h00"
+  },
+  {
+   "tipo": "pauta",
+   "titulo": "Lula barra controle de emendas por deputados e senadores não reeleitos",
+   "url": "https://www.metropoles.com/brasil/lula-barra-controle-de-emendas-por-deputados-e-senadores-nao-reeleitos",
+   "veiculos": [
+    "Metrópoles"
+   ],
+   "qtd_veiculos": 1,
+   "primeira_vez": "2027-01-01T12:55-03:00",
+   "temas": [
+    "politica"
+   ],
+   "forca": 23.9,
+   "porque": "só 1 veículo (Metrópoles); apareceu às 12h55"
+  },
+  {
+   "tipo": "pauta",
+   "titulo": "Sete apostas dividem prêmio de R$ 905 milhões da Mega da Virada",
+   "url": "https://www.metropoles.com/brasil/sete-apostas-dividem-premio-de-r-905-milhoes-da-mega-da-virada",
+   "veiculos": [
+    "Exame",
+    "Metrópoles"
+   ],
+   "qtd_veiculos": 2,
+   "primeira_vez": "2027-01-01T12:06-03:00",
+   "temas": [
+    "comportamento"
+   ],
+   "forca": 23.8,
+   "porque": "só 2 veículos (Exame, Metrópoles); apareceu às 12h06"
   }
  ],
- "fontes_ok": 64,
- "falhas": []
+ "fontes_ok": 35,
+ "falhas": [
+  "Google Notícias: HTTPError",
+  "Google Notícias: HTTPError",
+  "Google Notícias: HTTPError",
+  "Google Notícias: HTTPError",
+  "Google Notícias: HTTPError",
+  "Google Notícias: HTTPError",
+  "Google Notícias: HTTPError",
+  "Google Notícias: HTTPError",
+  "Google Notícias: HTTPError",
+  "Google Notícias: HTTPError",
+  "Google Notícias: HTTPError",
+  "Google Notícias: HTTPError",
+  "Google Notícias: HTTPError",
+  "Google Notícias: HTTPError",
+  "Google Notícias: HTTPError",
+  "Google Notícias: HTTPError",
+  "Google Notícias: HTTPError",
+  "Google Notícias: HTTPError",
+  "Google Notícias: HTTPError",
+  "Google Notícias: HTTPError",
+  "Google Notícias: HTTPError",
+  "Google Notícias: HTTPError",
+  "Google Notícias: HTTPError",
+  "Google Notícias: HTTPError",
+  "Google Notícias: HTTPError",
+  "Google Notícias: HTTPError",
+  "Google Notícias: HTTPError",
+  "Google Notícias: HTTPError",
+  "Google Notícias: HTTPError"
+ ]
 }
