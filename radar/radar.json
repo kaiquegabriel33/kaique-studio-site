@@ -1,7 +1,118 @@
 {
- "atualizado": "2027-01-02T09:06-03:00",
- "em_alta": [],
+ "atualizado": "2027-01-02T11:06-03:00",
+ "em_alta": [
+  {
+   "termo": "petroleo brent",
+   "trafego": "200+",
+   "temas": [
+    "mercado",
+    "economia"
+   ],
+   "video": false,
+   "noticias": [
+    {
+     "titulo": "Nova ofensiva de EUA e Israel contra o Irã reacende temor de petróleo a US$ 100",
+     "url": "https://g1.globo.com/economia/noticia/2027/01/02/nova-ofensiva-de-eua-e-israel-contra-o-ira-reacende-temor-de-petroleo-a-us-100.ghtml",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Irã ameaça atacar navios no Oriente Médio e petróleo pode voltar a US$ 100",
+     "url": "https://economia.uol.com.br/noticias/redacao/2027/01/02/petroleo-pode-voltar-a-us-100-apos-ataques-ao-ira-e-ameaca-no-golfo.ghtm",
+     "veiculo": "UOL Economia"
+    },
+    {
+     "titulo": "Petróleo: o que esperar dos preços após novo ataque dos EUA ao Irã",
+     "url": "https://www.infomoney.com.br/mercados/petroleo-fechamento-ano-eua-ira-01012027/",
+     "veiculo": "InfoMoney"
+    }
+   ],
+   "publicado": "2027-01-02T05:20:00-08:00"
+  }
+ ],
  "pautas": [
+  {
+   "id": "e479750cc3",
+   "titulo": "Trump diz ter atingido 159 locais no Irã; veja MAPA",
+   "url": "https://www.cnnbrasil.com.br/internacional/trump-diz-ter-atingido-159-locais-no-ira-veja-mapa/",
+   "veiculo": "CNN Brasil",
+   "publicado": "2027-01-02T13:56:38+00:00",
+   "temas": [
+    "comportamento",
+    "economia",
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=Trump+diz+ter+atingido+159+locais+Ir%C3%A3+veja+MAPA",
+   "veiculos": 15,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "UOL",
+     "titulo": "Governo Lula chama reunião com embaixadores para analisar nova ofensiva dos EUA no Irã | Dani Lima",
+     "url": "https://www.youtube.com/watch?v=IgPq-334ziw"
+    },
+    {
+     "veiculo": "Jovem Pan News",
+     "titulo": "EUA e Israel retomam ofensiva contra o Irã",
+     "url": "https://www.youtube.com/watch?v=hBqDg6KTm_0"
+    },
+    {
+     "veiculo": "Repórter MT",
+     "titulo": "Trump diz ter atingido 159 locais no Irã, que lança mísseis contra Israel e ataca embaixadas americanas",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUkp4ZnpuNkQ3SUlwTlpPZDcwZU9mTTBvNjc1eFVXRjJ5SnM1M0R0VS1kUm1ob1A4cjBHaDljeUJqS01iWWx6VE9VZURuQ2tWUzJfdm1MZldpUmZkZkprczFodGtsU1hwbFZkODdiR3YxYTVRNlBCUzdtaERjd1k4VXNFb2EyUUFoTE5VNldOR1Q0Nk40QzZGd1BaTVc0eF9nTnEwU2J1QnNYQ3ZtbUg4MzJDZTkwaU9LQnFSd1hNeWNpd3cwX1piTk5sUzNJeG05ZUozbUhuT0U?oc=5"
+    },
+    {
+     "veiculo": "UOL",
+     "titulo": "EUA lançam pela 1ª vez 'mãe de todas as bombas'; Irã promete resposta 'arrasadora' a Trump e Israel",
+     "url": "https://www.youtube.com/watch?v=66pQ_OLzQV8"
+    }
+   ],
+   "score": 52.4,
+   "video_url": "https://www.youtube.com/watch?v=66pQ_OLzQV8",
+   "video_canal": "UOL",
+   "video_por_hora": 16156,
+   "video_acima_mediana": 11.6,
+   "videos": [
+    {
+     "canal": "UOL",
+     "titulo": "EUA lançam pela 1ª vez 'mãe de todas as bombas'; Irã promete resposta 'arrasadora' a Trump e Israel",
+     "url": "https://www.youtube.com/watch?v=66pQ_OLzQV8",
+     "por_hora": 16156
+    },
+    {
+     "canal": "UOL",
+     "titulo": "Irã lança mísseis e drones contra países do Golfo, em resposta a ataques dos EUA e de Israel; vídeo",
+     "url": "https://www.youtube.com/watch?v=MZGarimliBI",
+     "por_hora": 4010
+    },
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "EUA e Israel retomam ofensiva contra o Irã",
+     "url": "https://www.youtube.com/watch?v=hBqDg6KTm_0",
+     "por_hora": 3741
+    },
+    {
+     "canal": "GloboNews",
+     "titulo": "Israel divulga primeiras imagens de novas ondas de ataques contra o Irã",
+     "url": "https://www.youtube.com/watch?v=KNix8InYpE0",
+     "por_hora": 1391
+    },
+    {
+     "canal": "Estadão",
+     "titulo": "Vídeos mostram cenário no Irã após ataque conjunto dos EUA e Israel",
+     "url": "https://www.youtube.com/watch?v=8gPMEjrktXU",
+     "por_hora": 1000
+    },
+    {
+     "canal": "UOL",
+     "titulo": "Governo Lula chama reunião com embaixadores para analisar nova ofensiva dos EUA no Irã | Dani Lima",
+     "url": "https://www.youtube.com/watch?v=IgPq-334ziw",
+     "por_hora": 360
+    }
+   ]
+  },
   {
    "id": "2bebec9c48",
    "titulo": "Lula veta proteção a corte de gastos no Legislativo e Judiciário",
@@ -16,7 +127,7 @@
    "video": true,
    "declaracao": false,
    "busca_video": "https://www.youtube.com/results?search_query=Lula+veta+prote%C3%A7%C3%A3o+corte+gastos+Legislativo+Judici%C3%A1rio",
-   "veiculos": 13,
+   "veiculos": 12,
    "rotina": false,
    "outras": [
     {
@@ -40,73 +151,34 @@
      "url": "https://www.youtube.com/watch?v=lPvuxxJMSrM"
     }
    ],
-   "score": 44.8,
+   "score": 44.0,
    "video_url": "https://www.youtube.com/watch?v=lPvuxxJMSrM",
    "video_canal": "InfoMoney",
-   "video_por_hora": 648,
-   "video_acima_mediana": 21.6,
+   "video_por_hora": 577,
+   "video_acima_mediana": 8.6,
    "videos": [
     {
      "canal": "InfoMoney",
      "titulo": "LDO 2027: Lula veta poupar Legislativo e Judiciário de cortes e barra emendas | InfoMoney News",
      "url": "https://www.youtube.com/watch?v=lPvuxxJMSrM",
-     "por_hora": 648
+     "por_hora": 577
     }
    ]
   },
   {
-   "id": "9cfd1ba90e",
-   "titulo": "2027 será um ano perdido? O que esperar do PIB, da inflação, dos juros e do dólar",
-   "url": "https://www.moneytimes.com.br/2027-sera-um-ano-perdido-o-que-esperar-do-pib-da-inflacao-dos-juros-e-do-dolar/",
-   "veiculo": "Money Times",
-   "publicado": "2027-01-02T11:01:00+00:00",
+   "id": "e6f3308831",
+   "titulo": "Petrobras reduz preço do querosene de aviação em 20,9% para distribuidoras",
+   "url": "https://g1.globo.com/economia/noticia/2027/01/02/petrobras-reduz-preco-do-querosene-de-aviacao-em-20percent-para-distribuidoras.ghtml",
+   "veiculo": "g1",
+   "publicado": "2027-01-02T12:12:11+00:00",
    "temas": [
     "economia",
     "mercado"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=2027+ser%C3%A1+ano+perdido+que+esperar+PIB%2C+infla%C3%A7%C3%A3o%2C+dos",
-   "veiculos": 5,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Kinvo",
-     "titulo": "Notícia 2027 será um ano perdido? O que esperar do PIB, da inflação, dos juros e do dólar",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeEJhVDVfc3BicDR4cGVzcFh4Y2x0SWJYNDRVZ3pMcGZnaW9uRXZWcGtzMXRXNDlyUlhCbDVMRG1OQzc4eGJxZjd4MHd6NEN2ODRrLVV4dUF3c2dCcDRCaWs3eHRVWHhhTzhVZXVqdERaTUdwdlV6UDEwSk94QkJzTEtOSWM1VHhZcVFBcmRpQzBOR1pVc0hHbzMwb0xoYUFQeXJZY1JBamhWNDA?oc=5"
-    },
-    {
-     "veiculo": "Money Times",
-     "titulo": "2027 será um ano perdido? O que esperar do PIB, da inflação, dos juros e do dólar",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYWt5WTJLaGJuOTItamU5ekdyOWYzMDNDOUYtNmFhMEIwblRBbnJLcnVPcXc3amMzdEh6dnhQbFp6RGYtQVFOSUx2Y0V1WGdPb0ctWWVQaTdIMzlHdDBSLXJwWm1UWEt2ZGpJWFBrY3Y0anROb0l4WUp5Y01IOEdKbkFaU05zS2Q2dkpISng4cGIzaXZ0elk2eXdlaHVVWHRHY0R0czN6UjBBUWdTV0E?oc=5"
-    },
-    {
-     "veiculo": "Gazeta do Povo",
-     "titulo": "Expectativas economia brasileira 2027: Juros, inflação e PIB",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWnFiOFRaQU1HSUo4VGZCeEtyT3ljaEw4elQ5THdXbHItUS15aC1zZFROSzNTRklMRXpST0Q4Qk9xdDdHc0pMY2tSdnZtb21VUDNldEgtZHFDa2tSMXBLLUVoQkdrOXc3SDVtckw2WV9hMWdVVW1UNmxwQ0dsUkk2Y055dTFmTXI3b1BjanpoMENNeWdDMzhMTUV1cG1ZQ0N5czNGR2RIeFo4WXozRml0ZW0xdmtBRUplQnJB?oc=5"
-    },
-    {
-     "veiculo": "Gazeta do Povo",
-     "titulo": "Expectativas economia brasileira 2027: Juros, inflação e PIB",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWnFiOFRaQU1HSUo4VGZCeEtyT3ljaEw4elQ5THdXbHItUS15aC1zZFROSzNTRklMRXpST0Q4Qk9xdDdHc0pMY2tSdnZtb21VUDNldEgtZHFDa2tSMXBLLUVoQkdrOXc3SDVtckw2WV9hMWdVVW1UNmxwQ0dsUkk2Y055dTFmTXI3b1BjanpoMENNeWdDMzhMTUV1cG1ZQ0N5czNGR2RIeFo4WXozRml0ZW0xdmtBRUplQnJB?oc=5"
-    }
-   ],
-   "score": 36.5
-  },
-  {
-   "id": "1111e69ea7",
-   "titulo": "Petrobras anuncia queda de 20,9% no preço do QAV para distribuidoras",
-   "url": "https://www1.folha.uol.com.br/mercado/2027/01/petrobras-anuncia-queda-de-209-no-preco-do-qav-para-distribuidoras.shtml",
-   "veiculo": "Folha",
-   "publicado": "2027-01-01T19:10:10+00:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Petrobras+anuncia+queda+20%2C9%25+pre%C3%A7o+QAV+para+distribuidoras",
-   "veiculos": 10,
+   "busca_video": "https://www.youtube.com/results?search_query=Petrobras+reduz+pre%C3%A7o+querosene+avia%C3%A7%C3%A3o+20%2C9%25+para+distribuidoras",
+   "veiculos": 7,
    "rotina": false,
    "outras": [
     {
@@ -130,7 +202,163 @@
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT1IxdVF6U2s5VlpNUUxKdF9ybzdvMlpEZEg4ZDF5SXNnX1BuUXl1YkZJQ0lzT3dXcm8wZmFUekstWUN6bXBxb3c5TEVJWThqVHlyeHgxN0tuRjJrZVNXeS1oRjhYNDJkb1ZabVlDb2todGJpTFN1d3RqQm5zWDN1Mld3aVVjNEhyQlItVmw3eTU3UUdXbmlvRXdn?oc=5"
     }
    ],
-   "score": 32.9
+   "score": 39.2
+  },
+  {
+   "id": "1126e5a842",
+   "titulo": "Preço do petróleo deve disparar para US$100 após ataques dos EUA ao Irã",
+   "url": "https://www.infomoney.com.br/mercados/preco-do-petroleo-deve-disparar-para-us100-apos-ataques-dos-eua-ao-ira/",
+   "veiculo": "InfoMoney",
+   "publicado": "2027-01-02T13:46:41+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Pre%C3%A7o+petr%C3%B3leo+deve+disparar+para+US%24100+ap%C3%B3s+ataques+dos",
+   "veiculos": 6,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Money Times",
+     "titulo": "Preço do petróleo deve disparar para US$ 100 após ataques dos EUA ao Irã, diz analista",
+     "url": "https://www.moneytimes.com.br/preco-do-petroleo-deve-disparar-para-us100-apos-ataques-dos-eua-ao-ira/"
+    },
+    {
+     "veiculo": "NCNews",
+     "titulo": "Petróleo pode chegar a US$ 100 após ataques ao Irã",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vTERBcHZHN1ZSeU9tUUxEcXhpcW04S0dKV3dpM0pwajhPTG9UYnBRaFNzd2N6dXAwRlo4YTRxanhDZnRub3cwNTF6RzlTT2xoZUpWZW52WTQ2RjhwUzlsc096b3VKSEZwUjVtYWlxeEtyYjlBZkE?oc=5"
+    },
+    {
+     "veiculo": "CNN Brasil",
+     "titulo": "Ataques ao Irã ameaçam provocar novo salto do petróleo, além de “ciclo de hostilidades crescentes em toda região”, dizem analistas",
+     "url": "https://www.cnnbrasil.com.br/economia/money/mercado/ataques-ao-ira-ameacam-provocar-novo-salto-do-petroleo-alem-de-ciclo-de-hostilidades-crescentes-em-toda-regiao-dizem-analistas/"
+    },
+    {
+     "veiculo": "O Tempo",
+     "titulo": "Ataque dos EUA ao Irã pode pressionar preço do petróleo, que subiu 48% em 2026",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORXE1bmY4ckZkWUYyWVhhT1BpRkdOLWkxVWFCQ3BnbjN0SkUyU2ZkbmVTNnNlY3hwdzhwUlVIaFJrcml5UXVJZGN0WlBRaGVfa3FuTDZrZWN2VExHRVhQbWV3dy01djRmNVg2WWNsU3pvZWg5M0lUSzJzUlhJSkFKXzNhcVNQM3U0b2ZzRWMzWVA5TThMT3dKR0NrVVpZQ0ZwbFV6X3ZDZHpDRXB5Z0E5Y2Nmcl82MV83?oc=5"
+    }
+   ],
+   "score": 33.9
+  },
+  {
+   "id": "1111e69ea7",
+   "titulo": "Petrobras anuncia queda de 20,9% no preço do QAV para distribuidoras",
+   "url": "https://www1.folha.uol.com.br/mercado/2027/01/petrobras-anuncia-queda-de-209-no-preco-do-qav-para-distribuidoras.shtml",
+   "veiculo": "Folha",
+   "publicado": "2027-01-02T12:37:00+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Petrobras+anuncia+queda+20%2C9%25+pre%C3%A7o+QAV+para+distribuidoras",
+   "veiculos": 5,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "SpaceMoney",
+     "titulo": "Petrobras corta QAV em 20,9% e litro recua R$ 1,41",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLUU1NTZPeEE4d1Blei01bFNoWDF2TzJnX2lrNlBTR3Uzcm1oQ0dqSURHSXJNc2daYjJDN2ppd1JldmVDWHN5cUJPaHlwM3lzTHgzNnFCRHNYamlzWEhJY2U4QUNHdVA1SnpQWWlZbnpJN0ZwSkllRS1XOExwRzZCbDln?oc=5"
+    },
+    {
+     "veiculo": "SpaceMoney",
+     "titulo": "Petrobras corta QAV em 20,9% e litro recua R$ 1,41",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLUU1NTZPeEE4d1Blei01bFNoWDF2TzJnX2lrNlBTR3Uzcm1oQ0dqSURHSXJNc2daYjJDN2ppd1JldmVDWHN5cUJPaHlwM3lzTHgzNnFCRHNYamlzWEhJY2U4QUNHdVA1SnpQWWlZbnpJN0ZwSkllRS1XOExwRzZCbDln?oc=5"
+    },
+    {
+     "veiculo": "Jornal da Cidade Online",
+     "titulo": "Petrobras corta preço do QAV em 20,9% e muda tabela em janeiro",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVEM1X2p6b250aWlGai0zZG51MGxvbFhTU0FjX3MyMUhnc3NYOFhFcnBaMDRET0hKLWVvTDFwaHE2OHNjU3JTSUlqQUkxckY3S09YSGFmTkZweTlnb3NQX3RabDhLNzFya2ZQUFNEUThkdk9jRTRvZUlocHNxc0hVd1RFQWdOX0hpTHEtMndBZTVGTzlMQ3JGZDdOZVBTNDZpcXdjRWlRbDFJMExPMUhrcXJsVk9aQdIBuwFBVV95cUxPcVEtS2c3MzR2MGVBYWlpbTAxUlhMbktHb0RSbk1fVGZpem5YOEVrcnEtOUU3NHctamxQakQydGlXOHg5VGZtUGR4cXBSZ1lWRzgyRGw3MTQ5ZmdtRkRBa3h4bFBocmRDdjV0QmFjU0ZibXlDN1dQaDFvQ1Q0SFZod0JVU0ZVMVFWeXpkeFdNVXJpTVpZNlYwaUtIWWl4cml3TzhTWVkxLXEtZUd1S2dVTEpfN3lNYUh1RU00?oc=5"
+    },
+    {
+     "veiculo": "Paraná Urgente",
+     "titulo": "Petrobras anuncia queda de 20,9% no preço do QAV para as distribuidoras",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSlNaT1hlWU5LOG5KS2RjUXZDaENidGp3dXNZOVhqZllpRkJjN2ZVdnAwa3hObzJMZXE4V0MxM3BlelFzWkdsenp2QXRWYnNMSlZnZ0l6WW8zbHpWdjJjMzF2TmdsdGVzQ2h0Nml4LUxZYU9ra2tscjdjOWVyeUtxdHExVlZNQlR0NGNiTDFnak9FeXZPSUNvaVUzZEFILWVfUHRFNDVSeWJpM0RXd2wxUA?oc=5"
+    }
+   ],
+   "score": 33.4
+  },
+  {
+   "id": "9cfd1ba90e",
+   "titulo": "2027 será um ano perdido? O que esperar do PIB, da inflação, dos juros e do dólar",
+   "url": "https://www.moneytimes.com.br/2027-sera-um-ano-perdido-o-que-esperar-do-pib-da-inflacao-dos-juros-e-do-dolar/",
+   "veiculo": "Money Times",
+   "publicado": "2027-01-02T11:01:00+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=2027+ser%C3%A1+ano+perdido+que+esperar+PIB%2C+infla%C3%A7%C3%A3o%2C+dos",
+   "veiculos": 4,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Kinvo",
+     "titulo": "Notícia 2027 será um ano perdido? O que esperar do PIB, da inflação, dos juros e do dólar",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeEJhVDVfc3BicDR4cGVzcFh4Y2x0SWJYNDRVZ3pMcGZnaW9uRXZWcGtzMXRXNDlyUlhCbDVMRG1OQzc4eGJxZjd4MHd6NEN2ODRrLVV4dUF3c2dCcDRCaWs3eHRVWHhhTzhVZXVqdERaTUdwdlV6UDEwSk94QkJzTEtOSWM1VHhZcVFBcmRpQzBOR1pVc0hHbzMwb0xoYUFQeXJZY1JBamhWNDA?oc=5"
+    },
+    {
+     "veiculo": "Nord Investimentos",
+     "titulo": "Ibovespa em 2027: o que esperar da Bolsa e dos juros?",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWXd0ZFRUSm5fYl9RVlV4Y29XNkVWckl6V1FGT05ySV9fVFJQNVU2MFZOTk5RRTFRdmRMYzdNN1FKOTFkcVNoOTdRYmhxTWRxU3EteHpXbHJjM1pKWHNuU25pal9SUVlnMUUxSTVEejNjNVl5eUlzQTdZa1FSOTJjc1dXVE1nMVlMV2fSAY8BQVVfeXFMUG5QeXBCUjV6c19pRU1wa3VSVmluUVZrZUxnam5SNkhiUHBIS0xaSmdTT1l3NGVBTlV6ZlBCOEoxQ1FxNHBXajhIOFJmSWNqbll4XzFPaHdEWHhhLVE2Q3J2WUZFdHJpV0JROEV4TUlja0syUFRRQkQ5dlFqTXdsR2kzMkJlMk9sT2dQQ0dwX3c?oc=5"
+    },
+    {
+     "veiculo": "Nord Investimentos",
+     "titulo": "Ibovespa em 2027: o que esperar da Bolsa e dos juros?",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWXd0ZFRUSm5fYl9RVlV4Y29XNkVWckl6V1FGT05ySV9fVFJQNVU2MFZOTk5RRTFRdmRMYzdNN1FKOTFkcVNoOTdRYmhxTWRxU3EteHpXbHJjM1pKWHNuU25pal9SUVlnMUUxSTVEejNjNVl5eUlzQTdZa1FSOTJjc1dXVE1nMVlMV2fSAY8BQVVfeXFMUG5QeXBCUjV6c19pRU1wa3VSVmluUVZrZUxnam5SNkhiUHBIS0xaSmdTT1l3NGVBTlV6ZlBCOEoxQ1FxNHBXajhIOFJmSWNqbll4XzFPaHdEWHhhLVE2Q3J2WUZFdHJpV0JROEV4TUlja0syUFRRQkQ5dlFqTXdsR2kzMkJlMk9sT2dQQ0dwX3c?oc=5"
+    },
+    {
+     "veiculo": "Nord Investimentos",
+     "titulo": "Ibovespa em 2027: o que esperar da Bolsa e dos juros?",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWXd0ZFRUSm5fYl9RVlV4Y29XNkVWckl6V1FGT05ySV9fVFJQNVU2MFZOTk5RRTFRdmRMYzdNN1FKOTFkcVNoOTdRYmhxTWRxU3EteHpXbHJjM1pKWHNuU25pal9SUVlnMUUxSTVEejNjNVl5eUlzQTdZa1FSOTJjc1dXVE1nMVlMV2fSAY8BQVVfeXFMUG5QeXBCUjV6c19pRU1wa3VSVmluUVZrZUxnam5SNkhiUHBIS0xaSmdTT1l3NGVBTlV6ZlBCOEoxQ1FxNHBXajhIOFJmSWNqbll4XzFPaHdEWHhhLVE2Q3J2WUZFdHJpV0JROEV4TUlja0syUFRRQkQ5dlFqTXdsR2kzMkJlMk9sT2dQQ0dwX3c?oc=5"
+    }
+   ],
+   "score": 32.7
+  },
+  {
+   "id": "fd5abc0826",
+   "titulo": "Cartões de crédito terão novas regras a partir de janeiro",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cartoes-de-credito-terao-novas-regras-partir-de-janeiro",
+   "veiculo": "Agência Brasil",
+   "publicado": "2027-01-02T12:35:00+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Cart%C3%B5es+cr%C3%A9dito+ter%C3%A3o+novas+regras+partir+janeiro",
+   "veiculos": 6,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Economic News Brasil",
+     "titulo": "Novas regras do Pix em 2027 ampliam pagamentos e restringem crédito, saiba o que muda",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4NTRyRkhKN1lqdENlVS1UUWppQjhwNGgyQ2UzaFE3UWFIRVhPNXdwVkVWdXhWcFZ4cHl1aG1uYThPbVpwT1h4TjJzOE1ZcnZoNWVfSzRMckJMSzRiZWM2Y0ZmTDVPRmRFUEplUUt2aE9jcG1Hb2xfYzVR?oc=5"
+    },
+    {
+     "veiculo": "Economic News Brasil",
+     "titulo": "Novas regras do Pix em 2027 ampliam pagamentos e restringem crédito, saiba o que muda",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4NTRyRkhKN1lqdENlVS1UUWppQjhwNGgyQ2UzaFE3UWFIRVhPNXdwVkVWdXhWcFZ4cHl1aG1uYThPbVpwT1h4TjJzOE1ZcnZoNWVfSzRMckJMSzRiZWM2Y0ZmTDVPRmRFUEplUUt2aE9jcG1Hb2xfYzVR?oc=5"
+    },
+    {
+     "veiculo": "Bnews",
+     "titulo": "Cartões de crédito terão novas regras em 2027; veja o que muda para os consumidores",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQekZzSVZRQkk3Q29YQklKSnkwUzRVQVJrVF9NNjluSnhLM2FzYXAzR2RMc2dHX0JidVFWcmFOX0ZDaldNT09ZRTBQVVV1c216aUFpNmNianZNVktQd1lmVXdRTDhzM19pQ0FaM25fYXZHb0ZhQXZ5ZmhqbFZTaXl3R3B6T2NJM3l2Yk5jdkpRSU9YNGhpTUkzb2tUbno5ajhCYkFvUTgyY2dqQkVtU1N5UTk2MDFLT1pTa05WZFlsZDdFVldjT05PalZxS1VoQ2ZtRV9yVDMtSdIB3AFBVV95cUxQUnhCdEczMWlkZUxpNkptWkQyVzhndW1SWFYxQTh1OUEtOXhEcTcwNl85RnZ1bnBFZnEzb3h4aE95MWNZd0N5SnVRVHVEOFF1Rkw0ZUpyTHB5cnI3enpJNmxvZko5V3p6TlZ2cVVfMXVNTlpqZFk3eWxIbXB4WGI4RlVmaGxqWXhjcUVqalo5WFhibnZyejJrdlFOTFBhRXl0cXZRYVNPTVI4eDUzUTNfaXFEZVB6Umw5TlRzaTZBZUd2VjdwTUJoNWlOUkh3SDVSZWxSaERUbG5FeDdt?oc=5"
+    },
+    {
+     "veiculo": "TC Online",
+     "titulo": "Cartões de crédito terão novas regras a partir de janeiro",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdXJPNW5acWhuS1dCRTZ4NG1oZnMtOHB4WEpxaUFNWTdqeXl3MHFMOEtJUU9oT0ZaN01sS1cxQWdUV01QN3FMLWNEcmRWcThEb1VCbkZISkxXRWk2VzZKM2Y2UV9zNVg4QXJkVmhlWDh3eVQwbkJqQ2FzMnZBOXNpUjNuZDREVjVwbkE?oc=5"
+    }
+   ],
+   "score": 30.4
   },
   {
    "id": "4e15e832c9",
@@ -155,231 +383,172 @@
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ua3QxTngzb3cwQnFvSkdpNVEzbzBFOU8zVFlnczY3M0s5QnNxZERxVlJ0VHhlNmJ0dmNMdVRHYVhFeXEwYUFEWGp0VUw0a0FfTzQwTF9ZTk5Bai11aEZSV3YtRGpHcFpxQy1ZUVkweWk?oc=5"
     },
     {
+     "veiculo": "boca.com.br",
+     "titulo": "Em 2026, governo federal paga recorde de R$ 46,12 bilhões em emendas parlamentares",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ua3QxTngzb3cwQnFvSkdpNVEzbzBFOU8zVFlnczY3M0s5QnNxZERxVlJ0VHhlNmJ0dmNMdVRHYVhFeXEwYUFEWGp0VUw0a0FfTzQwTF9ZTk5Bai11aEZSV3YtRGpHcFpxQy1ZUVkweWk?oc=5"
+    },
+    {
      "veiculo": "Espaço do Povo",
      "titulo": "Emendas parlamentares pagas em 2026 somam R$ 46,1 bilhões e batem recorde nominal",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fdWNTaVZVOU5uVk03bFdKZG5lRVFuSjJkYnpLWlpienJiR1hreVVoZUhkS2k3MU9FMHNsc2FJMFRCRURteHllVy1iZTYxSG5rdjBDckJMa29Wa3JHQnl5eTFPMjhZb1lfQjFRdDF1NUo?oc=5"
     }
    ],
-   "score": 28.9
+   "score": 28.1
   },
   {
-   "id": "5509755757",
-   "titulo": "Ataques de EUA e Israel levantam dúvidas sobre líder supremo do Irã",
-   "url": "https://valor.globo.com/mundo/noticia/2027/01/01/ataques-de-eua-e-israel-levantam-dvidas-sobre-lder-supremo-do-ir.ghtml",
-   "veiculo": "Valor",
-   "publicado": "2027-01-02T08:33:40-03:00",
+   "id": "83203299ff",
+   "titulo": "Hapvida (HAPV3) cai 65% e CSN (CSNA3), 64% em 2026",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQWtmb2dPdVN2Z3V4eFctdENtcnI2M3RrMU1fY0ZvckYtWFhScFVBVWNHVVBaMG1DdGk2WFJtOFA0RkhzY1p0aGxCTmZ1OE1VQ0FWY1Z1YUphRUJpalFZZWZ1WlVuQTVoZWhJMmRvZTRRS0xlazRoV0JZOWR4ZjdOUXNfTTVYUQ?oc=5",
+   "veiculo": "Guia do Investidor",
+   "publicado": "2027-01-02T13:29:27+00:00",
    "temas": [
     "comportamento",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Hapvida+HAPV3+cai+65%25+CSN+CSNA3+64%25+2026",
+   "veiculos": 3,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "SpaceMoney",
+     "titulo": "CSN cai 70,58% em 2026 e lidera as baixas do Ibovespa",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOU2g1N0RqOXVzeE1aNFE2WERObkhZQzZraU1yUXlURkVmQW9OWVZTdk03ZElCZEJCX2l1bl9zUjVxeHBTOXlYZjZ4OTVJT0FVOEVjSzJyX0NSWk1vYmRjOU8zeHZIbHRsNUY2bzRWYkVlclVmTmtMTU1mN3R0c2p5aGxR?oc=5"
+    },
+    {
+     "veiculo": "SpaceMoney",
+     "titulo": "CSN cai 70,58% em 2026 e lidera as baixas do Ibovespa",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOU2g1N0RqOXVzeE1aNFE2WERObkhZQzZraU1yUXlURkVmQW9OWVZTdk03ZElCZEJCX2l1bl9zUjVxeHBTOXlYZjZ4OTVJT0FVOEVjSzJyX0NSWk1vYmRjOU8zeHZIbHRsNUY2bzRWYkVlclVmTmtMTU1mN3R0c2p5aGxR?oc=5"
+    },
+    {
+     "veiculo": "melhorinvestimento.net",
+     "titulo": "Ranking dos investimentos em 2026: poupança bate o Ibovespa e CDI lidera; veja a conta",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kR25MUEQ1dElwRUNYem03c25hZ29OVFBJQlcxQXc1SlVXc3BxSmpNMUhndVppYzZOMEVHT0Y1UXhJUzhVODJlV01BNmJ6eUF4T0s3ZEpKdjlaekU3OG1rRERWQWxkT2JqX29EdkZNZExkMFFjbHEzRHNR?oc=5"
+    },
+    {
+     "veiculo": "melhorinvestimento.net",
+     "titulo": "Ranking dos investimentos em 2026: poupança bate o Ibovespa e CDI lidera; veja a conta",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kR25MUEQ1dElwRUNYem03c25hZ29OVFBJQlcxQXc1SlVXc3BxSmpNMUhndVppYzZOMEVHT0Y1UXhJUzhVODJlV01BNmJ6eUF4T0s3ZEpKdjlaekU3OG1rRERWQWxkT2JqX29EdkZNZExkMFFjbHEzRHNR?oc=5"
+    }
+   ],
+   "score": 26.7
+  },
+  {
+   "id": "c42578e8d6",
+   "titulo": "Fachin propõe reunião para mudar regras do STF após embates entre ministros",
+   "url": "https://exame.com/brasil/fachin-reuniao-regras-stf-embates-ministros/",
+   "veiculo": "Exame",
+   "publicado": "2027-01-02T10:52:55-03:00",
+   "temas": [
     "mercado",
     "politica"
    ],
-   "video": true,
+   "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Ataques+EUA+Israel+levantam+d%C3%BAvidas+sobre+l%C3%ADder+supremo+Ir%C3%A3",
+   "busca_video": "https://www.youtube.com/results?search_query=Fachin+prop%C3%B5e+reuni%C3%A3o+para+mudar+regras+STF+ap%C3%B3s+embates",
    "veiculos": 4,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Exame",
-     "titulo": "Irã confirma a morte de alto diplomata em ataques dos EUA e de Israel",
-     "url": "https://exame.com/mundo/ira-confirma-morte-ali-baqeri-kani-ataques-eua-israel/"
+     "veiculo": "SpaceMoney",
+     "titulo": "Regimento do STF: Fachin propõe debate em comissão",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SS3lhbUwyWjl4ckxjSkJ2WXY2ZkZiYzYyVFdHZ2VlZlNSd21iUzZGSHN5OUdHdjUzdzBDRWttS1hSdzR6LVUxeldWUmtKbkZ5TmZXQmpJZmhDeWRyR3owSlV5V0Vpa3pDdE9yVXd2YUVXcTBnQVhZ?oc=5"
     },
     {
-     "veiculo": "UOL",
-     "titulo": "Irã lança mísseis e drones contra países do Golfo, em resposta a ataques dos EUA e de Israel; vídeo",
-     "url": "https://www.youtube.com/watch?v=MZGarimliBI"
-    },
-    {
-     "veiculo": "CNN Brasil",
-     "titulo": "Irã: mídia relata mais de 30 mortos em ataques dos EUA e Israel | CNN NEWSROOM",
-     "url": "https://www.youtube.com/watch?v=MgaMsYADx9k"
+     "veiculo": "Valor",
+     "titulo": "Presidente do STF propõe reunião de Comissão para buscar consenso sobre propostas de mudança do regimento",
+     "url": "https://valor.globo.com/politica/noticia/2027/01/02/presidente-do-stf-prope-reunio-de-comisso-para-buscar-consenso-sobre-propostas-de-mudana-do-regimento.ghtml"
     },
     {
      "veiculo": "CNN Brasil",
-     "titulo": "Irã atualiza lista de alvos após ataques de EUA e Israel, afirma alto funcionário de segurança",
-     "url": "https://www.cnnbrasil.com.br/internacional/ira-atualiza-lista-de-alvos-apos-ataques-de-eua-e-israel-afirma-alto-funcionario-de-seguranca/"
+     "titulo": "Fachin quer reunir ministros da Comissão de Regimento para buscar consenso sobre mudanças nas regras do STF",
+     "url": "https://www.cnnbrasil.com.br/politica/fachin-quer-reunir-ministros-da-comissao-de-regimento-para-buscar-consenso-sobre-mudancas-nas-regras-do-stf/"
     }
    ],
-   "score": 28.2,
-   "video_url": "https://www.youtube.com/watch?v=MgaMsYADx9k",
-   "video_canal": "CNN Brasil",
-   "video_por_hora": 6042,
-   "video_acima_mediana": 3.4,
-   "videos": [
+   "score": 25.9
+  },
+  {
+   "id": "01b3ba31ee",
+   "titulo": "CMN reduz juros para parte de famílias do Minha Casa, Minha Vida",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMzM3WjMtUWJrY1BYU21xZGZQcHFkZ2NBS0NlRVpzR2hKRDVscHh2cU5LamxpOWpkRWhkU3A2OTRDeWZsR0dTTmowV2w0TjJQU0hjb0x1b1pGczdlSkxPODNqbFZOV0h1Q01OZll1NnNBbzNCYURpVC16T19WMXNRbGI0V2o1dVlCTTBiNWxGazRqeTFo?oc=5",
+   "veiculo": "noticiarte",
+   "publicado": "2027-01-02T14:00:00+00:00",
+   "temas": [
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=CMN+reduz+juros+para+parte+fam%C3%ADlias+Minha+Casa%2C+Minha",
+   "veiculos": 4,
+   "rotina": false,
+   "outras": [
     {
-     "canal": "CNN Brasil",
-     "titulo": "Irã: mídia relata mais de 30 mortos em ataques dos EUA e Israel | CNN NEWSROOM",
-     "url": "https://www.youtube.com/watch?v=MgaMsYADx9k",
-     "por_hora": 6042
+     "veiculo": "MundoBA",
+     "titulo": "Minha Casa, Minha Vida reduz juros, Receita esclarece boato sobre Pix e bancos retomam atendimento na segunda (4)",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPU0FGSmpsVThYMnRaZzg4YUFKS3RveXVfQ0s2VUZ6T2tMUC1rdWFxZWxKSDBfZFRMU1oyR0VyOW8tVUJTck80VlpjNWhZZy1GN2Mwemdfb2JIUHNPSGFxbnp5NDlFYXVISTVwWkR5M3NDU3dlMXBYN05OeFJwM2hBeFJSS2JNRW1JUFhZNzRuMFpnYk1NZWtCSU41MHNfU1gxQzdwQlZDVXFMYnBPSDhFaXVEaW9GRDNuWXptSzRucU5wNFBDX1pVMXhyVXpfRTdWNm9kdkFFc0dSdw?oc=5"
     },
     {
-     "canal": "UOL",
-     "titulo": "Irã lança mísseis e drones contra países do Golfo, em resposta a ataques dos EUA e de Israel; vídeo",
-     "url": "https://www.youtube.com/watch?v=MZGarimliBI",
-     "por_hora": 3376
+     "veiculo": "Ponta Negra News",
+     "titulo": "Minha Casa, Minha Vida terá juros menores para famílias com renda de até R$ 7,6 mil",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNazJPOEdhNFB3ZDlXeXM0Tnk1dGY3TmNxbHZwSGt4WE0wdWxDWllESTdMbEdqdURWS0JqUS11SlNyRE1iQ0llSVo3X0ZOMm5Ed0RTZ1VLWjdsTFk3UUpTWlRpMktGRVlDMElNRXB6RE1LMUdHalVKVkE5ODkxdUdlOTI4bEFGcXZIOURCUThn0gGTAUFVX3lxTE9YRkEtRGdyaHBPaF83RklITjl0Wk0wcUpZQkd1UjhmMFN1QkN0TGRxRHE3ODdBdUJwaXk4TTFnRHZEZ2dxYUNYc3NWdzBoNlRWYmk2WnNvNWNhTVVTZUJpbmhPbmpGSUhzaWtlVXhlX3dpcUZFSUk5ZXBLUE1HVm5Qa3ZaMTBYTEFDQTNLVWFwU25mQQ?oc=5"
+    },
+    {
+     "veiculo": "cachorraotv.com.br",
+     "titulo": "Minha Casa Minha Vida: juros ficam menores para famílias com renda de R$ 5 mil a R$ 7,6 mil; veja as novas taxas",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVTVuRXc4MVNnc3Nha3V5bGxjaWhSYWgyWHhBX0l0VWMzR3ltd2IxcWlodW1TUmZxejBaUS1PaHNFYjJSallQUzFjSU5fUU1TSEwzajM2eE9xRUE3WlVHaXFwMnc4QTl2VVg4QTBOT1ZpYkd4NkR5MmV6M3c5VEdYcTN0bm5DSU44QnBUUEZjOENCUmJvdC1lRTJiczlTVmNjbXIxN2I2dklYQVpJa0hkOHFqc3JHQ3hJbDE0NmR6X1hqRUF6cDJ4QTd3bG5MZUVWa3lJ?oc=5"
+    }
+   ],
+   "score": 25.0
+  },
+  {
+   "id": "9a23635242",
+   "titulo": "Brasil enfrenta pressão fiscal e dívida elevada em 2027; economista comenta",
+   "url": "https://www.youtube.com/watch?v=k0ea0YzZ9Ok",
+   "veiculo": "Jovem Pan News",
+   "publicado": "2027-01-02T13:07:38+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Brasil+enfrenta+press%C3%A3o+fiscal+d%C3%ADvida+elevada+2027+economista+comenta",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 24.7,
+   "video_url": "https://www.youtube.com/watch?v=k0ea0YzZ9Ok",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 360,
+   "video_acima_mediana": 0.4,
+   "videos": [
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "Brasil enfrenta pressão fiscal e dívida elevada em 2027; economista comenta",
+     "url": "https://www.youtube.com/watch?v=k0ea0YzZ9Ok",
+     "por_hora": 360
     }
    ]
   },
   {
-   "id": "7574e0195f",
-   "titulo": "CDI rende 12,72% em 2026 e supera Ibovespa e poupança",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OVmkxMkJtNV9ycXJSUzk3STJNZDliZTBGbjFWeEJGVEJaT0F3TFFSSC15emE3MzNtMElaWEV1RkVPLXRJRTMzY3BPNjA0aTlzb1hNX1JFcElDaTVTYTVtQk05UHg2R0pVN2dnc04tbm1OS3F0WmhqVHlBZ19UMnc?oc=5",
-   "veiculo": "BNT - Boca no Trombone",
-   "publicado": "2027-01-01T23:55:00+00:00",
+   "id": "20a9ce4450",
+   "titulo": "D�vida, baixo crescimento e press�o por gastos desafiam economia de Lula 4",
+   "url": "https://economia.uol.com.br/colunas/jessica-sant-ana/2027/01/02/divida-baixo-crescimento-e-pressao-por-gastos-desafiam-economia-de-lula-4.htm",
+   "veiculo": "UOL Economia",
+   "publicado": "2027-01-02T05:30:00-03:00",
    "temas": [
-    "comportamento",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=CDI+rende+12%2C72%25+2026+supera+Ibovespa+poupan%C3%A7a",
-   "veiculos": 4,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "BNT - Boca no Trombone",
-     "titulo": "CDI rende 12,72% em 2026 e supera Ibovespa e poupança",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OVmkxMkJtNV9ycXJSUzk3STJNZDliZTBGbjFWeEJGVEJaT0F3TFFSSC15emE3MzNtMElaWEV1RkVPLXRJRTMzY3BPNjA0aTlzb1hNX1JFcElDaTVTYTVtQk05UHg2R0pVN2dnc04tbm1OS3F0WmhqVHlBZ19UMnc?oc=5"
-    },
-    {
-     "veiculo": "melhorinvestimento.net",
-     "titulo": "Ranking dos investimentos em 2026: poupança bate o Ibovespa e CDI lidera; veja a conta",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kR25MUEQ1dElwRUNYem03c25hZ29OVFBJQlcxQXc1SlVXc3BxSmpNMUhndVppYzZOMEVHT0Y1UXhJUzhVODJlV01BNmJ6eUF4T0s3ZEpKdjlaekU3OG1rRERWQWxkT2JqX29EdkZNZExkMFFjbHEzRHNR?oc=5"
-    },
-    {
-     "veiculo": "melhorinvestimento.net",
-     "titulo": "Ranking dos investimentos em 2026: poupança bate o Ibovespa e CDI lidera; veja a conta",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kR25MUEQ1dElwRUNYem03c25hZ29OVFBJQlcxQXc1SlVXc3BxSmpNMUhndVppYzZOMEVHT0Y1UXhJUzhVODJlV01BNmJ6eUF4T0s3ZEpKdjlaekU3OG1rRERWQWxkT2JqX29EdkZNZExkMFFjbHEzRHNR?oc=5"
-    },
-    {
-     "veiculo": "ativovirtual.com.br",
-     "titulo": "CDI lidera ganhos de 2026 com 12,72% e supera Ibovespa e poupança",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWpmaV9pSDZnckkzTHgxVGVBeV9TNVduSE02aGtCdFlqVTBsT3p3aHd3bGt1eWlRY1dUTGxGSVIxcDRiaWtENTBhMC1QdXlDS0kwNDVxZ1hfQVBKNWpJN254Y05iUzBwb0JLN0IybDJOUkVwcHF2amtsZ1kyZTFCb09VQlg3eTRMem1US2djUGczMVhGSWZidk5LS2pCR1NqUVY3d1NJOUtSRkR6eDdr?oc=5"
-    }
-   ],
-   "score": 24.9
-  },
-  {
-   "id": "4eeb1fe5ba",
-   "titulo": "Nova ofensiva de EUA e Israel contra o Irã reacende temor de petróleo a US$ 100",
-   "url": "https://g1.globo.com/economia/noticia/2027/01/02/nova-ofensiva-de-eua-e-israel-contra-o-ira-reacende-temor-de-petroleo-a-us-100.ghtml",
-   "veiculo": "g1",
-   "publicado": "2027-01-02T11:36:44+00:00",
-   "temas": [
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Nova+ofensiva+EUA+Israel+contra+Ir%C3%A3+reacende+temor+petr%C3%B3leo",
-   "veiculos": 4,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Seu Dinheiro",
-     "titulo": "Petróleo a US$ 100 no horizonte? EUA e Israel voltam a atacar o Irã, que promete retaliação",
-     "url": "https://www.seudinheiro.com/2027/internacional/eua-e-israel-retomam-ataques-ao-ira-teera-promete-retaliacao-e-petroleo-entra-na-linha-de-fogo-miql/"
-    },
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "Bitcoin recua mais de 4% com ataques dos EUA e Israel ao Irã",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSTFBMHZVUUZxTUw0TGVCSUFMMVhjd3E2M0UySDdjc3dMSGt2RW52LXNxMzhGdzlUNDlUY3pkenhJT2RCSTFnc0hNdTV3R2VsckJnNF83Y1RWQUFoeTAzQTh6TUZFYW0tclh6dWVGcjB0V0VGZENVQnFMbEd3R1dkaWt6R1kzeEZtOVczSnpxVzNWWDVKdUMyQnZ3?oc=5"
-    },
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "Bitcoin recua mais de 4% com ataques dos EUA e Israel ao Irã",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSTFBMHZVUUZxTUw0TGVCSUFMMVhjd3E2M0UySDdjc3dMSGt2RW52LXNxMzhGdzlUNDlUY3pkenhJT2RCSTFnc0hNdTV3R2VsckJnNF83Y1RWQUFoeTAzQTh6TUZFYW0tclh6dWVGcjB0V0VGZENVQnFMbEd3R1dkaWt6R1kzeEZtOVczSnpxVzNWWDVKdUMyQnZ3?oc=5"
-    },
-    {
-     "veiculo": "KuCoin",
-     "titulo": "Tensões EUA-Irã, ataques cibernéticos de IA e rivalidade tecnológica EUA-China representam riscos para o S&P 500 em 2027",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeFJoTDlJbURDM1hvNmNkYWdIUFEyUm94Q1dYUmFpZUtSX0M4bXpKREJMRFlXNkVHbU9PQ3NiejJLSXZ5Y2dPS21mV0dZM0Q0MzdURzRlaVlxWU1rbGJSYTZHMVp6OV9teWNzeGI1clYtSDg0emNKZHNWLUJ2OVRUbXozUW9VYm5yTjZHMlFhVjV3b3hKZlc3Y0hFMFNHZjBNYmxqQWtaSUFSLVlQd2VZZkZiQl9zS09iQkhXX2Fn?oc=5"
-    }
-   ],
-   "score": 24.8
-  },
-  {
-   "id": "15c1b3ae9a",
-   "titulo": "FIIs ou renda fixa em 2027? Veja para que serve cada investimento na carteira",
-   "url": "https://www.infomoney.com.br/onde-investir/fiis-ou-renda-fixa-em-2027-veja-para-que-serve-cada-investimento-na-carteira/",
-   "veiculo": "InfoMoney",
-   "publicado": "2027-01-02T11:19:00+00:00",
-   "temas": [
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=FIIs+renda+fixa+2027+Veja+para+que+serve+cada",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "FIIs ou renda fixa em 2027: Selic a 12,75% define a função",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYXhCam5jVzJYa3ZYVTBqNjAwX2JPNEFwZERkbFczRTFFdWJUVjVoYlExbGdwc21LMmRneGN4Rk05ZTIzNEptaG1XZTZWYmpyMU5pZ1U2UG1DSGsyajBMdkdfTjdyY1YwaFE2SVdlcTZZa213VVlGbXhRSm1ab281Ui1TX05Td0tMQUJ4cHVKR3o0YjZHVUVv?oc=5"
-    }
-   ],
-   "score": 24.7
-  },
-  {
-   "id": "a62457da0f",
-   "titulo": "Um papel do Tesouro chegou a subir 25% em 2026, mas perdeu até da poupança; veja qual",
-   "url": "https://www.infomoney.com.br/onde-investir/um-papel-do-tesouro-chegou-a-subir-25-em-2026-mas-perdeu-ate-da-poupanca-veja-qual/",
-   "veiculo": "InfoMoney",
-   "publicado": "2027-01-02T08:00:00+00:00",
-   "temas": [
-    "comportamento",
     "economia",
     "mercado",
     "politica"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=papel+Tesouro+chegou+subir+25%25+2026%2C+mas+perdeu+at%C3%A9",
+   "busca_video": "https://www.youtube.com/results?search_query=vida%2C+baixo+crescimento+press+por+gastos+desafiam+economia+Lula",
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 24.3
-  },
-  {
-   "id": "f029fb2ece",
-   "titulo": "Salário mínimo de R$ 1.743 passa a valer nesta sexta",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta",
-   "veiculo": "Agência Brasil",
-   "publicado": "2027-01-01T19:41:04+00:00",
-   "temas": [
-    "comportamento",
-    "economia",
-    "mercado",
-    "politica"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Sal%C3%A1rio+m%C3%ADnimo+1.743+passa+valer+nesta+sexta",
-   "veiculos": 4,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Estadão",
-     "titulo": "Salário-paternidade começa a valer nesta sexta-feira; veja quem tem direito ao benefício",
-     "url": "https://www.estadao.com.br/economia/salario-paternidade-comeca-a-valer-nesta-sexta-feira-veja-quem-tem-direito-ao-beneficio/"
-    },
-    {
-     "veiculo": "Seu Dinheiro",
-     "titulo": "O que muda com o pacote fiscal? Veja as medidas que começam a valer nesta sexta-feira (1)",
-     "url": "https://www.seudinheiro.com/2027/economia/o-que-muda-com-o-pacote-fiscal-veja-as-medidas-que-comecam-a-valer-nesta-sexta-feira-1-davs/"
-    },
-    {
-     "veiculo": "Agência Brasil",
-     "titulo": "Pacote fiscal: veja mudanças que começam a valer nesta sexta-feira",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-veja-mudancas-que-comecam-valer-nesta-sexta-feira"
-    },
-    {
-     "veiculo": "Folha",
-     "titulo": "Salário mínimo sobe para R$ 1.743 nesta sexta (1º) e muda aposentadorias do INSS",
-     "url": "https://www1.folha.uol.com.br/mercado/2027/01/salario-minimo-sobe-para-r-1743-nesta-sexta-1o-e-muda-aposentadorias-do-inss.shtml"
-    }
-   ],
-   "score": 24.2
+   "score": 23.7
   },
   {
    "id": "94668167dd",
@@ -403,121 +572,93 @@
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSTd6eDltRGJtd0c1cWtNT2NUemM1M2pwdFg3aTJ3MkJPR3pGdFhhc0dMVFFzYi1XaVU5dGNQaEZRczhxNG80TmRLeFlDa1QwZnVTQnF2RXU3LXlkNHh0R202eV9tTmNNa1A4SWZrejhhcDNEemctMHdsMUdSMURVaEdWcjlUcFZCT3NOMk1nakVHaVQ3bzN6a05seDdQSVBCXzVUWjZ3b0Z4QUtzdWVoYkY4MTRZM28xb3c?oc=5"
     }
    ],
-   "score": 24.1
+   "score": 23.3
   },
   {
-   "id": "20a9ce4450",
-   "titulo": "D�vida, baixo crescimento e press�o por gastos desafiam economia de Lula 4",
-   "url": "https://economia.uol.com.br/colunas/jessica-sant-ana/2027/01/02/divida-baixo-crescimento-e-pressao-por-gastos-desafiam-economia-de-lula-4.htm",
-   "veiculo": "UOL Economia",
-   "publicado": "2027-01-02T05:30:00-02:00",
+   "id": "fd4b40fd1c",
+   "titulo": "Nikolas Ferreira critica manutenção da pena de Bolsonaro e defende anistia ampla",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUEFmMzBITUJvdjRycEFNcHVGMTNlaFpuVzRkNGw2YzB0OENTUFlUcVFPYzFFZUpiaE0tNzVTQUlUVmNyWV9FbWd3ZERLTjlSM2p5WG16c25zMUtUVGNIVmkyeW1xUUdlYTR5S3VzWG9YcDJxWmYydzZBeGFLc3Qxa2hIZWxBejVxSWZ3UzhuSUt0RHJTVjZDbzJDTHJpS01kZEtTa194bnlkRWdhWk16S0NuWkI?oc=5",
+   "veiculo": "180graus",
+   "publicado": "2027-01-02T13:52:00+00:00",
    "temas": [
-    "economia",
-    "mercado",
     "politica"
    ],
    "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=vida%2C+baixo+crescimento+press+por+gastos+desafiam+economia+Lula",
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=Nikolas+Ferreira+critica+manuten%C3%A7%C3%A3o+pena+Bolsonaro+defende+anistia+ampla",
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 24.1
+   "score": 21.9
   },
   {
-   "id": "14e83266de",
-   "titulo": "Assessor do líder supremo do Irã é morto em ataque de Israel e EUA",
-   "url": "https://www.poder360.com.br/poder-internacional/assessor-do-lider-supremo-do-ira-e-morto-em-ataque-de-israel-e-eua/",
-   "veiculo": "Poder360",
-   "publicado": "2027-01-02T10:09:28+00:00",
-   "temas": [
-    "economia",
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Assessor+l%C3%ADder+supremo+Ir%C3%A3+morto+ataque+Israel+EUA",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Estadão",
-     "titulo": "Vídeos mostram cenário no Irã após ataque conjunto dos EUA e Israel",
-     "url": "https://www.youtube.com/watch?v=8gPMEjrktXU"
-    }
-   ],
-   "score": 22.6,
-   "video_url": "https://www.youtube.com/watch?v=8gPMEjrktXU",
-   "video_canal": "Estadão",
-   "video_por_hora": 1039,
-   "video_acima_mediana": 11.8,
-   "videos": [
-    {
-     "canal": "Estadão",
-     "titulo": "Vídeos mostram cenário no Irã após ataque conjunto dos EUA e Israel",
-     "url": "https://www.youtube.com/watch?v=8gPMEjrktXU",
-     "por_hora": 1039
-    }
-   ]
-  },
-  {
-   "id": "01b3ba31ee",
-   "titulo": "CMN reduz juros para parte de famílias do Minha Casa, Minha Vida",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMzM3WjMtUWJrY1BYU21xZGZQcHFkZ2NBS0NlRVpzR2hKRDVscHh2cU5LamxpOWpkRWhkU3A2OTRDeWZsR0dTTmowV2w0TjJQU0hjb0x1b1pGczdlSkxPODNqbFZOV0h1Q01OZll1NnNBbzNCYURpVC16T19WMXNRbGI0V2o1dVlCTTBiNWxGazRqeTFo?oc=5",
-   "veiculo": "noticiarte",
-   "publicado": "2027-01-02T06:21:57+00:00",
+   "id": "9911a4618e",
+   "titulo": "Entenda como lidar com um desafio importante do mercado de opções para buscar ganhos de até 650%",
+   "url": "https://www.moneytimes.com.br/entenda-como-lidar-com-um-desafio-importante-do-mercado-de-opcoes-para-buscar-ganhos-de-ate-650-lbrdbb128/",
+   "veiculo": "Money Times",
+   "publicado": "2027-01-02T13:00:00+00:00",
    "temas": [
     "mercado"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=CMN+reduz+juros+para+parte+fam%C3%ADlias+Minha+Casa%2C+Minha",
-   "veiculos": 4,
+   "busca_video": "https://www.youtube.com/results?search_query=Entenda+como+lidar+com+desafio+importante+mercado+op%C3%A7%C3%B5es+para",
+   "veiculos": 1,
    "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Ponta Negra News",
-     "titulo": "Minha Casa, Minha Vida terá juros menores para famílias com renda de até R$ 7,6 mil",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNazJPOEdhNFB3ZDlXeXM0Tnk1dGY3TmNxbHZwSGt4WE0wdWxDWllESTdMbEdqdURWS0JqUS11SlNyRE1iQ0llSVo3X0ZOMm5Ed0RTZ1VLWjdsTFk3UUpTWlRpMktGRVlDMElNRXB6RE1LMUdHalVKVkE5ODkxdUdlOTI4bEFGcXZIOURCUThn0gGTAUFVX3lxTE9YRkEtRGdyaHBPaF83RklITjl0Wk0wcUpZQkd1UjhmMFN1QkN0TGRxRHE3ODdBdUJwaXk4TTFnRHZEZ2dxYUNYc3NWdzBoNlRWYmk2WnNvNWNhTVVTZUJpbmhPbmpGSUhzaWtlVXhlX3dpcUZFSUk5ZXBLUE1HVm5Qa3ZaMTBYTEFDQTNLVWFwU25mQQ?oc=5"
-    },
-    {
-     "veiculo": "cachorraotv.com.br",
-     "titulo": "Minha Casa Minha Vida: juros ficam menores para famílias com renda de R$ 5 mil a R$ 7,6 mil; veja as novas taxas",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVTVuRXc4MVNnc3Nha3V5bGxjaWhSYWgyWHhBX0l0VWMzR3ltd2IxcWlodW1TUmZxejBaUS1PaHNFYjJSallQUzFjSU5fUU1TSEwzajM2eE9xRUE3WlVHaXFwMnc4QTl2VVg4QTBOT1ZpYkd4NkR5MmV6M3c5VEdYcTN0bm5DSU44QnBUUEZjOENCUmJvdC1lRTJiczlTVmNjbXIxN2I2dklYQVpJa0hkOHFqc3JHQ3hJbDE0NmR6X1hqRUF6cDJ4QTd3bG5MZUVWa3lJ?oc=5"
-    },
-    {
-     "veiculo": "Rádio Peão Brasil",
-     "titulo": "Minha Casa, Minha Vida terá juros menores para famílias com renda de até R$ 7,6 mil",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORnpDaE82VUNvTHVvSTZnWkxXWXZJUWdHc1FVMEUtbHJwMHI5bUw5bjVLRjNoUEtpSmdtX2dOSFVmN0dnWEhEY21uQ2lJWndNNUlBcmdDZi1rX3J0dzZpalhDZC01NDBndFZscXV2OUxlaHBPQmxQZkY1Ymh4SlpjLW1OWkpXMjl1SFJhSy1VblFVeTktYm96QU81VkN5bTR3VTJUTkY4NVNpNXljYzF6djV3?oc=5"
-    }
-   ],
-   "score": 22.6
+   "outras": [],
+   "score": 21.5
   },
   {
-   "id": "249d29ad84",
-   "titulo": "Gasolina pode ficar mais cara com redução de desconto nos impostos federais",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS2h5MzJzdVU4Rk1GLXh4STdOR3Q3ZkxYdW16TDVwMUttX01UdnpmNkVSOGVWWkhyTEVlNEk5Wnhpd0NBNnNjMmdIZVV5Vld1UzJ0c29tMWJ4amV2Zk1ucjNnazdpTS1HTHVUWGIzdC1EYkl1N1lkMUw4UUtiU0tOMnE3aHU4NFo2alUxV0NXYVE4SzRMWjlEM1BKc2pWbks4azRZ?oc=5",
-   "veiculo": "MZ Notícia",
-   "publicado": "2027-01-02T11:47:57+00:00",
+   "id": "bc72f0336c",
+   "titulo": "Petrobras (PETR4) prevê até US$ 60 bilhões em dividendos até 2031; veja o que esperar",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQUVXekd5enBYa3Rsc205ZWxkMVJIWW5GdUVNYXZXd0luZVVWejgtSFVESDAtUFAzSmxIRzItX0NjV3pKR0tvZkdySldpNEZBRlpRMFQ4bUZHOVZkalhMdS1pNEo3X0o0Z1dsVDB5T2Zra0JVUG5ncU01WHFwdHpmQ0tNWlJ2UnhyOUJlNURlRTNWUEtCd1pHX3ByWS1TMHJwbmxaODVyV1hVNWc?oc=5",
+   "veiculo": "O Petróleo",
+   "publicado": "2027-01-02T11:57:27+00:00",
    "temas": [
-    "economia",
-    "mercado",
-    "politica"
+    "mercado"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Gasolina+pode+ficar+mais+cara+com+redu%C3%A7%C3%A3o+desconto+nos",
-   "veiculos": 2,
+   "busca_video": "https://www.youtube.com/results?search_query=Petrobras+PETR4+prev%C3%AA+at%C3%A9+US%24+bilh%C3%B5es+dividendos+at%C3%A9+2031",
+   "veiculos": 1,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Lagarto Como eu Vejo",
-     "titulo": "Governo volta a cobrar parte dos tributos federais sobre a gasolina; combustível pode ficar mais caro",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaDdPYzJ2cW9WcDk3SWFZM0RuZmdJeXlJOEtHNTk4RlpNNGk4cXU2TUhxSVFTd1R6V0hYQ0pRdEJ5ZmswT1NkSzI5cWdzdm0xdFBqdjBDUDhkVXk5YXBKZmlncDhDTjExcE9GM1BsbEwxM3lGWXl3Z0pmNU9uNk5FRVBxei11TXI4Nm5LTVZWQU9scDlhLXdTeFl4YkUtZEU2REJrZERnYWk5UjJkdnIxbDlQMkF1WkQzMkxUaXExb3pOY0wwNHVkYVpqWFhaQTg5cklMTU1Cak9tUFAyVkE?oc=5"
+     "veiculo": "O Petróleo",
+     "titulo": "Petrobras (PETR4) prevê até US$ 60 bilhões em dividendos até 2031; veja o que esperar",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQUVXekd5enBYa3Rsc205ZWxkMVJIWW5GdUVNYXZXd0luZVVWejgtSFVESDAtUFAzSmxIRzItX0NjV3pKR0tvZkdySldpNEZBRlpRMFQ4bUZHOVZkalhMdS1pNEo3X0o0Z1dsVDB5T2Zra0JVUG5ncU01WHFwdHpmQ0tNWlJ2UnhyOUJlNURlRTNWUEtCd1pHX3ByWS1TMHJwbmxaODVyV1hVNWc?oc=5"
     }
    ],
-   "score": 21.9
+   "score": 21.1
+  },
+  {
+   "id": "1e4ce661db",
+   "titulo": "Previsão do Bitcoin 2027 a 2030 e cotação do BTC hoje",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1RkFOVjFYVEVfcHZ2amR5RTAwNzZwMGFLWG41OEtQU1RWbG5aRVpBcTdXSjJkVTdWQlg1SmZEMlpoQkRDN2ZXZ3ItbVNZcmZiQ1Z6SXVvcHpnQjNEblJ3Rm1taVlrUi1QMnUtazd3?oc=5",
+   "veiculo": "CryptoTicker.io",
+   "publicado": "2027-01-02T11:21:11+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Previs%C3%A3o+Bitcoin+2027+2030+cota%C3%A7%C3%A3o+BTC+hoje",
+   "veiculos": 3,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Changelly",
+     "titulo": "Previsão de preço do Bitcoin (BTC) 2024 2025 2026 2027 - 2030",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV3d6VzI3d090Z1diaFNNX1h0S3FjVllDMk1xWXB4UkI0SkdHaDl5OU5reDQzdi1fWllDOTJsc0hja214a3JxSkNzbm5PY1d5UWYzUGEya1lBdE5KeTZybkxVbEtQZno1S1pVMmpxSEdGbkoxMUl0Xy1qRkVoM0tlMVN5Tkl0dw?oc=5"
+    },
+    {
+     "veiculo": "CoinMarketCap",
+     "titulo": "Previsão do preço do Bitcoin para 2027: o que esperam os analistas",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZUVabFQ0SmtfZW1tOUZBdl9SM3hOYi1QSUxTTEFnVHNHVnJJQ0gtaThhajFzcWZkWEpoZ0R2UDJ6RW9KSUJJbFBGa09uRE9GUFZ2UzZjQ2hHVHdSbmZxUVJGU08tVFIxUVlZUURrajZEaTJmaHZPeWQ2V2p5VHB5ZlB1by1NaGZEYnhr?oc=5"
+    }
+   ],
+   "score": 20.9
   },
   {
    "id": "1f29ca28da",
@@ -535,46 +676,24 @@
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 21.7
+   "score": 20.8
   },
   {
-   "id": "9c1c87b143",
-   "titulo": "Confira os números da Mega da Virada de 2026",
-   "url": "https://www.moneytimes.com.br/confira-numeros-mega-da-virada-sorteio-rsgp/",
-   "veiculo": "Money Times",
-   "publicado": "2027-01-01T16:10:03+00:00",
+   "id": "2f0a01e417",
+   "titulo": "FIIs ou renda fixa em 2027: Selic a 12,75% define a função",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYXhCam5jVzJYa3ZYVTBqNjAwX2JPNEFwZERkbFczRTFFdWJUVjVoYlExbGdwc21LMmRneGN4Rk05ZTIzNEptaG1XZTZWYmpyMU5pZ1U2UG1DSGsyajBMdkdfTjdyY1YwaFE2SVdlcTZZa213VVlGbXhRSm1ab281Ui1TX05Td0tMQUJ4cHVKR3o0YjZHVUVv?oc=5",
+   "veiculo": "SpaceMoney",
+   "publicado": "2027-01-02T11:19:00+00:00",
    "temas": [
-    "comportamento",
     "mercado"
    ],
-   "video": true,
+   "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Confira+n%C3%BAmeros+Mega+Virada+2026",
-   "veiculos": 5,
+   "busca_video": "https://www.youtube.com/results?search_query=FIIs+renda+fixa+2027+Selic+12%2C75%25+define+fun%C3%A7%C3%A3o",
+   "veiculos": 1,
    "rotina": false,
-   "outras": [
-    {
-     "veiculo": "BPMoney",
-     "titulo": "Sete apostas acertam a sena da Mega da Virada 2026 e levam R$ 129,3 milhões cada",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMlJLX2hnRlRtVXVWbWVORTBoYk10YllWcE1OaG5tZmZPa1hEOGRqQTVObzZPSE1wbzdQWGNod2NtSHhZMkpUaEVUcmNCelVoYXh4VUhxNmIxNW1zbURnV2RFclZ5QXJlS2hadll0bl9TdzBXOG5hcFNqYS1Dai10RlRacFgzc09oOEd4V0ZB?oc=5"
-    },
-    {
-     "veiculo": "Jornal Democrático",
-     "titulo": "Resultado da Mega-Sena 3100 (1º/1): sete apostas acertam a Mega da Virada e levam R$ 129,3 milhões cada",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQa0NTemUtNGFrNVh1WWJXRkRvTXExZ2xERktUbnYtUUYtcHhIV0YyYVZmRmowZ1JTYmIyM3o1UU1jZWtGN2ROckJ5YjltQ1JreGcwU3d3cjU5RGVxWmJtbllXdnU4cjg1ZHpqMnJRem9GT09NUzFUM2lsN1VPMDYtQy1SMk44QkJYRWVicldnYUpWNUlaZ1o4UnBuYUk5TmVVMGJ4cG4xeWx3Y2ViZ01LSTRwQlZOZWJ5ei1ZMGM0RjVQWmVNZVhmbnhmcjhaVWg1d3ozV3Nn?oc=5"
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Mega da Virada 2026: confira os números sorteados; sete apostas ganharam",
-     "url": "https://g1.globo.com/loterias/mega-sena/noticia/2027/01/01/mega-da-virada-2026-resultado.ghtml"
-    },
-    {
-     "veiculo": "Money Times",
-     "titulo": "Assista aqui ao sorteio da Mega da Virada de 2026",
-     "url": "https://www.moneytimes.com.br/assista-aqui-ao-sorteio-mega-da-virada-rsgp/"
-    }
-   ],
-   "score": 21.7
+   "outras": [],
+   "score": 20.8
   },
   {
    "id": "25ed564c81",
@@ -591,31 +710,7 @@
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 21.5
-  },
-  {
-   "id": "6485e188dc",
-   "titulo": "Famílias reaproveitam material escolar para reduzir despesas",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/familias-reaproveitam-material-escolar-para-reduzir-despesas",
-   "veiculo": "Agência Brasil",
-   "publicado": "2027-01-02T08:32:00-03:00",
-   "temas": [
-    "economia",
-    "politica"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Fam%C3%ADlias+reaproveitam+material+escolar+para+reduzir+despesas",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Crusoé",
-     "titulo": "IPVA, IPTU e material escolar em janeiro: o entrave que faz famílias brasileiras perderem o controle do orçamento",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWEdPQjEwWnQ5eWk5WERfSWtkaTQzclVPR0tjQVpyeXNoalp6bDJEbDNneVJTUFhrSFBsOU5kUXo3ejdZcDlTR2ZSa3B2dWRMZFF4YkRUME5mY0N6NkJ6MW9IbllfUGF5YjVDbDRlR19KMEtlRHhoelA0NVo2TWxCcUxfcXRPdDVDeEE?oc=5"
-    }
-   ],
-   "score": 20.8
+   "score": 20.7
   },
   {
    "id": "a56fbf4ec6",
@@ -634,35 +729,7 @@
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 20.6
-  },
-  {
-   "id": "921127b978",
-   "titulo": "Ouro encerra 2026 com perdas de 17%, pior desempenho desde 2013",
-   "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/31/ouro-fecha-dia-em-alta-mas-encerra-2026-como-o-pior-ano-desde-2013.htm",
-   "veiculo": "UOL Economia",
-   "publicado": "2027-01-01T18:04:00+00:00",
-   "temas": [
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Ouro+encerra+2026+com+perdas+17%25%2C+pior+desempenho+desde",
-   "veiculos": 3,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Portal Canaã",
-     "titulo": "Ouro fecha 2026 com queda de 18% e pior ano desde 2013, mesmo após alta no último pregão",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaUhPUzdVVDNLSUQ3aldtbmhnSkloRTJMN056YzVGZFpFS0U0cTRtU1RKNmFvU2dodm5HaXNfdDl1ajZ0Uk8tcW03VU5BMEpjRjlEcDBLZHhxUTFNSFI4emZoQ3RteXpyZXdDS2JSOEcxeUlqUXNOTjM5a2NHcEJBSGh4RVVqQXRDY0RUSlAtUEUtNHV4dGpnREpxNEtmLVFiU2JDT0hIeUVaQ3J4SXJnVXpzTnlCZ0h4cWxJYzdZNWdYdw?oc=5"
-    },
-    {
-     "veiculo": "boca.com.br",
-     "titulo": "Cotação do dólar: moeda fecha a R$ 5,73 no último pregão de 2026",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZzJRMU9mUDV2NG82elpMMnpiUXZnY19RUmR0ekNaVFlTUkRjQXk2VjBUc3Mtb1BGbUlhRGVCYVF1WVFKRjNFbmhHQXhSSnc1aENnTnRfbDNORm5tQXZqZW9IVkxXZjBTYmt6UUFLM0d4MW9sSFRBRWY1eUJaWWc4Tk80M3k?oc=5"
-    }
-   ],
-   "score": 20.5
+   "score": 19.7
   },
   {
    "id": "b0d5805c15",
@@ -692,48 +759,165 @@
      "url": "https://www1.folha.uol.com.br/mercado/2027/01/lcis-e-lcas-passam-a-pagar-ir-de-5-a-partir-desta-sexta-feira-1o-entenda-o-que-muda.shtml"
     }
    ],
-   "score": 20.4
+   "score": 19.6
   },
   {
-   "id": "985b9fdb28",
-   "titulo": "Fux propõe acabar com Turmas no STF e submeter todas decisões ao plenário",
-   "url": "https://valor.globo.com/politica/noticia/2027/01/01/fux-prope-acabar-com-turmas-no-stf-e-submeter-todas-decises-ao-plenrio.ghtml",
-   "veiculo": "Valor",
-   "publicado": "2027-01-02T04:29:52+00:00",
+   "id": "9d2e9c934b",
+   "titulo": "Governo Lula fala em pente-fino desde 2023; iniciativas anteriores falharam",
+   "url": "https://www.poder360.com.br/poder-governo/governo-lula-fala-em-pente-fino-desde-2023-iniciativas-anteriores-falharam/",
+   "veiculo": "Poder360",
+   "publicado": "2027-01-02T13:00:02+00:00",
+   "temas": [
+    "economia",
+    "politica"
+   ],
+   "video": false,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=Governo+Lula+fala+pente+fino+desde+2023+iniciativas+anteriores",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 19.5
+  },
+  {
+   "id": "f029fb2ece",
+   "titulo": "Salário mínimo de R$ 1.743 passa a valer nesta sexta",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta",
+   "veiculo": "Agência Brasil",
+   "publicado": "2027-01-01T19:41:04+00:00",
+   "temas": [
+    "economia",
+    "mercado",
+    "politica"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Sal%C3%A1rio+m%C3%ADnimo+1.743+passa+valer+nesta+sexta",
+   "veiculos": 3,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "Estadão",
+     "titulo": "Salário-paternidade começa a valer nesta sexta-feira; veja quem tem direito ao benefício",
+     "url": "https://www.estadao.com.br/economia/salario-paternidade-comeca-a-valer-nesta-sexta-feira-veja-quem-tem-direito-ao-beneficio/"
+    },
+    {
+     "veiculo": "Seu Dinheiro",
+     "titulo": "O que muda com o pacote fiscal? Veja as medidas que começam a valer nesta sexta-feira (1)",
+     "url": "https://www.seudinheiro.com/2027/economia/o-que-muda-com-o-pacote-fiscal-veja-as-medidas-que-comecam-a-valer-nesta-sexta-feira-1-davs/"
+    },
+    {
+     "veiculo": "Agência Brasil",
+     "titulo": "Pacote fiscal: veja mudanças que começam a valer nesta sexta-feira",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-veja-mudancas-que-comecam-valer-nesta-sexta-feira"
+    }
+   ],
+   "score": 19.3
+  },
+  {
+   "id": "cc58d5f732",
+   "titulo": "GPA conclui recuperação extrajudicial e reduz dívida líquida em R$ 2,1 bilhões",
+   "url": "https://www.moneytimes.com.br/gpa-conclui-recuperacao-extrajudicial-re-e-reduz-divida-liquida-em-r-21-bi/",
+   "veiculo": "Money Times",
+   "publicado": "2027-01-02T13:59:11+00:00",
+   "temas": [
+    "economia"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=GPA+conclui+recupera%C3%A7%C3%A3o+extrajudicial+reduz+d%C3%ADvida+l%C3%ADquida+2%2C1+bilh%C3%B5es",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 18.9
+  },
+  {
+   "id": "2d11ec5348",
+   "titulo": "Guerra no Irão pode voltar a fazer disparar preços dos combustíveis",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOS1R3eHpva2RlajY2dXd6RklnSXJielI4U1dodVpZZjBUVUhYbGJhVTRWX2NOUHRsd1d2SkQzQmZzMWxvWHlqZmwwd25RdmR1RFlva0xQT0o2UWdkVWV4WV93eDVNV2dURmpjWHFwVkVaMVRSc3RNZTRUaWFmYnZpSUpfSk04MUdBUG8xOFpKaGZoaW5henRRMnlzeVZXdnMxVDcyWDN1TkI3UGxoYXhueUxWTkFqS3liQjlMdENEdVJiN1gtd0NFMnM3a2UtUEJvZ2M1bE5n?oc=5",
+   "veiculo": "SIC Notícias",
+   "publicado": "2027-01-02T13:49:24+00:00",
+   "temas": [
+    "economia",
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Guerra+Ir%C3%A3o+pode+voltar+fazer+disparar+pre%C3%A7os+dos+combust%C3%ADveis",
+   "veiculos": 2,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "CNN Portugal",
+     "titulo": "Ataques ao Irão podem fazer disparar os preços do petróleo e dos combustíveis, alertam analistas",
+     "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNMjhtSlBFYktxalZCUUpoQ21HUThwRU5Qb2hRRTVPTG9HZWF3bUNNNG0tT2Noc2lhUnZwNmlfNnpCcWtxVHV3QmFxdEQtVGFoLUV5LXN6dnU3cTVzRWZQbEV0WTdhem1kNWk5NGQyclAzSnhoeGRUZWxpeFpyRU5FUVVZOEdLMUNGYkJlM19jZ2lrTm5peWRnaWJ3ZjVPR0ROU1BxSGJMWWZnYUZOOWxDeFJ1bmpFUXp1T2xJUVpzNnJoRlFwM25NQ2IxZEZsVFVLVzhBVUp0T0FILVZISGFtZUlSbEVLLUxDX1ppcUtvWXk5OGI0UjZCa0V4ckhrcVN2eXlDQndnMlF2c096aG1FdHNEbWlGa3dSb3c?oc=5"
+    }
+   ],
+   "score": 18.9
+  },
+  {
+   "id": "21eae26213",
+   "titulo": "Direita articula oposição ao governo Lula no Congresso; coronel Telhada comenta",
+   "url": "https://www.youtube.com/watch?v=Olfz0UoTkoY",
+   "veiculo": "Jovem Pan News",
+   "publicado": "2027-01-02T13:20:07+00:00",
    "temas": [
     "mercado",
     "politica"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Fux+prop%C3%B5e+acabar+com+Turmas+STF+submeter+todas+decis%C3%B5es",
-   "veiculos": 3,
+   "busca_video": "https://www.youtube.com/results?search_query=Direita+articula+oposi%C3%A7%C3%A3o+governo+Lula+Congresso+coronel+Telhada+comenta",
+   "veiculos": 1,
    "rotina": false,
-   "outras": [
-    {
-     "veiculo": "SBT News",
-     "titulo": "Fux propõe extinção de Turmas do STF e concentrar julgamentos no plenário | #SBTBrasil",
-     "url": "https://www.youtube.com/watch?v=9GTTB4lpXDQ"
-    },
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "Fux propõe fim das turmas do STF e voto de 8 para liminares",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSXFILU1nRG1LM0tTTHJQVTdGdDNyZm5LSm1ZVWtlN01DMGk1c1d0SV9oR0stOURlT1RKTGZHdTNOWEJiVDB4blBSSE1BSUJ5bnoyanZpNjVIUHUxN2g2ME10TmxSNnZ1Q1VPYW5Fa1AtV3ZaTkdsanhaY0lJZUt6Mw?oc=5"
-    }
-   ],
-   "score": 20.1,
-   "video_url": "https://www.youtube.com/watch?v=9GTTB4lpXDQ",
-   "video_canal": "SBT News",
-   "video_por_hora": 617,
-   "video_acima_mediana": 0.9,
+   "outras": [],
+   "score": 18.8,
+   "video_url": "https://www.youtube.com/watch?v=Olfz0UoTkoY",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 360,
+   "video_acima_mediana": 0.4,
    "videos": [
     {
-     "canal": "SBT News",
-     "titulo": "Fux propõe extinção de Turmas do STF e concentrar julgamentos no plenário | #SBTBrasil",
-     "url": "https://www.youtube.com/watch?v=9GTTB4lpXDQ",
-     "por_hora": 617
+     "canal": "Jovem Pan News",
+     "titulo": "Direita articula oposição ao governo Lula no Congresso; coronel Telhada comenta",
+     "url": "https://www.youtube.com/watch?v=Olfz0UoTkoY",
+     "por_hora": 360
     }
    ]
+  },
+  {
+   "id": "d45c6749f4",
+   "titulo": "CEOs de Wall Street recebem US$ 3,2 bilhões em bônus de retenção",
+   "url": "https://valor.globo.com/financas/noticia/2027/01/02/ceos-de-wall-street-recebem-us-32-bilhoes-em-bonus-de-retencao.ghtml",
+   "veiculo": "Valor",
+   "publicado": "2027-01-02T13:21:29+00:00",
+   "temas": [
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=CEOs+Wall+Street+recebem+US%24+3%2C2+bilh%C3%B5es+b%C3%B4nus+reten%C3%A7%C3%A3o",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 18.7
+  },
+  {
+   "id": "f22b56b393",
+   "titulo": "Investimento estrangeiro fora do petróleo atinge máximo de 18 anos",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdFhsOVBRU01ZWjI3TlJCcXRnUTg3T0tucjZTUFlyYjdOLThtdEdmMXgtamg0NE9QZjdqUjZHUlVFWUVScGpCQWhsMkdkUHZzcEZaaTZTRFBCWnE3aW9IVXdVMnotSG5EbEpFRWVjWlliZzQzejRhbEJlV3Vjbi0xckVtY2hRam01TXNZWDZkUm9iYnc?oc=5",
+   "veiculo": "Jornal Mercado",
+   "publicado": "2027-01-02T13:11:06+00:00",
+   "temas": [
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Investimento+estrangeiro+fora+petr%C3%B3leo+atinge+m%C3%A1ximo+anos",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 18.6
   },
   {
    "id": "bba2ee486e",
@@ -758,31 +942,111 @@
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY0dLUmROUjh3ajB2U3JFRkxzX0lNRW4yV1cxYzJZeXpyVGE2R0xlYVp6MlIxZWRqWVV1cUEzWFNvTDhhSFlSS2daQzJrd0JRV05VYjIxQlM5RWg4Vjl2ODU0UlZkQkRfbVhyWV9QR0V0eHlrUnp3RkxkODNaeWhJOG8zQjdnWV9xdHJkNHE1eWI4akJqSGZkeDRkYlQ5SldyaFBjWmNJQ3M5ZXh5RnBUUklFdjVXMkZDaGc?oc=5"
     }
    ],
-   "score": 19.4
+   "score": 18.6
   },
   {
-   "id": "2102d90063",
-   "titulo": "Eleição na França coloca orçamento europeu e acordo com Mercosul em debate",
-   "url": "https://www.infomoney.com.br/mundo/eleicao-na-franca-coloca-orcamento-europeu-e-acordo-com-mercosul-em-debate/",
-   "veiculo": "InfoMoney",
-   "publicado": "2027-01-02T10:19:45+00:00",
+   "id": "94c5b8f6b5",
+   "titulo": "Mapa Mundi: O cenário internacional em 2027 e os desafios da política global | 02/01/26",
+   "url": "https://www.youtube.com/watch?v=wpoSW9tOfmM",
+   "veiculo": "SBT News",
+   "publicado": "2027-01-02T13:57:34+00:00",
    "temas": [
-    "economia",
     "politica"
    ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Mapa+Mundi+cen%C3%A1rio+internacional+2027+desafios+pol%C3%ADtica+global",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 18.3,
+   "video_url": "https://www.youtube.com/watch?v=wpoSW9tOfmM",
+   "video_canal": "SBT News",
+   "video_por_hora": 6004,
+   "video_acima_mediana": 29.2,
+   "videos": [
+    {
+     "canal": "SBT News",
+     "titulo": "Mapa Mundi: O cenário internacional em 2027 e os desafios da política global | 02/01/26",
+     "url": "https://www.youtube.com/watch?v=wpoSW9tOfmM",
+     "por_hora": 6004
+    }
+   ]
+  },
+  {
+   "id": "4a26d51178",
+   "titulo": "Planalto vê ataque ao Irã como demonstração de força de Trump e teme ofensiva em Cuba | #NewsSábado",
+   "url": "https://www.youtube.com/watch?v=A5a2AL5P7w8",
+   "veiculo": "SBT News",
+   "publicado": "2027-01-02T12:45:40+00:00",
+   "temas": [
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Planalto+ataque+Ir%C3%A3+como+demonstra%C3%A7%C3%A3o+for%C3%A7a+Trump+teme+ofensiva",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 18.2,
+   "video_url": "https://www.youtube.com/watch?v=A5a2AL5P7w8",
+   "video_canal": "SBT News",
+   "video_por_hora": 1886,
+   "video_acima_mediana": 9.2,
+   "videos": [
+    {
+     "canal": "SBT News",
+     "titulo": "Planalto vê ataque ao Irã como demonstração de força de Trump e teme ofensiva em Cuba | #NewsSábado",
+     "url": "https://www.youtube.com/watch?v=A5a2AL5P7w8",
+     "por_hora": 1886
+    }
+   ]
+  },
+  {
+   "id": "f495077b16",
+   "titulo": "BB Seguridade (BBSE3) pode cair a R$ 19? O risco por trás dos dividendos de 12%",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS0I3Y21zQTV1YWQzdHNhV1BrS2haRDdHd0FDMHY2NDBxVGt1V3ZLZUlzN2w5TTgzNm5HaEEyTUE2cU9FemlwX2hfcWhoV1NSM1FwaFFXVVZSeWY1M0luWWl6dnhSVFJ6ejRhWHYzYWVXMVdrMHpnVVIybVZYN3ZSY2JpSWdQcElHaEFSVlhiWloxYXBuWXMyck1SbkZvXy1iVHc?oc=5",
+   "veiculo": "O Petróleo",
+   "publicado": "2027-01-02T12:18:07+00:00",
+   "temas": [
+    "mercado"
+   ],
    "video": false,
-   "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=Elei%C3%A7%C3%A3o+Fran%C3%A7a+coloca+or%C3%A7amento+europeu+acordo+com+Mercosul+debate",
-   "veiculos": 2,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Seguridade+BBSE3+pode+cair+risco+por+tr%C3%A1s+dos+dividendos",
+   "veiculos": 1,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Plantão Brasil",
-     "titulo": "Eleição na França coloca em risco futuro do acordo Mercosul-UE e orçamento europeu",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSGMtZlJDOUlKNzFGMTZsSjB2M3VUZ2FvbTA3eXZaVHVGaXRuRVE3VnpJbldNYVdwaHVpZFpHNWxjNHVLN1BXZE8zRDE1U2FuRjR3VXVPbUduTU9fYU1lRXh1SjBHSjdfZVpJeklLOWxXUUZmUXRnYzU3TnZGZmhmbHJFLUhERFFjdXlINV9WTTRKc0JmaVA0VGh6dkdUaUEzeFVtUVQySWNqcllUa2JRaDhmZDFfaEdHX2VMUlhHWmdyTnROVHRN?oc=5"
+     "veiculo": "O Petróleo",
+     "titulo": "BB Seguridade (BBSE3) pode cair a R$ 19? O risco por trás dos dividendos de 12%",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS0I3Y21zQTV1YWQzdHNhV1BrS2haRDdHd0FDMHY2NDBxVGt1V3ZLZUlzN2w5TTgzNm5HaEEyTUE2cU9FemlwX2hfcWhoV1NSM1FwaFFXVVZSeWY1M0luWWl6dnhSVFJ6ejRhWHYzYWVXMVdrMHpnVVIybVZYN3ZSY2JpSWdQcElHaEFSVlhiWloxYXBuWXMyck1SbkZvXy1iVHc?oc=5"
     }
    ],
-   "score": 19.3
+   "score": 18.2
+  },
+  {
+   "id": "ee2e3645a2",
+   "titulo": "Bradesco (BBDC4) terá pagamentos mensais e bilhões em proventos em 2027; veja as datas",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeHlEQVFNSG9tUjF1aTNLVW1nbUpSUkc4MnMyck80NEtrNTlpQm5MYUQ2MDJCdk8zMzZ0b0E3eER6MjF5UC1ETlhfdUZEd00zaGVtRVY0YTA0V1BJdy11alBLRUQ4MTQySm95TTJURkl5dExTd1EzQ0pTNUZMdmV5WkQ1RndhMEJJLTZTaVpieUM0d1Y3c2VUcHBXYkdrb0lybExCM3pmRkRfVHlKUWc?oc=5",
+   "veiculo": "O Petróleo",
+   "publicado": "2027-01-02T12:08:00+00:00",
+   "temas": [
+    "mercado"
+   ],
+   "video": false,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Bradesco+BBDC4+ter%C3%A1+pagamentos+mensais+bilh%C3%B5es+proventos+2027+veja",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "O Petróleo",
+     "titulo": "Bradesco (BBDC4) terá pagamentos mensais e bilhões em proventos em 2027; veja as datas",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeHlEQVFNSG9tUjF1aTNLVW1nbUpSUkc4MnMyck80NEtrNTlpQm5MYUQ2MDJCdk8zMzZ0b0E3eER6MjF5UC1ETlhfdUZEd00zaGVtRVY0YTA0V1BJdy11alBLRUQ4MTQySm95TTJURkl5dExTd1EzQ0pTNUZMdmV5WkQ1RndhMEJJLTZTaVpieUM0d1Y3c2VUcHBXYkdrb0lybExCM3pmRkRfVHlKUWc?oc=5"
+    }
+   ],
+   "score": 18.2
   },
   {
    "id": "fd2650779d",
@@ -799,7 +1063,7 @@
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 18.9
+   "score": 18.1
   },
   {
    "id": "10969766ff",
@@ -823,35 +1087,41 @@
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWVdpYkxrMklVRHJhcDlieDR0bGhYaHAwTWhia0g1N0Ixdjg5WFRldWtMSlYwR2FoZ2JSUUZmeDZxZFNDbURfRVRWNGwwZjhjc2pfZWV0c0VKaFIyeFpKTUxUbGU2WVZYTmVZUlpYc2dvcWR1ZVdXZTRlZHdKS1ZVTkNiVkRST1BtaFZWU2RGd2pVZW42dlpKRURtNE1yN19vSnluMUxnd014MVpsOUtyVjM4eTBMdG84bWY3Q0NkNEJlTm9BMnpEYlRPc2dxZVVx?oc=5"
     }
    ],
-   "score": 18.8
+   "score": 17.9
   },
   {
-   "id": "f1591a2e76",
-   "titulo": "Bitcoin perto de US$ 49 mil; visões sobre fundo divergem",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTFdJOGZnNXpvYURhemZGZ2EtVVNKSGdFaUY4a05SbzYyd3lZTTZXYW9vXy1FYUVzZmhjTVJqZnRGZW9VOThYclRHUC1fUkVKOUFpMW1aSmZIUzdsLUZUdUFXbmlGbDU2T3Z1TVN6d3F3TnRRYTlZTFZXcThabGRjSjFwMHVfNGt1UXhrdElqNWlPSkVSdzdxbWJB?oc=5",
-   "veiculo": "SpaceMoney",
-   "publicado": "2027-01-02T11:23:43+00:00",
+   "id": "01c0e9e448",
+   "titulo": "Mega da Virada: sete apostas levam R$ 129 milh�es cada; veja os n�meros",
+   "url": "https://economia.uol.com.br/noticias/redacao/2027/01/01/mega-da-virada-resultado.ghtm",
+   "veiculo": "UOL Economia",
+   "publicado": "2027-01-01T16:10:03+00:00",
    "temas": [
+    "comportamento",
     "mercado"
    ],
    "video": false,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Bitcoin+perto+US%24+mil+vis%C3%B5es+sobre+fundo+divergem",
-   "veiculos": 2,
+   "busca_video": "https://www.youtube.com/results?search_query=Mega+Virada+sete+apostas+levam+129+milh+cada+veja",
+   "veiculos": 4,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "boca.com.br",
-     "titulo": "Bitcoin recua cerca de 5% e é negociado perto de US$ 47 mil",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WU29UREZnbnlRa0J1Xy1OODM0SjdhTHNZY3RKVFJLY0M2RE9vRmgzb2lUdHdBUEpsbG1EbE9KM0pZTkt0RmpnMVM1TExDRTRqb1NOdHBHVU5wOXkzYUZxTjZ1OUZWNXYxSXBKS0dGSkVRdTJ6NjNNMnd4WQ?oc=5"
+     "veiculo": "BPMoney",
+     "titulo": "Sete apostas acertam a sena da Mega da Virada 2026 e levam R$ 129,3 milhões cada",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMlJLX2hnRlRtVXVWbWVORTBoYk10YllWcE1OaG5tZmZPa1hEOGRqQTVObzZPSE1wbzdQWGNod2NtSHhZMkpUaEVUcmNCelVoYXh4VUhxNmIxNW1zbURnV2RFclZ5QXJlS2hadll0bl9TdzBXOG5hcFNqYS1Dai10RlRacFgzc09oOEd4V0ZB?oc=5"
     },
     {
-     "veiculo": "SpaceMoney",
-     "titulo": "Bitcoin perto de US$ 49 mil; visões sobre fundo divergem",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTFdJOGZnNXpvYURhemZGZ2EtVVNKSGdFaUY4a05SbzYyd3lZTTZXYW9vXy1FYUVzZmhjTVJqZnRGZW9VOThYclRHUC1fUkVKOUFpMW1aSmZIUzdsLUZUdUFXbmlGbDU2T3Z1TVN6d3F3TnRRYTlZTFZXcThabGRjSjFwMHVfNGt1UXhrdElqNWlPSkVSdzdxbWJB?oc=5"
+     "veiculo": "Jornal Democrático",
+     "titulo": "Resultado da Mega-Sena 3100 (1º/1): sete apostas acertam a Mega da Virada e levam R$ 129,3 milhões cada",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQa0NTemUtNGFrNVh1WWJXRkRvTXExZ2xERktUbnYtUUYtcHhIV0YyYVZmRmowZ1JTYmIyM3o1UU1jZWtGN2ROckJ5YjltQ1JreGcwU3d3cjU5RGVxWmJtbllXdnU4cjg1ZHpqMnJRem9GT09NUzFUM2lsN1VPMDYtQy1SMk44QkJYRWVicldnYUpWNUlaZ1o4UnBuYUk5TmVVMGJ4cG4xeWx3Y2ViZ01LSTRwQlZOZWJ5ei1ZMGM0RjVQWmVNZVhmbnhmcjhaVWg1d3ozV3Nn?oc=5"
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Mega da Virada 2026: confira os números sorteados; sete apostas ganharam",
+     "url": "https://g1.globo.com/loterias/mega-sena/noticia/2027/01/01/mega-da-virada-2026-resultado.ghtml"
     }
    ],
-   "score": 18.7
+   "score": 17.9
   },
   {
    "id": "a5857def89",
@@ -877,296 +1147,124 @@
      "veiculo": "Vietnam.vn",
      "titulo": "Previsão para 2027: Riscos que podem afetar negativamente o mercado financeiro.",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNczZMcW5LZThLSi1MNFQxeEI5TDcyMHZNNzVoY1NaWmwzWWp1WGtMUldrb2Ridm1IYUJpMTI4bGdjSm1oTmF5ekFvOXRFSzVCNjREeGhWbXE4RGVPTFVJeDdlbmc2MC1EVkhRTjRwZ2N3UTI2S01JQzE1dWhlR09jN05ERGk3LVJUWHlrcUdHczJzTWhGR1lr?oc=5"
-    },
-    {
-     "veiculo": "Vietnam.vn",
-     "titulo": "Previsão para 2027: Riscos que podem afetar negativamente o mercado financeiro.",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNczZMcW5LZThLSi1MNFQxeEI5TDcyMHZNNzVoY1NaWmwzWWp1WGtMUldrb2Ridm1IYUJpMTI4bGdjSm1oTmF5ekFvOXRFSzVCNjREeGhWbXE4RGVPTFVJeDdlbmc2MC1EVkhRTjRwZ2N3UTI2S01JQzE1dWhlR09jN05ERGk3LVJUWHlrcUdHczJzTWhGR1lr?oc=5"
     }
    ],
-   "score": 18.6
+   "score": 17.8
   },
   {
-   "id": "fd5abc0826",
-   "titulo": "Cartões de crédito terão novas regras a partir de janeiro",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cartoes-de-credito-terao-novas-regras-partir-de-janeiro",
-   "veiculo": "Agência Brasil",
-   "publicado": "2027-01-01T20:50:20+00:00",
+   "id": "17ea19bf62",
+   "titulo": "Ataques ao Irã deixam 97 mortos; especialista analisa estratégia de Trump | #NewsSábado",
+   "url": "https://www.youtube.com/watch?v=rA5NsT4I5Zc",
+   "veiculo": "SBT News",
+   "publicado": "2027-01-02T13:12:19+00:00",
    "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Cart%C3%B5es+cr%C3%A9dito+ter%C3%A3o+novas+regras+partir+janeiro",
-   "veiculos": 4,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "TC Online",
-     "titulo": "Cartões de crédito terão novas regras a partir de janeiro",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdXJPNW5acWhuS1dCRTZ4NG1oZnMtOHB4WEpxaUFNWTdqeXl3MHFMOEtJUU9oT0ZaN01sS1cxQWdUV01QN3FMLWNEcmRWcThEb1VCbkZISkxXRWk2VzZKM2Y2UV9zNVg4QXJkVmhlWDh3eVQwbkJqQ2FzMnZBOXNpUjNuZDREVjVwbkE?oc=5"
-    },
-    {
-     "veiculo": "Espaço do Povo",
-     "titulo": "Novas regras do cartão de crédito em 2027: limite pode cair a partir de julho para quem usa o rotativo",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZTGNYczRWMUUtcndYQVA3UWR3NHo0Zl9XSnlOVHJrT1R1ejNWSlpjRThkbG1uMnZ5NEFCWDM3XzZ6Y0tZVlpzWG9neFI4TUN6NnJQY3lFVjR2aVhCR1ZhcVVlRHdSV0F3?oc=5"
-    },
-    {
-     "veiculo": "Crusoé",
-     "titulo": "Cartões de crédito terão novas regras em janeiro: o que muda na cobrança de juros e anuidade",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zTVEwRlZxRXV5ZVBqNTJYWlFKcldPMGtHa1JVZ213bVVVU2IwV3JMeWFwdVRJUkRkcER0YUg1U0dmVHBEQU8xcGpJWlVEVHNhTXRBaUxpdTUwaTlvdVFhZ0dBWXVEUHd5MlNhMUE1MElJbEtaN2h3?oc=5"
-    }
-   ],
-   "score": 18.6
-  },
-  {
-   "id": "e535cf6846",
-   "titulo": "Crédito privado em 2027: Onde investir e quais riscos evitar? | Onde Investir",
-   "url": "https://www.youtube.com/watch?v=M8RZrYdLa9U",
-   "veiculo": "InfoMoney",
-   "publicado": "2027-01-02T11:00:08+00:00",
-   "temas": [
-    "economia",
-    "mercado"
+    "economia"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Cr%C3%A9dito+privado+2027+Onde+investir+quais+riscos+evitar+Onde",
+   "busca_video": "https://www.youtube.com/results?search_query=Ataques+Ir%C3%A3+deixam+mortos+especialista+analisa+estrat%C3%A9gia+Trump+NewsS%C3%A1bado",
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 18.5,
-   "video_url": "https://www.youtube.com/watch?v=M8RZrYdLa9U",
-   "video_canal": "InfoMoney",
-   "video_por_hora": 7,
-   "video_acima_mediana": 0.2,
+   "score": 17.7,
+   "video_url": "https://www.youtube.com/watch?v=rA5NsT4I5Zc",
+   "video_canal": "SBT News",
+   "video_por_hora": 2628,
+   "video_acima_mediana": 12.8,
    "videos": [
     {
-     "canal": "InfoMoney",
-     "titulo": "Crédito privado em 2027: Onde investir e quais riscos evitar? | Onde Investir",
-     "url": "https://www.youtube.com/watch?v=M8RZrYdLa9U",
-     "por_hora": 7
-    }
-   ]
-  },
-  {
-   "id": "6b6e62a875",
-   "titulo": "IPVA 2027: quais veículos têm isenção do imposto?",
-   "url": "https://www.infomoney.com.br/minhas-financas/ipva-2027-quais-veiculos-tem-isencao-do-imposto/",
-   "veiculo": "InfoMoney",
-   "publicado": "2027-01-02T11:00:00+00:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=IPVA+2027+quais+ve%C3%ADculos+t%C3%AAm+isen%C3%A7%C3%A3o+imposto",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "g1",
-     "titulo": "IPVA 2027: calendário já está disponível em 21 estados; veja datas e quais têm desconto",
-     "url": "https://g1.globo.com/carros/noticia/2027/01/01/ipva-2027-calendario.ghtml"
-    }
-   ],
-   "score": 18.5
-  },
-  {
-   "id": "3a06a3eb97",
-   "titulo": "Os preços do café hoje, 2 de janeiro, estão sob forte pressão do dólar americano; os preços da pimenta estão subindo acentuadamente; as Filipinas explicam os motivos para o aumento das tarifas de importação de arroz para 20%.",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObG1yMjQ3MklJT3ZjZjhQQXpPbFZ4aTZVNDVPdnEyYU1PbkNNYjhjNElieVB1ZGJOOGxGTWhhbnhEczk2X3pZM1VZWFNodG9VaHhtXzNNanFWQy1udUFTR1lJall1ZXNxNG52cUdBaEpCMjBOdDNVaEtkQVdRUUtwcDZzNHpPdEFUbGRsNm5qWHJ1eFd1d3F1cWh1SEQ5YVVRWDJhZWU4MUJCMzk5cjlYUUswLW13N0ZvdEg3UWJSdmdUX1NRTVItdEpWRVZTYm5GTC1hejdzNWVMUl8zdGdKR2tzQQ?oc=5",
-   "veiculo": "Vietnam.vn",
-   "publicado": "2027-01-02T10:25:00+00:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=pre%C3%A7os+caf%C3%A9+hoje%2C+janeiro%2C+est%C3%A3o+sob+forte+press%C3%A3o+d%C3%B3lar",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 18.3
-  },
-  {
-   "id": "bbdd2fa12f",
-   "titulo": "Preços da gasolina e do diesel hoje, 2 de janeiro: Previsão de queda nos preços mundiais do petróleo.",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLTJDQXVMTVhoQTJhbGVZOVcxelRaVWxnZUZNQlozcnI5WVItQkJub0dCNXpUZFZJa3hIaVM2eFV2YUFDTWt4MW1rU3BFV2lKQVJuTHdMeUVpYnJJSVJxbE1yU19qc25jT0lJT3VveVNKUE1nWk55QlE4SnpwVWlDZTl4d1VmZw?oc=5",
-   "veiculo": "Vietnam.vn",
-   "publicado": "2027-01-02T02:43:58+00:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Pre%C3%A7os+gasolina+diesel+hoje%2C+janeiro+Previs%C3%A3o+queda+nos+pre%C3%A7os",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 18.1
-  },
-  {
-   "id": "07636ed214",
-   "titulo": "Preços do ouro em 2027: O que os principais bancos preveem após a queda de 36% em relação ao pico?",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ0VSc0R4VHZrV1RacDlPeVAwcUdJdWlHaXlqbmxVUHdGZGtOUVBxVzNDRXBMTXV6TFlibFhRREhjOXZSNV9weUU0QXczUkNrbnNBSXFkamxwYl90dWlmRWhXOU9Zel95N0dMYmp5Y1dvVFlQWTVLS3ozQzM4SjNNZWx3MjFhZW5SSGZucDhtS2I3ZjdB?oc=5",
-   "veiculo": "Vietnam.vn",
-   "publicado": "2027-01-02T02:05:51+00:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Pre%C3%A7os+ouro+2027+que+principais+bancos+preveem+ap%C3%B3s+queda",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 17.8
-  },
-  {
-   "id": "e933d27230",
-   "titulo": "Economistas propõem rever reservas internacionais e dizem que câmbio virou 'bet de luxo'",
-   "url": "https://www1.folha.uol.com.br/mercado/2027/01/economistas-propoem-rever-reservas-internacionais-e-dizem-que-cambio-virou-bet-de-luxo.shtml",
-   "veiculo": "Folha",
-   "publicado": "2027-01-01T23:00:00-03:00",
-   "temas": [
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Economistas+prop%C3%B5em+rever+reservas+internacionais+dizem+que+c%C3%A2mbio+virou",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Folha de S.Paulo",
-     "titulo": "Economistas propõem rever reservas internacionais e dizem que câmbio virou 'bet de luxo'",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPN1ZqVEg3S0tvTlVDaGJFNE55bUE0Z0d5Nm40SFQ2WFNSdWlILXJhWV9RRjdxT1ZTbzJyZUU3Z1BXMklDbUQwZ1NpT3dJVUxlM2c5TUNxWjUtRHlmb0xkZUhBc3NvMFJjMUlKb05oNVk3REpWWUY3Y3pnYzFHYzZyQnoyUWxYa2NpdUhxZHVzYUtyYnpLRkJCNk5mWmZ2bnNrenlJbFQ5bHdYVC1adFNRd21KSDFkY2prM1BiT0xHYkxEVUttR0lrVzJjYUFGN2gxM3prag?oc=5"
-    }
-   ],
-   "score": 17.8
-  },
-  {
-   "id": "7933a4406c",
-   "titulo": "B3 reabre com Focus após abertura; IPCA sai em 12 de janeiro",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVnRpWTRidUJ0MHloN1k2OEpZY2N6WGpfd0lCVHBXWEhlcVJNa0k4M29LeWtjYUZBUkZJQlNnZFlEd3BTR19heENYVnRRZzRMSHZPcE1SSmVPSHI0cDZuSnZlWnEyNjJJQmxPaG0zNVQ2b2FLekREV2tWa1B2OEMzTGU3aXM3cGJmcGtMcXRQc3Y?oc=5",
-   "veiculo": "Guia do Investidor",
-   "publicado": "2027-01-01T18:54:05+00:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=reabre+com+Focus+ap%C3%B3s+abertura+IPCA+sai+janeiro",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Guia do Investidor",
-     "titulo": "B3 reabre com Focus após abertura; IPCA sai em 12 de janeiro",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVnRpWTRidUJ0MHloN1k2OEpZY2N6WGpfd0lCVHBXWEhlcVJNa0k4M29LeWtjYUZBUkZJQlNnZFlEd3BTR19heENYVnRRZzRMSHZPcE1SSmVPSHI0cDZuSnZlWnEyNjJJQmxPaG0zNVQ2b2FLekREV2tWa1B2OEMzTGU3aXM3cGJmcGtMcXRQc3Y?oc=5"
-    },
-    {
-     "veiculo": "Portal Terra da Luz",
-     "titulo": "Mercado: B3 reabre segunda com Focus e IPCA no radar Bolsa ficou fechada no dia 31 e no feriado desta sexta (1º) e volta na segunda (4), às 10h; janeiro tem IPCA no dia 12 e reuniões do Copom e do Fed nos dias 26 e 27",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUEF6YnEzbFFEeGpzWlBCbEVLOWhuQS1zTENPYWtPeEs3LTMyNXZ5cWpiRkZWTG5pTVIwYjhPdGp4el9yUDdnXzdNaEdvcGQwWW56ZGM3MlFXNGk5NE5WcDk0cE9ZZ25fN1lvUDVXTkc4ZmZOSlFucnNGTUJrVnV4cFFmQWhtQl82aEJodjJydGk0eDl5bC16Q0dMdk5nVGN6V1VGeg?oc=5"
-    },
-    {
-     "veiculo": "Portal Terra da Luz",
-     "titulo": "Mercado: B3 reabre segunda com Focus e IPCA no radar Bolsa ficou fechada no dia 31 e no feriado desta sexta (1º) e volta na segunda (4), às 10h; janeiro tem IPCA no dia 12 e reuniões do Copom e do Fed nos dias 26 e 27",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUEF6YnEzbFFEeGpzWlBCbEVLOWhuQS1zTENPYWtPeEs3LTMyNXZ5cWpiRkZWTG5pTVIwYjhPdGp4el9yUDdnXzdNaEdvcGQwWW56ZGM3MlFXNGk5NE5WcDk0cE9ZZ25fN1lvUDVXTkc4ZmZOSlFucnNGTUJrVnV4cFFmQWhtQl82aEJodjJydGk0eDl5bC16Q0dMdk5nVGN6V1VGeg?oc=5"
-    },
-    {
-     "veiculo": "Portal Terra da Luz",
-     "titulo": "Mercado: B3 reabre segunda com Focus e IPCA no radar Bolsa ficou fechada no dia 31 e no feriado desta sexta (1º) e volta na segunda (4), às 10h; janeiro tem IPCA no dia 12 e reuniões do Copom e do Fed nos dias 26 e 27",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUEF6YnEzbFFEeGpzWlBCbEVLOWhuQS1zTENPYWtPeEs3LTMyNXZ5cWpiRkZWTG5pTVIwYjhPdGp4el9yUDdnXzdNaEdvcGQwWW56ZGM3MlFXNGk5NE5WcDk0cE9ZZ25fN1lvUDVXTkc4ZmZOSlFucnNGTUJrVnV4cFFmQWhtQl82aEJodjJydGk0eDl5bC16Q0dMdk5nVGN6V1VGeg?oc=5"
-    }
-   ],
-   "score": 17.8
-  },
-  {
-   "id": "084da9a9b9",
-   "titulo": "Brasil deixa o topo dos juros reais sem cortar a Selic",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZkYwZXNTMmZjV1ZYSE53SFVzU3oyLWpHVU1NSVpzSk1ZbDdFNXdpWlNtN2FURUdhU3lVdkVnOHprUjQwT3lTMkFfaTZwWTQtUXJ2STR5ektsS3ctbm1nSzJYeV9XdWRkZWstb0VpRUE5dVZrd29Bc0V6M1BiME9RQ25B?oc=5",
-   "veiculo": "BNT - Boca no Trombone",
-   "publicado": "2027-01-02T09:04:00+00:00",
-   "temas": [
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Brasil+deixa+topo+dos+juros+reais+sem+cortar+Selic",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Terra",
-     "titulo": "Por que o Brasil deixou o topo dos maiores juros reais do mundo sem cortar a Selic?",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbHZCaDdSTFROdGxuNmIwTHpQdlYzMmNiLUhPeW1rRzhFVDB0Rlh5aXlsdXJZWE1lTS1wM2xDUDh5VWpLcVluN1k0WWxlbmEwV0xjVXlCaWFzc1RYY214VGtJZ0RzUThydEF6R09PSWRKUFBZaml6cTJYVFNONnlycVdmcHpFMnd4d0QxcEo0RzBrbnN5NDVTMThoSHJBZE9YYWQ3ei12UlRucnZBZnBiVVhPWFdrNDJ0QVYtYWpNcW9MTm82ZW1mMnI2S3c4d21LWk5kZ1BBeU1qNEhmMXByTXVyOHFhcGt5Q0FLNE9yYy1pLXRT?oc=5"
-    }
-   ],
-   "score": 17.7
-  },
-  {
-   "id": "f6aa3fb13b",
-   "titulo": "Alta de juros nos países ricos dificulta queda da Selic em 2027",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRTNoRU5CYkxBUXFjZ1VURDFCSnVSSjNyT2pOdHBqWElEWEVBVDZFQ3dSYnpMVzlidEttbGFhR3htVU9FT2Exa2FRcVpjS2hlc3JRQTRiS2E1Nk51cFh5UzNnTnhLWnB4NENlSDdJRnRscm9RQnVBY1BhTEpBOGlEa1JvYVdlS3pVUzRmT3UtckszTk9ZbkJiYktySmhpSjFxRS1wQmhQdDZYaFk?oc=5",
-   "veiculo": "Poder360",
-   "publicado": "2027-01-02T09:02:13+00:00",
-   "temas": [
-    "mercado"
-   ],
-   "video": false,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Alta+juros+nos+pa%C3%ADses+ricos+dificulta+queda+Selic+2027",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Poder360",
-     "titulo": "Alta de juros nos países ricos dificulta queda da Selic em 2027",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRTNoRU5CYkxBUXFjZ1VURDFCSnVSSjNyT2pOdHBqWElEWEVBVDZFQ3dSYnpMVzlidEttbGFhR3htVU9FT2Exa2FRcVpjS2hlc3JRQTRiS2E1Nk51cFh5UzNnTnhLWnB4NENlSDdJRnRscm9RQnVBY1BhTEpBOGlEa1JvYVdlS3pVUzRmT3UtckszTk9ZbkJiYktySmhpSjFxRS1wQmhQdDZYaFk?oc=5"
-    }
-   ],
-   "score": 17.7
-  },
-  {
-   "id": "dc9218420e",
-   "titulo": "Lula veta 97 dispositivos da Lei de Diretrizes Orçamentárias de 2027",
-   "url": "https://www.youtube.com/watch?v=rqDfHxxTglk",
-   "veiculo": "Jovem Pan News",
-   "publicado": "2027-01-02T11:22:27+00:00",
-   "temas": [
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Lula+veta+dispositivos+Lei+Diretrizes+Or%C3%A7ament%C3%A1rias+2027",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 17.5,
-   "video_url": "https://www.youtube.com/watch?v=rqDfHxxTglk",
-   "video_canal": "Jovem Pan News",
-   "video_por_hora": 4428,
-   "video_acima_mediana": 3.9,
-   "videos": [
-    {
-     "canal": "Jovem Pan News",
-     "titulo": "Lula veta 97 dispositivos da Lei de Diretrizes Orçamentárias de 2027",
-     "url": "https://www.youtube.com/watch?v=rqDfHxxTglk",
-     "por_hora": 4428
+     "canal": "SBT News",
+     "titulo": "Ataques ao Irã deixam 97 mortos; especialista analisa estratégia de Trump | #NewsSábado",
+     "url": "https://www.youtube.com/watch?v=rA5NsT4I5Zc",
+     "por_hora": 2628
     }
    ]
   }
  ],
  "falas_e_videos": [
+  {
+   "id": "e479750cc3",
+   "titulo": "Trump diz ter atingido 159 locais no Irã; veja MAPA",
+   "url": "https://www.cnnbrasil.com.br/internacional/trump-diz-ter-atingido-159-locais-no-ira-veja-mapa/",
+   "veiculo": "CNN Brasil",
+   "publicado": "2027-01-02T13:56:38+00:00",
+   "temas": [
+    "comportamento",
+    "economia",
+    "mercado",
+    "politica"
+   ],
+   "video": true,
+   "declaracao": true,
+   "busca_video": "https://www.youtube.com/results?search_query=Trump+diz+ter+atingido+159+locais+Ir%C3%A3+veja+MAPA",
+   "veiculos": 15,
+   "rotina": false,
+   "outras": [
+    {
+     "veiculo": "UOL",
+     "titulo": "Governo Lula chama reunião com embaixadores para analisar nova ofensiva dos EUA no Irã | Dani Lima",
+     "url": "https://www.youtube.com/watch?v=IgPq-334ziw"
+    },
+    {
+     "veiculo": "Jovem Pan News",
+     "titulo": "EUA e Israel retomam ofensiva contra o Irã",
+     "url": "https://www.youtube.com/watch?v=hBqDg6KTm_0"
+    },
+    {
+     "veiculo": "Repórter MT",
+     "titulo": "Trump diz ter atingido 159 locais no Irã, que lança mísseis contra Israel e ataca embaixadas americanas",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUkp4ZnpuNkQ3SUlwTlpPZDcwZU9mTTBvNjc1eFVXRjJ5SnM1M0R0VS1kUm1ob1A4cjBHaDljeUJqS01iWWx6VE9VZURuQ2tWUzJfdm1MZldpUmZkZkprczFodGtsU1hwbFZkODdiR3YxYTVRNlBCUzdtaERjd1k4VXNFb2EyUUFoTE5VNldOR1Q0Nk40QzZGd1BaTVc0eF9nTnEwU2J1QnNYQ3ZtbUg4MzJDZTkwaU9LQnFSd1hNeWNpd3cwX1piTk5sUzNJeG05ZUozbUhuT0U?oc=5"
+    },
+    {
+     "veiculo": "UOL",
+     "titulo": "EUA lançam pela 1ª vez 'mãe de todas as bombas'; Irã promete resposta 'arrasadora' a Trump e Israel",
+     "url": "https://www.youtube.com/watch?v=66pQ_OLzQV8"
+    }
+   ],
+   "score": 52.4,
+   "video_url": "https://www.youtube.com/watch?v=66pQ_OLzQV8",
+   "video_canal": "UOL",
+   "video_por_hora": 16156,
+   "video_acima_mediana": 11.6,
+   "videos": [
+    {
+     "canal": "UOL",
+     "titulo": "EUA lançam pela 1ª vez 'mãe de todas as bombas'; Irã promete resposta 'arrasadora' a Trump e Israel",
+     "url": "https://www.youtube.com/watch?v=66pQ_OLzQV8",
+     "por_hora": 16156
+    },
+    {
+     "canal": "UOL",
+     "titulo": "Irã lança mísseis e drones contra países do Golfo, em resposta a ataques dos EUA e de Israel; vídeo",
+     "url": "https://www.youtube.com/watch?v=MZGarimliBI",
+     "por_hora": 4010
+    },
+    {
+     "canal": "Jovem Pan News",
+     "titulo": "EUA e Israel retomam ofensiva contra o Irã",
+     "url": "https://www.youtube.com/watch?v=hBqDg6KTm_0",
+     "por_hora": 3741
+    },
+    {
+     "canal": "GloboNews",
+     "titulo": "Israel divulga primeiras imagens de novas ondas de ataques contra o Irã",
+     "url": "https://www.youtube.com/watch?v=KNix8InYpE0",
+     "por_hora": 1391
+    },
+    {
+     "canal": "Estadão",
+     "titulo": "Vídeos mostram cenário no Irã após ataque conjunto dos EUA e Israel",
+     "url": "https://www.youtube.com/watch?v=8gPMEjrktXU",
+     "por_hora": 1000
+    },
+    {
+     "canal": "UOL",
+     "titulo": "Governo Lula chama reunião com embaixadores para analisar nova ofensiva dos EUA no Irã | Dani Lima",
+     "url": "https://www.youtube.com/watch?v=IgPq-334ziw",
+     "por_hora": 360
+    }
+   ]
+  },
   {
    "id": "2bebec9c48",
    "titulo": "Lula veta proteção a corte de gastos no Legislativo e Judiciário",
@@ -1181,7 +1279,7 @@
    "video": true,
    "declaracao": false,
    "busca_video": "https://www.youtube.com/results?search_query=Lula+veta+prote%C3%A7%C3%A3o+corte+gastos+Legislativo+Judici%C3%A1rio",
-   "veiculos": 13,
+   "veiculos": 12,
    "rotina": false,
    "outras": [
     {
@@ -1205,192 +1303,164 @@
      "url": "https://www.youtube.com/watch?v=lPvuxxJMSrM"
     }
    ],
-   "score": 44.8,
+   "score": 44.0,
    "video_url": "https://www.youtube.com/watch?v=lPvuxxJMSrM",
    "video_canal": "InfoMoney",
-   "video_por_hora": 648,
-   "video_acima_mediana": 21.6,
+   "video_por_hora": 577,
+   "video_acima_mediana": 8.6,
    "videos": [
     {
      "canal": "InfoMoney",
      "titulo": "LDO 2027: Lula veta poupar Legislativo e Judiciário de cortes e barra emendas | InfoMoney News",
      "url": "https://www.youtube.com/watch?v=lPvuxxJMSrM",
-     "por_hora": 648
+     "por_hora": 577
     }
    ]
   },
   {
-   "id": "5509755757",
-   "titulo": "Ataques de EUA e Israel levantam dúvidas sobre líder supremo do Irã",
-   "url": "https://valor.globo.com/mundo/noticia/2027/01/01/ataques-de-eua-e-israel-levantam-dvidas-sobre-lder-supremo-do-ir.ghtml",
-   "veiculo": "Valor",
-   "publicado": "2027-01-02T08:33:40-03:00",
-   "temas": [
-    "comportamento",
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Ataques+EUA+Israel+levantam+d%C3%BAvidas+sobre+l%C3%ADder+supremo+Ir%C3%A3",
-   "veiculos": 4,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Exame",
-     "titulo": "Irã confirma a morte de alto diplomata em ataques dos EUA e de Israel",
-     "url": "https://exame.com/mundo/ira-confirma-morte-ali-baqeri-kani-ataques-eua-israel/"
-    },
-    {
-     "veiculo": "UOL",
-     "titulo": "Irã lança mísseis e drones contra países do Golfo, em resposta a ataques dos EUA e de Israel; vídeo",
-     "url": "https://www.youtube.com/watch?v=MZGarimliBI"
-    },
-    {
-     "veiculo": "CNN Brasil",
-     "titulo": "Irã: mídia relata mais de 30 mortos em ataques dos EUA e Israel | CNN NEWSROOM",
-     "url": "https://www.youtube.com/watch?v=MgaMsYADx9k"
-    },
-    {
-     "veiculo": "CNN Brasil",
-     "titulo": "Irã atualiza lista de alvos após ataques de EUA e Israel, afirma alto funcionário de segurança",
-     "url": "https://www.cnnbrasil.com.br/internacional/ira-atualiza-lista-de-alvos-apos-ataques-de-eua-e-israel-afirma-alto-funcionario-de-seguranca/"
-    }
-   ],
-   "score": 28.2,
-   "video_url": "https://www.youtube.com/watch?v=MgaMsYADx9k",
-   "video_canal": "CNN Brasil",
-   "video_por_hora": 6042,
-   "video_acima_mediana": 3.4,
-   "videos": [
-    {
-     "canal": "CNN Brasil",
-     "titulo": "Irã: mídia relata mais de 30 mortos em ataques dos EUA e Israel | CNN NEWSROOM",
-     "url": "https://www.youtube.com/watch?v=MgaMsYADx9k",
-     "por_hora": 6042
-    },
-    {
-     "canal": "UOL",
-     "titulo": "Irã lança mísseis e drones contra países do Golfo, em resposta a ataques dos EUA e de Israel; vídeo",
-     "url": "https://www.youtube.com/watch?v=MZGarimliBI",
-     "por_hora": 3376
-    }
-   ]
-  },
-  {
-   "id": "14e83266de",
-   "titulo": "Assessor do líder supremo do Irã é morto em ataque de Israel e EUA",
-   "url": "https://www.poder360.com.br/poder-internacional/assessor-do-lider-supremo-do-ira-e-morto-em-ataque-de-israel-e-eua/",
-   "veiculo": "Poder360",
-   "publicado": "2027-01-02T10:09:28+00:00",
+   "id": "9a23635242",
+   "titulo": "Brasil enfrenta pressão fiscal e dívida elevada em 2027; economista comenta",
+   "url": "https://www.youtube.com/watch?v=k0ea0YzZ9Ok",
+   "veiculo": "Jovem Pan News",
+   "publicado": "2027-01-02T13:07:38+00:00",
    "temas": [
     "economia",
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Assessor+l%C3%ADder+supremo+Ir%C3%A3+morto+ataque+Israel+EUA",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "Estadão",
-     "titulo": "Vídeos mostram cenário no Irã após ataque conjunto dos EUA e Israel",
-     "url": "https://www.youtube.com/watch?v=8gPMEjrktXU"
-    }
-   ],
-   "score": 22.6,
-   "video_url": "https://www.youtube.com/watch?v=8gPMEjrktXU",
-   "video_canal": "Estadão",
-   "video_por_hora": 1039,
-   "video_acima_mediana": 11.8,
-   "videos": [
-    {
-     "canal": "Estadão",
-     "titulo": "Vídeos mostram cenário no Irã após ataque conjunto dos EUA e Israel",
-     "url": "https://www.youtube.com/watch?v=8gPMEjrktXU",
-     "por_hora": 1039
-    }
-   ]
-  },
-  {
-   "id": "9c1c87b143",
-   "titulo": "Confira os números da Mega da Virada de 2026",
-   "url": "https://www.moneytimes.com.br/confira-numeros-mega-da-virada-sorteio-rsgp/",
-   "veiculo": "Money Times",
-   "publicado": "2027-01-01T16:10:03+00:00",
-   "temas": [
-    "comportamento",
     "mercado"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Confira+n%C3%BAmeros+Mega+Virada+2026",
-   "veiculos": 5,
+   "busca_video": "https://www.youtube.com/results?search_query=Brasil+enfrenta+press%C3%A3o+fiscal+d%C3%ADvida+elevada+2027+economista+comenta",
+   "veiculos": 1,
    "rotina": false,
-   "outras": [
+   "outras": [],
+   "score": 24.7,
+   "video_url": "https://www.youtube.com/watch?v=k0ea0YzZ9Ok",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 360,
+   "video_acima_mediana": 0.4,
+   "videos": [
     {
-     "veiculo": "BPMoney",
-     "titulo": "Sete apostas acertam a sena da Mega da Virada 2026 e levam R$ 129,3 milhões cada",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMlJLX2hnRlRtVXVWbWVORTBoYk10YllWcE1OaG5tZmZPa1hEOGRqQTVObzZPSE1wbzdQWGNod2NtSHhZMkpUaEVUcmNCelVoYXh4VUhxNmIxNW1zbURnV2RFclZ5QXJlS2hadll0bl9TdzBXOG5hcFNqYS1Dai10RlRacFgzc09oOEd4V0ZB?oc=5"
-    },
-    {
-     "veiculo": "Jornal Democrático",
-     "titulo": "Resultado da Mega-Sena 3100 (1º/1): sete apostas acertam a Mega da Virada e levam R$ 129,3 milhões cada",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQa0NTemUtNGFrNVh1WWJXRkRvTXExZ2xERktUbnYtUUYtcHhIV0YyYVZmRmowZ1JTYmIyM3o1UU1jZWtGN2ROckJ5YjltQ1JreGcwU3d3cjU5RGVxWmJtbllXdnU4cjg1ZHpqMnJRem9GT09NUzFUM2lsN1VPMDYtQy1SMk44QkJYRWVicldnYUpWNUlaZ1o4UnBuYUk5TmVVMGJ4cG4xeWx3Y2ViZ01LSTRwQlZOZWJ5ei1ZMGM0RjVQWmVNZVhmbnhmcjhaVWg1d3ozV3Nn?oc=5"
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Mega da Virada 2026: confira os números sorteados; sete apostas ganharam",
-     "url": "https://g1.globo.com/loterias/mega-sena/noticia/2027/01/01/mega-da-virada-2026-resultado.ghtml"
-    },
-    {
-     "veiculo": "Money Times",
-     "titulo": "Assista aqui ao sorteio da Mega da Virada de 2026",
-     "url": "https://www.moneytimes.com.br/assista-aqui-ao-sorteio-mega-da-virada-rsgp/"
+     "canal": "Jovem Pan News",
+     "titulo": "Brasil enfrenta pressão fiscal e dívida elevada em 2027; economista comenta",
+     "url": "https://www.youtube.com/watch?v=k0ea0YzZ9Ok",
+     "por_hora": 360
     }
-   ],
-   "score": 21.7
+   ]
   },
   {
-   "id": "985b9fdb28",
-   "titulo": "Fux propõe acabar com Turmas no STF e submeter todas decisões ao plenário",
-   "url": "https://valor.globo.com/politica/noticia/2027/01/01/fux-prope-acabar-com-turmas-no-stf-e-submeter-todas-decises-ao-plenrio.ghtml",
-   "veiculo": "Valor",
-   "publicado": "2027-01-02T04:29:52+00:00",
+   "id": "21eae26213",
+   "titulo": "Direita articula oposição ao governo Lula no Congresso; coronel Telhada comenta",
+   "url": "https://www.youtube.com/watch?v=Olfz0UoTkoY",
+   "veiculo": "Jovem Pan News",
+   "publicado": "2027-01-02T13:20:07+00:00",
    "temas": [
     "mercado",
     "politica"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Fux+prop%C3%B5e+acabar+com+Turmas+STF+submeter+todas+decis%C3%B5es",
-   "veiculos": 3,
+   "busca_video": "https://www.youtube.com/results?search_query=Direita+articula+oposi%C3%A7%C3%A3o+governo+Lula+Congresso+coronel+Telhada+comenta",
+   "veiculos": 1,
    "rotina": false,
-   "outras": [
+   "outras": [],
+   "score": 18.8,
+   "video_url": "https://www.youtube.com/watch?v=Olfz0UoTkoY",
+   "video_canal": "Jovem Pan News",
+   "video_por_hora": 360,
+   "video_acima_mediana": 0.4,
+   "videos": [
     {
-     "veiculo": "SBT News",
-     "titulo": "Fux propõe extinção de Turmas do STF e concentrar julgamentos no plenário | #SBTBrasil",
-     "url": "https://www.youtube.com/watch?v=9GTTB4lpXDQ"
-    },
-    {
-     "veiculo": "SpaceMoney",
-     "titulo": "Fux propõe fim das turmas do STF e voto de 8 para liminares",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSXFILU1nRG1LM0tTTHJQVTdGdDNyZm5LSm1ZVWtlN01DMGk1c1d0SV9oR0stOURlT1RKTGZHdTNOWEJiVDB4blBSSE1BSUJ5bnoyanZpNjVIUHUxN2g2ME10TmxSNnZ1Q1VPYW5Fa1AtV3ZaTkdsanhaY0lJZUt6Mw?oc=5"
+     "canal": "Jovem Pan News",
+     "titulo": "Direita articula oposição ao governo Lula no Congresso; coronel Telhada comenta",
+     "url": "https://www.youtube.com/watch?v=Olfz0UoTkoY",
+     "por_hora": 360
     }
+   ]
+  },
+  {
+   "id": "94c5b8f6b5",
+   "titulo": "Mapa Mundi: O cenário internacional em 2027 e os desafios da política global | 02/01/26",
+   "url": "https://www.youtube.com/watch?v=wpoSW9tOfmM",
+   "veiculo": "SBT News",
+   "publicado": "2027-01-02T13:57:34+00:00",
+   "temas": [
+    "politica"
    ],
-   "score": 20.1,
-   "video_url": "https://www.youtube.com/watch?v=9GTTB4lpXDQ",
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Mapa+Mundi+cen%C3%A1rio+internacional+2027+desafios+pol%C3%ADtica+global",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 18.3,
+   "video_url": "https://www.youtube.com/watch?v=wpoSW9tOfmM",
    "video_canal": "SBT News",
-   "video_por_hora": 617,
-   "video_acima_mediana": 0.9,
+   "video_por_hora": 6004,
+   "video_acima_mediana": 29.2,
    "videos": [
     {
      "canal": "SBT News",
-     "titulo": "Fux propõe extinção de Turmas do STF e concentrar julgamentos no plenário | #SBTBrasil",
-     "url": "https://www.youtube.com/watch?v=9GTTB4lpXDQ",
-     "por_hora": 617
+     "titulo": "Mapa Mundi: O cenário internacional em 2027 e os desafios da política global | 02/01/26",
+     "url": "https://www.youtube.com/watch?v=wpoSW9tOfmM",
+     "por_hora": 6004
+    }
+   ]
+  },
+  {
+   "id": "4a26d51178",
+   "titulo": "Planalto vê ataque ao Irã como demonstração de força de Trump e teme ofensiva em Cuba | #NewsSábado",
+   "url": "https://www.youtube.com/watch?v=A5a2AL5P7w8",
+   "veiculo": "SBT News",
+   "publicado": "2027-01-02T12:45:40+00:00",
+   "temas": [
+    "politica"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Planalto+ataque+Ir%C3%A3+como+demonstra%C3%A7%C3%A3o+for%C3%A7a+Trump+teme+ofensiva",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 18.2,
+   "video_url": "https://www.youtube.com/watch?v=A5a2AL5P7w8",
+   "video_canal": "SBT News",
+   "video_por_hora": 1886,
+   "video_acima_mediana": 9.2,
+   "videos": [
+    {
+     "canal": "SBT News",
+     "titulo": "Planalto vê ataque ao Irã como demonstração de força de Trump e teme ofensiva em Cuba | #NewsSábado",
+     "url": "https://www.youtube.com/watch?v=A5a2AL5P7w8",
+     "por_hora": 1886
+    }
+   ]
+  },
+  {
+   "id": "17ea19bf62",
+   "titulo": "Ataques ao Irã deixam 97 mortos; especialista analisa estratégia de Trump | #NewsSábado",
+   "url": "https://www.youtube.com/watch?v=rA5NsT4I5Zc",
+   "veiculo": "SBT News",
+   "publicado": "2027-01-02T13:12:19+00:00",
+   "temas": [
+    "economia"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=Ataques+Ir%C3%A3+deixam+mortos+especialista+analisa+estrat%C3%A9gia+Trump+NewsS%C3%A1bado",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 17.7,
+   "video_url": "https://www.youtube.com/watch?v=rA5NsT4I5Zc",
+   "video_canal": "SBT News",
+   "video_por_hora": 2628,
+   "video_acima_mediana": 12.8,
+   "videos": [
+    {
+     "canal": "SBT News",
+     "titulo": "Ataques ao Irã deixam 97 mortos; especialista analisa estratégia de Trump | #NewsSábado",
+     "url": "https://www.youtube.com/watch?v=rA5NsT4I5Zc",
+     "por_hora": 2628
     }
    ]
   },
@@ -1410,17 +1480,46 @@
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 18.5,
+   "score": 17.7,
    "video_url": "https://www.youtube.com/watch?v=M8RZrYdLa9U",
    "video_canal": "InfoMoney",
-   "video_por_hora": 7,
-   "video_acima_mediana": 0.2,
+   "video_por_hora": 67,
+   "video_acima_mediana": 1.0,
    "videos": [
     {
      "canal": "InfoMoney",
      "titulo": "Crédito privado em 2027: Onde investir e quais riscos evitar? | Onde Investir",
      "url": "https://www.youtube.com/watch?v=M8RZrYdLa9U",
-     "por_hora": 7
+     "por_hora": 67
+    }
+   ]
+  },
+  {
+   "id": "1bc1dc14be",
+   "titulo": "EUA lançam a ‘mãe de todas as bombas’. 📲 #RecordNews #Notícias #Shorts",
+   "url": "https://www.youtube.com/watch?v=c9x8QxJhaCU",
+   "veiculo": "Record News",
+   "publicado": "2027-01-02T13:10:00+00:00",
+   "temas": [
+    "economia"
+   ],
+   "video": true,
+   "declaracao": false,
+   "busca_video": "https://www.youtube.com/results?search_query=EUA+lan%C3%A7am+m%C3%A3e+todas+bombas+RecordNews+Not%C3%ADcias+Shorts",
+   "veiculos": 1,
+   "rotina": false,
+   "outras": [],
+   "score": 17.4,
+   "video_url": "https://www.youtube.com/watch?v=c9x8QxJhaCU",
+   "video_canal": "Record News",
+   "video_por_hora": 1879,
+   "video_acima_mediana": 5.6,
+   "videos": [
+    {
+     "canal": "Record News",
+     "titulo": "EUA lançam a ‘mãe de todas as bombas’. 📲 #RecordNews #Notícias #Shorts",
+     "url": "https://www.youtube.com/watch?v=c9x8QxJhaCU",
+     "por_hora": 1879
     }
    ]
   },
@@ -1439,209 +1538,107 @@
    "veiculos": 1,
    "rotina": false,
    "outras": [],
-   "score": 17.5,
+   "score": 17.3,
    "video_url": "https://www.youtube.com/watch?v=rqDfHxxTglk",
    "video_canal": "Jovem Pan News",
-   "video_por_hora": 4428,
-   "video_acima_mediana": 3.9,
+   "video_por_hora": 6200,
+   "video_acima_mediana": 7.3,
    "videos": [
     {
      "canal": "Jovem Pan News",
      "titulo": "Lula veta 97 dispositivos da Lei de Diretrizes Orçamentárias de 2027",
      "url": "https://www.youtube.com/watch?v=rqDfHxxTglk",
-     "por_hora": 4428
+     "por_hora": 6200
     }
    ]
   },
   {
-   "id": "50362fc184",
-   "titulo": "NEWS NOITE | 01/01/2027",
-   "url": "https://www.youtube.com/watch?v=Xk4XVM8gO7w",
-   "veiculo": "SBT News",
-   "publicado": "2027-01-02T02:09:31+00:00",
+   "id": "e9bff0fef7",
+   "titulo": "Ministro das Relações Exteriores do Irã diz à CNN que está confiante de que o líder supremo está “bem”",
+   "url": "https://www.cnnbrasil.com.br/internacional/ministro-das-relacoes-exteriores-do-ira-diz-a-cnn-que-esta-confiante-de-que-o-lider-supremo-esta-bem/",
+   "veiculo": "CNN Brasil",
+   "publicado": "2027-01-02T13:31:15+00:00",
    "temas": [
-    "economia"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=NEWS+NOITE+2027",
-   "veiculos": 1,
-   "rotina": false,
-   "outras": [],
-   "score": 16.8,
-   "video_url": "https://www.youtube.com/watch?v=Xk4XVM8gO7w",
-   "video_canal": "SBT News",
-   "video_por_hora": 9937,
-   "video_acima_mediana": 15.3,
-   "videos": [
-    {
-     "canal": "SBT News",
-     "titulo": "NEWS NOITE | 01/01/2027",
-     "url": "https://www.youtube.com/watch?v=Xk4XVM8gO7w",
-     "por_hora": 9937
-    }
-   ]
-  },
-  {
-   "id": "7982645056",
-   "titulo": "Sem provas, Trump diz que Irã planejava matar autoridades norte-americanas | #NewsSábado",
-   "url": "https://www.youtube.com/watch?v=w7M0GXoTZUU",
-   "veiculo": "SBT News",
-   "publicado": "2027-01-02T11:34:21+00:00",
-   "temas": [
-    "economia"
+    "politica"
    ],
    "video": true,
    "declaracao": true,
-   "busca_video": "https://www.youtube.com/results?search_query=Sem+provas%2C+Trump+diz+que+Ir%C3%A3+planejava+matar+autoridades",
+   "busca_video": "https://www.youtube.com/results?search_query=Ministro+das+Rela%C3%A7%C3%B5es+Exteriores+Ir%C3%A3+diz+CNN+que+est%C3%A1",
    "veiculos": 2,
    "rotina": false,
    "outras": [
     {
-     "veiculo": "Estado de Minas",
-     "titulo": "EUA acusam Irã de planejar matar autoridades americanas",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbHE4cHpLUFlYd3VJdTBiWXpNZ3VUMjY5WllqSXlBU0hxRjEzX0VHQjhEU2FoUlRNWE9FbnVIT2R2b0NFYnRmUjUxQWExXzJWcnBMUWlPVGlfa2Q3NHBHQ2FkREtLaW5ZLXpralluRk5LYXZyRkxEVlAyclNtV0dFeXNhNEkwbVFxWVNkWmhRUDBVM3hNSlpsS1ZuWlBqQng1Z0d3UVFPUlVtbHBpYjZSSEFR0gHCAUFVX3lxTFBuYmtVQmRFSzJoVDJPclNsR2hTMC01ZTlNblpfRmVUQWhTdksyZDJXVjZoOERBd1RLTUJKT21NcFcxQ2lWN09kNVlUOUs3ZEI3a09fWVN4VmJ5bWJUbkFZN0RFYkJ1cEFicFozWEp1NHJXRUhSVXZtWkV4SklkWFA3UUI1Ry1JbHp3Nk5yVnFUdEg5Y0pXYUo5M19YUkVLRXltQ1RWdUw5Y0tDR0pmd1NkVTlyNW5zTWVIclVhc2VHSUdR?oc=5"
+     "veiculo": "GloboNews",
+     "titulo": "Jornal israelense diz que líder supremo do Irã morreu",
+     "url": "https://www.youtube.com/watch?v=iJhwN6zVk7g"
+    },
+    {
+     "veiculo": "GloboNews",
+     "titulo": "Irã afirma que líder supremo do país está vivo",
+     "url": "https://www.youtube.com/watch?v=2mabK8wmGlQ"
     }
    ],
-   "score": 16.4,
-   "video_url": "https://www.youtube.com/watch?v=w7M0GXoTZUU",
-   "video_canal": "SBT News",
-   "video_por_hora": 1462,
-   "video_acima_mediana": 2.2,
+   "score": 16.2,
+   "video_url": "https://www.youtube.com/watch?v=iJhwN6zVk7g",
+   "video_canal": "GloboNews",
+   "video_por_hora": 3601,
+   "video_acima_mediana": 2.6,
    "videos": [
     {
-     "canal": "SBT News",
-     "titulo": "Sem provas, Trump diz que Irã planejava matar autoridades norte-americanas | #NewsSábado",
-     "url": "https://www.youtube.com/watch?v=w7M0GXoTZUU",
-     "por_hora": 1462
+     "canal": "GloboNews",
+     "titulo": "Jornal israelense diz que líder supremo do Irã morreu",
+     "url": "https://www.youtube.com/watch?v=iJhwN6zVk7g",
+     "por_hora": 3601
+    },
+    {
+     "canal": "GloboNews",
+     "titulo": "Irã afirma que líder supremo do país está vivo",
+     "url": "https://www.youtube.com/watch?v=2mabK8wmGlQ",
+     "por_hora": 2551
     }
    ]
   },
   {
-   "id": "03b78a43d0",
-   "titulo": "Histórias de crianças guarani-kaiowá #shorts",
-   "url": "https://www.youtube.com/watch?v=YCPVKKPI3x8",
-   "veiculo": "TV Senado",
-   "publicado": "2027-01-02T11:05:15+00:00",
+   "id": "7b690f0b7a",
+   "titulo": "EUA: eleições de 2028 testam futuro do trumpismo e oposição democrata | #MapaMundi",
+   "url": "https://www.youtube.com/watch?v=BwESBgqJ8Bw",
+   "veiculo": "SBT News",
+   "publicado": "2027-01-02T13:02:15+00:00",
    "temas": [
     "politica"
    ],
    "video": true,
    "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Hist%C3%B3rias+crian%C3%A7as+guarani+kaiow%C3%A1+shorts",
+   "busca_video": "https://www.youtube.com/results?search_query=EUA+elei%C3%A7%C3%B5es+2028+testam+futuro+trumpismo+oposi%C3%A7%C3%A3o+democrata+MapaMundi",
    "veiculos": 1,
    "rotina": false,
    "outras": [],
    "score": 15.6,
-   "video_url": "https://www.youtube.com/watch?v=YCPVKKPI3x8",
-   "video_canal": "TV Senado",
-   "video_por_hora": 51,
-   "video_acima_mediana": 3.6,
+   "video_url": "https://www.youtube.com/watch?v=BwESBgqJ8Bw",
+   "video_canal": "SBT News",
+   "video_por_hora": 9,
+   "video_acima_mediana": 0.0,
    "videos": [
     {
-     "canal": "TV Senado",
-     "titulo": "Histórias de crianças guarani-kaiowá #shorts",
-     "url": "https://www.youtube.com/watch?v=YCPVKKPI3x8",
-     "por_hora": 51
-    }
-   ]
-  },
-  {
-   "id": "4b8d563edf",
-   "titulo": "“Estratégia de pressão antes do novo Congresso\", analisa professor sobre ataque dos EUA ao Irã",
-   "url": "https://www.youtube.com/watch?v=d43GBptamj8",
-   "veiculo": "Jovem Pan News",
-   "publicado": "2027-01-02T02:15:35+00:00",
-   "temas": [
-    "economia",
-    "mercado",
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=Estrat%C3%A9gia+press%C3%A3o+antes+novo+Congresso+analisa+professor+sobre+ataque",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "InfoMoney",
-     "titulo": "Petróleo: o que esperar dos preços após novo ataque dos EUA ao Irã",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQamtnck15VTNyaHNzSGxiZEplbFFCUk9HWFgxM2hFdUV6M04yTm1VYmluTDROU2xqSzhzUHF0ZkZUNVJ3ZG8tMDRlVW9JZ1VPZ2h5TVhFRXAxYnJmT1ZlckpoZ2NXcU9tYV9lVlBTQXdMOElfWGc2bG5BOTYwNUxXcnVJS1lSd9IBiwFBVV95cUxQLU1YRzAxamdYOThUR05vRGdFT2gxX2VPNEJoRDhfeDRMVjdOYUYwYWZEQWJPbXM4M212RWhIS0Z1OFphNWV3SkJPWWcycWtZbDJHTmZ5YTY5aEtPdy1CMnRPQktCZ1AwN2p2Q0lGMU9KbXFCTFpXM2w2NjdpdTg3ME5ZdU9WcDliRFVB?oc=5"
-    }
-   ],
-   "score": 15.0,
-   "video_url": "https://www.youtube.com/watch?v=d43GBptamj8",
-   "video_canal": "Jovem Pan News",
-   "video_por_hora": 163,
-   "video_acima_mediana": 0.1,
-   "videos": [
-    {
-     "canal": "Jovem Pan News",
-     "titulo": "“Estratégia de pressão antes do novo Congresso\", analisa professor sobre ataque dos EUA ao Irã",
-     "url": "https://www.youtube.com/watch?v=d43GBptamj8",
-     "por_hora": 163
-    }
-   ]
-  },
-  {
-   "id": "bd25632526",
-   "titulo": "170 delegações internacionais confirmam presença na posse de Lula",
-   "url": "https://www.youtube.com/watch?v=KjaDOtDDcGM",
-   "veiculo": "Poder360",
-   "publicado": "2027-01-02T00:46:01+00:00",
-   "temas": [
-    "politica"
-   ],
-   "video": true,
-   "declaracao": false,
-   "busca_video": "https://www.youtube.com/results?search_query=170+delega%C3%A7%C3%B5es+internacionais+confirmam+presen%C3%A7a+posse+Lula",
-   "veiculos": 2,
-   "rotina": false,
-   "outras": [
-    {
-     "veiculo": "CNN Brasil",
-     "titulo": "Mais de 130 países e 37 organismos internacionais confirmam presença em posse de Lula",
-     "url": "https://www.cnnbrasil.com.br/politica/posse-lula-presenca-delegacoes-confirmadas/"
-    }
-   ],
-   "score": 14.4,
-   "video_url": "https://www.youtube.com/watch?v=KjaDOtDDcGM",
-   "video_canal": "Poder360",
-   "video_por_hora": 442,
-   "video_acima_mediana": 4.3,
-   "videos": [
-    {
-     "canal": "Poder360",
-     "titulo": "170 delegações internacionais confirmam presença na posse de Lula",
-     "url": "https://www.youtube.com/watch?v=KjaDOtDDcGM",
-     "por_hora": 442
+     "canal": "SBT News",
+     "titulo": "EUA: eleições de 2028 testam futuro do trumpismo e oposição democrata | #MapaMundi",
+     "url": "https://www.youtube.com/watch?v=BwESBgqJ8Bw",
+     "por_hora": 9
     }
    ]
   }
  ],
  "youtube": [
   {
-   "titulo": "NEWS NOITE | 01/01/2027",
-   "url": "https://www.youtube.com/watch?v=Xk4XVM8gO7w",
-   "canal": "SBT News",
-   "publicado": "2027-01-02T02:09:31+00:00",
-   "views": 98902,
-   "por_hora": 9937,
-   "acima_mediana": 15.3,
+   "titulo": "EUA lançam pela 1ª vez 'mãe de todas as bombas'; Irã promete resposta 'arrasadora' a Trump e Israel",
+   "url": "https://www.youtube.com/watch?v=66pQ_OLzQV8",
+   "canal": "UOL",
+   "publicado": "2027-01-02T12:08:56+00:00",
+   "views": 31682,
+   "por_hora": 16156,
+   "acima_mediana": 11.6,
    "temas": [
-    "economia"
-   ]
-  },
-  {
-   "titulo": "Irã: mídia relata mais de 30 mortos em ataques dos EUA e Israel | CNN NEWSROOM",
-   "url": "https://www.youtube.com/watch?v=MgaMsYADx9k",
-   "canal": "CNN Brasil",
-   "publicado": "2027-01-02T09:31:39+00:00",
-   "views": 15611,
-   "por_hora": 6042,
-   "acima_mediana": 3.4,
-   "temas": [
-    "mercado"
+    "politica"
    ]
   },
   {
@@ -1649,9 +1646,21 @@
    "url": "https://www.youtube.com/watch?v=rqDfHxxTglk",
    "canal": "Jovem Pan News",
    "publicado": "2027-01-02T11:22:27+00:00",
-   "views": 3264,
-   "por_hora": 4428,
-   "acima_mediana": 3.9,
+   "views": 16961,
+   "por_hora": 6200,
+   "acima_mediana": 7.3,
+   "temas": [
+    "politica"
+   ]
+  },
+  {
+   "titulo": "Mapa Mundi: O cenário internacional em 2027 e os desafios da política global | 02/01/26",
+   "url": "https://www.youtube.com/watch?v=wpoSW9tOfmM",
+   "canal": "SBT News",
+   "publicado": "2027-01-02T13:57:34+00:00",
+   "views": 3002,
+   "por_hora": 6004,
+   "acima_mediana": 29.2,
    "temas": [
     "politica"
    ]
@@ -1661,21 +1670,33 @@
    "url": "https://www.youtube.com/watch?v=MZGarimliBI",
    "canal": "UOL",
    "publicado": "2027-01-02T11:21:16+00:00",
-   "views": 2555,
-   "por_hora": 3376,
-   "acima_mediana": 1.3,
+   "views": 11048,
+   "por_hora": 4010,
+   "acima_mediana": 2.9,
    "temas": [
     "mercado"
    ]
   },
   {
-   "titulo": "Contrariados, ministros do STF têm exercido seus poderes ao limite | Daniela Lima",
-   "url": "https://www.youtube.com/watch?v=ctg8sk7zYUg",
-   "canal": "UOL",
-   "publicado": "2027-01-01T21:21:54+00:00",
-   "views": 37077,
-   "por_hora": 2514,
-   "acima_mediana": 1.0,
+   "titulo": "EUA e Israel retomam ofensiva contra o Irã",
+   "url": "https://www.youtube.com/watch?v=hBqDg6KTm_0",
+   "canal": "Jovem Pan News",
+   "publicado": "2027-01-02T12:51:20+00:00",
+   "views": 4692,
+   "por_hora": 3741,
+   "acima_mediana": 4.4,
+   "temas": [
+    "mercado"
+   ]
+  },
+  {
+   "titulo": "Jornal israelense diz que líder supremo do Irã morreu",
+   "url": "https://www.youtube.com/watch?v=iJhwN6zVk7g",
+   "canal": "GloboNews",
+   "publicado": "2027-01-02T12:47:08+00:00",
+   "views": 4769,
+   "por_hora": 3601,
+   "acima_mediana": 2.6,
    "temas": [
     "politica"
    ]
@@ -1685,84 +1706,58 @@
    "url": "https://www.youtube.com/watch?v=1WFYnFjeS8Y",
    "canal": "CNN Brasil",
    "publicado": "2027-01-02T11:38:16+00:00",
-   "views": 890,
-   "por_hora": 1780,
-   "acima_mediana": 1.0,
-   "temas": [
-    "politica"
-   ]
-  },
-  {
-   "titulo": "Ação militar do Irã tem alcance mais regional do que global, diz especialista | CNN BRASIL",
-   "url": "https://www.youtube.com/watch?v=mp-oNZLuBK4",
-   "canal": "CNN Brasil",
-   "publicado": "2027-01-02T08:06:40.890044+00:00",
-   "views": 6400,
-   "por_hora": 1600,
+   "views": 6873,
+   "por_hora": 2780,
    "acima_mediana": 0.9,
    "temas": [
-    "mercado"
-   ]
-  },
-  {
-   "titulo": "Congresso pode barrar financiamento da guerra de Trump contra o Irã, avalia professor | CNN NEWSROOM",
-   "url": "https://www.youtube.com/watch?v=C8U3Qd069t0",
-   "canal": "CNN Brasil",
-   "publicado": "2027-01-02T10:03:18+00:00",
-   "views": 3043,
-   "por_hora": 1480,
-   "acima_mediana": 0.8,
-   "temas": [
     "politica"
    ]
   },
   {
-   "titulo": "Sem provas, Trump diz que Irã planejava matar autoridades norte-americanas | #NewsSábado",
-   "url": "https://www.youtube.com/watch?v=w7M0GXoTZUU",
+   "titulo": "Ataques ao Irã deixam 97 mortos; especialista analisa estratégia de Trump | #NewsSábado",
+   "url": "https://www.youtube.com/watch?v=rA5NsT4I5Zc",
    "canal": "SBT News",
-   "publicado": "2027-01-02T11:34:21+00:00",
-   "views": 788,
-   "por_hora": 1462,
-   "acima_mediana": 2.2,
+   "publicado": "2027-01-02T13:12:19+00:00",
+   "views": 2377,
+   "por_hora": 2628,
+   "acima_mediana": 12.8,
    "temas": [
     "economia"
    ]
   },
   {
-   "titulo": "Luiz Fux propõe fim das Turmas do STF e limite a decisões individuais",
-   "url": "https://www.youtube.com/watch?v=v9qYNpDQW8g",
-   "canal": "UOL",
-   "publicado": "2027-01-01T21:43:54+00:00",
-   "views": 19128,
-   "por_hora": 1330,
-   "acima_mediana": 0.5,
+   "titulo": "Irã afirma que líder supremo do país está vivo",
+   "url": "https://www.youtube.com/watch?v=2mabK8wmGlQ",
+   "canal": "GloboNews",
+   "publicado": "2027-01-02T12:43:33+00:00",
+   "views": 3531,
+   "por_hora": 2551,
+   "acima_mediana": 1.8,
    "temas": [
-    "mercado",
     "politica"
    ]
   },
   {
-   "titulo": "SBT Brasil: assista à edição na íntegra desta sexta-feira (01/01/2027) | #SBTBrasil",
-   "url": "https://www.youtube.com/watch?v=Nbo8N5D6ekg",
+   "titulo": "Planalto vê ataque ao Irã como demonstração de força de Trump e teme ofensiva em Cuba | #NewsSábado",
+   "url": "https://www.youtube.com/watch?v=A5a2AL5P7w8",
    "canal": "SBT News",
-   "publicado": "2027-01-02T04:26:08+00:00",
-   "views": 9497,
-   "por_hora": 1237,
-   "acima_mediana": 1.9,
+   "publicado": "2027-01-02T12:45:40+00:00",
+   "views": 2544,
+   "por_hora": 1886,
+   "acima_mediana": 9.2,
    "temas": [
-    "economia"
+    "politica"
    ]
   },
   {
-   "titulo": "Vídeos mostram cenário no Irã após ataque conjunto dos EUA e Israel",
-   "url": "https://www.youtube.com/watch?v=8gPMEjrktXU",
-   "canal": "Estadão",
-   "publicado": "2027-01-02T00:38:29+00:00",
-   "views": 11923,
-   "por_hora": 1039,
-   "acima_mediana": 11.8,
+   "titulo": "EUA lançam a ‘mãe de todas as bombas’. 📲 #RecordNews #Notícias #Shorts",
+   "url": "https://www.youtube.com/watch?v=c9x8QxJhaCU",
+   "canal": "Record News",
+   "publicado": "2027-01-02T13:10:00+00:00",
+   "views": 1772,
+   "por_hora": 1879,
+   "acima_mediana": 5.6,
    "temas": [
-    "mercado",
     "economia"
    ]
   },
@@ -1771,194 +1766,205 @@
    "url": "https://www.youtube.com/watch?v=KNix8InYpE0",
    "canal": "GloboNews",
    "publicado": "2027-01-02T05:00:33+00:00",
-   "views": 7282,
-   "por_hora": 1025,
+   "views": 12661,
+   "por_hora": 1391,
    "acima_mediana": 1.0,
    "temas": [
     "politica"
    ]
   },
   {
-   "titulo": "\"O que resta para Trump é a política externa\", diz Alexandre Pires",
-   "url": "https://www.youtube.com/watch?v=A0HEkDkrzzk",
-   "canal": "Jovem Pan News",
-   "publicado": "2027-01-02T01:48:29+00:00",
-   "views": 7714,
-   "por_hora": 749,
-   "acima_mediana": 0.7,
+   "titulo": "Ataque ao vivo no Iraque mata jornalista e cinegrafista durante transmissão | #NewsSábado",
+   "url": "https://www.youtube.com/watch?v=FVZ3adlZBnA",
+   "canal": "SBT News",
+   "publicado": "2027-01-02T13:32:13+00:00",
+   "views": 576,
+   "por_hora": 1005,
+   "acima_mediana": 4.9,
    "temas": [
-    "economia",
     "politica"
    ]
   },
   {
-   "titulo": "LDO 2027: Lula veta poupar Legislativo e Judiciário de cortes e barra emendas | InfoMoney News",
-   "url": "https://www.youtube.com/watch?v=lPvuxxJMSrM",
-   "canal": "InfoMoney",
-   "publicado": "2027-01-01T21:18:17+00:00",
-   "views": 9588,
-   "por_hora": 648,
-   "acima_mediana": 21.6,
+   "titulo": "Vídeos mostram cenário no Irã após ataque conjunto dos EUA e Israel",
+   "url": "https://www.youtube.com/watch?v=8gPMEjrktXU",
+   "canal": "Estadão",
+   "publicado": "2027-01-02T00:38:29+00:00",
+   "views": 13468,
+   "por_hora": 1000,
+   "acima_mediana": 10.5,
    "temas": [
-    "politica"
+    "mercado",
+    "economia"
+   ]
+  },
+  {
+   "titulo": "Professor explica impactos da escalada militar no Oriente Médio",
+   "url": "https://www.youtube.com/watch?v=igAyJsXjNj0",
+   "canal": "Jovem Pan News",
+   "publicado": "2027-01-02T12:57:19+00:00",
+   "views": 983,
+   "por_hora": 851,
+   "acima_mediana": 1.0,
+   "temas": [
+    "mercado"
    ]
   }
  ],
  "faro": [
   {
    "tipo": "pauta",
-   "titulo": "FIIs ou renda fixa em 2027? Veja para que serve cada investimento na carteira",
-   "url": "https://www.infomoney.com.br/onde-investir/fiis-ou-renda-fixa-em-2027-veja-para-que-serve-cada-investimento-na-carteira/",
+   "titulo": "Nikolas Ferreira critica manutenção da pena de Bolsonaro e defende anistia ampla",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUEFmMzBITUJvdjRycEFNcHVGMTNlaFpuVzRkNGw2YzB0OENTUFlUcVFPYzFFZUpiaE0tNzVTQUlUVmNyWV9FbWd3ZERLTjlSM2p5WG16c25zMUtUVGNIVmkyeW1xUUdlYTR5S3VzWG9YcDJxWmYydzZBeGFLc3Qxa2hIZWxBejVxSWZ3UzhuSUt0RHJTVjZDbzJDTHJpS01kZEtTa194bnlkRWdhWk16S0NuWkI?oc=5",
    "veiculos": [
-    "InfoMoney",
-    "SpaceMoney"
+    "180graus"
    ],
-   "qtd_veiculos": 2,
-   "primeira_vez": "2027-01-02T08:00-03:00",
+   "qtd_veiculos": 1,
+   "primeira_vez": "2027-01-02T10:52-03:00",
    "temas": [
-    "mercado"
+    "politica"
    ],
-   "forca": 30.7,
-   "porque": "só 2 veículos (InfoMoney, SpaceMoney); apareceu às 08h00"
+   "forca": 29.9,
+   "porque": "só 1 veículo (180graus); apareceu às 10h52"
   },
   {
    "tipo": "pauta",
-   "titulo": "Transporte ferroviário da China terá recorde de cargas em 2026",
-   "url": "https://www.poder360.com.br/poder-china/transporte-ferroviario-da-china-tera-recorde-de-cargas-em-2026/",
+   "titulo": "GPA conclui recuperação extrajudicial e reduz dívida líquida em R$ 2,1 bilhões",
+   "url": "https://www.moneytimes.com.br/gpa-conclui-recuperacao-extrajudicial-re-e-reduz-divida-liquida-em-r-21-bi/",
    "veiculos": [
-    "Poder360"
+    "Money Times"
    ],
    "qtd_veiculos": 1,
-   "primeira_vez": "2027-01-02T08:20-03:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "forca": 29.7,
-   "porque": "só 1 veículo (Poder360); apareceu às 08h20"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "Casas Bahia soma prejuízo de R$ 16,2 bilhões e vê faturamento despencar",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUEs2dURRNHJpSHNvYng5c0dQNTVVU1cwQjZLZ1BoMjAtV2Z5QjYwSTdDMy1ZMzl6dGxZQ2Q4YzVSVUJEaXhISHVFMVA0bGtfLUFacDg3ZjUycDRuUXhqYzR2cVkwTlZ2MHZ6MHctVm1JaUNaQms4N3otb1pvODBUZEMycjhQMmF1M1FKUEdoVE1ZYjdjaWtkazhsSGkxLS1zYmQ5S3lpYVpwNEQySWQ5UnFnOC0?oc=5",
-   "veiculos": [
-    "Conexão Política"
-   ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2027-01-02T08:52-03:00",
+   "primeira_vez": "2027-01-02T10:59-03:00",
    "temas": [
     "economia"
    ],
    "forca": 26.9,
-   "porque": "só 1 veículo (Conexão Política); apareceu às 08h52"
+   "porque": "só 1 veículo (Money Times); apareceu às 10h59"
   },
   {
    "tipo": "pauta",
-   "titulo": "Mercado espera inflação de 2,30% de dezembro de 2026 a fevereiro de 2027",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWVdpYkxrMklVRHJhcDlieDR0bGhYaHAwTWhia0g1N0Ixdjg5WFRldWtMSlYwR2FoZ2JSUUZmeDZxZFNDbURfRVRWNGwwZjhjc2pfZWV0c0VKaFIyeFpKTUxUbGU2WVZYTmVZUlpYc2dvcWR1ZVdXZTRlZHdKS1ZVTkNiVkRST1BtaFZWU2RGd2pVZW42dlpKRURtNE1yN19vSnluMUxnd014MVpsOUtyVjM4eTBMdG84bWY3Q0NkNEJlTm9BMnpEYlRPc2dxZVVx?oc=5",
+   "titulo": "CEOs de Wall Street recebem US$ 3,2 bilhões em bônus de retenção",
+   "url": "https://valor.globo.com/financas/noticia/2027/01/02/ceos-de-wall-street-recebem-us-32-bilhoes-em-bonus-de-retencao.ghtml",
    "veiculos": [
-    "A Tribuna"
+    "Valor"
    ],
    "qtd_veiculos": 1,
-   "primeira_vez": "2027-01-02T08:33-03:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "forca": 26.8,
-   "porque": "só 1 veículo (A Tribuna); apareceu às 08h33"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "CSN antecipa R$ 6,7 bilhões antes do balanço de 2026",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15aGVRdUI0RV92LTJPVUZNa1ZRWldVWHVpc2E4TGI2VHMwb2U4VXlfOWdxVThTZ2dlRUdaVXF2d0M4TEdDbGVJbU9iY0JtM296U2prZlhDOGxpRDkybkFBU2hOQWRIa3Jva2RTV0R1N0o0dk8zQnJVN3Yxdw?oc=5",
-   "veiculos": [
-    "SpaceMoney"
-   ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2027-01-02T09:00-03:00",
-   "temas": [
-    "economia"
-   ],
-   "forca": 24.0,
-   "porque": "só 1 veículo (SpaceMoney); apareceu às 09h00"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "Costco fecha todas as lojas dos EUA em sete feriados de 2027",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVm5wSmJlUC1oTDFobm1vQlZQN2JYM3NDR0ZKcGhTcjZwRG9fNUVvdktUeDVHVlhZYzRHbUwtUnB5eGlDU3lxQ0d6dnZqVWE4eUpnSTcxdFA5UjlPOFZCdmhMT2tpdzQyOHRhX2dFdDFuZENxUENMaHhMZHNpTTcwWlNEb3BfZWtGM3JnVkZhck9QdWhHWnQ0QmlBQUJ3Q01Q?oc=5",
-   "veiculos": [
-    "Mix Vale"
-   ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2027-01-02T08:59-03:00",
-   "temas": [
-    "economia",
-    "mercado"
-   ],
-   "forca": 24.0,
-   "porque": "só 1 veículo (Mix Vale); apareceu às 08h59"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "Bancos redirecionam gastos de tecnologia para segurança cibernética",
-   "url": "https://www.infomoney.com.br/business/bancos-redirecionam-gastos-de-tecnologia-para-seguranca-cibernetica/",
-   "veiculos": [
-    "InfoMoney"
-   ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2027-01-02T08:30-03:00",
-   "temas": [
-    "economia"
-   ],
-   "forca": 23.7,
-   "porque": "só 1 veículo (InfoMoney); apareceu às 08h30"
-  },
-  {
-   "tipo": "pauta",
-   "titulo": "Uma repórter fez uma mala só e saiu para bater o recorde de um personagem de livro",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRUxtdXk1UFkzQWZ3cWt3a3hoTHNxWXQyMjNiTjkweVlNeTBqeWNKZTFFRWZERDV1endEN0x0bTBkS2VteUJnTXBEWWlkT1MxX0RQNzZlSDktd1l6VzZQNzNwdWdzajJoVGhYZWFHcUZfUlhXelJ6Y2R0Z1FLWkxiUF9JSHpqR1RYM3dlbWNSd1lxdzUwZHdVdTJObE1vRHc1R3A1c1ZKUVFMVzlid3NDbmswM1Jkc0hiUi1KbDBldVk?oc=5",
-   "veiculos": [
-    "Estado de Minas"
-   ],
-   "qtd_veiculos": 1,
-   "primeira_vez": "2027-01-02T08:17-03:00",
+   "primeira_vez": "2027-01-02T10:21-03:00",
    "temas": [
     "mercado"
    ],
-   "forca": 23.7,
-   "porque": "só 1 veículo (Estado de Minas); apareceu às 08h17"
+   "forca": 26.7,
+   "porque": "só 1 veículo (Valor); apareceu às 10h21"
   },
   {
    "tipo": "pauta",
-   "titulo": "Trabuco na Fazenda e ajuste fiscal entre desafios de Lula 4",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUE9sVjZDdFVjV3hoUHJqTXo1dDVDNlljOWlBM3ZrTW5NRlVaejZZaEpCVXc0cUxjR3hObnpTLTd3NDZoZExvTFJZX0xhRFozek9sLTF2T1ZpTGZ6LW9uU3YtZ25iTDRpcmlwYVVaSFJIRngyQmZqaFR0SXQxc19DZk1WZUtDOTQwSnc?oc=5",
+   "titulo": "Investimento estrangeiro fora do petróleo atinge máximo de 18 anos",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdFhsOVBRU01ZWjI3TlJCcXRnUTg3T0tucjZTUFlyYjdOLThtdEdmMXgtamg0NE9QZjdqUjZHUlVFWUVScGpCQWhsMkdkUHZzcEZaaTZTRFBCWnE3aW9IVXdVMnotSG5EbEpFRWVjWlliZzQzejRhbEJlV3Vjbi0xckVtY2hRam01TXNZWDZkUm9iYnc?oc=5",
    "veiculos": [
-    "SpaceMoney"
+    "Jornal Mercado"
    ],
    "qtd_veiculos": 1,
-   "primeira_vez": "2027-01-02T08:43-03:00",
+   "primeira_vez": "2027-01-02T10:11-03:00",
    "temas": [
-    "economia",
+    "mercado"
+   ],
+   "forca": 26.6,
+   "porque": "só 1 veículo (Jornal Mercado); apareceu às 10h11"
+  },
+  {
+   "tipo": "video",
+   "titulo": "Mapa Mundi: O cenário internacional em 2027 e os desafios da política global | 02/01/26",
+   "url": "https://www.youtube.com/watch?v=wpoSW9tOfmM",
+   "video_url": "https://www.youtube.com/watch?v=wpoSW9tOfmM",
+   "canal": "SBT News",
+   "views_h": 6004,
+   "acima_mediana": 29.2,
+   "publicado": "2027-01-02T10:57-03:00",
+   "veiculos": [
+    "Vietnam.vn"
+   ],
+   "qtd_veiculos": 1,
+   "temas": [
     "politica"
    ],
-   "forca": 22.8,
-   "porque": "só 1 veículo (SpaceMoney); apareceu às 08h43"
+   "forca": 25.0,
+   "porque": "vídeo do SBT News com 6.004 views/h (29.2x o normal do canal); só 1 veículo deram"
   },
   {
    "tipo": "pauta",
-   "titulo": "Dispositivo chinês avança nos testes para “sol artificial”",
-   "url": "https://www.poder360.com.br/poder-china/dispositivo-chines-avanca-nos-testes-para-sol-artificial/",
+   "titulo": "Ministro das Relações Exteriores do Irã diz à CNN que está confiante de que o líder supremo está “bem”",
+   "url": "https://www.cnnbrasil.com.br/internacional/ministro-das-relacoes-exteriores-do-ira-diz-a-cnn-que-esta-confiante-de-que-o-lider-supremo-esta-bem/",
    "veiculos": [
-    "Poder360"
+    "CNN Brasil"
    ],
    "qtd_veiculos": 1,
-   "primeira_vez": "2027-01-02T09:00-03:00",
+   "primeira_vez": "2027-01-02T10:31-03:00",
+   "temas": [
+    "politica"
+   ],
+   "forca": 24.2,
+   "porque": "só 1 veículo (CNN Brasil); apareceu às 10h31"
+  },
+  {
+   "tipo": "pauta",
+   "titulo": "Maiores altas da semana: PCAR3 sobe 8,4%, CSNA3 7,4% e ASAI3 5,2%",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMTNmLWVDSFZQSU4ya1FQOGxzNzNLekhUSmptc0pURWJScktoSm9feTBtSkNWdUNZYlVaUDlwUGw5RzhUUm9GLTZFSGdhdlc1VERIeUs3MXJXbHR5Q2dlZUpPYmZLMjdQRGdDUW4wZTlUSU80V1dzV0RCS2JEdGtJd0F1eWlLMTRQai1taUNwemE3M1hSTDc3c1RtUQ?oc=5",
+   "veiculos": [
+    "Visno Invest"
+   ],
+   "qtd_veiculos": 1,
+   "primeira_vez": "2027-01-02T11:00-03:00",
    "temas": [
     "mercado"
    ],
-   "forca": 21.0,
-   "porque": "só 1 veículo (Poder360); apareceu às 09h00"
+   "forca": 24.0,
+   "porque": "só 1 veículo (Visno Invest); apareceu às 11h00"
+  },
+  {
+   "tipo": "pauta",
+   "titulo": "Subsídio ao combustível custa R$ 52 bi e trava meta fiscal de 2027",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRm85c0tKbGRLUm1RalJEUXBFbHhuWklCSnNwWmRzakdiNDg4YlBXZTRVcG1aTF9tRXN6X2p1OVFaSWRsZnhleTV5ZVNQOHNNclVZZHFTanZaSU5pWlBDQS1ieldjYTlqZm9hUGIyUlBJR1V0NjJrbEhjR1hiVDlzNzE2YUh3OU1IRExHMkFuMWE2eHVLbDItSjh6Y05HOUg5SGZsaTYtakoxQlJzR0FTVDhn?oc=5",
+   "veiculos": [
+    "TV Sim Brasil"
+   ],
+   "qtd_veiculos": 1,
+   "primeira_vez": "2027-01-02T10:34-03:00",
+   "temas": [
+    "economia"
+   ],
+   "forca": 23.8,
+   "porque": "só 1 veículo (TV Sim Brasil); apareceu às 10h34"
+  },
+  {
+   "tipo": "pauta",
+   "titulo": "Bancos começam a cruzar dados do cartão de crédito para reduzir endividamento",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TdGlWNVpWaHJ4YzFqeVhlLW5RRDZvUThyV192Z1NNSnFHeEFWTldPcGtHVUZQZ0hrbTgwSXI0cXFrSV85eDFaM0tSX2pZWVNYMXQxY21uRzNZTHVNclVOellJbkM3cWZGS2hXc3Atdkp2N0wzWXF2YWpfdVE1dzQ?oc=5",
+   "veiculos": [
+    "Folha MS"
+   ],
+   "qtd_veiculos": 1,
+   "primeira_vez": "2027-01-02T10:30-03:00",
+   "temas": [
+    "economia"
+   ],
+   "forca": 23.7,
+   "porque": "só 1 veículo (Folha MS); apareceu às 10h30"
+  },
+  {
+   "tipo": "pauta",
+   "titulo": "Previsão das taxas de câmbio no Vietnã em 2027, com o fortalecimento do dólar americano no cenário internacional.",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcTljcThHcmpHYzBfclVWNzVySXV3VGlTbjRtWlpibjk5clVYZU53YnhTeVlUUm5aMDBvTlZpdUVZZzROYXlNamtnel9WMWdWaVhSMXE3MWRpX2tKLWg0M3ByZUptOVE2MFdzYWtmYzNTUWdyWjdsTFJkeUJyMEVlX3NPRENXenJKV0VWcWJKYW01bjVicTlN?oc=5",
+   "veiculos": [
+    "Vietnam.vn"
+   ],
+   "qtd_veiculos": 1,
+   "primeira_vez": "2027-01-02T10:21-03:00",
+   "temas": [
+    "mercado"
+   ],
+   "forca": 23.7,
+   "porque": "só 1 veículo (Vietnam.vn); apareceu às 10h21"
   }
  ],
  "fontes_ok": 64,
